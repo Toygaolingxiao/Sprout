@@ -60,7 +60,7 @@ export function ChecklistsIndex() {
             <Link
               key={month.slug}
               href={`/months/${month.slug}`}
-              className="rounded-full border bg-card px-3 py-1.5 text-sm font-medium transition-shadow hover:shadow-md"
+              className="inline-flex min-h-11 items-center rounded-full border bg-card px-3 text-sm font-medium transition-shadow hover:shadow-md"
             >
               {t(`month.${month.slug}` as TranslationKey)}
             </Link>
@@ -75,7 +75,7 @@ export function ChecklistsIndex() {
             <Link
               key={topic.slug}
               href={`/topics/${topic.slug}`}
-              className="rounded-full border bg-card px-3 py-1.5 text-sm font-medium transition-shadow hover:shadow-md"
+              className="inline-flex min-h-11 items-center rounded-full border bg-card px-3 text-sm font-medium transition-shadow hover:shadow-md"
             >
               {t(`topic.${topic.slug}` as TranslationKey)}
             </Link>

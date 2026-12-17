@@ -1,7 +1,5 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import Script from "next/script";
-import { Toaster } from "@/components/ui/sonner";
 import { ThemeProvider } from "@/components/theme/theme-provider";
 import { Analytics } from "@vercel/analytics/react";
 import { ServiceWorkerRegister } from "@/components/pwa/service-worker-register";
@@ -21,8 +19,6 @@ const geistMono = Geist_Mono({
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
-  maximumScale: 1,
-  userScalable: false,
   viewportFit: 'cover',
 };
 
@@ -36,6 +32,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   manifest: '/manifest.json',
   keywords: ['妊活', '妊娠 チェックリスト', '出産準備', '産後 手続き', '育児', '母子手帳', '出生届', '児童手当', 'マタニティ'],
+  other: adsenseClientId ? { 'google-adsense-account': adsenseClientId } : undefined,
   icons: {
     icon: '/favicon.svg',
     apple: '/icons/icon-192.png',
@@ -74,19 +71,10 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        {adsenseClientId && (
-          <Script
-            id="sprout-adsense-site-verification"
-            strategy="beforeInteractive"
-            src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseClientId}`}
-            crossOrigin="anonymous"
-          />
-        )}
         <ThemeProvider>
           <LanguageProvider initialLocale="ja">
             {children}
           </LanguageProvider>
-          <Toaster />
           <Analytics />
           <ServiceWorkerRegister />
         </ThemeProvider>

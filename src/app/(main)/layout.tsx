@@ -14,7 +14,7 @@ export default function MainLayout({ children }: { children: React.ReactNode }) 
       >
         {children}
         <div className="mt-10">
-          <HeaderAdBanner subscriptionTier="free" />
+          <HeaderAdBanner />
         </div>
         <SiteFooter />
       </main>

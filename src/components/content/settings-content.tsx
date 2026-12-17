@@ -79,7 +79,7 @@ export function SettingsContent() {
                   event.target.value ? t('content.dueDateSaved') : t('content.dueDateCleared'),
                 );
               }}
-              className="h-10 rounded-md border border-input bg-background px-3 text-sm"
+              className="h-11 rounded-md border border-input bg-background px-3 text-sm"
               aria-label={t('settings.dueDate')}
             />
             {local.dueDate && (
@@ -87,6 +87,7 @@ export function SettingsContent() {
                 type="button"
                 variant="outline"
                 size="sm"
+                className="min-h-11"
                 onClick={() => {
                   setDueDate(null);
                   setMessage(t('content.dueDateCleared'));
@@ -127,13 +128,14 @@ export function SettingsContent() {
         <CardContent className="space-y-3">
           <p className="text-xs text-muted-foreground">{t('content.localNote')}</p>
           <div className="flex flex-wrap gap-2">
-            <Button type="button" variant="outline" size="sm" onClick={handleExport}>
+            <Button type="button" variant="outline" size="sm" className="min-h-11" onClick={handleExport}>
               ⬇️ {t('content.export')}
             </Button>
             <Button
               type="button"
               variant="outline"
               size="sm"
+              className="min-h-11"
               onClick={() => fileInputRef.current?.click()}
             >
               ⬆️ {t('content.import')}
@@ -152,7 +154,7 @@ export function SettingsContent() {
             />
           </div>
           <Separator />
-          <Button type="button" variant="destructive" size="sm" onClick={handleReset}>
+          <Button type="button" variant="destructive" size="sm" className="min-h-11" onClick={handleReset}>
             {t('content.reset')}
           </Button>
         </CardContent>

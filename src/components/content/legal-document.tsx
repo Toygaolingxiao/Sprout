@@ -56,13 +56,13 @@ export function LegalDocument({
           ))}
         </div>
         <div className="mt-10 flex flex-wrap gap-4 border-t border-border/60 pt-5 text-xs text-muted-foreground">
-          <Link href="/terms" className="py-2 hover:text-foreground">
+          <Link href="/terms" className="inline-flex min-h-11 items-center hover:text-foreground">
             {t('lp.terms')}
           </Link>
-          <Link href="/privacy" className="py-2 hover:text-foreground">
+          <Link href="/privacy" className="inline-flex min-h-11 items-center hover:text-foreground">
             {t('lp.privacy')}
           </Link>
-          <Link href="/tokusho" className="py-2 hover:text-foreground">
+          <Link href="/tokusho" className="inline-flex min-h-11 items-center hover:text-foreground">
             {t('lp.tokusho')}
           </Link>
         </div>

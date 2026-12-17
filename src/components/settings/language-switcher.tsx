@@ -37,11 +37,11 @@ export function LanguageSwitcher({ variant = 'default', className }: LanguageSwi
           className={cn(`whitespace-nowrap font-medium transition-all ${
             locale === key
               ? compact
-                ? 'inline-flex items-center justify-center rounded-full bg-primary px-2 py-1.5 text-center text-xs text-primary-foreground shadow-sm'
-                : 'inline-flex h-9 items-center justify-center rounded-lg bg-primary px-4 py-2 text-center text-sm text-primary-foreground shadow-sm'
+                ? 'inline-flex min-h-11 items-center justify-center rounded-full bg-primary px-2 text-center text-xs text-primary-foreground shadow-sm'
+                : 'inline-flex min-h-11 items-center justify-center rounded-lg bg-primary px-4 py-2 text-center text-sm text-primary-foreground shadow-sm'
               : compact
-                ? 'inline-flex items-center justify-center rounded-full px-2 py-1.5 text-center text-xs text-muted-foreground hover:bg-background/80'
-                : 'inline-flex h-9 items-center justify-center rounded-lg bg-muted px-4 py-2 text-center text-sm text-muted-foreground hover:bg-muted/80'
+                ? 'inline-flex min-h-11 items-center justify-center rounded-full px-2 text-center text-xs text-muted-foreground hover:bg-background/80'
+                : 'inline-flex min-h-11 items-center justify-center rounded-lg bg-muted px-4 py-2 text-center text-sm text-muted-foreground hover:bg-muted/80'
           }`)}
         >
           {label}

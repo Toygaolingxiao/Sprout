@@ -15,20 +15,20 @@ export function MonthNav({ slug }: { slug: string }) {
       {prev ? (
         <Link
           href={`/months/${prev.slug}`}
-          className="rounded-md border bg-card px-3 py-2 font-medium transition-shadow hover:shadow-md"
+          className="flex min-h-11 items-center rounded-md border bg-card px-3 font-medium transition-shadow hover:shadow-md"
         >
           ‹ {t(`month.${prev.slug}` as TranslationKey)}
         </Link>
       ) : (
         <span />
       )}
-      <Link href="/months" className="text-xs font-medium text-primary hover:underline">
+      <Link href="/months" className="inline-flex min-h-11 items-center text-xs font-medium text-primary hover:underline">
         {t('content.monthsTitle')}
       </Link>
       {next ? (
         <Link
           href={`/months/${next.slug}`}
-          className="rounded-md border bg-card px-3 py-2 font-medium transition-shadow hover:shadow-md"
+          className="flex min-h-11 items-center rounded-md border bg-card px-3 font-medium transition-shadow hover:shadow-md"
         >
           {t(`month.${next.slug}` as TranslationKey)} ›
         </Link>

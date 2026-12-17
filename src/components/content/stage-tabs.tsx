@@ -16,7 +16,7 @@ export function StageTabs({ active }: { active: LifeStage }) {
             key={stage.id}
             href={`/checklists/${stage.id}`}
             aria-current={stage.id === active ? 'page' : undefined}
-            className={`flex flex-shrink-0 items-center gap-1 rounded-full px-3 py-1.5 text-sm font-medium transition-all ${
+            className={`flex flex-shrink-0 items-center gap-1 rounded-full px-3 min-h-11 text-sm font-medium transition-all ${
               stage.id === active
                 ? 'bg-primary text-primary-foreground shadow-sm'
                 : 'bg-muted text-muted-foreground hover:bg-muted/80'

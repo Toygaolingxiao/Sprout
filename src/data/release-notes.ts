@@ -1,6 +1,15 @@
-export const APP_VERSION = '1.12.0';
+export const APP_VERSION = '1.13.0';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.13.0',
+    date: '2026-12-17',
+    items: [
+      '旧アカウント・共有・課金コードを物理削除し依存を整理（lint全緑）',
+      '広告は同意後にのみ読み込む保守的な既定に変更',
+      'タッチ対象を44px以上に拡大し404を三言語化',
+    ],
+  },
   {
     version: '1.12.0',
     date: '2026-12-17',

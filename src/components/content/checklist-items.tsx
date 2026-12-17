@@ -196,7 +196,7 @@ function ChecklistItemCard({
               </Badge>
             )}
             {showStage && (
-              <Link href={stagePathForItem(item)} className="inline-flex min-h-8 items-center">
+              <Link href={stagePathForItem(item)} className="inline-flex min-h-11 items-center">
                 <Badge variant="secondary" className="px-2 py-1 text-[11px]">
                   {t(`stage.${item.stage_id}` as TranslationKey)}
                 </Badge>

@@ -12,16 +12,16 @@ export function SiteFooter() {
       <p>⚠️ {t('content.disclaimer')}</p>
       <p>{t('content.sources')}</p>
       <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
-        <Link href="/terms" className="py-1 hover:text-foreground">
+        <Link href="/terms" className="inline-flex min-h-11 items-center hover:text-foreground">
           {t('lp.terms')}
         </Link>
-        <Link href="/privacy" className="py-1 hover:text-foreground">
+        <Link href="/privacy" className="inline-flex min-h-11 items-center hover:text-foreground">
           {t('lp.privacy')}
         </Link>
-        <Link href="/tokusho" className="py-1 hover:text-foreground">
+        <Link href="/tokusho" className="inline-flex min-h-11 items-center hover:text-foreground">
           {t('lp.tokusho')}
         </Link>
-        <Link href="/manual" className="py-1 hover:text-foreground">
+        <Link href="/manual" className="inline-flex min-h-11 items-center hover:text-foreground">
           {t('settings.manual')}
         </Link>
         <span className="ml-auto">Sprout v{APP_VERSION}</span>

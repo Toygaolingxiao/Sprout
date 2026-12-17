@@ -6,19 +6,21 @@ import { AdsenseScript } from '@/components/ads/adsense-script';
 import { AdsenseSlot } from '@/components/ads/adsense-slot';
 import { Button } from '@/components/ui/button';
 import { useTranslation } from '@/lib/i18n/context';
-import type { SubscriptionTier } from '@/types';
 
-const ADS_CONSENT_KEY = 'sprout-ads-consent-v1';
+export const ADS_CONSENT_KEY = 'sprout-ads-consent-v1';
 const ADSENSE_FALLBACK_SLOT_TOP = '5167037122';
 const ADSENSE_FALLBACK_SLOT_BOTTOM = '6169127600';
 
 type AdsConsentState = 'granted' | 'denied' | null;
 
-interface HeaderAdBannerProps {
-  subscriptionTier: SubscriptionTier;
-}
-
-export function HeaderAdBanner({ subscriptionTier }: HeaderAdBannerProps) {
+/**
+ * Conservative consent default (phase 2 review): the AdSense SDK is NOT
+ * loaded until the visitor explicitly accepts. Previously the root layout
+ * loaded adsbygoogle.js unconditionally (beforeInteractive) and consent
+ * defaulted to 'granted', so the consent gate never actually gated.
+ * Undecided -> compact prompt; denied -> nothing (re-enable in Settings).
+ */
+export function HeaderAdBanner() {
   const { t } = useTranslation();
   const pathname = usePathname();
   const [consentOverride, setConsentOverride] = useState<AdsConsentState>(null);
@@ -26,90 +28,62 @@ export function HeaderAdBanner({ subscriptionTier }: HeaderAdBannerProps) {
     () => () => {},
     () => {
       const saved = localStorage.getItem(ADS_CONSENT_KEY);
-      return saved === 'granted' || saved === 'denied' ? saved : 'granted';
+      return saved === 'granted' || saved === 'denied' ? saved : null;
     },
     () => null,
   );
   const adsConsent = consentOverride ?? storedConsent;
   const [adsReady, setAdsReady] = useState(false);
 
-  const isFreePlan = subscriptionTier === 'free';
-
   useEffect(() => {
-    if (!isFreePlan || adsConsent !== 'granted') return;
-
-    const hasAdsSdk = () => {
-      const adsState = (window as Window & { adsbygoogle?: unknown[] }).adsbygoogle;
-      return Array.isArray(adsState);
-    };
-
+    if (adsConsent !== 'granted') return;
+    const hasAdsSdk = () =>
+      Array.isArray((window as Window & { adsbygoogle?: unknown[] }).adsbygoogle);
     let attempts = 0;
     const timer = window.setInterval(() => {
       attempts += 1;
       if (hasAdsSdk()) {
         setAdsReady(true);
         window.clearInterval(timer);
-        return;
-      }
-
-      if (attempts >= 40) {
+      } else if (attempts >= 40) {
         window.clearInterval(timer);
       }
     }, 250);
-
     return () => window.clearInterval(timer);
-  }, [isFreePlan, adsConsent]);
+  }, [adsConsent]);
 
   const updateAdsConsent = (value: Exclude<AdsConsentState, null>) => {
     setConsentOverride(value);
     localStorage.setItem(ADS_CONSENT_KEY, value);
-
-    if (value === 'granted') {
-      const adsState = (window as Window & { adsbygoogle?: unknown[] }).adsbygoogle;
-      if (Array.isArray(adsState)) {
-        setAdsReady(true);
-      }
-    }
   };
 
-  if (!isFreePlan) {
-    return null;
-  }
+  if (adsConsent === 'denied') return null;
 
-  const showAdsense = adsConsent === 'granted';
   const topSlotId = process.env.NEXT_PUBLIC_ADSENSE_SLOT_CHECKLIST_TOP ?? ADSENSE_FALLBACK_SLOT_TOP;
-  const bottomSlotId = process.env.NEXT_PUBLIC_ADSENSE_SLOT_CHECKLIST_BOTTOM ?? ADSENSE_FALLBACK_SLOT_BOTTOM;
-  const activeSlotId = pathname.startsWith('/dashboard') || pathname.startsWith('/settings')
-    ? bottomSlotId
-    : topSlotId;
+  const bottomSlotId =
+    process.env.NEXT_PUBLIC_ADSENSE_SLOT_CHECKLIST_BOTTOM ?? ADSENSE_FALLBACK_SLOT_BOTTOM;
+  const activeSlotId = pathname.includes('/settings') ? bottomSlotId : topSlotId;
 
   return (
     <div className="w-full">
-      <div className="mx-auto w-full max-w-2xl px-4 py-2 sm:px-6">
-        {showAdsense ? (
-          <>
-            <AdsenseScript enabled onLoaded={() => setAdsReady(true)} />
-            <AdsenseSlot
-              ready={adsReady}
-              slotId={activeSlotId}
-              compact
-              className="!h-[108px] sm:!h-[120px]"
-            />
-          </>
-        ) : (
-          <div className="rounded-md border border-border/70 bg-muted/30 px-3 py-2">
-            <p className="text-xs text-muted-foreground">{t('ads.consentDescription')}</p>
-            <div className="mt-2 flex gap-2">
-              <Button size="sm" onClick={() => updateAdsConsent('granted')}>
-                {t('ads.consentAccept')}
-              </Button>
-              <Button variant="outline" size="sm" onClick={() => updateAdsConsent('denied')}>
-                {t('ads.consentDecline')}
-              </Button>
-            </div>
+      {adsConsent === 'granted' ? (
+        <>
+          <AdsenseScript enabled onLoaded={() => setAdsReady(true)} />
+          <AdsenseSlot ready={adsReady} slotId={activeSlotId} compact className="!h-[108px] sm:!h-[120px]" />
+        </>
+      ) : (
+        <div className="rounded-md border border-border/70 bg-muted/30 px-3 py-2">
+          <p className="text-xs text-muted-foreground">{t('ads.consentDescription')}</p>
+          <div className="mt-2 flex gap-2">
+            <Button size="sm" className="min-h-11" onClick={() => updateAdsConsent('granted')}>
+              {t('ads.consentAccept')}
+            </Button>
+            <Button size="sm" variant="outline" className="min-h-11" onClick={() => updateAdsConsent('denied')}>
+              {t('ads.consentDecline')}
+            </Button>
           </div>
-        )}
-      </div>
+        </div>
+      )}
     </div>
   );
 }
