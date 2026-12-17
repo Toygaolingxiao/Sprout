@@ -406,6 +406,62 @@ export async function resetStageTemplates(input: {
   return { success: true, insertedCount: payload.length };
 }
 
+export async function addMissingTemplates() {
+  const user = await getAuthUser();
+  if (!user) return { error: '認証されていません' };
+
+  const familyId = await getFamilyId(user.id);
+  if (!familyId) return { error: '家族グループが見つかりません' };
+
+  const supabase = await createClient();
+  const { data: profile } = await supabase
+    .from('profiles')
+    .select('expected_due_date, expected_pregnancy_date')
+    .eq('id', user.id)
+    .single() as { data: { expected_due_date: string | null; expected_pregnancy_date: string | null } | null };
+
+  const { data: existing, error: existingError } = await supabase
+    .from('tasks')
+    .select('stage_id, title')
+    .eq('family_id', familyId);
+
+  if (existingError) return { error: existingError.message };
+
+  const existingKeys = new Set(
+    ((existing ?? []) as { stage_id: string; title: string }[]).map((t) => `${t.stage_id}::${t.title}`),
+  );
+  const missing = CHECKLIST_TEMPLATES.filter((t) => !existingKeys.has(`${t.stage_id}::${t.title}`));
+
+  if (missing.length === 0) {
+    return { success: true, insertedCount: 0 };
+  }
+
+  const dueDateBase = profile?.expected_due_date ? new Date(profile.expected_due_date + 'T00:00:00') : null;
+  const pregnancyDateBase = profile?.expected_pregnancy_date ? new Date(profile.expected_pregnancy_date + 'T00:00:00') : null;
+
+  const payload = missing.map((t) => ({
+    family_id: familyId,
+    stage_id: t.stage_id,
+    category_id: t.category_id,
+    title: t.title,
+    description: t.description ?? null,
+    sort_order: t.sort_order,
+    target_gender: t.target_gender,
+    tips: t.tips ?? null,
+    is_custom: false,
+    created_by: user.id,
+    due_date: calculateTemplateDueDate(t, dueDateBase, pregnancyDateBase),
+    priority: resolveTemplatePriority(t),
+  }));
+
+  const { error: insertError } = await supabase.from('tasks').insert(payload as Record<string, unknown>[]);
+  if (insertError) return { error: insertError.message };
+
+  revalidatePath('/checklists');
+  revalidatePath('/dashboard');
+  return { success: true, insertedCount: payload.length };
+}
+
 export async function deleteCustomTasksByStage(stageId: LifeStage) {
   const user = await getAuthUser();
   if (!user) return { error: '認証されていません' };

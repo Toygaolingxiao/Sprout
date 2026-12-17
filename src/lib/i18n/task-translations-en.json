@@ -8,7 +8,7 @@
     "2": {
       "title": "Start taking folic acid supplements",
       "description": "Recommended intake of 400μg/day starting one month before pregnancy (Ministry of Health, Labor and Welfare)",
-      "tips": "・Reduced risk of neural tube defects (such as spina bifida) by 70%\n・Supplements are effective because food alone tends to be insufficient.\n・Ideal to continue until 3 months of pregnancy\n・We recommend supplements that contain both iron and vitamin B12."
+      "tips": "・Reduced risk of neural tube defects (such as spina bifida) by 70%\n・Supplements are effective because food alone tends to be insufficient.\n・Ideal to continue until 3 months of pregnancy\n・We recommend supplements that contain both iron and vitamin B12.\n・If you have a chronic condition or take medicine, check the dose with your doctor"
     },
     "3": {
       "title": "Get a bridal check (premarital medical checkup)",
@@ -23,7 +23,7 @@
     "5": {
       "title": "Get a rubella antibody test",
       "description": "Rubella infection during early pregnancy causes congenital rubella syndrome",
-      "tips": "・In particular, men born between 1979 and 1987 are highly likely to have no vaccination history.\n・Vaccination if antibody titer is low (women need to use contraception for 2 months after vaccination)\n・You may be able to use free coupons from local governments.\n・It is important to have your partner tested as well."
+      "tips": "・In particular, men born between 1979 and 1987 are highly likely to have no vaccination history.\n・Vaccination if antibody titer is low (women need to use contraception for 2 months after vaccination)\n・You may be able to use free coupons from local governments.\n・It is important to have your partner tested as well.\n・Also check measles and chickenpox immunity and vaccination history\n・Live vaccines require a waiting period before conceiving (2 months for rubella); finish before pregnancy"
     },
     "6": {
       "title": "undergo a dental checkup",
@@ -58,7 +58,7 @@
     "12": {
       "title": "Find out costs and subsidies for infertility treatment",
       "description": "Infertility treatment will be covered by insurance from April 2022 (conditions apply)",
-      "tips": "・Artificial insemination: Approximately 5,000 to 30,000 yen per time\n・In vitro fertilization: Approximately 200,000 to 600,000 yen per session\n・There are restrictions on age and frequency of insurance coverage (for women under 43, etc.)\n・Please check as there may be additional subsidies provided by local governments.\n・Don't forget to deduct medical expenses on your final tax return."
+      "tips": "・Artificial insemination: Approximately 5,000 to 30,000 yen per time\n・In vitro fertilization: Approximately 200,000 to 600,000 yen per session\n・There are restrictions on age and frequency of insurance coverage (for women under 43, etc.)\n・Please check as there may be additional subsidies provided by local governments.\n・Don't forget to deduct medical expenses on your final tax return.\n・Example of a municipal top-up: Kawaguchi City pays up to 30,000 yen per insured IVF cycle, up to 6 times per child (conditions include being under 43). This varies by municipality"
     },
     "13": {
       "title": "Confirmation of medical insurance and consideration of joining",
@@ -68,7 +68,7 @@
     "14": {
       "title": "Estimate the cost of childbirth and childcare",
       "description": "Future outlook such as childbirth costs, child care supplies, education costs, etc.",
-      "tips": "・Childbirth expenses: Average approximately 500,000 yen (mostly covered by childbirth and childcare lump-sum allowance)\n・Childcare supplies (initial): Approximately 100,000 to 200,000 yen\n・Monthly milk/diaper fee: Approximately 10,000 to 20,000 yen\n・Future education expenses: Approximately 10 to 25 million yen from kindergarten to university\n・It is safe to do a household budget simulation"
+      "tips": "・Childbirth expenses: Average approximately 500,000 yen (mostly covered by childbirth and childcare lump-sum allowance)\n・Childcare supplies (initial): Approximately 100,000 to 200,000 yen\n・Monthly milk/diaper fee: Approximately 10,000 to 20,000 yen\n・Future education expenses: Approximately 10 to 25 million yen from kindergarten to university\n・It is safe to do a household budget simulation\n・Budget in separate lines: checkup co-pays, the gap between delivery costs and the lump sum, private-room/painless-delivery extras, transport, and baby goods\n・Delivery costs vary greatly by region and hospital (e.g. Saitama's average is said to be about 530,000 yen, for reference only)"
     },
     "15": {
       "title": "Discuss fertility with your partner",
@@ -83,7 +83,7 @@
     "17": {
       "title": "Find out about taking childcare leave",
       "description": "Check the childcare leave system for men (including postpartum paternity leave)",
-      "tips": "・Starting from October 2022, “Postpartum Dad Childcare Leave” system (up to 4 weeks within 8 weeks after birth)\n・Can be taken in up to 4 times in conjunction with regular childcare leave\n・Childcare leave benefits are 67% of wages (50% after 180 days)\n・Although the acquisition rate is increasing, please consult with your supervisor early and prepare for business transfer."
+      "tips": "・Starting from October 2022, “Postpartum Dad Childcare Leave” system (up to 4 weeks within 8 weeks after birth)\n・Can be taken in up to 4 times in conjunction with regular childcare leave\n・Childcare leave benefits are 67% of wages (50% after 180 days)\n・Although the acquisition rate is increasing, please consult with your supervisor early and prepare for business transfer.\n・If both parents take at least 14 days of leave within a set period after birth, an extra post-birth leave support benefit (13%, up to 28 days) may apply"
     },
     "18": {
       "title": "Considering fertility supplements for men",
@@ -104,18 +104,48 @@
       "title": "Start taking measures against the cold",
       "description": "Coldness causes lack of blood flow. It also affects the function of the uterus and ovaries.",
       "tips": "・Use innerwear and belly wraps to warm your stomach and lower back\n・In addition to showering, soak in a 38-40℃ bathtub for 10-15 minutes.\n・Avoid cold drinks and drink hot water or drinks with ginger\n・Heating the ankle pressure point “Sanyinjiao” is effective for gynecology.\n・Raising your basal metabolism through moderate exercise is also effective."
+    },
+    "22": {
+      "title": "List all medicines, herbal remedies and supplements and check with a doctor",
+      "description": "Write down everything you take before conceiving and ask about it",
+      "tips": "・List prescription drugs, OTC medicine, herbal remedies and supplements with names and doses\n・Never stop a prescription drug on your own; decide changes together with your doctor\n・Many long-term medicines can be continued in pregnancy; asking early widens your options\n・Check your partner's medication too"
+    },
+    "23": {
+      "title": "Check chronic conditions and health-check results (blood pressure, blood sugar, thyroid)",
+      "description": "Know your numbers before pregnancy and sort out treatment first",
+      "tips": "・High blood pressure, diabetes and thyroid conditions affect pregnancy, so manage them in advance\n・Review your latest health-check results together\n・Men should also get checked; sleep, exercise and weight affect sperm quality\n・If any value worries you, tell your doctor you are planning a pregnancy and ask"
+    },
+    "24": {
+      "title": "Agree together not to turn ovulation day into a duty",
+      "description": "Keep timing methods from becoming pressure",
+      "tips": "・Ovulation tests and basal temperature are guides, not monthly exams to pass\n・Do not let intimacy become only about ovulation day; everyday closeness matters\n・Agree in advance not to blame each other in months that do not work out\n・Keep the option of taking a break, decided together"
+    },
+    "25": {
+      "title": "Know the time frame for trying and when to seek help",
+      "description": "Learn in advance when it makes sense to consult a clinic",
+      "tips": "・If pregnancy has not happened after about 12 months of regular unprotected intercourse, get checked together\n・If the woman is 35 or older, about 6 months is the guide\n・Consult earlier if periods are very irregular, period pain is severe, or there is a surgical history\n・Testing is for both partners, not only the woman"
+    },
+    "26": {
+      "title": "Share out cat litter, soil and raw-meat handling",
+      "description": "Divide tasks to avoid toxoplasmosis infection",
+      "tips": "・During pregnancy, the partner should ideally handle the cat litter box\n・Wash hands well after gardening or touching soil; gloves help too\n・Wash hands and utensils thoroughly after handling raw meat\n・Deciding the split before pregnancy makes it smooth afterwards"
+    },
+    "27": {
+      "title": "Have a pregnancy test ready (do not overbuy)",
+      "description": "Just what you need; stocking baby goods can wait",
+      "tips": "・Keep only a few pregnancy tests; testing about a week after the expected period is the guide\n・A basal thermometer and ovulation tests are optional, not required\n・Baby goods and maternity wear can wait until pregnancy is confirmed\n・Folic acid is the one thing to start before pregnancy"
     }
   },
   "pregnancy": {
     "1": {
       "title": "Submit a pregnancy notification form and receive a maternal and child health handbook",
       "description": "Submit it to the municipal office. You can also receive a subsidy ticket for prenatal checkups.",
-      "tips": "・Notify after confirming pregnancy at a medical institution (around 6 to 10 weeks)\n・At the same time as notification, you will receive a maternal and child health handbook and a subsidy ticket for 14 prenatal checkups.\n・Additional services (interviews, midwife consultation, etc.) may be available depending on the local government.\n・Procedures will be smoother if you have a My Number card"
+      "tips": "・Notify after confirming pregnancy at a medical institution (around 6 to 10 weeks)\n・At the same time as notification, you will receive a maternal and child health handbook and a subsidy ticket for 14 prenatal checkups.\n・Additional services (interviews, midwife consultation, etc.) may be available depending on the local government.\n・Procedures will be smoother if you have a My Number card\n・Many municipalities also issue vouchers for postpartum checkups and newborn hearing screening\n・Some require booking an interview, so check the registration process in advance"
     },
     "2": {
       "title": "Decide on a hospital to give birth",
       "description": "Book your delivery early. Popular hospitals fill up early in pregnancy",
-      "tips": "・General hospital: High-risk treatment available, NICU available\n・Private clinic: Homey, short waiting time\n・Midwifery clinic: For those who wish to give birth naturally, with less medical intervention\n・If you want a painless delivery, choose a hospital that supports it (facilities are limited)\n・Choose considering distance from home, cost, and birth style\n\n🔍 Find a nearby obstetrics and gynecology department → https://www.google.com/maps/search/産婦人科 and Gynecology\n🔍 Find a nearby birthing clinic → https://www.google.com/maps/search/助産院 clinic"
+      "tips": "・General hospital: High-risk treatment available, NICU available\n・Private clinic: Homey, short waiting time\n・Midwifery clinic: For those who wish to give birth naturally, with less medical intervention\n・If you want a painless delivery, choose a hospital that supports it (facilities are limited)\n・Choose considering distance from home, cost, and birth style\n\n🔍 Find a nearby obstetrics and gynecology department → https://www.google.com/maps/search/産婦人科 and Gynecology\n🔍 Find a nearby birthing clinic → https://www.google.com/maps/search/助産院 clinic\n・Check night/holiday emergency cover, private-room fees, and whether partners can attend the birth\n・Know the transfer destination in an emergency and the route/time from home"
     },
     "3": {
       "title": "Pregnancy notification to workplace/maternity leave procedures",
@@ -130,12 +160,12 @@
     "5": {
       "title": "Have regular prenatal checkups",
       "description": "Once a month in the early stage, once every two weeks in the middle stage, once a week in the latter stage",
-      "tips": "・A total of 14 medical checkups are recommended (use auxiliary coupons)\n・Check your baby's growth with ultrasound\n・Check the mother's condition with blood and urine tests\n・Feel free to consult with us about any symptoms you are concerned about, even outside of the medical checkup.\n・Creating opportunities for your partner to attend the examination together◎"
+      "tips": "・A total of 14 medical checkups are recommended (use auxiliary coupons)\n・Check your baby's growth with ultrasound\n・Check the mother's condition with blood and urine tests\n・Feel free to consult with us about any symptoms you are concerned about, even outside of the medical checkup.\n・Creating opportunities for your partner to attend the examination together◎\n・Early visits often include blood tests and cervical cancer screening; follow your clinic's guidance"
     },
     "6": {
       "title": "Learn about morning sickness countermeasures",
       "description": "It peaks between 5 and 16 weeks pregnant. Survive by changing your diet and lifestyle",
-      "tips": "・Avoid hunger (small frequent meals, crackers by the bedside, etc.)\n-Cold and sour foods are often easier to eat\n・Don't forget to stay hydrated (dehydration is dangerous)\n・If you have severe vomiting and weight loss of 5% or more, you may have “hyperemesis gravidarum” → See a doctor\n・Morning sickness is a sign that your baby is healthy and positive."
+      "tips": "・Avoid hunger (small frequent meals, crackers by the bedside, etc.)\n-Cold and sour foods are often easier to eat\n・Don't forget to stay hydrated (dehydration is dangerous)\n・If you have severe vomiting and weight loss of 5% or more, you may have “hyperemesis gravidarum” → See a doctor\n・Morning sickness is a sign that your baby is healthy and positive.\n・Dehydration signs: cannot drink water, little urine, dizziness, or rapid weight loss mean you should be seen"
     },
     "7": {
       "title": "Support your partner's morning sickness",
@@ -145,7 +175,7 @@
     "8": {
       "title": "Check out the foods to avoid during pregnancy",
       "description": "Be careful with raw meat, raw fish, alcohol, caffeine, etc.",
-      "tips": "・Raw meat/cured ham: Toxoplasma infection risk\n・Some sashimi: Mercury risk (tuna only once a week)\n・Natural cheese (undercooked): Listeria monocytogenes risk\n・Alcohol: Cause of fetal alcohol syndrome (even a small amount is NG)\n・Caffeine: limited to 200mg or less per day"
+      "tips": "・Raw meat/cured ham: Toxoplasma infection risk\n・Some sashimi: Mercury risk (tuna only once a week)\n・Natural cheese (undercooked): Listeria monocytogenes risk\n・Alcohol: Cause of fetal alcohol syndrome (even a small amount is NG)\n・Caffeine: limited to 200mg or less per day\n・Cook meat, eggs and seafood thoroughly and wash vegetables and fruit (listeria/toxoplasmosis precautions)\n・Do not eat high-mercury fish frequently in large amounts\n・Check with your doctor before liver, vitamin A, or stacking multivitamins"
     },
     "9": {
       "title": "Learn about gestational diabetes and gestational hypertension syndrome",
@@ -155,7 +185,7 @@
     "10": {
       "title": "continue to exercise moderately",
       "description": "Maternity yoga, walking, etc. after consulting with your doctor.",
-      "tips": "・Moderate exercise is recommended once you enter a stable period (check with your doctor)\n・Walking, maternity yoga, and swimming are recommended.\n-Avoid exercises that put pressure on your stomach or that have a high risk of falling.\n・It also prevents back pain and is effective for building physical strength during childbirth.\n- Rest if your stomach is bloated"
+      "tips": "・Moderate exercise is recommended once you enter a stable period (check with your doctor)\n・Walking, maternity yoga, and swimming are recommended.\n-Avoid exercises that put pressure on your stomach or that have a high risk of falling.\n・It also prevents back pain and is effective for building physical strength during childbirth.\n- Rest if your stomach is bloated\n・Avoid exercise with fall or abdominal-impact risk, and overheating (saunas, very hot baths)"
     },
     "11": {
       "title": "Participate in parent class/mother class",
@@ -175,12 +205,12 @@
     "14": {
       "title": "Check childbirth and childcare lump sum allowance",
       "description": "500,000 yen will be paid from health insurance (from April 2023)",
-      "tips": "・Payment at the hospital counter can be reduced by using the direct payment system\n・If there is a difference, you can receive it by applying at a later date.\n・Can receive benefits from both National Insurance and Social Insurance\n・If you have twins or more, you will receive the amount for the number of children.\n・Facilities not covered by the obstetric medical compensation system are 488,000 yen"
+      "tips": "・Payment at the hospital counter can be reduced by using the direct payment system\n・If there is a difference, you can receive it by applying at a later date.\n・Can receive benefits from both National Insurance and Social Insurance\n・If you have twins or more, you will receive the amount for the number of children.\n・Facilities not covered by the obstetric medical compensation system are 488,000 yen\n・If the wife is a dependent, it is paid as the family childbirth lump sum from the husband's health insurance"
     },
     "15": {
       "title": "Check maternity allowance",
       "description": "Health insurance (social insurance) members can receive benefits during maternity leave",
-      "tips": "・Payment amount: 2/3 of the standard daily amount x 42 days before childbirth + 56 days after childbirth\n・National Health Insurance does not include maternity allowance\n・You may be able to receive benefits even after retirement if you meet the conditions.\n・Applications should be made through your workplace after giving birth."
+      "tips": "・Payment amount: 2/3 of the standard daily amount x 42 days before childbirth + 56 days after childbirth\n・National Health Insurance does not include maternity allowance\n・You may be able to receive benefits even after retirement if you meet the conditions.\n・Applications should be made through your workplace after giving birth.\n・Covers leave days from 42 days before birth (98 for multiples) to 56 days after\n・Dependents and National Health Insurance members generally do not receive it"
     },
     "16": {
       "title": "Check the high-cost medical expenses system",
@@ -190,7 +220,7 @@
     "17": {
       "title": "Make a note of medical expense deductions",
       "description": "Prenatal checkups, childbirth expenses, hospital transportation expenses, etc. are eligible for medical expense deduction.",
-      "tips": "- Annual medical expenses exceeding 100,000 yen can be deducted from income.\n- Covers infertility treatment costs, prenatal checkup costs, childbirth costs, and hospitalization costs.\n・Taxi fares are only applicable in emergencies (train and bus fares are applicable)\n・Do not throw away your receipts; keep them.\n・Refund application on final tax return (February to March of the following year)"
+      "tips": "- Annual medical expenses exceeding 100,000 yen can be deducted from income.\n- Covers infertility treatment costs, prenatal checkup costs, childbirth costs, and hospitalization costs.\n・Taxi fares are only applicable in emergencies (train and bus fares are applicable)\n・Do not throw away your receipts; keep them.\n・Refund application on final tax return (February to March of the following year)\n・Deduct reimbursed amounts such as the childbirth lump sum; the maternity allowance is not deducted\n・Recording travel costs to appointments makes filing easier"
     },
     "18": {
       "title": "Prepare maternity wear",
@@ -205,7 +235,7 @@
     "20": {
       "title": "Prepare a hospital preparation bag",
       "description": "Ready by 36 weeks. So that you can take it out immediately during labor",
-      "tips": "・Maternity record book, health insurance card, and medical examination card are required.\n・Pajamas (open in the front), postpartum shorts, nursing bra\n・Slippers, toiletries, charger\n・Maternity pads are often provided at hospitals (please check in advance)\n・Don't forget the baby's clothes (underwear + dress overalls) when leaving the hospital."
+      "tips": "・Maternity record book, health insurance card, and medical examination card are required.\n・Pajamas (open in the front), postpartum shorts, nursing bra\n・Slippers, toiletries, charger\n・Maternity pads are often provided at hospitals (please check in advance)\n・Don't forget the baby's clothes (underwear + dress overalls) when leaving the hospital.\n・A straw cup and nipple-care items are handy too\n・Check the hospital's packing list for consumables like maternity pads"
     },
     "21": {
       "title": "think of a baby name",
@@ -250,7 +280,127 @@
     "29": {
       "title": "Be conscious of nutritional management during pregnancy",
       "description": "Actively intake nutrients necessary for baby's growth",
-      "tips": "・Iron: Demand will double from the mid-term onwards. Liver, Komatsuna, Soybean products\n・Calcium: For baby's bone development. Milk, yogurt, small fish\n・DHA: Important for brain development. Blue fish (mackerel, saury) twice a week\n・Dietary fiber: To prevent constipation. Vegetables, mushrooms, seaweed\n・Aim for 2 liters of water per day (drink small amounts frequently during morning sickness)"
+      "tips": "・Iron: Demand will double from the mid-term onwards. Liver, Komatsuna, Soybean products\n・Calcium: For baby's bone development. Milk, yogurt, small fish\n・DHA: Important for brain development. Blue fish (mackerel, saury) twice a week\n・Dietary fiber: To prevent constipation. Vegetables, mushrooms, seaweed\n・Aim for 2 liters of water per day (drink small amounts frequently during morning sickness)\n・There is no need to eat for two; focus on balance plus protein, iron, calcium and folate"
+    },
+    "30": {
+      "title": "Book an obstetrics appointment after a positive pregnancy test",
+      "description": "When to go, and symptoms that should not wait",
+      "tips": "・With regular periods and no pain or bleeding, about 1-2 weeks after the expected period is the guide\n・Do not wait if there is strong abdominal pain, bleeding, dizziness, or irregular periods\n・The first visit checks the pregnancy is in the uterus and looks for a heartbeat\n・Take it easy until the visit; avoid alcohol and smoking"
+    },
+    "31": {
+      "title": "Apply for the pregnancy support grant (50,000 yen during pregnancy)",
+      "description": "Explained when you register the pregnancy; mind the deadline",
+      "tips": "・The scheme pays 50,000 yen during pregnancy and 50,000 yen per child after birth, via your municipality\n・Apply for the pregnancy portion within 2 years of the heartbeat confirmation date\n・How to apply (often a QR code) is usually explained at the registration interview\n・Procedures differ by municipality, so confirm when you register"
+    },
+    "32": {
+      "title": "Check the prenatal checkup vouchers and what you pay yourself",
+      "description": "About 14 publicly subsidized visits, and costs beyond them",
+      "tips": "・Vouchers cover about 14 prenatal checkups (details vary by municipality)\n・Tests outside the voucher scope or extra tests may be at your own expense\n・Visits to non-contracted clinics may be reimbursed afterwards (e.g. within 1 year after birth)\n・Keep receipts; they are also used for the medical expense deduction"
+    },
+    "33": {
+      "title": "Check how to take medicine during pregnancy",
+      "description": "Ask before starting any new drug, OTC medicine, herbal remedy or supplement",
+      "tips": "・Before taking painkillers, cold medicine, herbal remedies or supplements, tell your obstetrician or pharmacist how many weeks pregnant you are\n・Do not just endure fever, pain or infection; there are usable medicines, so ask\n・Carry a medication list and note the name, dose and time of anything taken\n・Never stop a prescription drug on your own"
+    },
+    "34": {
+      "title": "[Emergency] Know the danger signs: call your maternity clinic at once, 119 if severe",
+      "description": "Symptoms where you should not wait and see",
+      "tips": "・Heavy bleeding, bright-red blood, blood clots, strong abdominal pain, or persistent contraction-like tightening\n・Possible waters breaking (watery fluid that keeps flowing)\n・Fetal movements clearly reduced or not felt\n・Severe headache, blurred or flashing vision, ringing ears, sudden swelling, pain in the upper right abdomen\n・High fever or chills, breathlessness, chest pain, convulsions, or feeling faint/confused\n・Vomiting so you cannot drink water, little urine, dizziness\n・A fall or a blow to the abdomen\n・Call your maternity clinic first; if severe or unreachable, call 119"
+    },
+    "35": {
+      "title": "Discuss prenatal screening together as a couple",
+      "description": "Whether to test is your joint decision; costs are usually out of pocket",
+      "tips": "・Options include maternal serum screening, NIPT, and detailed ultrasound screening\n・Most are self-paid and prices vary by clinic\n・Talk in advance about what tests can and cannot tell you, and your options after results\n・Both choosing and declining deserve respect; the pregnant partner's wishes come first"
+    },
+    "36": {
+      "title": "Learn your baby's movement pattern",
+      "description": "Knowing the usual pattern helps you notice changes",
+      "tips": "・Movements are often first felt around months 5-6 of pregnancy\n・Share the usual pattern together: active times of day and strength\n・If movements clearly decrease or cannot be felt, contact your clinic without waiting\n・Partners can place a hand on the belly and feel them together"
+    },
+    "37": {
+      "title": "Take the gestational diabetes screening (around weeks 24-28)",
+      "description": "Mid-pregnancy glucose test, as scheduled at your checkups",
+      "tips": "・A glucose challenge test (e.g. 50g GCT) is often done around weeks 24-28\n・Gestational diabetes rarely has symptoms, so screening is how it is found\n・If diagnosed, diet therapy is the base, with internal medicine involved if needed\n・There may be eating instructions on the test day, so check in advance"
+    },
+    "38": {
+      "title": "Check the GBS test and the checkup rhythm after week 36",
+      "description": "Late-pregnancy testing and the switch to weekly visits",
+      "tips": "・The GBS (group B streptococcus) test is often done around weeks 35-37\n・If positive, antibiotics during labour prevent infection of the baby\n・From week 36 checkups become weekly and may include NST fetal monitoring\n・The baby's position (breech or not) is also checked around this time"
+    },
+    "39": {
+      "title": "Confirm what to do when contractions start or waters break",
+      "description": "Decide in advance when to call and how to get to hospital",
+      "tips": "・Calling when contractions are about 10 minutes apart (15 for second-time mothers) is a common guide\n・If waters break, do not bathe; use a clean pad, call at once, and travel lying down if possible\n・Heavy bleeding, strong pain or reduced movements: call without waiting for intervals\n・Confirm transport (your car or a labour taxi) and travel time in advance"
+    },
+    "40": {
+      "title": "Decide the postpartum division of labour (nights, housework, visitors, sleep)",
+      "description": "Deciding concretely before birth makes the weeks after easier",
+      "tips": "・Set shifts for night feeds and nappy changes\n・Keep housework minimal for the first month; decide who does what, including outsourcing\n・Agree visitor boundaries and how to decline, to protect the mother's rest\n・Make one solid block of sleep for the mother the top priority"
+    },
+    "41": {
+      "title": "Understand emotional changes in pregnancy and where to get support",
+      "description": "Mental care matters as much as physical care",
+      "tips": "・Listen first; never say she is overthinking or being dramatic\n・Taking over housework and shopping, and protecting sleep, is the most practical support\n・If low mood, anxiety or insomnia persist, tell the obstetrician at a checkup\n・If thoughts of self-harm appear, contact emergency support or call 119 without hesitation\n・Cool down after arguments; do not make big decisions late at night\n・Respect the pregnant partner's wishes on body and birth decisions"
+    },
+    "42": {
+      "title": "Check the cautions around sex during pregnancy",
+      "description": "Only when there is no medical restriction and she wants to",
+      "tips": "・Avoid if there is bleeding, broken waters, placenta previa, threatened preterm labour, or a doctor's instruction\n・Only when not medically restricted and she genuinely wants to\n・Choose positions that do not press on the abdomen and never push through discomfort\n・If unsure, ask the doctor directly at a checkup"
+    },
+    "43": {
+      "title": "Handle mid-pregnancy discomforts (anemia, constipation, back pain, cramps, sleep)",
+      "description": "Know what helps with common mid-pregnancy issues",
+      "tips": "・Anemia: watch iron intake and check blood tests; consult if dizziness is strong\n・Constipation: fluids, fibre and moderate exercise; the clinic can prescribe medicine\n・Back pain: posture, a body pillow and a belly band; avoid straining positions\n・Leg cramps: stretch before bed and stay hydrated; mention frequent cramps at checkups\n・Sleep: find a comfortable position with side-lying and a body pillow"
+    },
+    "44": {
+      "title": "Keep checkup records in one place",
+      "description": "Dates, weeks, medication and results shared between you",
+      "tips": "・Record visit dates, pregnancy weeks, prescriptions and test results together with the maternal handbook\n・The partner knowing the details helps in an emergency\n・Note the next appointment and questions you want to ask\n・Respect the pregnant partner's wishes and confirm decisions together"
+    },
+    "45": {
+      "title": "Months 1-2: what to buy and what to wait on",
+      "description": "Only small essentials; big items can wait",
+      "tips": "・Buy: a few pregnancy tests, continued folic acid, non-restrictive underwear, a handbook case\n・Keep small amounts of easy-to-eat food for nausea; electrolyte drinks if your doctor advises\n・Wait on: bulk maternity wear and big items like a cot\n・No brand recommendations; choose by your clinic's guidance and your space at home"
+    },
+    "46": {
+      "title": "Month 3: what to buy and what to wait on",
+      "description": "Minimal additions as your body changes",
+      "tips": "・Buy: loose trousers, a few maternity briefs, non-slip shoes\n・Stretch-mark care is optional, by preference\n・A good time to start comparing delivery hospital costs\n・Wait on: stockpiling large packs of formula or nappies"
+    },
+    "47": {
+      "title": "Month 4: what to buy; just browse the big items",
+      "description": "A little maternity wear; big items are for comparing",
+      "tips": "・Buy: a small amount of maternity wear that fits, a body pillow\n・A belly band can wait until your back or belly actually aches\n・Browse and compare cots, prams and car seats; no need to buy yet\n・Also a good time for a dental checkup"
+    },
+    "48": {
+      "title": "Month 5: safe-birth prayers and measuring for big items",
+      "description": "Measure your space and car before buying",
+      "tips": "・A safe-birth shrine visit only if you wish, on a day that feels manageable\n・List the big items and measure space at home and in the car\n・Always check car-seat compatibility with your car model (e.g. ISOFIX)\n・Top up maternity wear and underwear to fit your changing body"
+    },
+    "49": {
+      "title": "Month 6: time to get the big items",
+      "description": "Cot, pram and car seat around now",
+      "tips": "・Buying big items around now, ideally on sale, makes late pregnancy easier\n・Keep nappies and formula to small trial amounts; suitability is only clear after birth\n・Start confirming the hospital's admission packing list\n・Stretch-mark care is not essential; do not force a full set"
+    },
+    "50": {
+      "title": "Month 7: gather a small set of newborn items",
+      "description": "Do not overbuy clothes; start packing the hospital bag",
+      "tips": "・Buy: a few newborn clothes (size 50-60), gauze cloths, a swaddle, baby nail clippers, a thermometer, a baby bath\n・Newborn sizes are outgrown quickly, so do not overbuy\n・Start packing the hospital bag\n・Start consumables like baby laundry detergent in small amounts"
+    },
+    "51": {
+      "title": "Month 8: complete the hospital bag",
+      "description": "Fill the gaps against the hospital's list",
+      "tips": "・Following the hospital list, prepare maternity pads, nursing bras, nipple care, a straw cup and chargers\n・Confirm how you will travel home after discharge\n・Keep cot bedding, nappies and wipes to small amounts\n・Start breast pumps and bottles small or rented; do not stockpile a full set"
+    },
+    "52": {
+      "title": "Month 9: installation practice and stocking up",
+      "description": "Practise fitting the car seat and prepare for after birth",
+      "tips": "・Actually fit the car seat in the car as practice\n・Set up the cot and bedding\n・Stock frozen meals and daily goods to cut postpartum shopping\n・Finish parental-leave work handovers\n・Consider just one small tin of formula, following your feeding plan and clinic guidance"
+    },
+    "53": {
+      "title": "Month 10: only fill the gaps",
+      "description": "Big shopping is done; prepare for the final weeks",
+      "tips": "・Only top up what is missing now; no big purchases\n・Keep a waterproof sheet and towels in the car\n・Confirm your emergency contact card and payment methods\n・Final check of fridge food and postpartum supplies"
     }
   },
   "postpartum": {
@@ -267,12 +417,12 @@
     "3": {
       "title": "Application for infant medical expenses subsidy (Marunyuu)",
       "description": "Subsidy details vary depending on the local government. Apply immediately after birth",
-      "tips": "・In many local governments, medical expenses are free or partially covered until junior high school graduation (or high school graduation)\n・Baby's health insurance card is required\n・If you apply late, it will not be possible to trace back the application, so immediately after birth\n・Separate procedures are required when moving in."
+      "tips": "・In many local governments, medical expenses are free or partially covered until junior high school graduation (or high school graduation)\n・Baby's health insurance card is required\n・If you apply late, it will not be possible to trace back the application, so immediately after birth\n・Separate procedures are required when moving in.\n・Apply within about 15 days of the day after birth; apply first even if documents are incomplete\n・The covered age varies by municipality (some cover until the end of the school year at 18)"
     },
     "4": {
       "title": "Apply for child allowance",
       "description": "Apply within 15 days from the day after birth. Please note that it cannot be traced back.",
-      "tips": "・Amount paid (from October 2024): 15,000 yen per month for ages 0 to under 3, 10,000 yen per month for ages 3 and up\n・No income restrictions (revised from October 2024)\n・The amount increases to 30,000 yen per month for the third child and beyond.\n・Please note that if you apply late, you may not be able to receive it for some months.\n・Payment should be made to the account in the applicant's name."
+      "tips": "・Amount paid (from October 2024): 15,000 yen per month for ages 0 to under 3, 10,000 yen per month for ages 3 and up\n・No income restrictions (revised from October 2024)\n・The amount increases to 30,000 yen per month for the third child and beyond.\n・Please note that if you apply late, you may not be able to receive it for some months.\n・Payment should be made to the account in the applicant's name.\n・From age 3 through high-school age it is 10,000 yen/month (30,000 yen from the third child)"
     },
     "5": {
       "title": "Apply for the difference in childbirth and childcare lump sum allowance",
@@ -287,7 +437,7 @@
     "7": {
       "title": "Application for childcare leave benefits (male)",
       "description": "Men can also receive benefits by taking childcare leave.",
-      "tips": "・Postpartum paternity leave (4 weeks within 8 weeks after birth) benefit is 67% of wages\n・Can be received in conjunction with regular childcare leave\n・Men taking childcare leave is good for family finances (social insurance premiums may be waived)\n・Even if the number of days taken is short, you will still be eligible for benefits."
+      "tips": "・Postpartum paternity leave (4 weeks within 8 weeks after birth) benefit is 67% of wages\n・Can be received in conjunction with regular childcare leave\n・Men taking childcare leave is good for family finances (social insurance premiums may be waived)\n・Even if the number of days taken is short, you will still be eligible for benefits.\n・Post-birth paternity leave: up to 4 weeks within 8 weeks of birth, splittable into two, usually applied for 2 weeks ahead\n・If both parents take 14+ days, an extra post-birth leave support benefit (13%, up to 28 days) may apply"
     },
     "8": {
       "title": "Preparation of final tax return (medical expense deduction)",
@@ -368,6 +518,16 @@
       "title": "Don't rush your postpartum diet; plan accordingly",
       "description": "If there are no problems at the 1-month postpartum checkup, slowly start weight management.",
       "tips": "- Do not go on a strict diet immediately after giving birth (maternal recovery is the top priority)\n- Calorie consumption naturally increases while breastfeeding (approximately 500 kcal per day)\n・Ideally, it takes six months to a year to return to your pre-pregnancy weight.\n・In parallel with pelvic care with pelvic correction belt and postpartum yoga\n-Start by replacing snacks with fruits and nuts."
+    },
+    "24": {
+      "title": "Apply for the support grant after birth (50,000 yen per child)",
+      "description": "Explained at the postpartum home visit; do not miss the deadline",
+      "tips": "・50,000 yen per child is paid after birth, via your municipality\n・Apply within 2 years starting 8 weeks before the due date (from the birth date if preterm)\n・How to apply is usually explained at the postpartum home visit\n・Procedures differ by municipality, so check the guidance"
+    },
+    "25": {
+      "title": "In the first month, restock according to actual use",
+      "description": "Buy after using; bulk buying can wait until you know the pace",
+      "tips": "・Restock nappies, wipes and feeding supplies at your actual usage pace\n・Add a breast pump or bottles after seeing how feeding goes\n・Carriers and pram accessories can wait until you plan outings\n・Do not overbuy clothes that are quickly outgrown"
     }
   },
   "childcare": {

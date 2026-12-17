@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useTransition } from 'react';
-import { resetStageTemplates, deleteCustomTasksByStage, deleteAllCustomTasks } from '@/lib/actions/tasks';
+import { resetStageTemplates, addMissingTemplates, deleteCustomTasksByStage, deleteAllCustomTasks } from '@/lib/actions/tasks';
 import { STAGES } from '@/data/seed/stages';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -23,6 +23,7 @@ export function TemplateManagementSection({ defaultStage, subscriptionTier }: Te
   const [stageId, setStageId] = useState<LifeStage>(defaultStage);
   const [selectedPriorities, setSelectedPriorities] = useState<TaskPriority[]>(['high', 'medium', 'low']);
   const [isResetPending, startResetTransition] = useTransition();
+  const [isAddMissingPending, startAddMissingTransition] = useTransition();
   const [isDeleteStagePending, startDeleteStageTransition] = useTransition();
   const [isDeleteAllPending, startDeleteAllTransition] = useTransition();
   const canDeleteAllCustom = canUseFeature(subscriptionTier, 'delete_all_custom_tasks');
@@ -41,6 +42,22 @@ export function TemplateManagementSection({ defaultStage, subscriptionTier }: Te
         return;
       }
       toast.success(t('settings.templatesResetSuccess', { n: result?.insertedCount ?? 0 }));
+    });
+  }
+
+function handleAddMissingTemplates() {
+    startAddMissingTransition(async () => {
+      const result = await addMissingTemplates();
+      if (result?.error) {
+        toast.error(result.error);
+        return;
+      }
+      const n = result?.insertedCount ?? 0;
+      if (n === 0) {
+        toast.success(t('settings.addMissingTemplatesNone'));
+      } else {
+        toast.success(t('settings.addMissingTemplatesSuccess', { n }));
+      }
     });
   }
 
@@ -140,6 +157,15 @@ export function TemplateManagementSection({ defaultStage, subscriptionTier }: Te
           >
             {isResetPending ? t('settings.templatesResetting') : t('settings.resetTemplatesShort')}
           </Button>
+          <Button
+            className="w-full"
+            variant="secondary"
+            onClick={handleAddMissingTemplates}
+            disabled={isAddMissingPending}
+          >
+            {isAddMissingPending ? t('settings.addMissingTemplatesAdding') : t('settings.addMissingTemplates')}
+          </Button>
+          <p className="text-xs text-muted-foreground">{t('settings.addMissingTemplatesDesc')}</p>
           <Button
             className="w-full"
             variant="outline"

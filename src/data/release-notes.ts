@@ -1,6 +1,16 @@
-export const APP_VERSION = '1.10.34';
+export const APP_VERSION = '1.11.0';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.11.0',
+    date: '2026-12-17',
+    items: [
+      '逐月ガイド32項目を追加（買うもの・健診・手続き）',
+      '緊急の危険サイン項目を追加',
+      '設定に「不足分のテンプレートを追加」を追加',
+      '既存項目19件のtipsを補強（三言語）',
+    ],
+  },
   {
     version: '1.10.34',
     date: '2026-10-13',
