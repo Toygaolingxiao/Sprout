@@ -7,7 +7,7 @@ import { LanguageSwitcher } from '@/components/settings/language-switcher';
 
 export function Header() {
   const pathname = usePathname();
-  const { t } = useTranslation();
+  const { t, lp } = useTranslation();
 
   const NAV = [
     { href: '/', label: t('nav.home') },
@@ -26,18 +26,18 @@ export function Header() {
       }}
     >
       <div className="mx-auto flex h-14 w-full max-w-4xl items-center gap-3 px-4 sm:px-6">
-        <Link href="/" className="flex flex-shrink-0 items-center gap-1.5 text-lg font-bold text-primary">
+        <Link href={lp('/')} className="flex flex-shrink-0 items-center gap-1.5 text-lg font-bold text-primary">
           <span className="text-2xl">🌱</span>
           <span>Sprout</span>
         </Link>
         <nav className="hidden min-w-0 flex-1 items-center gap-1 sm:flex" aria-label={t('lp.mainNav')}>
           {NAV.map((item) => {
             const isActive =
-              item.href === '/' ? pathname === '/' : pathname.startsWith(item.href);
+              item.href === '/' ? pathname === lp('/') : pathname.startsWith(lp(item.href));
             return (
               <Link
                 key={item.href}
-                href={item.href}
+                href={lp(item.href)}
                 className={`inline-flex min-h-11 items-center rounded-md px-2 text-sm font-medium whitespace-nowrap transition-colors ${
                   isActive
                     ? 'bg-muted text-foreground'

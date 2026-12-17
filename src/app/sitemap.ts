@@ -1,35 +1,39 @@
 import type { MetadataRoute } from 'next';
 import { STAGES } from '@/data/seed/stages';
 import { MONTHS, TOPICS, SITE_URL } from '@/lib/content';
+import { LOCALES, localePath } from '@/lib/i18n';
 
 /**
- * All public content pages. Language variants are client-side in phase 1
- * (no /ja /zh /en routes yet), so each URL appears once; hreflang entries
- * arrive with the trilingual routing in phase 2.
+ * All public content pages in all three locales, each entry carrying
+ * hreflang alternates. No lastModified: content edits don't bump a reliable
+ * date yet, and a build-time timestamp on every URL is a false freshness
+ * signal.
  */
 export default function sitemap(): MetadataRoute.Sitemap {
-  // No lastModified: content edits don't bump a reliable date yet, and a
-  // build-time timestamp on every URL is a false freshness signal.
-  const entry = (
-    path: string,
-    priority: number,
-    changeFrequency: MetadataRoute.Sitemap[number]['changeFrequency'] = 'weekly',
-  ): MetadataRoute.Sitemap[number] => ({
-    url: `${SITE_URL}${path}`,
-    changeFrequency,
-    priority,
-  });
-
-  return [
-    entry('', 1),
-    entry('/checklists', 0.9),
-    ...STAGES.map((stage) => entry(`/checklists/${stage.id}`, 0.9)),
-    entry('/months', 0.9),
-    ...MONTHS.map((month) => entry(`/months/${month.slug}`, 0.85)),
-    ...TOPICS.map((topic) => entry(`/topics/${topic.slug}`, 0.85)),
-    entry('/manual', 0.5, 'monthly'),
-    entry('/terms', 0.3, 'yearly'),
-    entry('/privacy', 0.3, 'yearly'),
-    entry('/tokusho', 0.3, 'yearly'),
+  const paths: { path: string; priority: number; freq: MetadataRoute.Sitemap[number]['changeFrequency'] }[] = [
+    { path: '/', priority: 1, freq: 'weekly' },
+    { path: '/checklists', priority: 0.9, freq: 'weekly' },
+    ...STAGES.map((stage) => ({ path: `/checklists/${stage.id}`, priority: 0.9, freq: 'weekly' as const })),
+    { path: '/months', priority: 0.9, freq: 'weekly' },
+    ...MONTHS.map((month) => ({ path: `/months/${month.slug}`, priority: 0.85, freq: 'weekly' as const })),
+    ...TOPICS.map((topic) => ({ path: `/topics/${topic.slug}`, priority: 0.85, freq: 'weekly' as const })),
+    { path: '/manual', priority: 0.5, freq: 'monthly' },
+    { path: '/terms', priority: 0.3, freq: 'yearly' },
+    { path: '/privacy', priority: 0.3, freq: 'yearly' },
+    { path: '/tokusho', priority: 0.3, freq: 'yearly' },
   ];
+
+  return paths.flatMap(({ path, priority, freq }) => {
+    const languages: Record<string, string> = {};
+    for (const l of LOCALES) {
+      languages[l === 'zh' ? 'zh-CN' : l] = `${SITE_URL}${localePath(l, path)}`;
+    }
+    languages['x-default'] = `${SITE_URL}${localePath('ja', path)}`;
+    return LOCALES.map((lang) => ({
+      url: `${SITE_URL}${localePath(lang, path)}`,
+      changeFrequency: freq,
+      priority,
+      alternates: { languages },
+    }));
+  });
 }

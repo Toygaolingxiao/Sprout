@@ -17,7 +17,7 @@ test.describe('内容ホーム（content-first）', () => {
 
   test('フッターに法律ページへのリンクがある', async ({ page }) => {
     await page.goto('/');
-    await expect(page.locator('footer a[href="/terms"]')).toBeVisible();
-    await expect(page.locator('footer a[href="/privacy"]')).toBeVisible();
+    await expect(page.locator('footer a[href="/ja/terms"]')).toBeVisible();
+    await expect(page.locator('footer a[href="/ja/privacy"]')).toBeVisible();
   });
 });

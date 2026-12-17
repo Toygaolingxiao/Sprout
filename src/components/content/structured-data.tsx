@@ -1,12 +1,16 @@
-import { SITE_URL, itemAnchorId } from '@/lib/content';
+import { SITE_URL, stagePathForItem } from '@/lib/content';
+import { localePath, type Locale } from '@/lib/i18n';
+import { translateTaskField } from '@/lib/i18n/task-translations';
 import type { TemplateItem } from '@/data/seed/templates';
 
-/** ItemList structured data for checklist pages (SEO). */
+/** ItemList structured data for checklist pages (SEO), locale-aware. */
 export function ItemListJsonLd({
+  lang,
   name,
   path,
   items,
 }: {
+  lang: Locale;
   name: string;
   path: string;
   items: TemplateItem[];
@@ -15,13 +19,32 @@ export function ItemListJsonLd({
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     name,
-    url: `${SITE_URL}${path}`,
+    url: `${SITE_URL}${localePath(lang, path)}`,
     numberOfItems: items.length,
     itemListElement: items.map((item, index) => ({
       '@type': 'ListItem',
       position: index + 1,
-      name: item.title,
-      url: `${SITE_URL}/checklists/${item.stage_id}#${itemAnchorId(item.id)}`,
+      name: translateTaskField(lang, item.stage_id, item.title, 'title', undefined, item.sort_order),
+      url: `${SITE_URL}${localePath(lang, stagePathForItem(item))}`,
+    })),
+  };
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }}
+    />
+  );
+}
+
+/** FAQPage structured data; entries must mirror visible page text. */
+export function FaqJsonLd({ entries }: { entries: { question: string; answer: string }[] }) {
+  const data = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: entries.map((e) => ({
+      '@type': 'Question',
+      name: e.question,
+      acceptedAnswer: { '@type': 'Answer', text: e.answer },
     })),
   };
   return (

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Content reconciliation for the content-first redesign.
- * Parses src/data/seed/templates.ts and src/lib/content.ts as text and
+ * Parses src/data/seed/templates.ts and src/lib/content-defs.ts as text and
  * verifies: 132 templates, unique stable ids, month grouping covers the
  * documented口径 with no empty month page, danger-sign ids all exist,
  * topic counts match category counts.
@@ -11,7 +11,7 @@ import { resolve } from 'node:path';
 
 const root = process.cwd();
 const templatesSrc = readFileSync(resolve(root, 'src/data/seed/templates.ts'), 'utf8');
-const contentSrc = readFileSync(resolve(root, 'src/lib/content.ts'), 'utf8');
+const contentSrc = readFileSync(resolve(root, 'src/lib/content-defs.ts'), 'utf8');
 
 const itemRe =
   /id: '([^']+)',\s*\n\s*stage_id: '(\w+)', category_id: '(\w+)', target_gender: '(\w+)',\s*\n\s*title: '([^']*)', days_offset: ([^,]+),/g;
@@ -41,7 +41,7 @@ check(
   Object.values(stageCounts).reduce((a, b) => a + b, 0) === items.length,
 );
 
-// Month口径 mirrors src/lib/content.ts monthSlugForOffset
+// Month口径 mirrors src/lib/content-defs.ts monthSlugForOffset
 function monthSlug(offset) {
   if (offset === null) return null;
   if (offset < 0) {

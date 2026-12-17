@@ -1,6 +1,15 @@
-export const APP_VERSION = '1.13.0';
+export const APP_VERSION = '1.14.0';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.14.0',
+    date: '2026-12-17',
+    items: [
+      '三言語ルーティング /ja /zh /en と hreflang・三言語sitemap（旧URLは308で移行、項目アンカー保持）',
+      'FAQ構造化データと広告同意設定を設定画面に追加',
+      'テンプレート翻訳をサーバー側で事前翻訳しクライアントJSを削減',
+    ],
+  },
   {
     version: '1.13.0',
     date: '2026-12-17',

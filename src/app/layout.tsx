@@ -3,7 +3,6 @@ import { Geist, Geist_Mono } from "next/font/google";
 import { ThemeProvider } from "@/components/theme/theme-provider";
 import { Analytics } from "@vercel/analytics/react";
 import { ServiceWorkerRegister } from "@/components/pwa/service-worker-register";
-import { LanguageProvider } from "@/lib/i18n/context";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -62,9 +61,8 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  // Content pages are statically generated in Japanese for SEO; the client
-  // LanguageProvider switches to the stored locale (zh/en) after mount.
-  // Reading the locale cookie here would force every route dynamic.
+  // html lang defaults to ja; the [lang] layout's LanguageProvider sets the
+  // correct document language on mount for /zh and /en pages.
   return (
     <html
       lang="ja"
@@ -72,9 +70,7 @@ export default function RootLayout({
     >
       <body className="min-h-full flex flex-col">
         <ThemeProvider>
-          <LanguageProvider initialLocale="ja">
-            {children}
-          </LanguageProvider>
+          {children}
           <Analytics />
           <ServiceWorkerRegister />
         </ThemeProvider>

@@ -6,17 +6,16 @@ import { Badge } from '@/components/ui/badge';
 import { Progress } from '@/components/ui/progress';
 import { ShareButtons } from '@/components/content/share-buttons';
 import { STAGES } from '@/data/seed/stages';
-import { CHECKLIST_TEMPLATES } from '@/data/seed/templates';
-import { MONTHS, TOPICS, currentMonthSlug, templatesForMonth, templatesForTopic } from '@/lib/content';
+import { MONTHS, TOPICS, currentMonthSlug } from '@/lib/content-defs';
+import type { ContentIndexProps } from '@/lib/content';
 import { useLocalState } from '@/lib/local-progress';
 import { useTranslation } from '@/lib/i18n/context';
 import type { TranslationKey } from '@/lib/i18n';
 
-export function HomeContent() {
-  const { t } = useTranslation();
+export function HomeContent({ total, stageIds, monthIds, topicCounts }: ContentIndexProps) {
+  const { t, lp } = useTranslation();
   const local = useLocalState();
-  const total = CHECKLIST_TEMPLATES.length;
-  const done = CHECKLIST_TEMPLATES.filter((item) => local.completed[item.id]).length;
+  const done = Object.values(stageIds).flat().filter((id) => local.completed[id]).length;
   const currentSlug = local.dueDate ? currentMonthSlug(local.dueDate) : null;
 
   return (
@@ -40,7 +39,7 @@ export function HomeContent() {
         </p>
         {currentSlug ? (
           <Link
-            href={`/months/${currentSlug}`}
+            href={lp(`/months/${currentSlug}`)}
             className="mt-6 inline-flex min-h-12 items-center gap-2 rounded-full bg-primary px-6 text-sm font-bold text-primary-foreground shadow-[var(--shadow-raised)] transition-transform hover:scale-[1.02]"
           >
             📍 {t('content.currentMonth')}：{t(`month.${currentSlug}` as TranslationKey)} ›
@@ -48,13 +47,13 @@ export function HomeContent() {
         ) : (
           <div className="mt-6 flex flex-wrap justify-center gap-2">
             <Link
-              href="/months"
+              href={lp('/months')}
               className="inline-flex min-h-12 items-center rounded-full bg-primary px-6 text-sm font-bold text-primary-foreground shadow-[var(--shadow-raised)] transition-transform hover:scale-[1.02]"
             >
               🗓️ {t('content.monthsTitle')}
             </Link>
             <Link
-              href="/checklists"
+              href={lp('/checklists')}
               className="inline-flex min-h-12 items-center rounded-full border border-primary/40 bg-background/70 px-6 text-sm font-bold text-primary transition-colors hover:bg-background"
             >
               ✅ {t('content.stageListTitle')}
@@ -73,7 +72,7 @@ export function HomeContent() {
         {!local.dueDate && (
           <p className="mt-4 text-xs text-muted-foreground">
             📅{' '}
-            <Link href="/settings" className="font-medium text-primary hover:underline">
+            <Link href={lp('/settings')} className="font-medium text-primary hover:underline">
               {t('content.setDueDate')}
             </Link>
           </p>
@@ -84,7 +83,7 @@ export function HomeContent() {
       </section>
 
       {/* Danger signs strip */}
-      <Link href="/topics/danger-signs" className="block">
+      <Link href={lp('/topics/danger-signs')} className="block">
         <div className="flex items-center gap-3 rounded-xl border border-red-300 bg-red-50 px-4 py-3 transition-shadow hover:shadow-md dark:bg-red-950/30">
           <span className="text-2xl">⚠️</span>
           <div className="min-w-0 flex-1">
@@ -104,10 +103,10 @@ export function HomeContent() {
         <h2 className="mb-3 text-lg font-bold">{t('content.stageListTitle')}</h2>
         <div className="grid grid-cols-2 gap-3">
           {STAGES.map((stage) => {
-            const items = CHECKLIST_TEMPLATES.filter((i) => i.stage_id === stage.id);
-            const stageDone = items.filter((i) => local.completed[i.id]).length;
+            const items = stageIds[stage.id] ?? [];
+            const stageDone = items.filter((id) => local.completed[id]).length;
             return (
-              <Link key={stage.id} href={`/checklists/${stage.id}`}>
+              <Link key={stage.id} href={lp(`/checklists/${stage.id}`)}>
                 <Card className="h-full transition-shadow hover:shadow-md">
                   <CardContent className="space-y-1.5 py-4">
                     <span className="text-3xl">{stage.emoji}</span>
@@ -134,7 +133,7 @@ export function HomeContent() {
       <section>
         <div className="mb-1 flex items-baseline justify-between">
           <h2 className="text-lg font-bold">{t('content.monthsTitle')}</h2>
-          <Link href="/months" className="text-xs font-medium text-primary hover:underline">
+          <Link href={lp('/months')} className="text-xs font-medium text-primary hover:underline">
             {t('content.viewGuide')} ›
           </Link>
         </div>
@@ -143,11 +142,11 @@ export function HomeContent() {
           <div className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 scrollbar-hide">
             {MONTHS.map((month) => {
               const isCurrent = month.slug === currentSlug;
-              const count = templatesForMonth(month.slug).length;
+              const count = (monthIds[month.slug] ?? []).length;
               return (
                 <Link
                   key={month.slug}
-                  href={`/months/${month.slug}`}
+                  href={lp(`/months/${month.slug}`)}
                   className={`flex-shrink-0 rounded-xl border px-3 py-2.5 text-center transition-shadow hover:shadow-md ${
                     isCurrent
                       ? 'border-primary bg-primary/10 ring-2 ring-primary/40'
@@ -173,7 +172,7 @@ export function HomeContent() {
         <h2 className="mb-3 text-lg font-bold">{t('content.topicsTitle')}</h2>
         <div className="grid gap-3 sm:grid-cols-3">
           {TOPICS.map((topic) => (
-            <Link key={topic.slug} href={`/topics/${topic.slug}`}>
+            <Link key={topic.slug} href={lp(`/topics/${topic.slug}`)}>
               <Card className="h-full transition-shadow hover:shadow-md">
                 <CardContent className="space-y-1 py-4">
                   <p className="text-sm font-bold">
@@ -181,7 +180,7 @@ export function HomeContent() {
                     {t(`topic.${topic.slug}` as TranslationKey)}
                   </p>
                   <p className="text-xs text-muted-foreground">
-                    {t('content.itemsCount', { n: templatesForTopic(topic.slug).length })}
+                    {t('content.itemsCount', { n: topicCounts[topic.slug] ?? 0 })}
                   </p>
                 </CardContent>
               </Card>

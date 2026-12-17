@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { useTranslation } from '@/lib/i18n/context';
-import { SITE_URL } from '@/lib/content';
+import { SITE_URL } from '@/lib/item-utils';
 
 interface ShareButtonsProps {
   /** Path (+ optional #anchor) on this site, e.g. /months/pregnancy-8 or /checklists/pregnancy#item-pregnancy-34 */
@@ -13,9 +13,9 @@ interface ShareButtonsProps {
 }
 
 export function ShareButtons({ path, title, compact = false }: ShareButtonsProps) {
-  const { t } = useTranslation();
+  const { t, lp } = useTranslation();
   const [copied, setCopied] = useState(false);
-  const url = `${SITE_URL}${path}`;
+  const url = `${SITE_URL}${lp(path)}`;
   const text = `${title} | Sprout 🌱`;
 
   async function handleShare() {

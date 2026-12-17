@@ -1,6 +1,6 @@
 'use client';
 
-import { useRef, useState } from 'react';
+import { useRef, useState, useSyncExternalStore } from 'react';
 import Link from 'next/link';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -17,12 +17,27 @@ import {
   importLocalStateJson,
 } from '@/lib/local-progress';
 import { useTranslation } from '@/lib/i18n/context';
+import { ADS_CONSENT_KEY } from '@/components/ads/header-ad-banner';
 
 export function SettingsContent() {
-  const { t } = useTranslation();
+  const { t, lp } = useTranslation();
   const local = useLocalState();
   const fileInputRef = useRef<HTMLInputElement>(null);
   const [message, setMessage] = useState<string | null>(null);
+  const [adsOverride, setAdsOverride] = useState<'granted' | 'denied' | null>(null);
+  const storedAds = useSyncExternalStore(
+    () => () => {},
+    () => {
+      const v = localStorage.getItem(ADS_CONSENT_KEY);
+      return v === 'granted' || v === 'denied' ? v : null;
+    },
+    () => null,
+  );
+  const adsConsent = adsOverride ?? storedAds;
+  function setAdsConsent(value: 'granted' | 'denied') {
+    setAdsOverride(value);
+    localStorage.setItem(ADS_CONSENT_KEY, value);
+  }
 
   function handleExport() {
     const blob = new Blob([exportLocalStateJson()], { type: 'application/json' });
@@ -160,6 +175,38 @@ export function SettingsContent() {
         </CardContent>
       </Card>
 
+      {/* Ads consent */}
+      <Card>
+        <CardHeader className="pb-3">
+          <CardTitle className="text-base">{t('ads.consentTitle')}</CardTitle>
+        </CardHeader>
+        <CardContent className="space-y-3">
+          <p className="text-xs text-muted-foreground">{t('ads.consentDescription')}</p>
+          <div className="flex gap-2">
+            <Button
+              type="button"
+              size="sm"
+              className="min-h-11"
+              variant={adsConsent === 'granted' ? 'default' : 'outline'}
+              aria-pressed={adsConsent === 'granted'}
+              onClick={() => setAdsConsent('granted')}
+            >
+              {t('ads.consentAccept')}
+            </Button>
+            <Button
+              type="button"
+              size="sm"
+              className="min-h-11"
+              variant={adsConsent === 'denied' ? 'default' : 'outline'}
+              aria-pressed={adsConsent === 'denied'}
+              onClick={() => setAdsConsent('denied')}
+            >
+              {t('ads.consentDecline')}
+            </Button>
+          </div>
+        </CardContent>
+      </Card>
+
       {/* App info */}
       <Card>
         <CardHeader className="pb-3">
@@ -172,7 +219,7 @@ export function SettingsContent() {
           </div>
           <div className="flex items-center justify-between rounded-lg border px-3 py-2">
             <span className="text-muted-foreground">{t('settings.manual')}</span>
-            <Link href="/manual" className="text-xs font-medium text-primary hover:underline">
+            <Link href={lp('/manual')} className="text-xs font-medium text-primary hover:underline">
               {t('settings.openManual')}
             </Link>
           </div>

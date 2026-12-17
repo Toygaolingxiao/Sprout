@@ -6,7 +6,7 @@ import { useTranslation } from '@/lib/i18n/context';
 
 export function BottomNav() {
   const pathname = usePathname();
-  const { t } = useTranslation();
+  const { t, lp } = useTranslation();
 
   const NAV_ITEMS = [
     { href: '/', label: t('nav.home'), icon: '🏠' },
@@ -21,11 +21,11 @@ export function BottomNav() {
       <div className="mx-auto flex max-w-lg items-center justify-around px-1 pt-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))]">
         {NAV_ITEMS.map((item) => {
           const isActive =
-            item.href === '/' ? pathname === '/' : pathname.startsWith(item.href);
+            item.href === '/' ? pathname === lp('/') : pathname.startsWith(lp(item.href));
           return (
             <Link
               key={item.href}
-              href={item.href}
+              href={lp(item.href)}
               className={`flex min-w-0 flex-1 flex-col items-center gap-1 rounded-md px-1 py-2 text-[11px] transition-colors ${
                 isActive ? 'font-medium text-primary' : 'text-muted-foreground hover:text-foreground'
               }`}

@@ -9,18 +9,18 @@ export function LegalDocument({
 }: {
   copyByLocale: Record<LegalLocale, LegalDocumentCopy>;
 }) {
-  const { locale, t } = useTranslation();
+  const { locale, t, lp } = useTranslation();
   const copy = copyByLocale[locale] ?? copyByLocale.ja;
 
   return (
     <div className="min-h-screen bg-background">
       <div className="mx-auto max-w-2xl px-4 py-10 sm:px-6">
         <nav className="mb-6 flex items-center justify-between gap-2 text-sm">
-          <Link href="/" className="font-bold text-primary">
+          <Link href={lp('/')} className="font-bold text-primary">
             🌱 Sprout
           </Link>
           <Link
-            href="/"
+            href={lp('/')}
             className="inline-flex min-h-11 items-center rounded-full border border-border/70 bg-background px-4 text-muted-foreground transition-colors hover:text-foreground"
           >
             {t('nav.home')}
@@ -56,13 +56,13 @@ export function LegalDocument({
           ))}
         </div>
         <div className="mt-10 flex flex-wrap gap-4 border-t border-border/60 pt-5 text-xs text-muted-foreground">
-          <Link href="/terms" className="inline-flex min-h-11 items-center hover:text-foreground">
+          <Link href={lp('/terms')} className="inline-flex min-h-11 items-center hover:text-foreground">
             {t('lp.terms')}
           </Link>
-          <Link href="/privacy" className="inline-flex min-h-11 items-center hover:text-foreground">
+          <Link href={lp('/privacy')} className="inline-flex min-h-11 items-center hover:text-foreground">
             {t('lp.privacy')}
           </Link>
-          <Link href="/tokusho" className="inline-flex min-h-11 items-center hover:text-foreground">
+          <Link href={lp('/tokusho')} className="inline-flex min-h-11 items-center hover:text-foreground">
             {t('lp.tokusho')}
           </Link>
         </div>

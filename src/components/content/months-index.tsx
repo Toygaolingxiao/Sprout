@@ -4,13 +4,14 @@ import Link from 'next/link';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Progress } from '@/components/ui/progress';
-import { MONTHS, currentMonthSlug, templatesForMonth } from '@/lib/content';
+import { MONTHS, currentMonthSlug } from '@/lib/content-defs';
+import type { ContentIndexProps } from '@/lib/content';
 import { useLocalState } from '@/lib/local-progress';
 import { useTranslation } from '@/lib/i18n/context';
 import type { TranslationKey } from '@/lib/i18n';
 
-export function MonthsIndex() {
-  const { locale, t } = useTranslation();
+export function MonthsIndex({ monthIds }: Pick<ContentIndexProps, 'monthIds'>) {
+  const { locale, t, lp } = useTranslation();
   const local = useLocalState();
   const currentSlug = local.dueDate ? currentMonthSlug(local.dueDate) : null;
 
@@ -22,7 +23,7 @@ export function MonthsIndex() {
         {!local.dueDate && (
           <p className="mt-2 text-xs text-muted-foreground">
             📅{' '}
-            <Link href="/settings" className="font-medium text-primary hover:underline">
+            <Link href={lp('/settings')} className="font-medium text-primary hover:underline">
               {t('content.setDueDate')}
             </Link>
           </p>
@@ -30,11 +31,11 @@ export function MonthsIndex() {
       </div>
       <div className="grid gap-3">
         {MONTHS.map((month) => {
-          const items = templatesForMonth(month.slug);
-          const done = items.filter((i) => local.completed[i.id]).length;
+          const items = monthIds[month.slug] ?? [];
+          const done = items.filter((id) => local.completed[id]).length;
           const isCurrent = month.slug === currentSlug;
           return (
-            <Link key={month.slug} href={`/months/${month.slug}`}>
+            <Link key={month.slug} href={lp(`/months/${month.slug}`)}>
               <Card
                 className={`transition-shadow hover:shadow-md ${
                   isCurrent ? 'ring-2 ring-primary/50' : ''

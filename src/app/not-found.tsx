@@ -3,9 +3,9 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 
 const COPY = [
-  { lang: 'ja', href: '/', title: 'ページが見つかりません', body: 'お探しのページは存在しないか、移動した可能性があります。', cta: 'ホームに戻る' },
-  { lang: 'zh-CN', href: '/', title: '页面不存在', body: '您要找的页面不存在或已被移动。', cta: '返回首页' },
-  { lang: 'en', href: '/', title: 'Page not found', body: 'The page you are looking for does not exist or may have moved.', cta: 'Back to home' },
+  { lang: 'ja', href: '/ja', title: 'ページが見つかりません', body: 'お探しのページは存在しないか、移動した可能性があります。', cta: 'ホームに戻る' },
+  { lang: 'zh-CN', href: '/zh', title: '页面不存在', body: '您要找的页面不存在或已被移动。', cta: '返回首页' },
+  { lang: 'en', href: '/en', title: 'Page not found', body: 'The page you are looking for does not exist or may have moved.', cta: 'Back to home' },
 ] as const;
 
 export default function NotFound() {

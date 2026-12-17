@@ -4,14 +4,14 @@ import Link from 'next/link';
 import { Card, CardContent } from '@/components/ui/card';
 import { Progress } from '@/components/ui/progress';
 import { STAGES } from '@/data/seed/stages';
-import { CHECKLIST_TEMPLATES } from '@/data/seed/templates';
-import { MONTHS, TOPICS } from '@/lib/content';
+import { MONTHS, TOPICS } from '@/lib/content-defs';
+import type { ContentIndexProps } from '@/lib/content';
 import { useLocalState } from '@/lib/local-progress';
 import { useTranslation } from '@/lib/i18n/context';
 import type { TranslationKey } from '@/lib/i18n';
 
-export function ChecklistsIndex() {
-  const { t } = useTranslation();
+export function ChecklistsIndex({ stageIds }: Pick<ContentIndexProps, 'stageIds'>) {
+  const { t, lp } = useTranslation();
   const local = useLocalState();
 
   return (
@@ -23,10 +23,10 @@ export function ChecklistsIndex() {
 
       <section className="grid gap-3">
         {STAGES.map((stage) => {
-          const items = CHECKLIST_TEMPLATES.filter((i) => i.stage_id === stage.id);
-          const done = items.filter((i) => local.completed[i.id]).length;
+          const items = stageIds[stage.id] ?? [];
+          const done = items.filter((id) => local.completed[id]).length;
           return (
-            <Link key={stage.id} href={`/checklists/${stage.id}`}>
+            <Link key={stage.id} href={lp(`/checklists/${stage.id}`)}>
               <Card className="transition-shadow hover:shadow-md">
                 <CardContent className="flex items-center gap-3 py-4">
                   <span className="text-3xl">{stage.emoji}</span>
@@ -59,7 +59,7 @@ export function ChecklistsIndex() {
           {MONTHS.map((month) => (
             <Link
               key={month.slug}
-              href={`/months/${month.slug}`}
+              href={lp(`/months/${month.slug}`)}
               className="inline-flex min-h-11 items-center rounded-full border bg-card px-3 text-sm font-medium transition-shadow hover:shadow-md"
             >
               {t(`month.${month.slug}` as TranslationKey)}
@@ -74,7 +74,7 @@ export function ChecklistsIndex() {
           {TOPICS.map((topic) => (
             <Link
               key={topic.slug}
-              href={`/topics/${topic.slug}`}
+              href={lp(`/topics/${topic.slug}`)}
               className="inline-flex min-h-11 items-center rounded-full border bg-card px-3 text-sm font-medium transition-shadow hover:shadow-md"
             >
               {t(`topic.${topic.slug}` as TranslationKey)}

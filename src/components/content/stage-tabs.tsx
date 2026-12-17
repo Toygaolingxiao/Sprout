@@ -7,14 +7,14 @@ import type { TranslationKey } from '@/lib/i18n';
 import type { LifeStage } from '@/types';
 
 export function StageTabs({ active }: { active: LifeStage }) {
-  const { t } = useTranslation();
+  const { t, lp } = useTranslation();
   return (
     <div className="scroll-fade-right">
       <div className="-mx-4 flex items-center gap-2 overflow-x-auto px-4 pb-1 scrollbar-hide">
         {STAGES.map((stage) => (
           <Link
             key={stage.id}
-            href={`/checklists/${stage.id}`}
+            href={lp(`/checklists/${stage.id}`)}
             aria-current={stage.id === active ? 'page' : undefined}
             className={`flex flex-shrink-0 items-center gap-1 rounded-full px-3 min-h-11 text-sm font-medium transition-all ${
               stage.id === active

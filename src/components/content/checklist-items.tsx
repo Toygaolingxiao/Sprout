@@ -13,22 +13,21 @@ import { ProgressOverview } from '@/components/checklists/progress-overview';
 import { ShareButtons } from '@/components/content/share-buttons';
 import { CATEGORY_MAP } from '@/data/seed/categories';
 import { useTranslation } from '@/lib/i18n/context';
-import { translateTaskField } from '@/lib/i18n/task-translations';
 import type { TranslationKey } from '@/lib/i18n';
 import { useLocalState, toggleCompleted } from '@/lib/local-progress';
-import { dateForOffset, itemAnchorId, stagePathForItem } from '@/lib/content';
-import type { TemplateItem } from '@/data/seed/templates';
+import { dateForOffset, itemAnchorId, stagePathForItem } from '@/lib/item-utils';
+import type { DisplayItem } from '@/lib/content';
 import type { CategoryId, TargetGender } from '@/types';
 
 interface ChecklistItemsProps {
-  items: TemplateItem[];
+  items: DisplayItem[];
   /** Show stage badge + link to the stage page anchor (month/topic pages). */
   showStage?: boolean;
   showSponsorLinks?: boolean;
 }
 
 export function ChecklistItems({ items, showStage = false, showSponsorLinks = true }: ChecklistItemsProps) {
-  const { locale, t } = useTranslation();
+  const { t } = useTranslation();
   const local = useLocalState();
   const [categoryFilter, setCategoryFilter] = useState<CategoryId | 'all'>('all');
   const [genderFilter, setGenderFilter] = useState<TargetGender | 'all'>('all');
@@ -111,7 +110,6 @@ export function ChecklistItems({ items, showStage = false, showSponsorLinks = tr
               completed={Boolean(local.completed[item.id])}
               dueDate={local.dueDate}
               showStage={showStage}
-              locale={locale}
             />
           ))}
         </div>
@@ -127,24 +125,17 @@ function ChecklistItemCard({
   completed,
   dueDate,
   showStage,
-  locale,
 }: {
-  item: TemplateItem;
+  item: DisplayItem;
   completed: boolean;
   dueDate: string | null;
   showStage: boolean;
-  locale: 'ja' | 'zh' | 'en';
 }) {
-  const { t } = useTranslation();
+  const { t, lp } = useTranslation();
   const [expanded, setExpanded] = useState(false);
 
-  const title = translateTaskField(locale, item.stage_id, item.title, 'title', undefined, item.sort_order);
-  const description = item.description
-    ? translateTaskField(locale, item.stage_id, item.title, 'description', item.description, item.sort_order)
-    : null;
-  const tips = item.tips
-    ? translateTaskField(locale, item.stage_id, item.title, 'tips', item.tips, item.sort_order)
-    : null;
+  // Title/description/tips arrive pre-localized from the server page.
+  const { title, description, tips } = item;
   const category = CATEGORY_MAP[item.category_id];
   const targetDate =
     dueDate && item.days_offset !== null && item.days_offset !== undefined
@@ -196,7 +187,7 @@ function ChecklistItemCard({
               </Badge>
             )}
             {showStage && (
-              <Link href={stagePathForItem(item)} className="inline-flex min-h-11 items-center">
+              <Link href={lp(stagePathForItem(item))} className="inline-flex min-h-11 items-center">
                 <Badge variant="secondary" className="px-2 py-1 text-[11px]">
                   {t(`stage.${item.stage_id}` as TranslationKey)}
                 </Badge>

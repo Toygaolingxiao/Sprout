@@ -478,7 +478,7 @@ export const en: Record<TranslationKey, string> = {
 
   // Ads
   'ads.consentTitle': 'Ad display settings',
-  'ads.consentDescription': 'On the Free plan, ads can be shown in the checklist after your consent. If you want to support operation costs, choose "Allow ads".',
+  'ads.consentDescription': 'Ads are shown only if you consent. If you would like to support running costs, choose Allow ads. Without consent, no ad script is loaded.',
   'ads.consentAccept': 'Allow ads',
   'ads.consentDecline': 'Not now',
   'ads.consentDeclinedHint': 'Ads are currently disabled. You can enable them by selecting "Allow ads".',

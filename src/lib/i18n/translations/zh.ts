@@ -478,7 +478,7 @@ export const zh: Record<TranslationKey, string> = {
 
   // Ads
   'ads.consentTitle': '广告展示设置',
-  'ads.consentDescription': '在免费套餐中，只有在你同意后才会在清单页展示广告。若愿意支持服务运营，请选择“同意展示广告”。',
+  'ads.consentDescription': '只有在你同意后才会在页面内展示广告。若愿意支持服务运营，请选择“同意展示广告”。不同意时不会加载任何广告脚本。',
   'ads.consentAccept': '同意展示广告',
   'ads.consentDecline': '暂不展示',
   'ads.consentDeclinedHint': '广告当前已关闭。再次点击“同意展示广告”即可启用。',
