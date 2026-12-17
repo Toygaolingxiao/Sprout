@@ -1,6 +1,14 @@
-export const APP_VERSION = '1.14.0';
+export const APP_VERSION = '1.14.1';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.14.1',
+    date: '2026-12-17',
+    items: [
+      '言語リダイレクト修正：選好言語は307・既定は308、/ja/login等の旧ルートも処理、ルートでAccept-Language交渉',
+      'SWキャッシュ更新と三言語翻訳カバレッジの対帳チェック追加',
+    ],
+  },
   {
     version: '1.14.0',
     date: '2026-12-17',

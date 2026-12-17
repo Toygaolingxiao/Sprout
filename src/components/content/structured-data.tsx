@@ -19,6 +19,7 @@ export function ItemListJsonLd({
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     name,
+    inLanguage: lang === 'zh' ? 'zh-CN' : lang,
     url: `${SITE_URL}${localePath(lang, path)}`,
     numberOfItems: items.length,
     itemListElement: items.map((item, index) => ({

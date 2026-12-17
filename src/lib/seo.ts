@@ -31,7 +31,7 @@ export function pageMetadata({
     title,
     description,
     keywords,
-    alternates: { canonical: url, languages },
+    alternates: noIndex ? { canonical: url } : { canonical: url, languages },
     openGraph: { title, description, url, type: 'website', locale: OG_LOCALE[lang], siteName: 'Sprout' },
     twitter: { card: 'summary_large_image', title, description },
     robots: noIndex ? { index: false } : undefined,

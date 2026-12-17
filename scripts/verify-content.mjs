@@ -14,7 +14,7 @@ const templatesSrc = readFileSync(resolve(root, 'src/data/seed/templates.ts'), '
 const contentSrc = readFileSync(resolve(root, 'src/lib/content-defs.ts'), 'utf8');
 
 const itemRe =
-  /id: '([^']+)',\s*\n\s*stage_id: '(\w+)', category_id: '(\w+)', target_gender: '(\w+)',\s*\n\s*title: '([^']*)', days_offset: ([^,]+),/g;
+  /id: '([^']+)',\s*\n\s*stage_id: '(\w+)', category_id: '(\w+)', target_gender: '(\w+)',\s*\n\s*title: '([^']*)', days_offset: ([^,]+),[\s\S]*?sort_order: (\d+),/g;
 const items = [...templatesSrc.matchAll(itemRe)].map((m) => ({
   id: m[1],
   stage: m[2],
@@ -22,6 +22,7 @@ const items = [...templatesSrc.matchAll(itemRe)].map((m) => ({
   gender: m[4],
   title: m[5],
   offset: m[6].trim() === 'null' ? null : Number(m[6]),
+  sort: Number(m[7]),
 }));
 
 let failures = 0;
@@ -107,6 +108,30 @@ for (const i of items) {
     seen.set(key, i.id);
   }
 }
+
+// Trilingual coverage: /zh and /en pages are indexable, so a missing
+// translation would publish placeholder/fallback text. zh is keyed by the
+// Japanese title, en by stage+sort_order — both silently break on rename /
+// reorder, hence this reconciliation.
+const zhSrc = readFileSync(resolve(root, 'src/lib/i18n/task-translations.ts'), 'utf8');
+const enJson = JSON.parse(
+  readFileSync(resolve(root, 'src/lib/i18n/task-translations-en.json'), 'utf8'),
+);
+let zhMissing = 0;
+let enMissing = 0;
+for (const i of items) {
+  if (!zhSrc.includes(`'${i.title}': {`)) {
+    zhMissing += 1;
+    console.log(`  zh missing: ${i.id} ${i.title}`);
+  }
+  const en = enJson[i.stage]?.[String(i.sort)];
+  if (!en?.title || !en?.description || !en?.tips) {
+    enMissing += 1;
+    console.log(`  en missing: ${i.id} ${i.stage}/${i.sort}`);
+  }
+}
+check('zh translations cover all 132 titles', zhMissing === 0, `${zhMissing} missing`);
+check('en translations cover all 132 items', enMissing === 0, `${enMissing} missing`);
 
 if (failures > 0) {
   console.error(`\n${failures} check(s) failed`);

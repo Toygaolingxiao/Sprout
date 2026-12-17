@@ -1,4 +1,4 @@
-const CACHE = 'sprout-content-v2';
+const CACHE = 'sprout-content-v3';
 const SHELL = ['/offline.html', '/manifest.json', '/favicon.svg', '/icons/icon-192.png', '/icons/icon-512.png'];
 
 self.addEventListener('install', (event) => {
