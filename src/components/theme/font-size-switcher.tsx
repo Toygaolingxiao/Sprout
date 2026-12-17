@@ -2,6 +2,7 @@
 
 import { useTheme } from './theme-provider';
 import { useTranslation } from '@/lib/i18n/context';
+import type { TranslationKey } from '@/lib/i18n';
 
 const FONT_SIZES = [
   { id: 'small' as const, sampleClass: 'text-xs' },
@@ -22,15 +23,15 @@ export function FontSizeSwitcher() {
             key={option.id}
             type="button"
             onClick={() => setFontSize(option.id)}
-            aria-label={t(`settings.textSize.${option.id}` as any)}
-            className={`h-10 w-full rounded-lg border px-3 py-2 text-center transition-colors ${
+            aria-label={t(`settings.textSize.${option.id}` as TranslationKey)}
+            className={`min-h-11 w-full rounded-lg border px-3 py-2 text-center transition-colors ${
               fontSize === option.id
                 ? 'border-primary bg-primary/10 text-primary'
                 : 'border-border bg-background text-muted-foreground hover:bg-muted/70'
             }`}
           >
             <span className={`font-medium ${option.sampleClass}`}>
-              {t(`settings.textSize.${option.id}` as any)}
+              {t(`settings.textSize.${option.id}` as TranslationKey)}
             </span>
           </button>
         ))}

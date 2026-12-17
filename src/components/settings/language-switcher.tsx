@@ -1,7 +1,6 @@
 'use client';
 
 import { useTranslation } from '@/lib/i18n/context';
-import { useRouter } from 'next/navigation';
 import { LOCALE_LABELS, type Locale } from '@/lib/i18n';
 import { cn } from '@/lib/utils';
 
@@ -14,12 +13,9 @@ interface LanguageSwitcherProps {
 
 export function LanguageSwitcher({ variant = 'default', className }: LanguageSwitcherProps) {
   const { locale, setLocale } = useTranslation();
-  const router = useRouter();
 
   function handleChange(key: Locale) {
     setLocale(key);
-    // Force server components to re-render with the new locale cookie
-    router.refresh();
   }
 
   const compact = variant === 'compact';
@@ -41,10 +37,10 @@ export function LanguageSwitcher({ variant = 'default', className }: LanguageSwi
           className={cn(`whitespace-nowrap font-medium transition-all ${
             locale === key
               ? compact
-                ? 'inline-flex min-w-[4.25rem] items-center justify-center rounded-full bg-primary px-3 py-1.5 text-center text-xs text-primary-foreground shadow-sm'
+                ? 'inline-flex items-center justify-center rounded-full bg-primary px-2 py-1.5 text-center text-xs text-primary-foreground shadow-sm'
                 : 'inline-flex h-9 items-center justify-center rounded-lg bg-primary px-4 py-2 text-center text-sm text-primary-foreground shadow-sm'
               : compact
-                ? 'inline-flex min-w-[4.25rem] items-center justify-center rounded-full px-3 py-1.5 text-center text-xs text-muted-foreground hover:bg-background/80'
+                ? 'inline-flex items-center justify-center rounded-full px-2 py-1.5 text-center text-xs text-muted-foreground hover:bg-background/80'
                 : 'inline-flex h-9 items-center justify-center rounded-lg bg-muted px-4 py-2 text-center text-sm text-muted-foreground hover:bg-muted/80'
           }`)}
         >

@@ -1,0 +1,41 @@
+'use client';
+
+import { Badge } from '@/components/ui/badge';
+import { useTranslation } from '@/lib/i18n/context';
+import type { TranslationKey } from '@/lib/i18n';
+
+export interface LocalizedText {
+  ja: string;
+  zh: string;
+  en: string;
+}
+
+interface ContentPageHeaderProps {
+  emoji: string;
+  titleKey: TranslationKey;
+  /** Localized intro shown under the title (ja is the SEO/SSR default). */
+  intro?: LocalizedText;
+  /** i18n key for the intro, takes precedence over `intro`. */
+  introKey?: TranslationKey;
+  itemCount: number;
+  badge?: LocalizedText;
+}
+
+export function ContentPageHeader({ emoji, titleKey, intro, introKey, itemCount, badge }: ContentPageHeaderProps) {
+  const { locale, t } = useTranslation();
+  const introText = introKey ? t(introKey) : intro?.[locale];
+  return (
+    <div className="space-y-2">
+      <div className="flex items-center justify-between gap-2">
+        <h1 className="flex min-w-0 items-center gap-2 text-2xl font-bold">
+          <span className="flex-shrink-0">{emoji}</span>
+          <span>{t(titleKey)}</span>
+        </h1>
+        <Badge variant="secondary" className="flex-shrink-0">
+          {badge ? badge[locale] : t('content.itemsCount', { n: itemCount })}
+        </Badge>
+      </div>
+      {introText && <p className="text-sm leading-7 text-muted-foreground">{introText}</p>}
+    </div>
+  );
+}

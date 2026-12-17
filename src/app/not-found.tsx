@@ -12,7 +12,7 @@ export default function NotFound() {
           <p className="text-sm text-muted-foreground">
             お探しのページは存在しないか、移動した可能性があります。
           </p>
-          <Link href="/dashboard">
+          <Link href="/">
             <Button className="mt-2">ホームに戻る</Button>
           </Link>
         </CardContent>

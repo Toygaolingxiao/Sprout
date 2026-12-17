@@ -1,55 +1,58 @@
 # Sprout
 
-**Version:** 1.11.0
+**Version:** 1.12.0
 
-夫婦で、妊活から育児までの準備を共有するチェックリストアプリです。
+妊活から育児までの132項目チェックリスト。登録不要で公開し、チェック進捗と出産予定日は端末のブラウザにのみ保存されます。
 
-Sprout 是给伴侣一起使用的备孕、怀孕、产后和育儿清单。任务按阶段整理，进度在家庭组里共享。
+Sprout 是免注册的备孕、怀孕、产后与育儿清单：132 条按阶段与怀孕月份公开，勾选进度与预产期仅保存在本机，可用链接分享给伴侣。
 
-Sprout is a shared checklist for couples preparing for pregnancy, birth, and childcare. Partners join one family group and work through the same list.
+Sprout is a no-sign-up checklist site for trying to conceive, pregnancy, postpartum and childcare: 132 items organized by stage and month of pregnancy, with progress stored only on your device and shareable links for your partner.
 
 线上应用：https://sprout-rose.vercel.app
 
 ## 能做什么
 
-- 四个阶段：妊活、妊娠、产后、育儿，预设任务带有要点和注意事项
-- 家庭邀请、加入和退出，进度互相可见
-- 优先级、性别筛选、模板恢复、按阶段清理手动任务
-- 日语、简体中文、英语
-- Free / Pro 区分。Pro 可导出 CSV，并整理全部阶段的手动任务
-- 免费方案在同意后展示广告。付费界面由 `BILLING_ENABLED` 控制，默认关闭
-- 邮件、Google、LINE 登录，以及账号退出、删除、解除外部绑定
-- 任务变动写入家庭动态。配置推送密钥后，伴侣完成任务会通知到这台设备
-- 可安装的 PWA。离线时显示离线页，不缓存登录后的个人页面
+- 四个阶段（妊活、妊娠、产后、育儿）+ 逐月指南（妊娠1〜2〜10个月、产后1个月）+ 专题（危险信号、手续与金钱、购物时间线）
+- 免登录勾选，进度存 localStorage；预产期存本地并自动算每条的参考日期、高亮当前月份
+- 每页/每条可分享：Web Share、复制链接、LINE、X；按页生成 OG 图与结构化数据
+- 进度导出/导入 JSON（换设备兜底）
+- 日语、简体中文、英语界面切换；主题与字号切换；系统深色模式
+- 可安装的 PWA，访问过的清单页可离线阅读
+- 广告（AdSense）与购物条目的联盟链接
+
+> 2026-12-18 起放弃账号/家庭共享模式（见 `docs/content-first-plan.md`）。旧共享代码仍在仓库中但路由已摘除、不可达，第二期物理删除。
 
 ## 技术
 
 | 层 | 选择 |
 |---|---|
-| 应用 | Next.js 16、React 19、TypeScript |
+| 应用 | Next.js 16、React 19、TypeScript（内容页 SSG 静态生成） |
 | 界面 | Tailwind CSS v4、shadcn/ui |
-| 数据与登录 | Supabase（PostgreSQL、Auth、Row Level Security） |
+| 数据 | 模板在代码内（`src/data/seed/templates.ts`，132 条三语）；进度 localStorage，无后端数据库 |
 | 托管 | Vercel |
 
 ## 页面
 
 ```
-/                 落地页
-/dashboard        当前阶段的任务和家庭动态
-/checklists       阶段列表
-/checklists/:id   清单详情
-/family           邀请、成员、退出
-/settings         资料、语言、通知、账号
-/terms            利用规约
-/privacy          隐私政策
-/tokusho          特定商取引法表示
+/                      内容首页（阶段入口 + 逐月轨 + 危险信号）
+/checklists            阶段列表
+/checklists/:stageId   阶段清单（条目锚点 #item-<id>）
+/months                逐月指南索引
+/months/:month         逐月页（pregnancy-1=妊娠1〜2ヶ月 … pregnancy-10、postpartum-1）
+/topics/danger-signs   危险信号与就医时机
+/topics/procedures-money 手续与金钱
+/topics/shopping       购物时间线
+/settings              语言、预产期、导出/导入、重置
+/manual                使用手册
+/terms /privacy /tokusho 法律页
 ```
+
+旧路径 `/login` `/signup` `/dashboard` `/family` `/invite/*` 等由 proxy 重定向到内容页。
 
 ## 文档
 
+- [改造计划](docs/content-first-plan.md)
 - [利用手册](docs/user-manual.md)
-- [利用手册（简体中文）](docs/user-manual.zh-CN.md)
-- [User Manual](docs/user-manual.en.md)
 - [日中文对照](docs/i18n-reference.md)
 
 ## 本地运行
@@ -58,68 +61,39 @@ Sprout is a shared checklist for couples preparing for pregnancy, birth, and chi
 git clone https://github.com/Toygaolingxiao/Sprout.git
 cd Sprout
 npm install
-```
-
-复制 `.env.local.example` 为 `.env.local`，至少填入：
-
-```env
-NEXT_PUBLIC_SUPABASE_URL=https://your-project.supabase.co
-NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key
-NEXT_PUBLIC_SITE_URL=http://localhost:3000
-```
-
-其他变量按需填写，说明见 `.env.local.example`。
-
-- `SEED_SECRET` 和 `SUPABASE_SERVICE_ROLE_KEY` 只给运维者用来重灌预设模板。普通登录用户不能改模板。
-- `NEXT_PUBLIC_LIFF_ID` 不写进仓库。需要 LINE 登录时再配置。
-- `SENTRY_DSN` 为空时不发送错误报告。
-- `NEXT_PUBLIC_VAPID_PUBLIC_KEY`、`VAPID_PRIVATE_KEY` 为空时，设置页会说明推送尚未启用。
-- `LEGAL_SELLER_NAME`、`LEGAL_ADDRESS`、`LEGAL_PHONE` 等是特定商取引法页面上的销售者信息。未填写时页面显示「未刊登」，不会写入虚构地址。
-- `BILLING_ENABLED=1` 才打开付费操作。
-
-在 Supabase SQL Editor 里按文件名顺序执行 `supabase/migrations/`。已有数据库只执行尚未应用的文件。不要在已有环境重跑 `001_initial_schema.sql`。
-
-当前迁移到 `023_push_subscription_uniqueness.sql`。其中 `022` 去掉普通用户对全局模板的写入权限，`023` 让推送订阅可以按终端更新。
-
-```bash
 npm run dev
 ```
 
-打开 http://localhost:3000 。
+打开 http://localhost:3000 。无需任何环境变量即可运行内容站；可选变量（广告位、站点 URL 等）见 `.env.local.example`。
 
-重灌预设模板：
+内容对账（132 条、逐月归组、危险信号清单）：
 
 ```bash
-curl -X POST http://localhost:3000/api/seed \
-  -H "Authorization: Bearer $SEED_SECRET"
+npm run verify:content
+npm run lint
+npm run build
 ```
 
 ## 部署
 
-把仓库连到 Vercel，并设置与 `.env.local` 相同的环境变量。`NEXT_PUBLIC_SITE_URL` 使用正式域名。
-
-Supabase Authentication 的 Site URL 和 Redirect URLs 要包含正式域名，以及 `/auth/callback`。
-
-LINE 登录需要在 LINE Developers 创建自己的 LIFF，把 Endpoint URL 指到正式站点，再把 LIFF ID 写入 `NEXT_PUBLIC_LIFF_ID`。`SUPABASE_LINE_PROVIDER` 与 Supabase 里的提供方名称一致，常见值是 `line`。
-
-广告使用独立域名，并确认 `https://<正式域名>/ads.txt` 可以访问。
+把仓库连到 Vercel 即可，push 到 main 自动部署。`NEXT_PUBLIC_SITE_URL` 使用正式域名。确认 `https://<正式域名>/ads.txt` 可以访问。
 
 版本发布：
 
 ```bash
-npm run release:auto -- --type patch --notes "項目1|項目2|項目3"
+npm run release:auto -- --type minor --notes "項目1|項目2|項目3"
 ```
 
 ## 目录
 
 ```
-src/app            页面与 API
-src/components     界面
-src/lib/actions    任务、家庭、账号
-src/data/seed      阶段、分类、预设任务
-supabase/migrations
-public/sw.js       离线页与推送
-e2e                Playwright
+src/app            页面与 API（内容页 SSG）
+src/components     界面（content/ 为内容站组件）
+src/lib/content.ts 逐月/专题归组口径
+src/lib/local-progress.ts 本地进度 store
+src/data/seed      阶段、分类、132 条模板（稳定 id）
+scripts/verify-content.mjs 内容对账
+public/sw.js       离线缓存
 ```
 
 ## 许可证

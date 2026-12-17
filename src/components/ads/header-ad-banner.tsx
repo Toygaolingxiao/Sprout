@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from 'react';
+import { useEffect, useState, useSyncExternalStore } from 'react';
 import { usePathname } from 'next/navigation';
 import { AdsenseScript } from '@/components/ads/adsense-script';
 import { AdsenseSlot } from '@/components/ads/adsense-slot';
@@ -21,32 +21,19 @@ interface HeaderAdBannerProps {
 export function HeaderAdBanner({ subscriptionTier }: HeaderAdBannerProps) {
   const { t } = useTranslation();
   const pathname = usePathname();
-  const [adsConsent, setAdsConsent] = useState<AdsConsentState>(null);
+  const [consentOverride, setConsentOverride] = useState<AdsConsentState>(null);
+  const storedConsent = useSyncExternalStore(
+    () => () => {},
+    () => {
+      const saved = localStorage.getItem(ADS_CONSENT_KEY);
+      return saved === 'granted' || saved === 'denied' ? saved : 'granted';
+    },
+    () => null,
+  );
+  const adsConsent = consentOverride ?? storedConsent;
   const [adsReady, setAdsReady] = useState(false);
 
   const isFreePlan = subscriptionTier === 'free';
-
-  useEffect(() => {
-    if (!isFreePlan) return;
-
-    const saved = localStorage.getItem(ADS_CONSENT_KEY);
-    if (saved === 'granted' || saved === 'denied') {
-      setAdsConsent(saved);
-      return;
-    }
-
-    setAdsConsent('granted');
-    localStorage.setItem(ADS_CONSENT_KEY, 'granted');
-  }, [isFreePlan]);
-
-  useEffect(() => {
-    if (!isFreePlan) return;
-
-    const adsState = (window as Window & { adsbygoogle?: unknown[] }).adsbygoogle;
-    if (Array.isArray(adsState)) {
-      setAdsReady(true);
-    }
-  }, [isFreePlan]);
 
   useEffect(() => {
     if (!isFreePlan || adsConsent !== 'granted') return;
@@ -55,11 +42,6 @@ export function HeaderAdBanner({ subscriptionTier }: HeaderAdBannerProps) {
       const adsState = (window as Window & { adsbygoogle?: unknown[] }).adsbygoogle;
       return Array.isArray(adsState);
     };
-
-    if (hasAdsSdk()) {
-      setAdsReady(true);
-      return;
-    }
 
     let attempts = 0;
     const timer = window.setInterval(() => {
@@ -79,7 +61,7 @@ export function HeaderAdBanner({ subscriptionTier }: HeaderAdBannerProps) {
   }, [isFreePlan, adsConsent]);
 
   const updateAdsConsent = (value: Exclude<AdsConsentState, null>) => {
-    setAdsConsent(value);
+    setConsentOverride(value);
     localStorage.setItem(ADS_CONSENT_KEY, value);
 
     if (value === 'granted') {
@@ -102,8 +84,8 @@ export function HeaderAdBanner({ subscriptionTier }: HeaderAdBannerProps) {
     : topSlotId;
 
   return (
-    <div className="w-full border-b border-border/40 bg-background/95">
-      <div className="mx-auto w-full max-w-lg px-4 py-2">
+    <div className="w-full">
+      <div className="mx-auto w-full max-w-2xl px-4 py-2 sm:px-6">
         {showAdsense ? (
           <>
             <AdsenseScript enabled onLoaded={() => setAdsReady(true)} />
@@ -112,8 +94,6 @@ export function HeaderAdBanner({ subscriptionTier }: HeaderAdBannerProps) {
               slotId={activeSlotId}
               compact
               className="!h-[108px] sm:!h-[120px]"
-              placeholderTitle={t('ads.slotPendingTitle')}
-              placeholderDescription={t('ads.slotPendingDescription')}
             />
           </>
         ) : (

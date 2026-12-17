@@ -1,0 +1,31 @@
+'use client';
+
+import Link from 'next/link';
+import { useTranslation } from '@/lib/i18n/context';
+import { APP_VERSION } from '@/data/release-notes';
+
+/** Medical disclaimer + sources + legal links. Shown on every content page (E-E-A-T). */
+export function SiteFooter() {
+  const { t } = useTranslation();
+  return (
+    <footer className="mt-10 space-y-3 border-t border-border/60 pt-5 pb-2 text-xs leading-relaxed text-muted-foreground">
+      <p>⚠️ {t('content.disclaimer')}</p>
+      <p>{t('content.sources')}</p>
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
+        <Link href="/terms" className="py-1 hover:text-foreground">
+          {t('lp.terms')}
+        </Link>
+        <Link href="/privacy" className="py-1 hover:text-foreground">
+          {t('lp.privacy')}
+        </Link>
+        <Link href="/tokusho" className="py-1 hover:text-foreground">
+          {t('lp.tokusho')}
+        </Link>
+        <Link href="/manual" className="py-1 hover:text-foreground">
+          {t('settings.manual')}
+        </Link>
+        <span className="ml-auto">Sprout v{APP_VERSION}</span>
+      </div>
+    </footer>
+  );
+}

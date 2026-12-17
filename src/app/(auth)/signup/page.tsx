@@ -1,3 +1,6 @@
+// Retired in the content-first redesign: proxy redirects this route to a content page.
+export const dynamic = 'force-dynamic';
+
 import { SignupForm } from '@/components/auth/signup-form'
 
 interface SignupPageProps {

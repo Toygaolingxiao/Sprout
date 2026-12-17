@@ -86,8 +86,6 @@ export function PublicReviewAd() {
             slotId={slotId}
             compact
             className="!h-[108px] sm:!h-[120px]"
-            placeholderTitle={t('ads.slotPendingTitle')}
-            placeholderDescription={t('ads.slotPendingDescription')}
           />
         </div>
       </section>

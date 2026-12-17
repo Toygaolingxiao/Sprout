@@ -1,0 +1,287 @@
+'use client';
+
+import { useEffect, useMemo, useState } from 'react';
+import Link from 'next/link';
+import { Checkbox } from '@/components/ui/checkbox';
+import { Badge } from '@/components/ui/badge';
+import { Button } from '@/components/ui/button';
+import { Card, CardContent } from '@/components/ui/card';
+import { CategoryFilter } from '@/components/checklists/category-filter';
+import { GenderFilter } from '@/components/checklists/gender-filter';
+import { SponsorLinks } from '@/components/checklists/sponsor-links';
+import { ProgressOverview } from '@/components/checklists/progress-overview';
+import { ShareButtons } from '@/components/content/share-buttons';
+import { CATEGORY_MAP } from '@/data/seed/categories';
+import { useTranslation } from '@/lib/i18n/context';
+import { translateTaskField } from '@/lib/i18n/task-translations';
+import type { TranslationKey } from '@/lib/i18n';
+import { useLocalState, toggleCompleted } from '@/lib/local-progress';
+import { dateForOffset, itemAnchorId, stagePathForItem } from '@/lib/content';
+import type { TemplateItem } from '@/data/seed/templates';
+import type { CategoryId, TargetGender } from '@/types';
+
+interface ChecklistItemsProps {
+  items: TemplateItem[];
+  /** Show stage badge + link to the stage page anchor (month/topic pages). */
+  showStage?: boolean;
+  showSponsorLinks?: boolean;
+}
+
+export function ChecklistItems({ items, showStage = false, showSponsorLinks = true }: ChecklistItemsProps) {
+  const { locale, t } = useTranslation();
+  const local = useLocalState();
+  const [categoryFilter, setCategoryFilter] = useState<CategoryId | 'all'>('all');
+  const [genderFilter, setGenderFilter] = useState<TargetGender | 'all'>('all');
+  const [onlyIncomplete, setOnlyIncomplete] = useState(false);
+
+  // Shared item links (#item-<id>) must land on the item even when hydration
+  // shifts layout after the browser's initial anchor jump.
+  useEffect(() => {
+    const hash = window.location.hash;
+    if (!hash.startsWith('#item-')) return;
+    const el = document.getElementById(hash.slice(1));
+    if (el) {
+      const timer = setTimeout(() => el.scrollIntoView({ block: 'start' }), 50);
+      return () => clearTimeout(timer);
+    }
+  }, []);
+
+  const filtered = useMemo(
+    () =>
+      items.filter((item) => {
+        if (categoryFilter !== 'all' && item.category_id !== categoryFilter) return false;
+        if (
+          genderFilter !== 'all' &&
+          item.target_gender !== genderFilter &&
+          item.target_gender !== 'both'
+        ) {
+          return false;
+        }
+        if (onlyIncomplete && local.completed[item.id]) return false;
+        return true;
+      }),
+    [items, categoryFilter, genderFilter, onlyIncomplete, local.completed],
+  );
+
+  const progressItems = items.map((item) => ({
+    category_id: item.category_id,
+    completed: Boolean(local.completed[item.id]),
+  }));
+
+  return (
+    <div className="space-y-4">
+      <Card>
+        <CardContent className="pt-4 pb-3">
+          <ProgressOverview items={progressItems} compact />
+          <p className="mt-2 text-[11px] text-muted-foreground">{t('content.localNote')}</p>
+        </CardContent>
+      </Card>
+
+      <div className="sticky top-14 z-30 -mx-4 space-y-2 bg-background/90 px-4 py-2 backdrop-blur-md sm:-mx-6 sm:px-6">
+        <CategoryFilter value={categoryFilter} onChange={setCategoryFilter} />
+        <div className="flex flex-wrap items-center gap-2">
+          <GenderFilter value={genderFilter} onChange={setGenderFilter} />
+          <Button
+            type="button"
+            variant={onlyIncomplete ? 'default' : 'outline'}
+            size="sm"
+            className="min-h-11 text-xs"
+            aria-pressed={onlyIncomplete}
+            onClick={() => setOnlyIncomplete((v) => !v)}
+          >
+            {t('content.onlyIncomplete')}
+          </Button>
+        </div>
+      </div>
+
+      {items.length > 0 && progressItems.every((i) => i.completed) && (
+        <p className="rounded-xl border border-primary/30 bg-primary/5 px-4 py-3 text-center text-sm font-medium">
+          🎉 {t('content.completed')} {items.length}/{items.length}
+        </p>
+      )}
+
+      {filtered.length === 0 ? (
+        <p className="py-8 text-center text-sm text-muted-foreground">{t('checklist.noTasks')}</p>
+      ) : (
+        <div className="space-y-2">
+          {filtered.map((item) => (
+            <ChecklistItemCard
+              key={item.id}
+              item={item}
+              completed={Boolean(local.completed[item.id])}
+              dueDate={local.dueDate}
+              showStage={showStage}
+              locale={locale}
+            />
+          ))}
+        </div>
+      )}
+
+      {showSponsorLinks && <SponsorLinks categoryFilter={categoryFilter} />}
+    </div>
+  );
+}
+
+function ChecklistItemCard({
+  item,
+  completed,
+  dueDate,
+  showStage,
+  locale,
+}: {
+  item: TemplateItem;
+  completed: boolean;
+  dueDate: string | null;
+  showStage: boolean;
+  locale: 'ja' | 'zh' | 'en';
+}) {
+  const { t } = useTranslation();
+  const [expanded, setExpanded] = useState(false);
+
+  const title = translateTaskField(locale, item.stage_id, item.title, 'title', undefined, item.sort_order);
+  const description = item.description
+    ? translateTaskField(locale, item.stage_id, item.title, 'description', item.description, item.sort_order)
+    : null;
+  const tips = item.tips
+    ? translateTaskField(locale, item.stage_id, item.title, 'tips', item.tips, item.sort_order)
+    : null;
+  const category = CATEGORY_MAP[item.category_id];
+  const targetDate =
+    dueDate && item.days_offset !== null && item.days_offset !== undefined
+      ? dateForOffset(dueDate, item.days_offset)
+      : null;
+
+  return (
+    <article
+      id={itemAnchorId(item.id)}
+      className={`scroll-mt-44 rounded-xl border transition-all target:ring-2 target:ring-primary/60 ${
+        completed ? 'border-primary/15' : 'bg-card shadow-[var(--shadow-card)]'
+      }`}
+      style={
+        completed
+          ? { background: 'var(--theme-completed-bg)', borderColor: 'var(--theme-completed-border)' }
+          : undefined
+      }
+    >
+      <div className="flex items-start gap-3 p-4">
+        <Checkbox
+          checked={completed}
+          onCheckedChange={() => toggleCompleted(item.id)}
+          className="mt-0.5 size-6 rounded-md"
+          aria-label={title}
+        />
+        <div className="min-w-0 flex-1">
+          <div className="flex flex-wrap items-center gap-1.5">
+            <h3
+              onClick={() => toggleCompleted(item.id)}
+              className={`cursor-pointer py-1 text-[15px] font-semibold leading-snug ${completed ? 'text-muted-foreground line-through' : ''}`}
+            >
+              {title}
+            </h3>
+            {category && (
+              <Badge variant="outline" className="gap-1 px-1.5 py-0.5 text-[11px] text-foreground">
+                <span
+                  aria-hidden
+                  className="size-2 rounded-full"
+                  style={{ backgroundColor: category.color }}
+                />
+                {t(`category.${category.id}` as TranslationKey)}
+              </Badge>
+            )}
+            {item.target_gender !== 'both' && (
+              <Badge variant="outline" className="px-1.5 py-0 text-[10px]">
+                {item.target_gender === 'female'
+                  ? `♀ ${t('gender.femaleLabel')}`
+                  : `♂ ${t('gender.maleLabel')}`}
+              </Badge>
+            )}
+            {showStage && (
+              <Link href={stagePathForItem(item)} className="inline-flex min-h-8 items-center">
+                <Badge variant="secondary" className="px-2 py-1 text-[11px]">
+                  {t(`stage.${item.stage_id}` as TranslationKey)}
+                </Badge>
+              </Link>
+            )}
+          </div>
+          {description && <p className="mt-1 text-[13px] leading-relaxed text-muted-foreground">{description}</p>}
+          {targetDate && (
+            <p className="mt-1 text-xs text-muted-foreground">
+              📅 {t('content.targetDate')}: {targetDate}
+            </p>
+          )}
+          <div className="mt-1 flex flex-wrap items-center gap-1">
+            {tips && (
+              <button
+                type="button"
+                onClick={() => setExpanded((v) => !v)}
+                aria-expanded={expanded}
+                className="flex min-h-11 items-center gap-1 px-1 text-xs font-medium text-primary transition-colors hover:text-primary/80"
+              >
+                <span>{expanded ? '▼' : '▶'}</span>
+                <span>{expanded ? t('checklist.hideTip') : t('checklist.showTip')}</span>
+              </button>
+            )}
+            <ShareButtons compact path={stagePathForItem(item)} title={title} />
+          </div>
+        </div>
+      </div>
+      {tips && (
+        <div
+          hidden={!expanded}
+          className="mx-3 mb-3 ml-8 rounded-lg p-3 sm:ml-10"
+          style={{
+            background: 'var(--theme-tip-bg)',
+            borderColor: 'var(--theme-tip-border)',
+            borderWidth: '1px',
+            borderStyle: 'solid',
+          }}
+        >
+          <p className="mb-1.5 text-xs font-medium" style={{ color: 'var(--theme-tip-title)' }}>
+            {t('checklist.tipTitle')}
+          </p>
+          <div
+            className="space-y-0.5 text-[13px] leading-7 whitespace-pre-line"
+            style={{ color: 'var(--theme-tip-text)' }}
+          >
+            <Linkify text={tips} />
+          </div>
+        </div>
+      )}
+    </article>
+  );
+}
+
+const URL_SPLIT_REGEX = /(https?:\/\/[^\s]+)/g;
+const URL_EXACT_REGEX = /^https?:\/\/[^\s]+$/;
+
+function getLinkLabel(url: string) {
+  try {
+    const parsed = new URL(url);
+    return decodeURIComponent(parsed.pathname.replace(/^\/search\//, '') || url);
+  } catch {
+    return url;
+  }
+}
+
+function Linkify({ text }: { text: string }) {
+  const parts = text.split(URL_SPLIT_REGEX);
+  return (
+    <>
+      {parts.map((part, i) =>
+        URL_EXACT_REGEX.test(part) ? (
+          <a
+            key={i}
+            href={part}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-primary underline underline-offset-2 hover:text-primary/80"
+          >
+            {getLinkLabel(part)}
+          </a>
+        ) : (
+          <span key={i}>{part}</span>
+        ),
+      )}
+    </>
+  );
+}

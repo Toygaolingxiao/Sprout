@@ -1,0 +1,87 @@
+'use client';
+
+import { useState } from 'react';
+import { Button } from '@/components/ui/button';
+import { useTranslation } from '@/lib/i18n/context';
+import { SITE_URL } from '@/lib/content';
+
+interface ShareButtonsProps {
+  /** Path (+ optional #anchor) on this site, e.g. /months/pregnancy-8 or /checklists/pregnancy#item-pregnancy-34 */
+  path: string;
+  title: string;
+  compact?: boolean;
+}
+
+export function ShareButtons({ path, title, compact = false }: ShareButtonsProps) {
+  const { t } = useTranslation();
+  const [copied, setCopied] = useState(false);
+  const url = `${SITE_URL}${path}`;
+  const text = `${title} | Sprout 🌱`;
+
+  async function handleShare() {
+    if (typeof navigator !== 'undefined' && 'share' in navigator) {
+      try {
+        await navigator.share({ title: text, url });
+        return;
+      } catch {
+        // User cancelled or share failed: fall through to copy.
+      }
+    }
+    await handleCopy();
+  }
+
+  async function handleCopy() {
+    try {
+      await navigator.clipboard.writeText(url);
+      setCopied(true);
+      window.setTimeout(() => setCopied(false), 2000);
+    } catch {
+      // Clipboard unavailable (permissions): leave URL visible via LINE/X links.
+    }
+  }
+
+  const lineUrl = `https://social-plugins.line.me/lineit/share?url=${encodeURIComponent(url)}&text=${encodeURIComponent(text)}`;
+  const xUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}`;
+
+  if (compact) {
+    return (
+      <Button
+        type="button"
+        variant="ghost"
+        size="sm"
+        className="min-h-11 px-3 text-xs text-muted-foreground"
+        onClick={handleShare}
+        aria-label={t('content.itemShare')}
+      >
+        {copied ? `✓ ${t('content.copied')}` : `↗ ${t('content.share')}`}
+      </Button>
+    );
+  }
+
+  return (
+    <div className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:items-center">
+      <Button type="button" size="sm" className="min-h-11 justify-center" onClick={handleShare}>
+        ↗ {t('content.share')}
+      </Button>
+      <Button type="button" size="sm" variant="outline" className="min-h-11 justify-center" onClick={handleCopy}>
+        {copied ? `✓ ${t('content.copied')}` : `🔗 ${t('content.copyLink')}`}
+      </Button>
+      <a
+        href={lineUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="inline-flex min-h-11 items-center justify-center rounded-md border border-input bg-background px-3 text-xs font-medium hover:bg-muted/50"
+      >
+        {t('content.shareLine')}
+      </a>
+      <a
+        href={xUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="inline-flex min-h-11 items-center justify-center rounded-md border border-input bg-background px-3 text-xs font-medium hover:bg-muted/50"
+      >
+        {t('content.shareX')}
+      </a>
+    </div>
+  );
+}

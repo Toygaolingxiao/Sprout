@@ -1,4 +1,4 @@
-const CACHE = 'sprout-shell-v1';
+const CACHE = 'sprout-content-v2';
 const SHELL = ['/offline.html', '/manifest.json', '/favicon.svg', '/icons/icon-192.png', '/icons/icon-512.png'];
 
 self.addEventListener('install', (event) => {
@@ -22,17 +22,28 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
-  if (url.pathname.startsWith('/api/') || url.pathname.startsWith('/auth/')) return;
+  if (url.pathname.startsWith('/api/')) return;
 
+  // Content pages: network-first, cache the HTML so visited checklists
+  // stay readable offline (progress itself lives in localStorage).
   if (request.mode === 'navigate') {
     event.respondWith(
-      fetch(request).catch(async () => (await caches.match('/offline.html')) || Response.error()),
+      fetch(request)
+        .then((response) => {
+          if (response.ok) {
+            const copy = response.clone();
+            caches.open(CACHE).then((cache) => cache.put(request, copy));
+          }
+          return response;
+        })
+        .catch(async () => (await caches.match(request)) || (await caches.match('/offline.html')) || Response.error()),
     );
     return;
   }
 
   const isShellAsset = SHELL.includes(url.pathname) || url.pathname.startsWith('/icons/');
-  if (!isShellAsset) return;
+  const isStaticAsset = url.pathname.startsWith('/_next/static/');
+  if (!isShellAsset && !isStaticAsset) return;
 
   event.respondWith(
     caches.match(request).then((cached) => {
@@ -46,27 +57,4 @@ self.addEventListener('fetch', (event) => {
       });
     }),
   );
-});
-
-self.addEventListener('push', (event) => {
-  const payload = { title: 'Sprout', body: '', url: '/dashboard' };
-  try {
-    Object.assign(payload, event.data?.json());
-  } catch {
-    payload.body = event.data?.text() || '';
-  }
-
-  event.waitUntil(
-    self.registration.showNotification(payload.title || 'Sprout', {
-      body: payload.body,
-      icon: '/icons/icon-192.png',
-      data: { url: payload.url || '/dashboard' },
-    }),
-  );
-});
-
-self.addEventListener('notificationclick', (event) => {
-  event.notification.close();
-  const target = event.notification.data?.url || '/dashboard';
-  event.waitUntil(self.clients.openWindow(target));
 });

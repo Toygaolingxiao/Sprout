@@ -6,7 +6,6 @@ import { ThemeProvider } from "@/components/theme/theme-provider";
 import { Analytics } from "@vercel/analytics/react";
 import { ServiceWorkerRegister } from "@/components/pwa/service-worker-register";
 import { LanguageProvider } from "@/lib/i18n/context";
-import { getLocale } from "@/lib/i18n/server";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -32,18 +31,18 @@ const ADSENSE_FALLBACK_CLIENT_ID = 'ca-pub-3719155026592660';
 const adsenseClientId = process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID ?? ADSENSE_FALLBACK_CLIENT_ID;
 
 export const metadata: Metadata = {
-  title: "Sprout 🌱 - 夫婦で育てる、新しい命の準備",
-  description: "妊活から育児まで、80以上のエビデンス付きチェックリストを夫婦で共有・管理できる無料アプリ。出産予定日からの自動スケジュール機能付き。",
+  title: "Sprout 🌱 - 妊活・妊娠・産後・育児のチェックリスト（登録不要）",
+  description: "妊活から育児まで132項目のチェックリストをステージ別・妊娠月数別に公開。登録不要でそのままチェックでき、進捗は端末に保存。出産予定日から目安日も自動計算。",
   metadataBase: new URL(siteUrl),
   manifest: '/manifest.json',
-  keywords: ['妊活', '出産準備', '産後', '育児', 'チェックリスト', '夫婦', 'マタニティ', 'ベビー準備'],
+  keywords: ['妊活', '妊娠 チェックリスト', '出産準備', '産後 手続き', '育児', '母子手帳', '出生届', '児童手当', 'マタニティ'],
   icons: {
     icon: '/favicon.svg',
     apple: '/icons/icon-192.png',
   },
   openGraph: {
-    title: 'Sprout 🌱 - 夫婦で育てる、新しい命の準備',
-    description: '妊活から育児まで、80以上のエビデンス付きチェックリストを夫婦で共有・管理。登録無料。',
+    title: 'Sprout 🌱 - 妊活・妊娠・産後・育児のチェックリスト',
+    description: '132項目をステージ別・妊娠月数別に公開。登録不要でチェックでき、進捗は端末に保存されます。',
     url: siteUrl,
     siteName: 'Sprout',
     locale: 'ja_JP',
@@ -51,8 +50,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Sprout 🌱 - 夫婦で育てる、新しい命の準備',
-    description: '妊活から育児まで、80以上のチェックリストを夫婦で共有・管理。',
+    title: 'Sprout 🌱 - 妊活・妊娠・産後・育児のチェックリスト',
+    description: '132項目をステージ別・妊娠月数別に公開。登録不要。',
   },
   appleWebApp: {
     capable: true,
@@ -61,15 +60,17 @@ export const metadata: Metadata = {
   },
 };
 
-export default async function RootLayout({
+export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const locale = await getLocale();
+  // Content pages are statically generated in Japanese for SEO; the client
+  // LanguageProvider switches to the stored locale (zh/en) after mount.
+  // Reading the locale cookie here would force every route dynamic.
   return (
     <html
-      lang={locale === 'zh' ? 'zh-CN' : locale}
+      lang="ja"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
@@ -82,7 +83,7 @@ export default async function RootLayout({
           />
         )}
         <ThemeProvider>
-          <LanguageProvider initialLocale={locale}>
+          <LanguageProvider initialLocale="ja">
             {children}
           </LanguageProvider>
           <Toaster />

@@ -17,8 +17,6 @@ interface AdsenseSlotProps {
   ready: boolean;
   compact?: boolean;
   className?: string;
-  placeholderTitle?: string;
-  placeholderDescription?: string;
 }
 
 export function AdsenseSlot({
@@ -26,20 +24,10 @@ export function AdsenseSlot({
   ready,
   compact = false,
   className,
-  placeholderTitle,
-  placeholderDescription,
 }: AdsenseSlotProps) {
   const initializedRef = useRef(false);
   const slotRef = useRef<HTMLModElement>(null);
   const [hasCreative, setHasCreative] = useState(false);
-
-  useEffect(() => {
-    if (!slotId) {
-      setHasCreative(false);
-      initializedRef.current = false;
-      return;
-    }
-  }, [slotId]);
 
   useEffect(() => {
     if (!ready || !slotId || initializedRef.current) {
@@ -76,7 +64,7 @@ export function AdsenseSlot({
     return null;
   }
 
-  const showPlaceholder = !hasCreative;
+  void hasCreative;
   const adFormat = compact ? 'horizontal' : 'auto';
 
   return (
@@ -94,16 +82,6 @@ export function AdsenseSlot({
         data-ad-format={adFormat}
         data-full-width-responsive="true"
       />
-      {showPlaceholder && (
-        <div className="rounded-md border border-dashed border-border/70 bg-muted/30 px-3 py-2">
-          <p className="text-xs font-medium text-foreground/80">
-            {placeholderTitle ?? 'Ad loading'}
-          </p>
-          <p className="text-xs text-muted-foreground">
-            {placeholderDescription ?? 'This ad area may appear after review and ad delivery are ready.'}
-          </p>
-        </div>
-      )}
     </div>
   );
 }

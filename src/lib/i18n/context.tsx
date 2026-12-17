@@ -1,6 +1,6 @@
 'use client';
 
-import { createContext, useContext, useState, useEffect, useCallback, type ReactNode } from 'react';
+import { createContext, useContext, useEffect, useState, useCallback, useSyncExternalStore, type ReactNode } from 'react';
 import { t as translate, LOCALE_COOKIE, type Locale, type TranslationKey } from '@/lib/i18n';
 
 interface I18nContextValue {
@@ -12,15 +12,22 @@ interface I18nContextValue {
 const I18nContext = createContext<I18nContextValue | null>(null);
 
 export function LanguageProvider({ initialLocale, children }: { initialLocale: Locale; children: ReactNode }) {
-  const [locale, setLocaleState] = useState<Locale>(initialLocale);
+  const [explicitLocale, setLocaleState] = useState<Locale | null>(null);
+  // Stored locale (client-side override) read as an external store so SSR
+  // renders initialLocale and hydration switches without a mismatch.
+  const storedLocale = useSyncExternalStore(
+    () => () => {},
+    () => {
+      const stored = localStorage.getItem(LOCALE_COOKIE);
+      return stored === 'ja' || stored === 'zh' || stored === 'en' ? stored : null;
+    },
+    () => null,
+  );
+  const locale = explicitLocale ?? storedLocale ?? initialLocale;
 
-  // Sync from localStorage on mount (client-side override)
   useEffect(() => {
-    const stored = localStorage.getItem(LOCALE_COOKIE) as Locale | null;
-    if (stored && (stored === 'ja' || stored === 'zh' || stored === 'en')) {
-      setLocaleState(stored);
-    }
-  }, []);
+    document.documentElement.lang = locale === 'zh' ? 'zh-CN' : locale;
+  }, [locale]);
 
   const setLocale = useCallback((newLocale: Locale) => {
     setLocaleState(newLocale);

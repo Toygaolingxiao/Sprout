@@ -1,54 +1,47 @@
-"use client";
+'use client';
 
-import { useEffect } from 'react';
 import Link from 'next/link';
-import { usePathname, useRouter } from 'next/navigation';
-import { signOut } from '@/lib/actions/auth';
-import { Button } from '@/components/ui/button';
+import { usePathname } from 'next/navigation';
 import { useTranslation } from '@/lib/i18n/context';
-
-const MAIN_ROUTES = ['/dashboard', '/checklists', '/family', '/settings'];
+import { LanguageSwitcher } from '@/components/settings/language-switcher';
 
 export function Header() {
   const pathname = usePathname();
-  const router = useRouter();
   const { t } = useTranslation();
 
-  const DESKTOP_NAV = [
-    { href: '/dashboard', label: t('nav.home') },
+  const NAV = [
+    { href: '/', label: t('nav.home') },
     { href: '/checklists', label: t('nav.checklist') },
-    { href: '/family', label: t('nav.family') },
+    { href: '/months', label: t('nav.months') },
+    { href: '/topics/danger-signs', label: t('nav.danger') },
     { href: '/settings', label: t('nav.settings') },
   ];
 
-  useEffect(() => {
-    for (const route of MAIN_ROUTES) {
-      if (!pathname.startsWith(route)) {
-        router.prefetch(route);
-      }
-    }
-  }, [pathname, router]);
-
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-primary/10" style={{ background: `linear-gradient(to right, var(--theme-gradient-from), var(--theme-gradient-via), var(--theme-gradient-to))` }}>
-      <div className="w-full flex h-14 items-center gap-4 px-4 max-w-2xl mx-auto">
-        <Link href="/dashboard" prefetch className="flex items-center gap-1.5 font-bold text-lg text-primary flex-shrink-0">
+    <header
+      className="sticky top-0 z-50 w-full border-b border-primary/10"
+      style={{
+        background:
+          'linear-gradient(to right, var(--theme-gradient-from), var(--theme-gradient-via), var(--theme-gradient-to))',
+      }}
+    >
+      <div className="mx-auto flex h-14 w-full max-w-4xl items-center gap-3 px-4 sm:px-6">
+        <Link href="/" className="flex flex-shrink-0 items-center gap-1.5 text-lg font-bold text-primary">
           <span className="text-2xl">🌱</span>
           <span>Sprout</span>
         </Link>
-        <nav className="hidden sm:flex items-center gap-1 flex-1 min-w-0">
-          {DESKTOP_NAV.map((item) => {
-            const isActive = pathname.startsWith(item.href);
+        <nav className="hidden min-w-0 flex-1 items-center gap-1 sm:flex" aria-label={t('lp.mainNav')}>
+          {NAV.map((item) => {
+            const isActive =
+              item.href === '/' ? pathname === '/' : pathname.startsWith(item.href);
             return (
               <Link
                 key={item.href}
                 href={item.href}
-                prefetch
-                onMouseEnter={() => router.prefetch(item.href)}
-                className={`min-w-20 rounded-md px-3 py-1.5 text-center text-sm font-medium whitespace-nowrap transition-colors ${
+                className={`rounded-md px-2 py-1.5 text-sm font-medium whitespace-nowrap transition-colors ${
                   isActive
                     ? 'bg-muted text-foreground'
-                    : 'text-muted-foreground hover:text-foreground hover:bg-muted/50'
+                    : 'text-muted-foreground hover:bg-muted/50 hover:text-foreground'
                 }`}
               >
                 {item.label}
@@ -57,11 +50,7 @@ export function Header() {
           })}
         </nav>
         <div className="ml-auto flex-shrink-0">
-          <form action={signOut}>
-            <Button variant="ghost" size="sm" type="submit">
-              {t('nav.logout')}
-            </Button>
-          </form>
+          <LanguageSwitcher variant="compact" />
         </div>
       </div>
     </header>

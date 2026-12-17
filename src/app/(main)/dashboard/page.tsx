@@ -1,3 +1,6 @@
+// Retired in the content-first redesign: proxy redirects this route to a content page.
+export const dynamic = 'force-dynamic';
+
 import { getTasks, initializeTasksFromTemplates, getTaskStats } from '@/lib/actions/tasks';
 import { getRecentActivity } from '@/lib/actions/activity';
 import type { ActivityFeedItem } from '@/types';

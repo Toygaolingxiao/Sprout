@@ -1,6 +1,9 @@
 import type { LifeStage, CategoryId, TargetGender, TaskPriority } from '@/types';
 
 export interface TemplateItem {
+  /** 安定した一意識別子。ローカル進捗のキーとページ内アンカーに使う。
+   *  タイトル変更・並び替え（sort_order変更）でも変えないこと。新規追加時は未使用のidを付ける。 */
+  id: string;
   stage_id: LifeStage;
   category_id: CategoryId;
   title: string;
@@ -20,6 +23,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
 
   // ── 健康 ──
   {
+    id: 'prenatal_care-1',
     stage_id: 'prenatal_care', category_id: 'health', target_gender: 'female',
     title: '基礎体温の記録を開始する', days_offset: null,
     description: '毎朝起床時に婦人体温計で基礎体温を測定し記録する',
@@ -27,6 +31,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 1,
   },
   {
+    id: 'prenatal_care-2',
     stage_id: 'prenatal_care', category_id: 'health', target_gender: 'female',
     title: '葉酸サプリを飲み始める', days_offset: null,
     description: '妊娠1ヶ月前から400μg/日の摂取を推奨（厚生労働省）',
@@ -34,6 +39,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 2,
   },
   {
+    id: 'prenatal_care-3',
     stage_id: 'prenatal_care', category_id: 'health', target_gender: 'both',
     title: 'ブライダルチェック（婚前健診）を受ける', days_offset: null,
     description: '男女ともに妊活前の総合検査。産婦人科・泌尿器科で受診',
@@ -41,6 +47,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 3,
   },
   {
+    id: 'prenatal_care-4',
     stage_id: 'prenatal_care', category_id: 'health', target_gender: 'male',
     title: '精液検査を受ける', days_offset: null,
     description: '泌尿器科または不妊クリニックで精子の状態を確認',
@@ -48,6 +55,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 4,
   },
   {
+    id: 'prenatal_care-5',
     stage_id: 'prenatal_care', category_id: 'health', target_gender: 'both',
     title: '風疹抗体検査を受ける', days_offset: null,
     description: '妊娠初期の風疹感染は先天性風疹症候群の原因になる',
@@ -55,6 +63,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 5,
   },
   {
+    id: 'prenatal_care-6',
     stage_id: 'prenatal_care', category_id: 'health', target_gender: 'female',
     title: '歯科検診を受ける', days_offset: null,
     description: '妊娠中は歯科治療が制限されるため事前にケアを済ませる',
@@ -62,6 +71,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 6,
   },
   {
+    id: 'prenatal_care-7',
     stage_id: 'prenatal_care', category_id: 'health', target_gender: 'male',
     title: '歯科検診を受ける', days_offset: null,
     description: '赤ちゃんへの虫歯菌の感染予防のため父親もケアを',
@@ -69,6 +79,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 7,
   },
   {
+    id: 'prenatal_care-8',
     stage_id: 'prenatal_care', category_id: 'health', target_gender: 'both',
     title: '生活習慣を見直す（禁煙・節酒）', days_offset: null,
     description: '喫煙・過度な飲酒は男女ともに妊娠力を低下させる',
@@ -76,6 +87,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 8,
   },
   {
+    id: 'prenatal_care-9',
     stage_id: 'prenatal_care', category_id: 'health', target_gender: 'male',
     title: '精子の質を高める生活習慣を実践する', days_offset: null,
     description: '食事・運動・睡眠で精子の質を改善',
@@ -83,6 +95,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 9,
   },
   {
+    id: 'prenatal_care-10',
     stage_id: 'prenatal_care', category_id: 'health', target_gender: 'female',
     title: '適正体重を目指す', days_offset: null,
     description: 'BMI 18.5〜25が理想。痩せすぎも太りすぎもリスクに',
@@ -90,6 +103,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 10,
   },
   {
+    id: 'prenatal_care-11',
     stage_id: 'prenatal_care', category_id: 'health', target_gender: 'both',
     title: '性感染症（STI）検査を受ける', days_offset: null,
     description: 'クラミジア、淋菌等は不妊・流産のリスクに',
@@ -99,6 +113,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
 
   // ── お金 ──
   {
+    id: 'prenatal_care-12',
     stage_id: 'prenatal_care', category_id: 'money', target_gender: 'both',
     title: '不妊治療の費用と助成金を調べる', days_offset: null,
     description: '2022年4月から不妊治療が保険適用に（条件あり）',
@@ -106,6 +121,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 12,
   },
   {
+    id: 'prenatal_care-13',
     stage_id: 'prenatal_care', category_id: 'money', target_gender: 'both',
     title: '医療保険の確認・加入検討', days_offset: null,
     description: '妊娠後は加入制限がかかる保険が多い',
@@ -113,6 +129,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 13,
   },
   {
+    id: 'prenatal_care-14',
     stage_id: 'prenatal_care', category_id: 'money', target_gender: 'both',
     title: '出産〜育児にかかる費用の概算を立てる', days_offset: null,
     description: '出産費用、育児用品、教育費など将来の見通しを',
@@ -122,6 +139,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
 
   // ── その他 ──
   {
+    id: 'prenatal_care-15',
     stage_id: 'prenatal_care', category_id: 'other', target_gender: 'both',
     title: '妊活についてパートナーと話し合う', days_offset: null,
     description: '妊活の方針、スケジュール感、不安な点を共有',
@@ -129,6 +147,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 15,
   },
   {
+    id: 'prenatal_care-16',
     stage_id: 'prenatal_care', category_id: 'other', target_gender: 'female',
     title: '仕事との両立プランを考える', days_offset: null,
     description: '妊娠中・産後の働き方をイメージしておく',
@@ -136,6 +155,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 16,
   },
   {
+    id: 'prenatal_care-17',
     stage_id: 'prenatal_care', category_id: 'other', target_gender: 'male',
     title: '育休取得について調べる', days_offset: null,
     description: '男性の育休制度（産後パパ育休含む）を確認',
@@ -149,6 +169,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
 
   // ── 手続き ──
   {
+    id: 'pregnancy-1',
     stage_id: 'pregnancy', category_id: 'procedure', target_gender: 'female',
     title: '妊娠届出書を提出し母子手帳を受け取る', days_offset: -210,
     description: '市区町村の窓口に提出。妊婦健診の補助券ももらえる',
@@ -156,6 +177,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 1,
   },
   {
+    id: 'pregnancy-2',
     stage_id: 'pregnancy', category_id: 'procedure', target_gender: 'both',
     title: '出産する病院を決める', days_offset: -196,
     description: '分娩予約は早めに。人気の病院は妊娠初期に埋まる',
@@ -163,6 +185,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 2,
   },
   {
+    id: 'pregnancy-3',
     stage_id: 'pregnancy', category_id: 'procedure', target_gender: 'female',
     title: '職場への妊娠報告・産休手続き', days_offset: -168,
     description: '安定期（16週頃）に入ったら上司に報告',
@@ -170,6 +193,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 3,
   },
   {
+    id: 'pregnancy-4',
     stage_id: 'pregnancy', category_id: 'procedure', target_gender: 'male',
     title: '職場に「父親になる」ことを報告する', days_offset: -168,
     description: '育休取得予定があれば早めに上司に相談',
@@ -179,6 +203,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
 
   // ── 健康 ──
   {
+    id: 'pregnancy-5',
     stage_id: 'pregnancy', category_id: 'health', target_gender: 'female',
     title: '妊婦健診を定期的に受ける', days_offset: -224,
     description: '初期は月1回、中期は2週に1回、後期は週1回',
@@ -186,6 +211,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 5,
   },
   {
+    id: 'pregnancy-6',
     stage_id: 'pregnancy', category_id: 'health', target_gender: 'female',
     title: 'つわり対策を知る', days_offset: -238,
     description: '妊娠5〜16週頃がピーク。食事と生活の工夫で乗り切る',
@@ -193,6 +219,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 6,
   },
   {
+    id: 'pregnancy-7',
     stage_id: 'pregnancy', category_id: 'health', target_gender: 'male',
     title: 'パートナーのつわりをサポートする', days_offset: -238,
     description: '食事の準備、家事の負担軽減、精神的な支え',
@@ -200,6 +227,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 7,
   },
   {
+    id: 'pregnancy-8',
     stage_id: 'pregnancy', category_id: 'health', target_gender: 'female',
     title: '妊娠中に避けるべき食品を確認する', days_offset: -224,
     description: '生肉、生魚、アルコール、カフェインなどに注意',
@@ -207,6 +235,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 8,
   },
   {
+    id: 'pregnancy-9',
     stage_id: 'pregnancy', category_id: 'health', target_gender: 'female',
     title: '妊娠糖尿病・妊娠高血圧症候群について知る', days_offset: -168,
     description: '早期発見が母子の安全に重要',
@@ -214,6 +243,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 9,
   },
   {
+    id: 'pregnancy-10',
     stage_id: 'pregnancy', category_id: 'health', target_gender: 'female',
     title: '適度な運動を続ける', days_offset: -168,
     description: 'マタニティヨガ、ウォーキングなど医師と相談の上で',
@@ -221,6 +251,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 10,
   },
   {
+    id: 'pregnancy-11',
     stage_id: 'pregnancy', category_id: 'health', target_gender: 'both',
     title: '両親学級・母親学級に参加する', days_offset: -84,
     description: '出産・育児の基礎知識、沐浴練習、呼吸法など',
@@ -228,6 +259,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 11,
   },
   {
+    id: 'pregnancy-12',
     stage_id: 'pregnancy', category_id: 'health', target_gender: 'female',
     title: 'マタニティ歯科健診を受ける', days_offset: -140,
     description: '妊娠中の歯周病は早産リスクに。自治体の無料健診を活用',
@@ -235,6 +267,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 12,
   },
   {
+    id: 'pregnancy-13',
     stage_id: 'pregnancy', category_id: 'health', target_gender: 'male',
     title: '妊娠・出産の知識を身につける', days_offset: -196,
     description: '本やアプリで妊娠の経過、出産の流れを学ぶ',
@@ -244,6 +277,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
 
   // ── お金 ──
   {
+    id: 'pregnancy-14',
     stage_id: 'pregnancy', category_id: 'money', target_gender: 'both',
     title: '出産育児一時金を確認する', days_offset: -112,
     description: '健康保険から50万円が支給される（2023年4月〜）',
@@ -251,6 +285,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 14,
   },
   {
+    id: 'pregnancy-15',
     stage_id: 'pregnancy', category_id: 'money', target_gender: 'female',
     title: '出産手当金を確認する', days_offset: -112,
     description: '健康保険（社保）加入者が産休中に受給可能',
@@ -258,6 +293,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 15,
   },
   {
+    id: 'pregnancy-16',
     stage_id: 'pregnancy', category_id: 'money', target_gender: 'both',
     title: '高額療養費制度を確認する', days_offset: -84,
     description: '帝王切開や切迫早産の入院費が高額になった場合に利用',
@@ -265,6 +301,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 16,
   },
   {
+    id: 'pregnancy-17',
     stage_id: 'pregnancy', category_id: 'money', target_gender: 'both',
     title: '医療費控除の対象をメモする', days_offset: -168,
     description: '妊婦健診、出産費用、通院交通費などが医療費控除の対象',
@@ -274,6 +311,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
 
   // ── 買い物 ──
   {
+    id: 'pregnancy-18',
     stage_id: 'pregnancy', category_id: 'shopping', target_gender: 'female',
     title: 'マタニティウェアを準備する', days_offset: -140,
     description: 'お腹が目立ち始める5ヶ月頃から必要に',
@@ -281,6 +319,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 18,
   },
   {
+    id: 'pregnancy-19',
     stage_id: 'pregnancy', category_id: 'shopping', target_gender: 'both',
     title: 'ベビー用品の準備リストを作る', days_offset: -84,
     description: 'チャイルドシート、ベビーベッド、衣類など大物は早めに',
@@ -288,6 +327,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 19,
   },
   {
+    id: 'pregnancy-20',
     stage_id: 'pregnancy', category_id: 'shopping', target_gender: 'female',
     title: '入院準備バッグを用意する', days_offset: -28,
     description: '36週までに準備。陣痛時にすぐ持ち出せるように',
@@ -297,6 +337,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
 
   // ── その他 ──
   {
+    id: 'pregnancy-21',
     stage_id: 'pregnancy', category_id: 'other', target_gender: 'both',
     title: '赤ちゃんの名前を考える', days_offset: -56,
     description: '出生届の期限は生後14日以内。じっくり検討を',
@@ -304,6 +345,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 21,
   },
   {
+    id: 'pregnancy-22',
     stage_id: 'pregnancy', category_id: 'other', target_gender: 'both',
     title: '出産時の連絡先リストを作る', days_offset: -42,
     description: '陣痛が来た時にすぐ連絡できるよう準備',
@@ -311,6 +353,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 22,
   },
   {
+    id: 'pregnancy-23',
     stage_id: 'pregnancy', category_id: 'other', target_gender: 'male',
     title: '出産立ち会いの準備をする', days_offset: -42,
     description: '立ち会い出産を希望する場合の準備と心構え',
@@ -318,6 +361,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 23,
   },
   {
+    id: 'pregnancy-24',
     stage_id: 'pregnancy', category_id: 'other', target_gender: 'both',
     title: '産後の生活をイメージして準備する', days_offset: -56,
     description: '家事分担、サポート体制、食事の備蓄など',
@@ -331,6 +375,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
 
   // ── 手続き ──
   {
+    id: 'postpartum-1',
     stage_id: 'postpartum', category_id: 'procedure', target_gender: 'both',
     title: '出生届を提出する', days_offset: 3,
     description: '生後14日以内に市区町村の窓口へ提出',
@@ -338,6 +383,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 1,
   },
   {
+    id: 'postpartum-2',
     stage_id: 'postpartum', category_id: 'procedure', target_gender: 'both',
     title: '赤ちゃんを健康保険に加入させる', days_offset: 7,
     description: '出生後すぐに親の健康保険に加入手続き',
@@ -345,6 +391,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 2,
   },
   {
+    id: 'postpartum-3',
     stage_id: 'postpartum', category_id: 'procedure', target_gender: 'both',
     title: '乳幼児医療費助成（マル乳）の申請', days_offset: 7,
     description: '自治体により助成内容が異なる。出生後すぐに申請',
@@ -354,6 +401,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
 
   // ── お金 ──
   {
+    id: 'postpartum-4',
     stage_id: 'postpartum', category_id: 'money', target_gender: 'both',
     title: '児童手当を申請する', days_offset: 7,
     description: '出生翌日から15日以内に申請。遡及できないので注意',
@@ -361,6 +409,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 4,
   },
   {
+    id: 'postpartum-5',
     stage_id: 'postpartum', category_id: 'money', target_gender: 'both',
     title: '出産育児一時金の差額を申請する', days_offset: 30,
     description: '出産費用が50万円未満の場合、差額が受け取れる',
@@ -368,6 +417,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 5,
   },
   {
+    id: 'postpartum-6',
     stage_id: 'postpartum', category_id: 'money', target_gender: 'female',
     title: '育児休業給付金の申請準備', days_offset: 14,
     description: '勤務先のハローワークを通じて申請',
@@ -375,6 +425,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 6,
   },
   {
+    id: 'postpartum-7',
     stage_id: 'postpartum', category_id: 'money', target_gender: 'male',
     title: '育児休業給付金の申請（男性）', days_offset: 14,
     description: '男性も育休取得で給付金を受給できる',
@@ -382,6 +433,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 7,
   },
   {
+    id: 'postpartum-8',
     stage_id: 'postpartum', category_id: 'money', target_gender: 'both',
     title: '確定申告（医療費控除）の準備', days_offset: 300,
     description: '出産年の医療費をまとめて翌年に確定申告',
@@ -391,6 +443,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
 
   // ── 健康 ──
   {
+    id: 'postpartum-9',
     stage_id: 'postpartum', category_id: 'health', target_gender: 'female',
     title: '産後1ヶ月健診を受ける', days_offset: 30,
     description: '母体の回復状況と赤ちゃんの成長を確認',
@@ -398,6 +451,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 9,
   },
   {
+    id: 'postpartum-10',
     stage_id: 'postpartum', category_id: 'health', target_gender: 'female',
     title: '産後の体の回復に専念する', days_offset: 0,
     description: '産褥期（産後6〜8週間）は休養が最優先',
@@ -405,6 +459,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 10,
   },
   {
+    id: 'postpartum-11',
     stage_id: 'postpartum', category_id: 'health', target_gender: 'female',
     title: '授乳・ミルクのスタイルを確立する', days_offset: 0,
     description: '母乳・混合・完全ミルク、自分に合ったスタイルで',
@@ -412,6 +467,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 11,
   },
   {
+    id: 'postpartum-12',
     stage_id: 'postpartum', category_id: 'health', target_gender: 'both',
     title: '産後うつのサインを知る', days_offset: 14,
     description: '産後10〜15%の母親が経験。パートナーの気づきが重要',
@@ -419,6 +475,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 12,
   },
   {
+    id: 'postpartum-13',
     stage_id: 'postpartum', category_id: 'health', target_gender: 'male',
     title: '「パタニティブルー」に気をつける', days_offset: 14,
     description: '父親にも産後うつ（約10%）が起こることがある',
@@ -426,6 +483,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 13,
   },
   {
+    id: 'postpartum-14',
     stage_id: 'postpartum', category_id: 'health', target_gender: 'female',
     title: '産後ケア施設の利用を検討する', days_offset: 7,
     description: '自治体の産後ケア事業で宿泊型・通所型・訪問型がある',
@@ -433,6 +491,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 14,
   },
   {
+    id: 'postpartum-15',
     stage_id: 'postpartum', category_id: 'health', target_gender: 'male',
     title: '夜間対応を積極的に分担する', days_offset: 0,
     description: '夜間授乳やおむつ替えを交代で行う',
@@ -442,6 +501,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
 
   // ── その他 ──
   {
+    id: 'postpartum-16',
     stage_id: 'postpartum', category_id: 'other', target_gender: 'both',
     title: '内祈い（お返し）の準備', days_offset: 30,
     description: '出産祝いをいただいた方へのお返し（生後1ヶ月頃）',
@@ -449,6 +509,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 16,
   },
   {
+    id: 'postpartum-17',
     stage_id: 'postpartum', category_id: 'other', target_gender: 'both',
     title: 'お宮参りの準備', days_offset: 30,
     description: '生後1ヶ月頃に地元の神社に参拝する行事',
@@ -456,6 +517,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 17,
   },
   {
+    id: 'postpartum-18',
     stage_id: 'postpartum', category_id: 'other', target_gender: 'both',
     title: '出生届に伴うその他の手続き', days_offset: 14,
     description: 'マイナンバー通知、パスポート申請、学資保険加入など',
@@ -469,6 +531,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
 
   // ── 健康 ──
   {
+    id: 'childcare-1',
     stage_id: 'childcare', category_id: 'health', target_gender: 'both',
     title: '予防接種スケジュールを管理する', days_offset: 60,
     description: '生後2ヶ月からスタート。スケジュール管理が重要',
@@ -476,6 +539,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 1,
   },
   {
+    id: 'childcare-2',
     stage_id: 'childcare', category_id: 'health', target_gender: 'both',
     title: '乳児健診を受ける（3〜4ヶ月健診）', days_offset: 100,
     description: '首すわり、体重増加、股関節脱臼のチェック',
@@ -483,6 +547,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 2,
   },
   {
+    id: 'childcare-3',
     stage_id: 'childcare', category_id: 'health', target_gender: 'both',
     title: '6〜7ヶ月健診を受ける', days_offset: 200,
     description: 'お座り、離乳食の進み具合を確認',
@@ -490,6 +555,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 3,
   },
   {
+    id: 'childcare-4',
     stage_id: 'childcare', category_id: 'health', target_gender: 'both',
     title: '離乳食を開始する（5〜6ヶ月頃）', days_offset: 150,
     description: '10倍がゆから始めて徐々に食材を増やす',
@@ -497,6 +563,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 4,
   },
   {
+    id: 'childcare-5',
     stage_id: 'childcare', category_id: 'health', target_gender: 'both',
     title: '1歳6ヶ月児健診を受ける', days_offset: 548,
     description: '歩行、言語発達、歯の状態などを確認',
@@ -504,6 +571,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 5,
   },
   {
+    id: 'childcare-6',
     stage_id: 'childcare', category_id: 'health', target_gender: 'both',
     title: '3歳児健診を受ける', days_offset: 1095,
     description: '視力、聴力、発達の総合チェック',
@@ -511,6 +579,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 6,
   },
   {
+    id: 'childcare-7',
     stage_id: 'childcare', category_id: 'health', target_gender: 'both',
     title: 'かかりつけ小児科を決める', days_offset: 30,
     description: '自宅から近く、信頼できる小児科を見つける',
@@ -518,6 +587,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 7,
   },
   {
+    id: 'childcare-8',
     stage_id: 'childcare', category_id: 'health', target_gender: 'both',
     title: '赤ちゃんの安全対策（事故防止）', days_offset: 120,
     description: '窒息、転落、誤飲、やけどなどの予防対策',
@@ -525,6 +595,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 8,
   },
   {
+    id: 'childcare-9',
     stage_id: 'childcare', category_id: 'health', target_gender: 'female',
     title: '産後の体型回復に取り組む', days_offset: 60,
     description: '骨盤矯正、産後ヨガなどで少しずつ体を戻す',
@@ -532,6 +603,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 9,
   },
   {
+    id: 'childcare-10',
     stage_id: 'childcare', category_id: 'health', target_gender: 'both',
     title: '歯磨き習慣を始める', days_offset: 180,
     description: '歯が生え始めたらガーゼ拭き→乳児用歯ブラシへ',
@@ -541,6 +613,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
 
   // ── 手続き ──
   {
+    id: 'childcare-11',
     stage_id: 'childcare', category_id: 'procedure', target_gender: 'both',
     title: '保育園・幼稚園・こども園を調べる', days_offset: 120,
     description: '保活は0歳児4月入園なら夏頃から動き始める',
@@ -548,6 +621,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 11,
   },
   {
+    id: 'childcare-12',
     stage_id: 'childcare', category_id: 'procedure', target_gender: 'both',
     title: '保育園の申込をする', days_offset: 270,
     description: '認可保育園の4月入園は前年10〜11月頃が申込期限',
@@ -555,6 +629,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 12,
   },
   {
+    id: 'childcare-13',
     stage_id: 'childcare', category_id: 'procedure', target_gender: 'both',
     title: '復職の準備をする', days_offset: 300,
     description: '育休からの復帰に向けた準備',
@@ -562,6 +637,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 13,
   },
   {
+    id: 'childcare-14',
     stage_id: 'childcare', category_id: 'procedure', target_gender: 'female',
     title: '卒乳・断乳の計画を立てる', days_offset: 365,
     description: '復職のタイミングや子どもの様子に合わせて',
@@ -571,6 +647,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
 
   // ── お金 ──
   {
+    id: 'childcare-15',
     stage_id: 'childcare', category_id: 'money', target_gender: 'both',
     title: '学資保険・教育資金の積立を始める', days_offset: 60,
     description: '早く始めるほど月々の負担が軽い',
@@ -578,6 +655,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 15,
   },
   {
+    id: 'childcare-16',
     stage_id: 'childcare', category_id: 'money', target_gender: 'both',
     title: '幼児教育無償化の内容を確認する', days_offset: 1095,
     description: '3〜5歳は月25,700円まで（認可外は37,000円まで）無償',
@@ -587,6 +665,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
 
   // ── 買い物 ──
   {
+    id: 'childcare-17',
     stage_id: 'childcare', category_id: 'shopping', target_gender: 'both',
     title: '月齢に合ったおもちゃ・絵本を用意する', days_offset: 90,
     description: '発達を促すおもちゃは月齢に合わせて選ぶ',
@@ -594,6 +673,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 17,
   },
   {
+    id: 'childcare-18',
     stage_id: 'childcare', category_id: 'shopping', target_gender: 'both',
     title: '成長に合わせた衣類のサイズアップ', days_offset: 90,
     description: '赤ちゃんの成長は早い。季節とサイズを考慮',
@@ -603,6 +683,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
 
   // ── その他 ──
   {
+    id: 'childcare-19',
     stage_id: 'childcare', category_id: 'other', target_gender: 'both',
     title: 'お食い初め（100日祝い）を行う', days_offset: 100,
     description: '生後100日頃に赤ちゃんの食べ物に困らないよう祈る行事',
@@ -610,6 +691,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 19,
   },
   {
+    id: 'childcare-20',
     stage_id: 'childcare', category_id: 'other', target_gender: 'both',
     title: '初節句を祝う', days_offset: 150,
     description: '男の子は端午の節句（5月5日）、女の子はひな祭り（3月3日）',
@@ -617,6 +699,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 20,
   },
   {
+    id: 'childcare-21',
     stage_id: 'childcare', category_id: 'other', target_gender: 'both',
     title: '1歳の誕生日を祝う', days_offset: 365,
     description: '一升餅、選び取りなどの伝統行事',
@@ -624,6 +707,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 21,
   },
   {
+    id: 'childcare-22',
     stage_id: 'childcare', category_id: 'other', target_gender: 'both',
     title: '夫婦の時間・自分の時間を作る', days_offset: 60,
     description: '育児に追われても二人の時間を意識的に確保する',
@@ -631,6 +715,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 22,
   },
   {
+    id: 'childcare-23',
     stage_id: 'childcare', category_id: 'other', target_gender: 'male',
     title: '育児に積極的に関わる', days_offset: 0,
     description: 'お風呂、寝かしつけ、公園遊びなど「担当」を持つ',
@@ -638,6 +723,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 23,
   },
   {
+    id: 'childcare-24',
     stage_id: 'childcare', category_id: 'other', target_gender: 'both',
     title: '地域の子育て支援サービスに登録する', days_offset: 30,
     description: 'ファミリーサポート、子育て支援センター等',
@@ -649,6 +735,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
 
   // 妊活: 男性の栄養サプリ
   {
+    id: 'prenatal_care-18',
     stage_id: 'prenatal_care', category_id: 'health', target_gender: 'male',
     title: '男性向け妊活サプリを検討する', days_offset: null,
     description: '亜鉛・コエンザイムQ10・ビタミンE等で精子の質を改善',
@@ -658,6 +745,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
 
   // 妊娠: 妊娠線ケア
   {
+    id: 'pregnancy-25',
     stage_id: 'pregnancy', category_id: 'health', target_gender: 'female',
     title: '妊娠線ケアを始める', days_offset: -140,
     description: '妊娠5ヶ月頃からお腹やバスト、太ももの保湿ケア',
@@ -667,6 +755,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
 
   // 妊娠: パートナーの妊婦健診同行
   {
+    id: 'pregnancy-26',
     stage_id: 'pregnancy', category_id: 'other', target_gender: 'male',
     title: '妊婦健診に付き添う', days_offset: -196,
     description: 'エコーで赤ちゃんの成長を一緒に確認',
@@ -676,6 +765,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
 
   // 産後: 産後うつのチェック
   {
+    id: 'postpartum-19',
     stage_id: 'postpartum', category_id: 'health', target_gender: 'female',
     title: '産後うつのセルフチェックをする', days_offset: 14,
     description: '産後2週間〜数ヶ月以内に発症する可能性あり',
@@ -683,6 +773,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 19,
   },
   {
+    id: 'postpartum-20',
     stage_id: 'postpartum', category_id: 'health', target_gender: 'male',
     title: 'パートナーの産後うつに注意する', days_offset: 14,
     description: '産後の変化を見逃さず、心身のサポートを',
@@ -692,6 +783,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
 
   // 育児: 離乳食
   {
+    id: 'childcare-25',
     stage_id: 'childcare', category_id: 'health', target_gender: 'both',
     title: '離乳食を始める（生後5〜6ヶ月）', days_offset: 150,
     description: '10倍粥からスタートし、徐々に食材を増やす',
@@ -705,6 +797,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
 
   // ── 妊活期の生活習慣 ──
   {
+    id: 'prenatal_care-19',
     stage_id: 'prenatal_care', category_id: 'health', target_gender: 'both',
     title: '睡眠リズムを整える（早寝早起き）', days_offset: null,
     description: '妊活の土台は質の良い睡眠。23時前の就寝を目標に',
@@ -712,6 +805,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 19,
   },
   {
+    id: 'prenatal_care-20',
     stage_id: 'prenatal_care', category_id: 'health', target_gender: 'both',
     title: 'バランスの良い食事を意識する', days_offset: null,
     description: '妊娠しやすい体づくりの基本は毎日の食事から',
@@ -719,6 +813,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 20,
   },
   {
+    id: 'prenatal_care-21',
     stage_id: 'prenatal_care', category_id: 'health', target_gender: 'female',
     title: '冷え対策を始める', days_offset: null,
     description: '冷えは血流不足の原因。子宮や卵巣の機能にも影響する',
@@ -728,6 +823,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
 
   // ── 妊娠期の生活習慣 ──
   {
+    id: 'pregnancy-27',
     stage_id: 'pregnancy', category_id: 'health', target_gender: 'female',
     title: '体重管理を始める', days_offset: -224,
     description: '妊娠中の適正体重増加を維持する。増えすぎも増えなさすぎも注意',
@@ -735,6 +831,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 27,
   },
   {
+    id: 'pregnancy-28',
     stage_id: 'pregnancy', category_id: 'health', target_gender: 'female',
     title: '十分な睡眠を確保する', days_offset: -196,
     description: '妊娠中は普段より多くの睡眠が必要。7〜9時間が目安',
@@ -742,6 +839,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 28,
   },
   {
+    id: 'pregnancy-29',
     stage_id: 'pregnancy', category_id: 'health', target_gender: 'female',
     title: '妊娠中の栄養管理を意識する', days_offset: -210,
     description: '赤ちゃんの成長に必要な栄養素を積極的に摂る',
@@ -751,6 +849,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
 
   // ── 産後の生活習慣 ──
   {
+    id: 'postpartum-21',
     stage_id: 'postpartum', category_id: 'health', target_gender: 'female',
     title: '産後の食事バランスに気をつける', days_offset: 0,
     description: '母体の回復と授乳のために栄養バランスを意識する',
@@ -758,6 +857,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 21,
   },
   {
+    id: 'postpartum-22',
     stage_id: 'postpartum', category_id: 'health', target_gender: 'both',
     title: '睡眠時間を工夫して確保する', days_offset: 0,
     description: '赤ちゃんの授乳リズムに合わせて睡眠を確保する工夫',
@@ -765,6 +865,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 22,
   },
   {
+    id: 'postpartum-23',
     stage_id: 'postpartum', category_id: 'health', target_gender: 'female',
     title: '産後ダイエットは焦らず計画的に', days_offset: 60,
     description: '産後1ヶ月健診で問題なければ、ゆるやかに体重管理を始める',
@@ -774,6 +875,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
 
   // ── 育児期の生活習慣 ──
   {
+    id: 'childcare-26',
     stage_id: 'childcare', category_id: 'health', target_gender: 'both',
     title: '子どもの生活リズムを整える', days_offset: 90,
     description: '早寝早起き・規則正しい食事で赤ちゃんの体内時計を確立',
@@ -781,6 +883,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 26,
   },
   {
+    id: 'childcare-27',
     stage_id: 'childcare', category_id: 'health', target_gender: 'both',
     title: '親自身の健康管理を続ける', days_offset: 60,
     description: '育児に追われても自分の体を後回しにしない',
@@ -792,6 +895,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
   // 🧭 逐月ガイド・手続き・緊急サイン（v1.11.0 追加）
   // ════════════════════════════════════════════════
   {
+    id: 'prenatal_care-22',
     stage_id: 'prenatal_care', category_id: 'health', target_gender: 'both',
     title: '服用中のお薬・漢方・サプリを一覧にして医師に確認する', days_offset: null,
     description: '妊娠前から、飲んでいるものを全部書き出して相談する',
@@ -799,6 +903,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 22,
   },
   {
+    id: 'prenatal_care-23',
     stage_id: 'prenatal_care', category_id: 'health', target_gender: 'both',
     title: '血圧・血糖・甲状腺など持病と健診結果を確認する', days_offset: null,
     description: '妊娠前に数値を把握し、必要な治療を先に整える',
@@ -806,6 +911,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 23,
   },
   {
+    id: 'prenatal_care-24',
     stage_id: 'prenatal_care', category_id: 'other', target_gender: 'both',
     title: '排卵日を「義務」にしない工夫を二人で話し合う', days_offset: null,
     description: 'タイミング法がプレッシャーにならないように',
@@ -813,6 +919,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 24,
   },
   {
+    id: 'prenatal_care-25',
     stage_id: 'prenatal_care', category_id: 'health', target_gender: 'both',
     title: '妊活の目安期間と受診のタイミングを知る', days_offset: null,
     description: 'いつ相談に行けばいいかの目安を先に知っておく',
@@ -820,6 +927,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 25,
   },
   {
+    id: 'prenatal_care-26',
     stage_id: 'prenatal_care', category_id: 'health', target_gender: 'both',
     title: '猫のトイレ・土いじり・生肉の扱いを分担する', days_offset: null,
     description: 'トキソプラズマ感染を避けるための役割分担',
@@ -827,6 +935,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 26,
   },
   {
+    id: 'prenatal_care-27',
     stage_id: 'prenatal_care', category_id: 'shopping', target_gender: 'both',
     title: '妊娠検査薬を用意する（買いすぎない）', days_offset: null,
     description: '必要な分だけ。ベビー用品の買いだめはまだ早い',
@@ -834,6 +943,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 27,
   },
   {
+    id: 'pregnancy-30',
     stage_id: 'pregnancy', category_id: 'health', target_gender: 'both',
     title: '妊娠検査薬が陽性になったら産婦人科を予約する', days_offset: -245,
     description: '受診のタイミングと、待たずに受診すべき症状',
@@ -841,6 +951,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 30,
   },
   {
+    id: 'pregnancy-31',
     stage_id: 'pregnancy', category_id: 'procedure', target_gender: 'both',
     title: '妊婦支援給付金（妊娠時5万円）を申請する', days_offset: -210,
     description: '妊娠の届出時に案内される給付。申請期限に注意',
@@ -848,6 +959,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 31,
   },
   {
+    id: 'pregnancy-32',
     stage_id: 'pregnancy', category_id: 'money', target_gender: 'both',
     title: '妊婦健診の補助券と自己負担を確認する', days_offset: -210,
     description: '14回分の公費補助と、補助外の費用の扱い',
@@ -855,6 +967,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 32,
   },
   {
+    id: 'pregnancy-33',
     stage_id: 'pregnancy', category_id: 'health', target_gender: 'both',
     title: '妊娠中の薬の飲み方を確認する', days_offset: -238,
     description: '新しい薬・市販薬・漢方・サプリは飲む前に確認',
@@ -862,6 +975,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 33,
   },
   {
+    id: 'pregnancy-34',
     stage_id: 'pregnancy', category_id: 'health', target_gender: 'both',
     title: '危険サインを知る：すぐ産院へ連絡、重症は119', days_offset: -238,
     description: '当てはまったら様子を見ずに連絡する症状の一覧',
@@ -870,6 +984,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 34,
   },
   {
+    id: 'pregnancy-35',
     stage_id: 'pregnancy', category_id: 'health', target_gender: 'both',
     title: '出生前検査について夫婦で話し合う', days_offset: -196,
     description: '受けるかどうかは夫婦で決める。費用は自己負担が多い',
@@ -877,6 +992,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 35,
   },
   {
+    id: 'pregnancy-36',
     stage_id: 'pregnancy', category_id: 'health', target_gender: 'both',
     title: '胎動のパターンを覚える', days_offset: -140,
     description: 'いつもの動き方を知っておくと変化に気づける',
@@ -884,6 +1000,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 36,
   },
   {
+    id: 'pregnancy-37',
     stage_id: 'pregnancy', category_id: 'health', target_gender: 'female',
     title: '妊娠糖尿病スクリーニングを受ける（24〜28週頃）', days_offset: -98,
     description: '中期の糖負荷検査。健診の案内に従って受ける',
@@ -891,6 +1008,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 37,
   },
   {
+    id: 'pregnancy-38',
     stage_id: 'pregnancy', category_id: 'health', target_gender: 'female',
     title: 'GBS検査と36週以降の健診リズムを確認する', days_offset: -35,
     description: '後期の検査と、週1回健診への切り替え',
@@ -898,6 +1016,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 38,
   },
   {
+    id: 'pregnancy-39',
     stage_id: 'pregnancy', category_id: 'other', target_gender: 'both',
     title: '陣痛・破水が来たときの対応を確認する', days_offset: -28,
     description: 'いつ病院に電話するか、どう移動するかを決めておく',
@@ -905,6 +1024,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 39,
   },
   {
+    id: 'pregnancy-40',
     stage_id: 'pregnancy', category_id: 'other', target_gender: 'both',
     title: '産後の分担（夜間・家事・来客・睡眠）を決める', days_offset: -42,
     description: '出産前に具体的に決めておくと産後が楽になる',
@@ -912,6 +1032,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 40,
   },
   {
+    id: 'pregnancy-41',
     stage_id: 'pregnancy', category_id: 'health', target_gender: 'both',
     title: '妊娠中の気持ちの変化と相談先を知る', days_offset: -196,
     description: '心のケアも体のケアと同じくらい大切',
@@ -919,6 +1040,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 41,
   },
   {
+    id: 'pregnancy-42',
     stage_id: 'pregnancy', category_id: 'health', target_gender: 'both',
     title: '妊娠中の性生活の注意点を確認する', days_offset: -196,
     description: '禁忌がないことと、本人の気持ちが前提',
@@ -926,6 +1048,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 42,
   },
   {
+    id: 'pregnancy-43',
     stage_id: 'pregnancy', category_id: 'health', target_gender: 'female',
     title: '妊娠中期の体調対策（貧血・便秘・腰痛・こむら返り・睡眠）', days_offset: -140,
     description: '中期によくある不調への対処を知る',
@@ -933,6 +1056,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 43,
   },
   {
+    id: 'pregnancy-44',
     stage_id: 'pregnancy', category_id: 'other', target_gender: 'both',
     title: '健診記録を一か所にまとめる', days_offset: -224,
     description: '日付・週数・薬・検査結果を二人で共有できる形に',
@@ -940,6 +1064,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 44,
   },
   {
+    id: 'pregnancy-45',
     stage_id: 'pregnancy', category_id: 'shopping', target_gender: 'both',
     title: '妊娠1〜2ヶ月：買うもの・まだ買わないもの', days_offset: -252,
     description: '必需品は少量だけ。大物はまだ早い',
@@ -947,6 +1072,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 45,
   },
   {
+    id: 'pregnancy-46',
     stage_id: 'pregnancy', category_id: 'shopping', target_gender: 'both',
     title: '妊娠3ヶ月：買うもの・まだ買わないもの', days_offset: -210,
     description: '体型の変化に合わせた最小限の買い足し',
@@ -954,6 +1080,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 46,
   },
   {
+    id: 'pregnancy-47',
     stage_id: 'pregnancy', category_id: 'shopping', target_gender: 'both',
     title: '妊娠4ヶ月：買うもの・大物は下見だけ', days_offset: -182,
     description: 'マタニティウェアは少量。大物は比較の時期',
@@ -961,6 +1088,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 47,
   },
   {
+    id: 'pregnancy-48',
     stage_id: 'pregnancy', category_id: 'shopping', target_gender: 'both',
     title: '妊娠5ヶ月：安産祈願と大物の寸法確認', days_offset: -154,
     description: '買う前に置き場所と車の寸法を測る',
@@ -968,6 +1096,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 48,
   },
   {
+    id: 'pregnancy-49',
     stage_id: 'pregnancy', category_id: 'shopping', target_gender: 'both',
     title: '妊娠6ヶ月：大物を揃える時期', days_offset: -126,
     description: 'ベビーベッド・ベビーカー・チャイルドシートはこの頃に',
@@ -975,6 +1104,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 49,
   },
   {
+    id: 'pregnancy-50',
     stage_id: 'pregnancy', category_id: 'shopping', target_gender: 'both',
     title: '妊娠7ヶ月：新生児用品を少量揃える', days_offset: -98,
     description: '衣類は買いすぎ注意。入院バッグも詰め始める',
@@ -982,6 +1112,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 50,
   },
   {
+    id: 'pregnancy-51',
     stage_id: 'pregnancy', category_id: 'shopping', target_gender: 'both',
     title: '妊娠8ヶ月：入院バッグを完成させる', days_offset: -70,
     description: '病院のリストに合わせて不足を埋める',
@@ -989,6 +1120,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 51,
   },
   {
+    id: 'pregnancy-52',
     stage_id: 'pregnancy', category_id: 'shopping', target_gender: 'both',
     title: '妊娠9ヶ月：設置練習と備蓄', days_offset: -42,
     description: 'チャイルドシートの取り付けと産後の備え',
@@ -996,6 +1128,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 52,
   },
   {
+    id: 'pregnancy-53',
     stage_id: 'pregnancy', category_id: 'shopping', target_gender: 'both',
     title: '妊娠10ヶ月：買い足しは不足分だけ', days_offset: -14,
     description: '大きな買い物は終わらせ、臨月に備える',
@@ -1003,6 +1136,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 53,
   },
   {
+    id: 'postpartum-24',
     stage_id: 'postpartum', category_id: 'procedure', target_gender: 'both',
     title: '妊婦支援給付金（出産後・子ども1人5万円）を申請する', days_offset: 14,
     description: '産後の訪問時に案内される給付。期限を過ぎないように',
@@ -1010,6 +1144,7 @@ export const CHECKLIST_TEMPLATES: TemplateItem[] = [
     sort_order: 24,
   },
   {
+    id: 'postpartum-25',
     stage_id: 'postpartum', category_id: 'shopping', target_gender: 'both',
     title: '出生後1ヶ月の買い足しは消耗に合わせて', days_offset: 30,
     description: '使ってから買う。まとめ買いは様子を見てから',

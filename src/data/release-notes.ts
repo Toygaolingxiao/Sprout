@@ -1,6 +1,16 @@
-export const APP_VERSION = '1.11.0';
+export const APP_VERSION = '1.12.0';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.12.0',
+    date: '2026-12-17',
+    items: [
+      '登録不要の内容サイトに刷新：132項目をステージ別・妊娠月数別・テーマ別に公開',
+      'アカウント・夫婦共有は終了し、チェックと出産予定日は端末に保存（旧アカウントの進捗は移行されません。エクスポート/インポート対応）',
+      '危険サイン14項目・手続きとお金・買い物タイムラインと共有リンク（LINE/X/OG画像）',
+      '排版・UX・アクセシビリティを全面刷新',
+    ],
+  },
   {
     version: '1.11.0',
     date: '2026-12-17',

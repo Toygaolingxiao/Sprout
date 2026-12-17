@@ -1,0 +1,87 @@
+'use client';
+
+import Link from 'next/link';
+import { Card, CardContent } from '@/components/ui/card';
+import { Progress } from '@/components/ui/progress';
+import { STAGES } from '@/data/seed/stages';
+import { CHECKLIST_TEMPLATES } from '@/data/seed/templates';
+import { MONTHS, TOPICS } from '@/lib/content';
+import { useLocalState } from '@/lib/local-progress';
+import { useTranslation } from '@/lib/i18n/context';
+import type { TranslationKey } from '@/lib/i18n';
+
+export function ChecklistsIndex() {
+  const { t } = useTranslation();
+  const local = useLocalState();
+
+  return (
+    <div className="space-y-8">
+      <div>
+        <h1 className="text-xl font-bold">{t('checklist.title')}</h1>
+        <p className="mt-1 text-sm text-muted-foreground">{t('content.localNote')}</p>
+      </div>
+
+      <section className="grid gap-3">
+        {STAGES.map((stage) => {
+          const items = CHECKLIST_TEMPLATES.filter((i) => i.stage_id === stage.id);
+          const done = items.filter((i) => local.completed[i.id]).length;
+          return (
+            <Link key={stage.id} href={`/checklists/${stage.id}`}>
+              <Card className="transition-shadow hover:shadow-md">
+                <CardContent className="flex items-center gap-3 py-4">
+                  <span className="text-3xl">{stage.emoji}</span>
+                  <div className="min-w-0 flex-1">
+                    <p className="font-semibold">{t(`stage.${stage.id}` as TranslationKey)}</p>
+                    <p className="mt-0.5 text-xs text-muted-foreground">
+                      {t(`stage.${stage.id}.desc` as TranslationKey)}
+                    </p>
+                    <div className="mt-2 flex items-center gap-2">
+                      <Progress
+                        value={items.length > 0 ? (done / items.length) * 100 : 0}
+                        className="h-1.5 flex-1"
+                      />
+                      <span className="w-14 text-right text-xs text-muted-foreground">
+                        {done}/{items.length}
+                      </span>
+                    </div>
+                  </div>
+                  <span className="text-lg text-muted-foreground">›</span>
+                </CardContent>
+              </Card>
+            </Link>
+          );
+        })}
+      </section>
+
+      <section>
+        <h2 className="mb-3 text-lg font-bold">{t('content.monthsTitle')}</h2>
+        <div className="flex flex-wrap gap-2">
+          {MONTHS.map((month) => (
+            <Link
+              key={month.slug}
+              href={`/months/${month.slug}`}
+              className="rounded-full border bg-card px-3 py-1.5 text-sm font-medium transition-shadow hover:shadow-md"
+            >
+              {t(`month.${month.slug}` as TranslationKey)}
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <section>
+        <h2 className="mb-3 text-lg font-bold">{t('content.topicsTitle')}</h2>
+        <div className="flex flex-wrap gap-2">
+          {TOPICS.map((topic) => (
+            <Link
+              key={topic.slug}
+              href={`/topics/${topic.slug}`}
+              className="rounded-full border bg-card px-3 py-1.5 text-sm font-medium transition-shadow hover:shadow-md"
+            >
+              {t(`topic.${topic.slug}` as TranslationKey)}
+            </Link>
+          ))}
+        </div>
+      </section>
+    </div>
+  );
+}

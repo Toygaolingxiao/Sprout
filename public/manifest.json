@@ -1,8 +1,8 @@
 {
   "name": "Sprout 🌱",
   "short_name": "Sprout",
-  "description": "夫婦で育てる、新しい命の準備",
-  "start_url": "/dashboard",
+  "description": "妊活から育児までのチェックリスト。登録不要、進捗は端末に保存。",
+  "start_url": "/",
   "display": "standalone",
   "background_color": "#fafaf5",
   "theme_color": "#3d8b37",

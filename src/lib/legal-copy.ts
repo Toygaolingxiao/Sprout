@@ -22,70 +22,73 @@ export function resolveLegalLocale(locale: string): LegalLocale {
   return 'ja';
 }
 
+/**
+ * Content-first redesign (2026-12-18): Sprout no longer has accounts,
+ * family sharing, or paid plans. These documents describe the current
+ * service only: public checklists + progress stored on the user's device.
+ */
+
 export const TERMS_COPY: Record<LegalLocale, LegalDocumentCopy> = {
   ja: {
     heading: '利用規約',
     updatedAtLabel: '最終更新日',
-    updatedAt: '2026年4月14日',
+    updatedAt: '2026年12月18日',
     sections: [
       {
-        title: '第1条（適用）',
+        title: '第1条（適用・サービス内容）',
         paragraphs: [
-          '本規約は、Sprout（以下「本サービス」）の利用に関するすべての条件を定めるものです。ユーザーは、本サービスを利用することにより、本規約に同意したものとみなされます。',
+          '本規約は、Sprout（以下「本サービス」）の利用条件を定めるものです。本サービスは、妊活・妊娠・産後・育児に関するチェックリストを無料・登録不要で公開する情報サイトです。アカウント登録、家族共有、有料プランは提供していません。',
+          'ユーザーは、本サービスを利用することにより本規約に同意したものとみなされます。',
         ],
       },
       {
-        title: '第2条（アカウント）',
+        title: '第2条（端末内データ）',
         orderedItems: [
-          'ユーザーは、正確な情報を提供してアカウントを作成するものとします。',
-          'アカウントの管理責任はユーザー自身にあり、第三者への譲渡・貸与はできません。',
-          'パスワードの漏洩等による不正利用の責任は、ユーザーが負うものとします。',
+          'チェック状態・出産予定日・表示設定は、ユーザーの端末のブラウザ内（localStorage）にのみ保存され、運営者のサーバーには送信・保存されません。',
+          'ブラウザのデータ削除、端末の変更等により端末内データが失われる場合があります。運営者はその復旧を保証しません。設定画面のエクスポート機能によるバックアップを推奨します。',
         ],
       },
       {
-        title: '第3条（禁止事項）',
+        title: '第3条（医療情報について）',
+        paragraphs: [
+          '本サービスの内容は一般的な情報提供を目的としたものであり、医療上の助言、診断、治療に代わるものではありません。体調に関する判断は、かかりつけの産院・医療機関等の専門家にご相談ください。緊急の症状がある場合は、ためらわず医療機関へ連絡するか119番へ通報してください。',
+          '金額・期限・制度に関する情報は、自治体や時期により異なる場合があります。申請前に必ず自治体等の公式情報をご確認ください。',
+        ],
+      },
+      {
+        title: '第4条（禁止事項）',
         lead: 'ユーザーは以下の行為を行ってはなりません。',
         orderedItems: [
           '法令または公序良俗に違反する行為',
-          '本サービスの運営を妨害する行為',
-          '他のユーザーの個人情報を不正に収集する行為',
-          '本サービスを不正な目的で利用する行為',
-          '本サービスのリバースエンジニアリング、逆コンパイル等の行為',
+          '本サービスの運営を妨害する行為（過度な自動アクセス等を含む）',
+          '本サービスのコンテンツを、出典を偽って再配布する行為',
           'その他、運営者が不適切と判断する行為',
         ],
       },
       {
-        title: '第4条（サービスの提供）',
-        orderedItems: [
-          '本サービスは「現状有姿」で提供されます。',
-          '運営者は、事前の通知なくサービスの内容を変更、または提供を中止できるものとします。',
-          '本サービスの提供する情報は、医療上のアドバイスではありません。医療に関する判断は必ず医療専門家にご相談ください。',
-        ],
-      },
-      {
-        title: '第5条（免責事項）',
-        orderedItems: [
-          '本サービスの利用により生じた損害について、運営者は一切の責任を負いません。',
-          '本サービスに掲載されている情報の正確性・完全性について保証するものではありません。',
-          'サーバー障害、システムメンテナンス等による一時的な利用停止について、運営者は責任を負いません。',
-        ],
-      },
-      {
-        title: '第6条（知的財産権）',
+        title: '第5条（広告・アフィリエイト）',
         paragraphs: [
-          '本サービスに関する著作権、商標権その他の知的財産権は、運営者に帰属します。ユーザーが投稿したコンテンツの著作権はユーザーに帰属しますが、本サービスの運営に必要な範囲で利用を許諾するものとします。',
+          '本サービスには広告およびアフィリエイトリンクが含まれます。リンク先での購入等は、各事業者の規約に従います。',
         ],
       },
       {
-        title: '第7条（退会）',
+        title: '第6条（免責事項）',
+        orderedItems: [
+          '本サービスは「現状有姿」で提供され、掲載情報の正確性・完全性・最新性を保証するものではありません。',
+          '運営者は、事前の通知なくサービスの内容を変更し、または提供を中止できるものとします。',
+          '本サービスの利用により生じた損害について、運営者は法令上免責が認められない場合を除き責任を負いません。',
+        ],
+      },
+      {
+        title: '第7条（知的財産権）',
         paragraphs: [
-          'ユーザーは、設定画面からいつでもアカウントを削除し、退会することができます。退会時に、ユーザーのデータは合理的な期間内に削除されます。',
+          '本サービスに関する著作権その他の知的財産権は運営者に帰属します。個人利用の範囲での閲覧・印刷・リンク共有は自由です。',
         ],
       },
       {
         title: '第8条（規約の変更）',
         paragraphs: [
-          '運営者は、必要に応じて本規約を変更できるものとします。変更後の規約は、本サービス上に掲示した時点で効力を生じるものとします。',
+          '運営者は必要に応じて本規約を変更できるものとします。変更後の規約は、本サービス上に掲示した時点で効力を生じます。',
         ],
       },
       {
@@ -99,72 +102,69 @@ export const TERMS_COPY: Record<LegalLocale, LegalDocumentCopy> = {
   en: {
     heading: 'Terms of Service',
     updatedAtLabel: 'Last updated',
-    updatedAt: 'April 14, 2026',
+    updatedAt: 'December 18, 2026',
     sections: [
       {
-        title: 'Article 1 (Scope)',
+        title: 'Article 1 (Scope and service)',
         paragraphs: [
-          'These Terms define all conditions for using Sprout (the "Service"). By using the Service, users are deemed to have agreed to these Terms.',
+          'These Terms govern the use of Sprout (the "Service"). The Service is a free information site publishing checklists for trying to conceive, pregnancy, postpartum and childcare, with no sign-up required. We do not offer accounts, family sharing, or paid plans.',
+          'By using the Service, you are deemed to have agreed to these Terms.',
         ],
       },
       {
-        title: 'Article 2 (Accounts)',
+        title: 'Article 2 (On-device data)',
         orderedItems: [
-          'Users must create accounts using accurate information.',
-          'Users are responsible for account management and may not transfer or lend accounts to third parties.',
-          'Users are responsible for unauthorized use caused by password leaks or similar incidents.',
+          'Check states, due date and display settings are stored only in your browser (localStorage) and are never sent to or stored on our servers.',
+          'On-device data may be lost when browser data is cleared or you change devices. We do not guarantee recovery; use the export feature in Settings to keep a backup.',
         ],
       },
       {
-        title: 'Article 3 (Prohibited Conduct)',
-        lead: 'Users must not engage in any of the following:',
+        title: 'Article 3 (Medical information)',
+        paragraphs: [
+          'The Service provides general information only and is not a substitute for medical advice, diagnosis or treatment. Consult your maternity hospital or healthcare provider about your health. In an emergency, contact a medical institution or call 119 (in Japan) without hesitation.',
+          'Amounts, deadlines and programs may vary by municipality and over time. Always check official sources before applying.',
+        ],
+      },
+      {
+        title: 'Article 4 (Prohibited conduct)',
+        lead: 'You must not:',
         orderedItems: [
-          'Conduct that violates laws or public order and morals',
-          'Conduct that interferes with operation of the Service',
-          'Unauthorized collection of personal information of other users',
-          'Use of the Service for improper purposes',
-          'Reverse engineering, decompiling, or similar acts against the Service',
-          'Any other conduct deemed inappropriate by the operator',
+          'Violate laws or public order',
+          'Interfere with the operation of the Service (including excessive automated access)',
+          'Redistribute the content while misrepresenting its source',
+          'Engage in any other conduct we deem inappropriate',
         ],
       },
       {
-        title: 'Article 4 (Service Provision)',
+        title: 'Article 5 (Advertising and affiliates)',
+        paragraphs: [
+          'The Service contains advertising and affiliate links. Purchases made through those links are governed by each provider\'s terms.',
+        ],
+      },
+      {
+        title: 'Article 6 (Disclaimer)',
         orderedItems: [
-          'The Service is provided on an "as is" basis.',
-          'The operator may change service content or suspend provision without prior notice.',
-          'Information provided by the Service is not medical advice. Always consult qualified medical professionals for medical decisions.',
+          'The Service is provided "as is" without guarantees of accuracy, completeness or currency.',
+          'We may change or discontinue the Service without prior notice.',
+          'Except where liability cannot be excluded by law, we are not liable for damages arising from use of the Service.',
         ],
       },
       {
-        title: 'Article 5 (Disclaimer)',
-        orderedItems: [
-          'The operator is not liable for damages arising from use of the Service.',
-          'The operator does not guarantee accuracy or completeness of information posted on the Service.',
-          'The operator is not responsible for temporary unavailability caused by server failures, maintenance, or similar events.',
-        ],
-      },
-      {
-        title: 'Article 6 (Intellectual Property)',
+        title: 'Article 7 (Intellectual property)',
         paragraphs: [
-          'Copyrights, trademarks, and other intellectual property related to the Service belong to the operator. Copyright of user-posted content belongs to the user, but users grant permission for use to the extent necessary to operate the Service.',
+          'Copyright and other intellectual property rights in the Service belong to the operator. Viewing, printing and sharing links for personal use are permitted.',
         ],
       },
       {
-        title: 'Article 7 (Account Deletion)',
+        title: 'Article 8 (Changes)',
         paragraphs: [
-          'Users may delete their accounts and withdraw at any time from the settings screen. User data will be deleted within a reasonable period after withdrawal.',
+          'We may revise these Terms as needed. Revised Terms take effect when posted on the Service.',
         ],
       },
       {
-        title: 'Article 8 (Changes to Terms)',
+        title: 'Article 9 (Governing law)',
         paragraphs: [
-          'The operator may revise these Terms as necessary. Revised Terms become effective when posted on the Service.',
-        ],
-      },
-      {
-        title: 'Article 9 (Governing Law and Jurisdiction)',
-        paragraphs: [
-          'These Terms are governed by Japanese law. The Tokyo District Court has exclusive agreed jurisdiction as the court of first instance for disputes related to the Service.',
+          'These Terms are governed by Japanese law, and the Tokyo District Court has exclusive jurisdiction in the first instance.',
         ],
       },
     ],
@@ -172,73 +172,62 @@ export const TERMS_COPY: Record<LegalLocale, LegalDocumentCopy> = {
   zh: {
     heading: '使用条款',
     updatedAtLabel: '最后更新',
-    updatedAt: '2026年4月14日',
+    updatedAt: '2026年12月18日',
     sections: [
       {
-        title: '第1条（适用范围）',
+        title: '第1条（适用与服务内容）',
         paragraphs: [
-          '本条款规定了 Sprout（以下简称“本服务”）使用相关的全部条件。用户使用本服务即视为同意本条款。',
+          '本条款规定 Sprout（以下简称「本服务」）的使用条件。本服务是免费、免注册公开备孕・怀孕・产后・育儿清单的信息网站，不提供账号注册、家庭共享或付费方案。',
+          '使用本服务即视为同意本条款。',
         ],
       },
       {
-        title: '第2条（账号）',
+        title: '第2条（本机数据）',
         orderedItems: [
-          '用户应提供准确的信息创建账号。',
-          '账号管理责任由用户本人承担，账号不得转让或出借给第三方。',
-          '因密码泄露等导致的未授权使用风险由用户承担。',
+          '勾选状态、预产期与显示设置仅保存在用户本机浏览器（localStorage）中，不会发送或保存在运营方服务器。',
+          '清除浏览器数据或更换设备可能导致本机数据丢失，运营方不保证恢复。建议使用设置中的导出功能备份。',
         ],
       },
       {
-        title: '第3条（禁止行为）',
-        lead: '用户不得实施以下行为：',
-        orderedItems: [
-          '违反法律法规或公序良俗的行为',
-          '妨碍本服务运营的行为',
-          '未经授权收集其他用户个人信息的行为',
-          '将本服务用于不正当目的的行为',
-          '对本服务进行逆向工程、反编译等行为',
-          '其他运营方认定为不适当的行为',
-        ],
-      },
-      {
-        title: '第4条（服务提供）',
-        orderedItems: [
-          '本服务按“现状”提供。',
-          '运营方可在不事先通知的情况下变更服务内容或暂停提供服务。',
-          '本服务提供的信息不构成医疗建议。涉及医疗判断时，请务必咨询专业医疗人员。',
-        ],
-      },
-      {
-        title: '第5条（免责声明）',
-        orderedItems: [
-          '对于因使用本服务产生的损失，运营方不承担责任。',
-          '运营方不保证本服务信息的准确性与完整性。',
-          '因服务器故障、系统维护等导致的临时不可用，运营方不承担责任。',
-        ],
-      },
-      {
-        title: '第6条（知识产权）',
+        title: '第3条（医疗信息）',
         paragraphs: [
-          '与本服务相关的著作权、商标权及其他知识产权归运营方所有。用户发布内容的著作权归用户所有，但用户同意在运营本服务所必需的范围内授权使用。',
+          '本服务内容仅供一般信息参考，不能替代医疗建议、诊断或治疗。身体状况请咨询您的产院或医疗机构。紧急情况请立即联系医疗机构或拨打 119（日本）。',
+          '金额、期限与制度可能因自治体和时期而异，申请前请务必确认官方信息。',
         ],
       },
       {
-        title: '第7条（注销）',
-        paragraphs: [
-          '用户可随时在设置页面删除账号并注销。注销后，用户数据将在合理期限内删除。',
+        title: '第4条（禁止事项）',
+        lead: '用户不得从事以下行为：',
+        orderedItems: [
+          '违反法令或公序良俗的行为',
+          '妨害本服务运营的行为（包括过度自动访问）',
+          '冒充出处再分发本服务内容的行为',
+          '运营方认为不适当的其他行为',
         ],
+      },
+      {
+        title: '第5条（广告与联盟链接）',
+        paragraphs: ['本服务包含广告与联盟链接。通过链接进行的购买遵循各商家的条款。'],
+      },
+      {
+        title: '第6条（免责）',
+        orderedItems: [
+          '本服务按「现状」提供，不保证信息的准确性、完整性与时效性。',
+          '运营方可不经事先通知变更或停止服务。',
+          '除法律规定不得免责的情形外，运营方不对使用本服务产生的损害负责。',
+        ],
+      },
+      {
+        title: '第7条（知识产权）',
+        paragraphs: ['本服务的著作权等知识产权归运营方所有。个人范围内的浏览、打印与分享链接不受限制。'],
       },
       {
         title: '第8条（条款变更）',
-        paragraphs: [
-          '运营方可根据需要修改本条款。修改后的条款在本服务内公示时生效。',
-        ],
+        paragraphs: ['运营方可根据需要变更本条款，变更后条款自在本服务公示时生效。'],
       },
       {
         title: '第9条（准据法与管辖）',
-        paragraphs: [
-          '本条款受日本法律管辖。与本服务相关的争议由东京地方法院作为第一审专属协议管辖法院。',
-        ],
+        paragraphs: ['本条款适用日本法，相关纠纷以东京地方法院为第一审专属管辖法院。'],
       },
     ],
   },
@@ -248,77 +237,37 @@ export const PRIVACY_COPY: Record<LegalLocale, LegalDocumentCopy> = {
   ja: {
     heading: 'プライバシーポリシー',
     updatedAtLabel: '最終更新日',
-    updatedAt: '2026年5月5日',
+    updatedAt: '2026年12月18日',
     sections: [
       {
-        title: '1. 収集する情報',
-        lead: '本サービスでは、以下の情報を収集します。',
-        bulletItems: [
-          'アカウント情報: メールアドレス、ニックネーム、認証情報（Google認証を含む）',
-          'プロフィール情報: 現在のライフステージ、出産予定日、妊娠予定時期',
-          '利用データ: チェックリストの完了状況、カスタムタスクの内容',
-          '技術情報: IPアドレス、ブラウザ種別、アクセス日時（ログとして自動収集）',
-        ],
-      },
-      {
-        title: '2. 情報の利用目的',
-        lead: '収集した情報は、以下の目的で利用します。',
-        bulletItems: [
-          '本サービスの提供・運営・改善',
-          'ユーザーサポートへの対応',
-          'タスクスケジュールの自動計算機能の提供',
-          '家族グループ内でのデータ共有機能の提供',
-          '利用状況の分析およびサービス改善',
-        ],
-      },
-      {
-        title: '3. 情報の共有',
-        bulletItems: [
-          '家族グループ: 同じ家族グループに所属するメンバー間で、チェックリストの進捗やタスク情報が共有されます。',
-          '第三者提供: 法令に基づく場合を除き、ユーザーの同意なく第三者に個人情報を提供することはありません。',
-          '外部サービス: 認証基盤としてSupabase（米国）を利用しています。',
-        ],
-      },
-      {
-        title: '4. データの保管',
-        bulletItems: [
-          'データはSupabase（クラウドデータベース）に暗号化された接続を通じて保管されます。',
-          '行レベルセキュリティ（RLS）により、他の家族グループのデータにアクセスできない仕組みを採用しています。',
-          'パスワードはハッシュ化して保存され、平文では保存しません。',
-        ],
-      },
-      {
-        title: '5. ユーザーの権利',
-        lead: 'ユーザーは以下の権利を有します。',
-        bulletItems: [
-          'アクセス権: 自身のデータの内容を確認する権利',
-          '訂正権: 設定画面からプロフィール情報をいつでも変更できます',
-          '削除権: アカウントを削除することで、関連するデータを削除できます',
-          'データポータビリティ: 将来的にデータのエクスポート機能を提供予定です',
-        ],
-      },
-      {
-        title: '6. Cookieの使用',
+        title: '1. 取得する情報',
         paragraphs: [
-          '本サービスでは、認証セッションの維持のために必要なCookieを使用します。加えて、ユーザーが広告表示に同意した場合に限り、広告配信・効果測定のため外部広告事業者（Google等）がCookieを使用することがあります。広告表示に同意しない場合、認証維持に必要なCookie以外は利用しません。',
+          '本サービスはアカウント登録を不要とし、氏名・メールアドレス等の個人情報を取得しません。チェック状態・出産予定日・表示設定はお使いの端末のブラウザ内にのみ保存され、運営者のサーバーには送信されません。',
         ],
       },
       {
-        title: '7. 未成年者の利用',
+        title: '2. アクセス解析・広告',
         paragraphs: [
-          '本サービスは主に成人の利用を想定しています。16歳未満の方は、保護者の同意を得た上でご利用ください。',
+          '本サービスは、利用状況の把握のために Vercel Analytics を、広告配信のために Google AdSense を利用しています。これらの事業者は、Cookie 等を用いてアクセス情報を取得する場合があります。取得情報の取り扱いは各事業者のプライバシーポリシーに従います。',
+          'アフィリエイトリンクを経由して外部サイトへ移動した場合、そのサイトのプライバシーポリシーが適用されます。',
         ],
       },
       {
-        title: '8. ポリシーの変更',
+        title: '3. Cookie・ローカルストレージ',
         paragraphs: [
-          '本ポリシーは必要に応じて更新される場合があります。重要な変更がある場合は、本サービス上で通知します。',
+          '言語・テーマ・文字サイズ・チェック進捗・出産予定日の保存に、ブラウザの localStorage および Cookie を使用します。これらは端末内でのみ利用され、設定画面からいつでもリセットできます。',
         ],
       },
       {
-        title: '9. お問い合わせ',
+        title: '4. 第三者提供',
         paragraphs: [
-          'プライバシーに関するお問い合わせは、本サービスの設定画面内のお問い合わせ機能よりご連絡ください。',
+          '運営者がユーザーの個人情報を第三者に提供することはありません（取得自体を行っていないため）。法令に基づく開示請求があった場合は、法令に従って対応します。',
+        ],
+      },
+      {
+        title: '5. 変更',
+        paragraphs: [
+          '本ポリシーは必要に応じて変更される場合があります。変更後の内容は本ページに掲示した時点で効力を生じます。',
         ],
       },
     ],
@@ -326,77 +275,37 @@ export const PRIVACY_COPY: Record<LegalLocale, LegalDocumentCopy> = {
   en: {
     heading: 'Privacy Policy',
     updatedAtLabel: 'Last updated',
-    updatedAt: 'May 5, 2026',
+    updatedAt: 'December 18, 2026',
     sections: [
       {
-        title: '1. Information We Collect',
-        lead: 'We collect the following information in the Service:',
-        bulletItems: [
-          'Account information: email address, nickname, authentication details (including Google sign-in)',
-          'Profile information: current life stage, estimated due date, planned pregnancy timing',
-          'Usage data: checklist completion status and custom task content',
-          'Technical information: IP address, browser type, and access timestamps (automatically collected as logs)',
-        ],
-      },
-      {
-        title: '2. Purpose of Use',
-        lead: 'Collected information is used for the following purposes:',
-        bulletItems: [
-          'Providing, operating, and improving the Service',
-          'Responding to user support requests',
-          'Providing automatic task scheduling features',
-          'Providing data-sharing features within family groups',
-          'Analyzing usage and improving the Service',
-        ],
-      },
-      {
-        title: '3. Information Sharing',
-        bulletItems: [
-          'Family group sharing: checklist progress and task information are shared among members in the same family group.',
-          'Third-party provision: we do not provide personal information to third parties without user consent, except where required by law.',
-          'External services: we use Supabase (United States) as our authentication infrastructure.',
-        ],
-      },
-      {
-        title: '4. Data Storage',
-        bulletItems: [
-          'Data is stored in Supabase (cloud database) over encrypted connections.',
-          'Row Level Security (RLS) is applied so users cannot access data from other family groups.',
-          'Passwords are stored as hashes and are never stored in plain text.',
-        ],
-      },
-      {
-        title: '5. User Rights',
-        lead: 'Users have the following rights:',
-        bulletItems: [
-          'Right of access: to review their own data',
-          'Right of rectification: profile information can be updated anytime from the settings screen',
-          'Right of deletion: users can delete related data by deleting their account',
-          'Data portability: export functionality is planned for future release',
-        ],
-      },
-      {
-        title: '6. Use of Cookies',
+        title: '1. Information we collect',
         paragraphs: [
-          'We use cookies required to maintain authentication sessions. In addition, only when users consent to ad display, external advertising partners (such as Google) may use cookies for ad delivery and performance measurement. If users do not consent, we do not use cookies beyond those necessary for authentication.',
+          'The Service requires no account and does not collect personal information such as names or email addresses. Check states, due date and display settings are stored only in your browser and are never sent to our servers.',
         ],
       },
       {
-        title: '7. Use by Minors',
+        title: '2. Analytics and advertising',
         paragraphs: [
-          'The Service is primarily intended for adults. Users under 16 should use the Service only with consent from a parent or guardian.',
+          'We use Vercel Analytics to understand usage and Google AdSense for advertising. These providers may collect access information using cookies and similar technologies, handled under their own privacy policies.',
+          'When you follow an affiliate link to an external site, that site\'s privacy policy applies.',
         ],
       },
       {
-        title: '8. Policy Changes',
+        title: '3. Cookies and local storage',
         paragraphs: [
-          'This policy may be updated when necessary. If important changes are made, we will notify users within the Service.',
+          'We use localStorage and cookies to save language, theme, text size, checklist progress and due date on your device. You can reset them at any time in Settings.',
         ],
       },
       {
-        title: '9. Contact',
+        title: '4. Sharing with third parties',
         paragraphs: [
-          'For privacy-related inquiries, please use the contact function available in the settings screen of the Service.',
+          'We do not provide personal information to third parties (we do not collect it in the first place). Disclosure requests based on law are handled in accordance with the law.',
+        ],
+      },
+      {
+        title: '5. Changes',
+        paragraphs: [
+          'This policy may be revised as needed. Revisions take effect when posted on this page.',
         ],
       },
     ],
@@ -404,77 +313,83 @@ export const PRIVACY_COPY: Record<LegalLocale, LegalDocumentCopy> = {
   zh: {
     heading: '隐私政策',
     updatedAtLabel: '最后更新',
-    updatedAt: '2026年5月5日',
+    updatedAt: '2026年12月18日',
     sections: [
       {
-        title: '1. 我们收集的信息',
-        lead: '本服务会收集以下信息：',
-        bulletItems: [
-          '账号信息：邮箱地址、昵称、认证信息（含 Google 登录）',
-          '资料信息：当前人生阶段、预产期、计划怀孕时间',
-          '使用数据：清单完成状态、自定义任务内容',
-          '技术信息：IP 地址、浏览器类型、访问时间（作为日志自动收集）',
-        ],
-      },
-      {
-        title: '2. 信息使用目的',
-        lead: '收集的信息用于以下目的：',
-        bulletItems: [
-          '提供、运营与改进本服务',
-          '响应用户支持请求',
-          '提供任务自动排期功能',
-          '提供家庭组内数据共享功能',
-          '分析使用情况并持续优化服务',
-        ],
-      },
-      {
-        title: '3. 信息共享',
-        bulletItems: [
-          '家庭组共享：同一家庭组成员之间会共享清单进度与任务信息。',
-          '第三方提供：除法律法规要求外，未经用户同意不会向第三方提供个人信息。',
-          '外部服务：我们使用 Supabase（美国）作为认证基础设施。',
-        ],
-      },
-      {
-        title: '4. 数据存储',
-        bulletItems: [
-          '数据通过加密连接存储于 Supabase（云数据库）。',
-          '采用行级安全策略（RLS），确保无法访问其他家庭组数据。',
-          '密码以哈希形式保存，不会明文存储。',
-        ],
-      },
-      {
-        title: '5. 用户权利',
-        lead: '用户享有以下权利：',
-        bulletItems: [
-          '访问权：查看本人数据内容的权利',
-          '更正权：可在设置页面随时修改资料信息',
-          '删除权：通过删除账号删除关联数据',
-          '数据可携权：后续计划提供数据导出功能',
-        ],
-      },
-      {
-        title: '6. Cookie 使用',
+        title: '1. 收集的信息',
         paragraphs: [
-          '本服务会使用维持认证会话所必需的 Cookie。此外，仅在用户同意展示广告时，外部广告合作方（如 Google）可能使用 Cookie 用于广告投放与效果测量。若用户不同意，我们不会使用认证所必需之外的 Cookie。',
+          '本服务无需注册账号，不收集姓名、邮箱等个人信息。勾选状态、预产期与显示设置仅保存在您的浏览器中，不会发送到运营方服务器。',
         ],
       },
       {
-        title: '7. 未成年人使用',
+        title: '2. 访问分析与广告',
         paragraphs: [
-          '本服务主要面向成年人。16 岁以下用户请在监护人同意下使用本服务。',
+          '本服务使用 Vercel Analytics 了解使用情况，使用 Google AdSense 投放广告。这些服务商可能通过 Cookie 等收集访问信息，其处理遵循各自的隐私政策。',
+          '通过联盟链接前往外部网站时，适用该网站的隐私政策。',
         ],
       },
       {
-        title: '8. 政策变更',
+        title: '3. Cookie 与本地存储',
         paragraphs: [
-          '本政策可能根据需要更新。如有重要变更，我们将在服务内进行通知。',
+          '语言、主题、字号、清单进度与预产期通过浏览器 localStorage 与 Cookie 保存在本机，可随时在设置中重置。',
         ],
       },
       {
-        title: '9. 联系我们',
+        title: '4. 向第三方提供',
         paragraphs: [
-          '如有隐私相关咨询，请通过本服务设置页面中的咨询功能联系我们。',
+          '运营方不会向第三方提供个人信息（本服务本身不收集）。基于法令的披露请求将依法处理。',
+        ],
+      },
+      {
+        title: '5. 变更',
+        paragraphs: ['本政策可能根据需要变更，变更后内容自本页公示时生效。'],
+      },
+    ],
+  },
+};
+
+export const TOKUSHO_COPY: Record<LegalLocale, LegalDocumentCopy> = {
+  ja: {
+    heading: '特定商取引法に基づく表記',
+    updatedAtLabel: '最終更新日',
+    updatedAt: '2026年12月18日',
+    sections: [
+      {
+        title: '有料サービスの提供について',
+        paragraphs: [
+          'Sprout は現在、有料プラン・有料コンテンツ等の販売を行っていません。すべてのチェックリストは無料でご利用いただけます。',
+          '本サービス内の広告およびアフィリエイトリンク経由の購入は、各広告主・販売事業者との取引となり、販売条件等は各事業者の表示に従います。',
+          '将来、有料販売を開始する場合は、本ページに販売事業者名・所在地・連絡先・販売価格・支払方法・返品条件等を掲載します。',
+        ],
+      },
+    ],
+  },
+  en: {
+    heading: 'Legal notice (Specified Commercial Transactions Act)',
+    updatedAtLabel: 'Last updated',
+    updatedAt: 'December 18, 2026',
+    sections: [
+      {
+        title: 'Paid services',
+        paragraphs: [
+          'Sprout does not currently sell paid plans or paid content. All checklists are free to use.',
+          'Purchases made through advertising or affiliate links on this site are transactions with each advertiser or seller, under their stated terms.',
+          'If paid sales begin in the future, this page will list the seller, address, contact, prices, payment methods and return terms.',
+        ],
+      },
+    ],
+  },
+  zh: {
+    heading: '特定商业交易法相关标识',
+    updatedAtLabel: '最后更新',
+    updatedAt: '2026年12月18日',
+    sections: [
+      {
+        title: '关于付费服务',
+        paragraphs: [
+          'Sprout 目前不销售付费方案或付费内容，全部清单均可免费使用。',
+          '通过本站广告或联盟链接进行的购买，是与各广告主・销售商之间的交易，遵循其公示条件。',
+          '将来如开始付费销售，将在本页公示销售商名称、地址、联系方式、价格、支付方式与退货条件。',
         ],
       },
     ],

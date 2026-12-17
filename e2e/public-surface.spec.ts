@@ -4,8 +4,7 @@ test.describe('公開前の公開面', () => {
   test('特定商取引法のページが表示される', async ({ page }) => {
     await page.goto('/tokusho');
     await expect(page.locator('h1')).toContainText('特定商取引法に基づく表記');
-    await expect(page.getByText('現在、有料プランは販売していません。')).toBeVisible();
-    await expect(page.getByText('未掲載').first()).toBeVisible();
+    await expect(page.getByText('有料プラン・有料コンテンツ等の販売を行っていません')).toBeVisible();
   });
 
   test('ランディングページから特商法ページへ進める', async ({ page }) => {
@@ -15,9 +14,14 @@ test.describe('公開前の公開面', () => {
     await expect(page.locator('h1')).toContainText('特定商取引法');
   });
 
-  test('シードAPIは秘密なしでは拒否する', async ({ request }) => {
-    const response = await request.post('/api/seed');
-    expect(response.status()).toBe(401);
+  test('旧APIは410、healthは静的OK', async ({ request }) => {
+    const seed = await request.post('/api/seed');
+    expect(seed.status()).toBe(410);
+    const health = await request.get('/api/health');
+    expect(health.status()).toBe(200);
+    const body = await health.json();
+    expect(body.mode).toBe('content-first');
+    expect(body.templates).toBe(132);
   });
 
   test('オフライン用の静的ファイルを取得できる', async ({ request }) => {

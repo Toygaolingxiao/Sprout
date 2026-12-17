@@ -2,6 +2,7 @@
 
 import { useTheme } from './theme-provider';
 import { useTranslation } from '@/lib/i18n/context';
+import type { TranslationKey } from '@/lib/i18n';
 
 const THEMES = [
   { id: 'green' as const, emoji: '🌿', colors: 'from-green-400 to-emerald-500' },
@@ -22,7 +23,7 @@ export function ThemeSwitcher() {
           <button
             key={th.id}
             onClick={() => setTheme(th.id)}
-            aria-label={t(`theme.changeTo.${th.id}` as any)}
+            aria-label={t(`theme.changeTo.${th.id}` as TranslationKey)}
             className={`flex min-h-[98px] w-full flex-col items-center justify-center gap-1.5 rounded-xl border-2 p-3 transition-all ${
               theme === th.id
                 ? 'border-primary bg-primary/5 shadow-sm'
@@ -32,7 +33,7 @@ export function ThemeSwitcher() {
             <div className={`w-10 h-10 rounded-full bg-gradient-to-br ${th.colors} flex items-center justify-center text-lg`}>
               {th.emoji}
             </div>
-            <span className="text-xs font-medium">{t(`theme.${th.id}` as any)}</span>
+            <span className="text-xs font-medium">{t(`theme.${th.id}` as TranslationKey)}</span>
           </button>
         ))}
       </div>

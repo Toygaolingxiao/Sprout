@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from 'react';
+import { useState, useSyncExternalStore } from 'react';
 import { APP_VERSION, RELEASE_NOTES } from '@/data/release-notes';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -8,19 +8,21 @@ import { Badge } from '@/components/ui/badge';
 import { useTranslation } from '@/lib/i18n/context';
 
 export function WhatsNew() {
-  const [show, setShow] = useState(false);
+  const [dismissed, setDismissed] = useState(false);
   const { t } = useTranslation();
-
-  useEffect(() => {
-    const seen = localStorage.getItem('sprout-seen-version');
-    if (seen !== APP_VERSION) {
-      setShow(true);
-    }
-  }, []);
+  const unseen = useSyncExternalStore(
+    () => () => {},
+    () => {
+      const seen = localStorage.getItem('sprout-seen-version');
+      return seen !== null && seen !== APP_VERSION;
+    },
+    () => false,
+  );
+  const show = unseen && !dismissed;
 
   function dismiss() {
     localStorage.setItem('sprout-seen-version', APP_VERSION);
-    setShow(false);
+    setDismissed(true);
   }
 
   if (!show) return null;
