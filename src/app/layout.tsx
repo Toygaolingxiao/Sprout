@@ -3,6 +3,8 @@ import { Geist, Geist_Mono } from "next/font/google";
 import { ThemeProvider } from "@/components/theme/theme-provider";
 import { Analytics } from "@vercel/analytics/react";
 import { ServiceWorkerRegister } from "@/components/pwa/service-worker-register";
+import { AnalyticsBeacon } from "@/components/analytics/analytics-beacon";
+import { GaScript } from "@/components/analytics/ga-script";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -73,6 +75,8 @@ export default function RootLayout({
         <ThemeProvider>
           {children}
           <Analytics />
+          <AnalyticsBeacon />
+          <GaScript />
           <ServiceWorkerRegister />
         </ThemeProvider>
       </body>

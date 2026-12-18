@@ -18,7 +18,7 @@ import {
   importLocalStateJson,
 } from '@/lib/local-progress';
 import { useTranslation } from '@/lib/i18n/context';
-import { ADS_CONSENT_KEY } from '@/components/ads/header-ad-banner';
+import { ADS_CONSENT_KEY, CONSENT_CHANGE_EVENT } from '@/lib/analytics/access-client';
 
 export function SettingsContent() {
   const { t, lp } = useTranslation();
@@ -38,6 +38,7 @@ export function SettingsContent() {
   function setAdsConsent(value: 'granted' | 'denied') {
     setAdsOverride(value);
     localStorage.setItem(ADS_CONSENT_KEY, value);
+    window.dispatchEvent(new Event(CONSENT_CHANGE_EVENT));
   }
 
   function handleExport() {

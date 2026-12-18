@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { useTranslation } from '@/lib/i18n/context';
 import { SITE_URL } from '@/lib/item-utils';
+import { recordAccess } from '@/lib/analytics/access-client';
 import { Check, Link2, Share2 } from 'lucide-react';
 
 interface ShareButtonsProps {
@@ -23,6 +24,7 @@ export function ShareButtons({ path, title, compact = false }: ShareButtonsProps
     if (typeof navigator !== 'undefined' && 'share' in navigator) {
       try {
         await navigator.share({ title: text, url });
+        recordAccess('share_click', { method: 'native', target: path.slice(0, 120) });
         return;
       } catch {
         // User cancelled or share failed: fall through to copy.
@@ -34,6 +36,7 @@ export function ShareButtons({ path, title, compact = false }: ShareButtonsProps
   async function handleCopy() {
     try {
       await navigator.clipboard.writeText(url);
+      recordAccess('share_click', { method: 'copy', target: path.slice(0, 120) });
       setCopied(true);
       window.setTimeout(() => setCopied(false), 2000);
     } catch {
@@ -71,6 +74,7 @@ export function ShareButtons({ path, title, compact = false }: ShareButtonsProps
         href={lineUrl}
         target="_blank"
         rel="noopener noreferrer"
+        onClick={() => recordAccess('share_click', { method: 'line', target: path.slice(0, 120) })}
         className="inline-flex min-h-11 items-center justify-center rounded-md border border-input bg-background px-3 text-xs font-medium hover:bg-muted/50"
       >
         {t('content.shareLine')}
@@ -79,6 +83,7 @@ export function ShareButtons({ path, title, compact = false }: ShareButtonsProps
         href={xUrl}
         target="_blank"
         rel="noopener noreferrer"
+        onClick={() => recordAccess('share_click', { method: 'x', target: path.slice(0, 120) })}
         className="inline-flex min-h-11 items-center justify-center rounded-md border border-input bg-background px-3 text-xs font-medium hover:bg-muted/50"
       >
         {t('content.shareX')}

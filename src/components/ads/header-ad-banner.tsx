@@ -6,8 +6,9 @@ import { AdsenseScript } from '@/components/ads/adsense-script';
 import { AdsenseSlot } from '@/components/ads/adsense-slot';
 import { Button } from '@/components/ui/button';
 import { useTranslation } from '@/lib/i18n/context';
+import { ADS_CONSENT_KEY, CONSENT_CHANGE_EVENT } from '@/lib/analytics/access-client';
 
-export const ADS_CONSENT_KEY = 'sprout-ads-consent-v1';
+export { ADS_CONSENT_KEY };
 const ADSENSE_FALLBACK_SLOT_TOP = '5167037122';
 const ADSENSE_FALLBACK_SLOT_BOTTOM = '6169127600';
 
@@ -55,6 +56,7 @@ export function HeaderAdBanner() {
   const updateAdsConsent = (value: Exclude<AdsConsentState, null>) => {
     setConsentOverride(value);
     localStorage.setItem(ADS_CONSENT_KEY, value);
+    window.dispatchEvent(new Event(CONSENT_CHANGE_EVENT));
   };
 
   if (adsConsent === 'denied') return null;

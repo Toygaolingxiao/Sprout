@@ -242,13 +242,14 @@ export const PRIVACY_COPY: Record<LegalLocale, LegalDocumentCopy> = {
       {
         title: '1. 取得する情報',
         paragraphs: [
-          '本サービスはアカウント登録を不要とし、氏名・メールアドレス等の個人情報を取得しません。チェック状態・出産予定日・表示設定はお使いの端末のブラウザ内にのみ保存され、運営者のサーバーには送信されません。',
+          '本サービスはアカウント登録を不要とし、氏名・メールアドレス等の個人情報を取得しません。チェック状態・出産予定日・表示設定はお使いの端末のブラウザ内にのみ保存されます（利用状況の把握のため、どの項目がチェックされたか等の匿名イベントのみを送信する場合があります。次項参照）。',
         ],
       },
       {
         title: '2. アクセス解析・広告',
         paragraphs: [
           '本サービスは、利用状況の把握のために Vercel Analytics を、広告配信のために Google AdSense を利用しています。これらの事業者は、Cookie 等を用いてアクセス情報を取得する場合があります。取得情報の取り扱いは各事業者のプライバシーポリシーに従います。',
+          'あわせて、改善のための匿名アクセスログ（閲覧ページ、参照元ドメイン、表示言語、セッション内のランダムID等。IPアドレスや個人を特定する情報は保存しません）を運営者の管理するデータベースに記録します。Google Analytics は、広告表示に同意いただいた場合にのみ読み込まれます。',
           'アフィリエイトリンクを経由して外部サイトへ移動した場合、そのサイトのプライバシーポリシーが適用されます。',
         ],
       },
@@ -280,13 +281,14 @@ export const PRIVACY_COPY: Record<LegalLocale, LegalDocumentCopy> = {
       {
         title: '1. Information we collect',
         paragraphs: [
-          'The Service requires no account and does not collect personal information such as names or email addresses. Check states, due date and display settings are stored only in your browser and are never sent to our servers.',
+          'The Service requires no account and does not collect personal information such as names or email addresses. Check states, due date and display settings are stored only in your browser (anonymous usage events, such as which item was checked, may be sent to understand usage; see the next section).',
         ],
       },
       {
         title: '2. Analytics and advertising',
         paragraphs: [
           'We use Vercel Analytics to understand usage and Google AdSense for advertising. These providers may collect access information using cookies and similar technologies, handled under their own privacy policies.',
+          'We also keep an anonymous access log for improvement (page viewed, referrer domain, display language, a random per-session ID; no IP addresses or identifying information) in a database we operate. Google Analytics loads only if you consent to ad display.',
           'When you follow an affiliate link to an external site, that site\'s privacy policy applies.',
         ],
       },
@@ -318,13 +320,14 @@ export const PRIVACY_COPY: Record<LegalLocale, LegalDocumentCopy> = {
       {
         title: '1. 收集的信息',
         paragraphs: [
-          '本服务无需注册账号，不收集姓名、邮箱等个人信息。勾选状态、预产期与显示设置仅保存在您的浏览器中，不会发送到运营方服务器。',
+          '本服务无需注册账号，不收集姓名、邮箱等个人信息。勾选状态、预产期与显示设置仅保存在您的浏览器中（为了解使用情况，可能发送「勾选了哪一条」这类匿名事件，见下一节）。',
         ],
       },
       {
         title: '2. 访问分析与广告',
         paragraphs: [
           '本服务使用 Vercel Analytics 了解使用情况，使用 Google AdSense 投放广告。这些服务商可能通过 Cookie 等收集访问信息，其处理遵循各自的隐私政策。',
+          '此外，为改进服务，本服务会在运营方管理的数据库中记录匿名访问日志（浏览页面、来源域名、显示语言、会话内随机 ID 等；不保存 IP 地址或可识别个人的信息）。Google Analytics 仅在您同意展示广告时加载。',
           '通过联盟链接前往外部网站时，适用该网站的隐私政策。',
         ],
       },

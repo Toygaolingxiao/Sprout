@@ -1,6 +1,15 @@
-export const APP_VERSION = '1.19.0';
+export const APP_VERSION = '1.19.1';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.19.1',
+    date: '2026-12-18',
+    items: [
+      '匿名アクセスログ（ページビュー・アフィリエイト/共有クリック・チェック操作）を共有基盤 somme-commons に記録し、観測用統計APIを追加（IP・個人情報は保存しない）',
+      'Google Analytics 連携を用意（測定ID設定時かつ広告同意時のみ読み込み）',
+      'プライバシーポリシーに匿名アクセスログとGAの説明を三言語で追記',
+    ],
+  },
   {
     version: '1.19.0',
     date: '2026-12-18',

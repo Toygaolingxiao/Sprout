@@ -1,0 +1,51 @@
+'use client';
+
+import { useEffect, useState } from 'react';
+import { CONSENT_CHANGE_EVENT, consentGranted } from '@/lib/analytics/access-client';
+
+const GA_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID?.trim();
+
+/**
+ * GA4 (gtag.js), loaded only when NEXT_PUBLIC_GA_MEASUREMENT_ID is set AND
+ * the visitor granted the existing ads consent. No consent -> no script,
+ * no cookies. send_page_view is off: AnalyticsBeacon/recordAccess emit
+ * page_view (mirrored to gtag when present), including the first one below
+ * when consent was already granted before this mount.
+ */
+export function GaScript() {
+  const [granted, setGranted] = useState(false);
+
+  useEffect(() => {
+    if (!GA_ID) return;
+    const check = () => setGranted(consentGranted());
+    check();
+    window.addEventListener('storage', check);
+    window.addEventListener(CONSENT_CHANGE_EVENT, check);
+    return () => {
+      window.removeEventListener('storage', check);
+      window.removeEventListener(CONSENT_CHANGE_EVENT, check);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!GA_ID || !granted || typeof window.gtag === 'function') return;
+    window.dataLayer = window.dataLayer ?? [];
+    const gtag = (...args: unknown[]) => {
+      window.dataLayer?.push(args);
+    };
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', GA_ID, { send_page_view: false, anonymize_ip: true });
+
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(GA_ID)}`;
+    document.head.appendChild(script);
+
+    // The beacon's first page_view fired before gtag existed; emit it now
+    // for GA only (recordAccess would double-count the access log).
+    gtag('event', 'page_view', { page_path: window.location.pathname });
+  }, [granted]);
+
+  return null;
+}

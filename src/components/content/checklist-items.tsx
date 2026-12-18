@@ -17,6 +17,7 @@ import { DANGER_SIGN_IDS, monthSlugForOffset } from '@/lib/content-defs';
 import { useTranslation } from '@/lib/i18n/context';
 import type { TranslationKey } from '@/lib/i18n';
 import { useLocalState, toggleCompleted } from '@/lib/local-progress';
+import { recordAccess } from '@/lib/analytics/access-client';
 import { dateForOffset, itemAnchorId, stagePathForItem } from '@/lib/item-utils';
 import type { DisplayItem } from '@/lib/content';
 import type { CategoryId, TargetGender } from '@/types';
@@ -204,6 +205,12 @@ function ChecklistItemCard({
       ? dateForOffset(dueDate, item.days_offset)
       : null;
 
+  function handleToggle() {
+    toggleCompleted(item.id);
+    // Anonymous usage event: template id + new state only, no personal data.
+    recordAccess('checklist_toggle', { item: item.id, checked: !completed });
+  }
+
   return (
     <article
       id={itemAnchorId(item.id)}
@@ -223,14 +230,14 @@ function ChecklistItemCard({
       <div className="flex items-start gap-3 p-4 sm:p-5">
         <Checkbox
           checked={completed}
-          onCheckedChange={() => toggleCompleted(item.id)}
+          onCheckedChange={handleToggle}
           className={`mt-0.5 size-6 rounded-lg ${completed ? "check-pop" : ""}`}
           aria-label={title}
         />
         <div className="min-w-0 flex-1">
           <div className="flex flex-wrap items-center gap-1.5">
             <h3
-              onClick={() => toggleCompleted(item.id)}
+              onClick={handleToggle}
               className={`cursor-pointer py-1 text-base font-semibold leading-snug ${completed ? 'text-muted-foreground line-through' : ''}`}
             >
               {title}
