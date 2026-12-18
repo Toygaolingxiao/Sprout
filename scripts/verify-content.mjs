@@ -2,7 +2,7 @@
 /**
  * Content reconciliation for the content-first redesign.
  * Parses src/data/seed/templates.ts and src/lib/content-defs.ts as text and
- * verifies: 150 templates, unique stable ids, month grouping covers the
+ * verifies: 164 templates, unique stable ids, month grouping covers the
  * documented口径 with no empty month page, danger-sign ids all exist,
  * topic counts match category counts.
  */
@@ -31,7 +31,7 @@ function check(name, condition, detail = '') {
   if (!condition) failures += 1;
 }
 
-check('template total is 150', items.length === 150, `got ${items.length}`);
+check('template total is 164', items.length === 164, `got ${items.length}`);
 check('ids are unique', new Set(items.map((i) => i.id)).size === items.length);
 
 const stageCounts = {};

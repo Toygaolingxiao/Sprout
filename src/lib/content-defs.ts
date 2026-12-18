@@ -1,6 +1,6 @@
 /**
  * Client-safe content definitions (month/topic metadata + date helpers).
- * Split from lib/content.ts so client components don't bundle the 150-item
+ * Split from lib/content.ts so client components don't bundle the 164-item
  * template dataset or the trilingual task dictionaries.
  */
 

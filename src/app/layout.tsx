@@ -27,7 +27,7 @@ const adsenseClientId = process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID ?? ADSENSE_FAL
 
 export const metadata: Metadata = {
   title: "Sprout 🌱 - 妊活・妊娠・産後・育児のチェックリスト（登録不要）",
-  description: "妊活から育児まで150項目のチェックリストをステージ別・妊娠月数別に公開。登録不要でそのままチェックでき、進捗は端末に保存。出産予定日から目安日も自動計算。",
+  description: "妊活から育児まで164項目のチェックリストをステージ別・妊娠月数別に公開。登録不要でそのままチェックでき、進捗は端末に保存。出産予定日から目安日も自動計算。",
   metadataBase: new URL(siteUrl),
   manifest: '/manifest.json',
   verification: { google: '19RkCHl4OqEm-mPtALsxviEsBnu7NLEwhyZEcVJ4-MU' },
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Sprout 🌱 - 妊活・妊娠・産後・育児のチェックリスト',
-    description: '150項目をステージ別・妊娠月数別に公開。登録不要でチェックでき、進捗は端末に保存されます。',
+    description: '164項目をステージ別・妊娠月数別に公開。登録不要でチェックでき、進捗は端末に保存されます。',
     url: siteUrl,
     siteName: 'Sprout',
     locale: 'ja_JP',
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Sprout 🌱 - 妊活・妊娠・産後・育児のチェックリスト',
-    description: '150項目をステージ別・妊娠月数別に公開。登録不要。',
+    description: '164項目をステージ別・妊娠月数別に公開。登録不要。',
   },
   appleWebApp: {
     capable: true,
