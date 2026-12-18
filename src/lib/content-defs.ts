@@ -153,9 +153,12 @@ export const DANGER_SIGN_IDS = [
   'pregnancy-30', // 検査薬陽性後、強い腹痛・出血・めまいは待たずに受診（子宮外妊娠の赤信号）
   'pregnancy-41', // 妊娠中の気持ちの変化（自傷念慮は119）
   'pregnancy-39', // 陣痛・破水が来たときの対応
+  'pregnancy-65', // 破水したときの対応を確認する
   'pregnancy-36', // 胎動のパターン
+  'pregnancy-67', // 胎動カウントの方法と連絡の目安
   'pregnancy-6', // つわり（脱水・妊娠悪阻の受診目安）
   'pregnancy-9', // 妊娠糖尿病・妊娠高血圧症候群
+  'pregnancy-69', // 妊娠高血圧症候群のサインと家庭血圧の記録
   'pregnancy-33', // 妊娠中の薬の飲み方
   'postpartum-12', // 産後うつのサイン
   'postpartum-19', // 産後うつのセルフチェック
@@ -200,27 +203,27 @@ export const TOPICS: TopicDef[] = [
     slug: 'hospital-bag',
     labelJa: '入院バッグの中身リスト',
     introJa:
-      '入院バッグの中身を、妊娠7ヶ月から臨月の最終確認まで時系列でまとめました。完成の目安は妊娠8ヶ月（34〜36週頃）まで。中身は陣痛バッグ・入院バッグ・退院用の三袋に分け、産院の持ち物リストで要否を確認してから買いましょう。',
-    introZh: '住院包的内容按时间顺序汇总：从怀孕7个月到临产前的最终确认。目标是怀孕8个月（约34〜36周）前备好。分装成阵痛包、住院包、退院包三袋，先对照产院的携带清单确认要否再买。',
-    introEn: "What's in the hospital bag, in timeline order from month 7 to the final check before birth. Aim to finish by month 8 (around weeks 34–36), split into three bags — labor, hospital stay, and going home — and check your hospital's packing list before buying.",
+      '入院バッグの中身を、妊娠7ヶ月から臨月の最終確認まで時系列でまとめました。完成の目安は妊娠8ヶ月（28〜31週）まで。中身は陣痛バッグ・入院バッグ・退院用の三袋に分け、産院の持ち物リストで要否を確認してから買いましょう。',
+    introZh: '住院包的内容按时间顺序汇总：从怀孕7个月到临产前的最终确认。目标是怀孕8个月（28〜31周）前备好。分装成阵痛包、住院包、退院包三袋，先对照产院的携带清单确认要否再买。',
+    introEn: "What's in the hospital bag, in timeline order from month 7 to the final check before birth. Aim to finish by month 8 (weeks 28–31), split into three bags — labor, hospital stay, and going home — and check your hospital's packing list before buying.",
     keywordsJa: ['入院バッグ 中身', '入院準備 リスト', '陣痛バッグ', '入院バッグ いつまでに', '出産 入院 持ち物'],
   },
   {
     slug: 'painless-delivery',
     labelJa: '無痛分娩の費用と予約時期',
     introJa:
-      '無痛分娩の費用は自由診療で通常の分娩費用に加算され、施設公表例では13〜15万円程度です。実施施設は分娩取扱施設の約3割のため、希望する場合は妊娠初期の施設選びの時点で可否と予約枠を確認しましょう。東京都では最大10万円の助成もあります。',
-    introZh: '无痛分娩费用为自费项目，在普通分娩费用之外加算，设施公布的例子约13〜15万日元。开展无痛分娩的设施约占分娩设施的3成，希望的话要在孕早期选医院时就确认能否做、预约名额。东京都还有最高10万日元的补助。',
-    introEn: "Painless delivery is charged on top of regular delivery fees as an elective cost — published facility examples run about ¥130,000–150,000. Only about 3 in 10 delivery facilities offer it, so check availability and booking slots when choosing your hospital early in pregnancy. Tokyo also offers a subsidy of up to ¥100,000.",
+      '無痛分娩の費用は自由診療で通常の分娩費用に加算され、施設公表例では10〜15万円程度です。実施施設は分娩取扱施設の約3割（2023年調査）のため、希望する場合は妊娠初期の施設選びの時点で可否と予約枠を確認しましょう。東京都では最大10万円の助成もあります。',
+    introZh: '无痛分娩费用为自费项目，在普通分娩费用之外加算，设施公布的例子约10〜15万日元。开展无痛分娩的设施约占分娩设施的3成（2023年调查），希望的话要在孕早期选医院时就确认能否做、预约名额。东京都还有最高10万日元的补助。',
+    introEn: "Painless delivery is charged on top of regular delivery fees as an elective cost — published facility examples run about ¥100,000–150,000. Only about 3 in 10 delivery facilities offer it (2023 survey), so check availability and booking slots when choosing your hospital early in pregnancy. Tokyo also offers a subsidy of up to ¥100,000.",
     keywordsJa: ['無痛分娩 費用', '無痛分娩 いくら', '無痛分娩 予約 いつ', '無痛分娩 助成金 東京'],
   },
   {
     slug: 'parental-leave',
     labelJa: '産休・育休の手続きと給付金',
     introJa:
-      '産休・育休の手続きを、職場への報告から復職準備までまとめました。産前休業は出産予定日の6週間前から、育児休業の申出は開始予定日の1か月前までが目安。育児休業給付金は休業開始から180日目まで賃金の67％、以降50％が目安です。',
-    introZh: '产假与育儿假的手续汇总：从向职场报告到复职准备。产前休假从预产期6周前起，育儿假申请以开始预定日1个月前为目标。育儿假补助金在休假开始后180天内约为工资的67%，之后为50%。',
-    introEn: "Maternity and parental leave procedures, from telling your workplace to preparing to return. Maternity leave starts 6 weeks before the due date; apply for parental leave at least 1 month before it starts. The parental leave benefit is about 67% of wages for the first 180 days, then 50%.",
+      '産休・育休の手続きを、職場への報告から復職準備までまとめました。産前休業は出産予定日の6週間前から、育児休業の申出は開始予定日の1か月前までが目安。育児休業給付金は休業開始から180日目まで賃金の67％、以降50％が目安です。2025年4月からは、夫婦とも対象期間に14日以上休むなどの条件で出生後休業支援給付金として13％が最大28日分上乗せされ、合計80％になる場合があります。',
+    introZh: '产假与育儿假的手续汇总：从向职场报告到复职准备。产前休假从预产期6周前起，育儿假申请以开始预定日1个月前为目标。育儿假补助金在休假开始后180天内约为工资的67%，之后为50%。2025年4月起，夫妻双方在对象期间各休14天以上等条件下，出生后休业支援给付金再加发13%、最多28天，合计可达80%。',
+    introEn: "Maternity and parental leave procedures, from telling your workplace to preparing to return. Maternity leave starts 6 weeks before the due date; apply for parental leave at least 1 month before it starts. The parental leave benefit is about 67% of wages for the first 180 days, then 50%. Since April 2025, when both parents take at least 14 days of leave in the eligible period, a post-birth leave support benefit adds 13% for up to 28 days, bringing the total to 80%.",
     keywordsJa: ['産休 手続き', '育休 手続き', '育児休業給付金 67%', '出産手当金', '産後パパ育休'],
   },
   {

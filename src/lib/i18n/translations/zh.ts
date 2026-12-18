@@ -482,7 +482,7 @@ export const zh: Record<TranslationKey, string> = {
 
   // Ads
   'ads.consentTitle': '广告展示设置',
-  'ads.consentDescription': '只有在你同意后才会在页面内展示广告。若愿意支持服务运营，请选择“同意展示广告”。不同意时不会加载任何广告脚本。',
+  'ads.consentDescription': '只有在你同意后才会在页面内展示广告，并启用 Google Analytics 匿名统计（仅事件名与页面类型等页面维度，不发送搜索关键词或勾选条目明细）。若愿意支持服务运营，请选择“同意展示广告”。不同意时不会加载广告与 GA 脚本。',
   'ads.consentAccept': '同意展示广告',
   'ads.consentDecline': '暂不展示',
   'ads.consentDeclinedHint': '广告当前已关闭。再次点击“同意展示广告”即可启用。',
@@ -587,4 +587,11 @@ export const zh: Record<TranslationKey, string> = {
   'content.monthGuideCta': '按月份找：去按月指南',
   'content.dangerCta': '先确认危险信号与就医时机',
   'content.progressSummary': '总体进度 {done}/{total}',
+  'content.filterToggle': '搜索与筛选',
+  'contentFeedback.privacyNote': '发送内容将为改进服务而保存。请勿填写姓名、联系方式、健康状况等个人信息。',
+  'analytics.optOutTitle': '访问分析设置',
+  'analytics.optOutDescription': '可以停止匿名访问分析（本站日志，以及同意时向 Google Analytics 的发送）。本服务也尊重浏览器的 Do Not Track / Global Privacy Control 信号。',
+  'analytics.optOutOn': '停止分析',
+  'analytics.optOutOff': '恢复分析',
+  'analytics.optOutActive': '当前访问分析已停止。',
 };

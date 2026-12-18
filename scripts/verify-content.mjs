@@ -137,12 +137,34 @@ const zhSrc = readFileSync(resolve(root, 'src/lib/i18n/task-translations.ts'), '
 const enJson = JSON.parse(
   readFileSync(resolve(root, 'src/lib/i18n/task-translations-en.json'), 'utf8'),
 );
+// zh stage segments: a title keyed under the wrong stage silently falls
+// back to Japanese, so coverage must be checked within the item's stage.
+const stageMarkers = [...zhSrc.matchAll(/\n    (prenatal_care|pregnancy|postpartum|childcare): \{/g)];
+const zhSegments = {};
+stageMarkers.forEach((m, idx) => {
+  const start = m.index;
+  const end = idx + 1 < stageMarkers.length ? stageMarkers[idx + 1].index : zhSrc.length;
+  zhSegments[m[1]] = zhSrc.slice(start, end);
+});
+check('zh stage segments parsed', Object.keys(zhSegments).length === 4);
+
 let zhMissing = 0;
+let zhEmpty = 0;
 let enMissing = 0;
 for (const i of items) {
-  if (!zhSrc.includes(`'${i.title}': {`)) {
+  const segment = zhSegments[i.stage] ?? '';
+  const keyIdx = segment.indexOf(`'${i.title}': {`);
+  if (keyIdx === -1) {
     zhMissing += 1;
-    console.log(`  zh missing: ${i.id} ${i.title}`);
+    console.log(`  zh missing in stage ${i.stage}: ${i.id} ${i.title}`);
+  } else {
+    const block = segment.slice(keyIdx, keyIdx + 6000);
+    const nextKey = block.indexOf("\n      '", 10);
+    const entry = nextKey === -1 ? block : block.slice(0, nextKey);
+    if (!/description: '[^']/.test(entry) || !/tips: '[^']/.test(entry)) {
+      zhEmpty += 1;
+      console.log(`  zh empty description/tips: ${i.id} ${i.title}`);
+    }
   }
   const en = enJson[i.stage]?.[String(i.sort)];
   if (!en?.title || !en?.description || !en?.tips) {
@@ -150,8 +172,47 @@ for (const i of items) {
     console.log(`  en missing: ${i.id} ${i.stage}/${i.sort}`);
   }
 }
-check('zh translations cover all titles', zhMissing === 0, `${zhMissing} missing`);
+check('zh translations cover all titles in their stage', zhMissing === 0, `${zhMissing} missing`);
+check('zh description/tips non-empty', zhEmpty === 0, `${zhEmpty} empty`);
 check('en translations cover all items', enMissing === 0, `${enMissing} missing`);
+
+// sort_order must be unique within a stage: en translations are keyed by
+// stage+sort_order, so a collision silently swaps two items' English text.
+const sortKeys = new Set();
+let sortDupes = 0;
+for (const i of items) {
+  const key = `${i.stage}/${i.sort}`;
+  if (sortKeys.has(key)) {
+    sortDupes += 1;
+    console.log(`  duplicate sort_order: ${key} (${i.id})`);
+  }
+  sortKeys.add(key);
+}
+check('sort_order unique within stage', sortDupes === 0, `${sortDupes} duplicates`);
+
+// Orphan translation keys (renamed/removed items) hide stale text.
+let zhOrphans = 0;
+for (const [stage, segment] of Object.entries(zhSegments)) {
+  const titles = new Set(items.filter((i) => i.stage === stage).map((i) => i.title));
+  for (const m of segment.matchAll(/\n      '([^']+)': \{/g)) {
+    if (!titles.has(m[1])) {
+      zhOrphans += 1;
+      console.log(`  zh orphan key in ${stage}: ${m[1]}`);
+    }
+  }
+}
+check('no orphan zh translation keys', zhOrphans === 0, `${zhOrphans} orphans`);
+let enOrphans = 0;
+for (const [stage, bySort] of Object.entries(enJson)) {
+  const sorts = new Set(items.filter((i) => i.stage === stage).map((i) => String(i.sort)));
+  for (const sort of Object.keys(bySort)) {
+    if (!sorts.has(sort)) {
+      enOrphans += 1;
+      console.log(`  en orphan key: ${stage}/${sort}`);
+    }
+  }
+}
+check('no orphan en translation keys', enOrphans === 0, `${enOrphans} orphans`);
 
 if (failures > 0) {
   console.error(`\n${failures} check(s) failed`);

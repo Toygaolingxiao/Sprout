@@ -26,9 +26,24 @@ interface ChecklistItemsProps {
   /** Show stage badge + link to the stage page anchor (month/topic pages). */
   showStage?: boolean;
   showSponsorLinks?: boolean;
+  /** Topic pages: keep the curated timeline order instead of regrouping by
+   *  category (grouping pushed e.g. water-breaking to the bottom of
+   *  danger-signs and disagreed with the ItemList JSON-LD order). */
+  preserveOrder?: boolean;
+  /** Danger-signs: no search/filter UI between the intro and the first item. */
+  hideFilters?: boolean;
+  /** Topic/stage pages: collapse search/filters so items start above the fold. */
+  collapsibleFilters?: boolean;
 }
 
-export function ChecklistItems({ items, showStage = false, showSponsorLinks = true }: ChecklistItemsProps) {
+export function ChecklistItems({
+  items,
+  showStage = false,
+  showSponsorLinks = true,
+  preserveOrder = false,
+  hideFilters = false,
+  collapsibleFilters = false,
+}: ChecklistItemsProps) {
   const { t, lp } = useTranslation();
   const lpDanger = lp('/topics/danger-signs');
   const local = useLocalState();
@@ -96,11 +111,42 @@ export function ChecklistItems({ items, showStage = false, showSponsorLinks = tr
   const hasDangerItem = items.some((item) =>
     (DANGER_SIGN_IDS as readonly string[]).includes(item.id),
   );
+  // On the danger-signs page itself the CTA would link to itself.
+  const isDangerPage =
+    items.length > 0 &&
+    items.every((item) => (DANGER_SIGN_IDS as readonly string[]).includes(item.id));
 
   const progressItems = items.map((item) => ({
     category_id: item.category_id,
     completed: Boolean(local.completed[item.id]),
   }));
+
+  const filterControls = (
+    <>
+      <input
+        type="search"
+        value={query}
+        onChange={(e) => setQuery(e.target.value)}
+        placeholder={t('content.searchPlaceholder')}
+        aria-label={t('content.searchPlaceholder')}
+        className="h-11 w-full rounded-none border-0 border-b border-input bg-transparent px-1 text-sm outline-none focus:border-primary"
+      />
+      <CategoryFilter value={categoryFilter} onChange={setCategoryFilter} />
+      <div className="flex flex-wrap items-center gap-2">
+        <GenderFilter value={genderFilter} onChange={setGenderFilter} />
+        <Button
+          type="button"
+          variant={onlyIncomplete ? 'default' : 'outline'}
+          size="sm"
+          className="min-h-11 text-xs"
+          aria-pressed={onlyIncomplete}
+          onClick={() => setOnlyIncomplete((v) => !v)}
+        >
+          {t('content.onlyIncomplete')}
+        </Button>
+      </div>
+    </>
+  );
 
   return (
     // display:contents so the sticky filter bar's containing block is the
@@ -112,32 +158,21 @@ export function ChecklistItems({ items, showStage = false, showSponsorLinks = tr
         <p className="mt-2 text-xs leading-relaxed text-muted-foreground">{t('content.localNote')}</p>
       </div>
 
-      <div className="sticky top-14 z-30 -mx-4 mt-4 space-y-2 bg-background/90 px-4 py-2 backdrop-blur-md sm:-mx-6 sm:px-6">
-        <input
-          type="search"
-          value={query}
-          onChange={(e) => setQuery(e.target.value)}
-          placeholder={t('content.searchPlaceholder')}
-          aria-label={t('content.searchPlaceholder')}
-          className="h-11 w-full rounded-none border-0 border-b border-input bg-transparent px-1 text-sm outline-none focus:border-primary"
-        />
-        <CategoryFilter value={categoryFilter} onChange={setCategoryFilter} />
-        <div className="flex flex-wrap items-center gap-2">
-          <GenderFilter value={genderFilter} onChange={setGenderFilter} />
-          <Button
-            type="button"
-            variant={onlyIncomplete ? 'default' : 'outline'}
-            size="sm"
-            className="min-h-11 text-xs"
-            aria-pressed={onlyIncomplete}
-            onClick={() => setOnlyIncomplete((v) => !v)}
-          >
-            {t('content.onlyIncomplete')}
-          </Button>
-        </div>
-      </div>
+      {!hideFilters &&
+        (collapsibleFilters ? (
+          <details className="mt-2 border-b border-border">
+            <summary className="flex min-h-11 cursor-pointer items-center text-sm font-medium text-primary">
+              {t('content.filterToggle')}
+            </summary>
+            <div className="space-y-2 pb-3">{filterControls}</div>
+          </details>
+        ) : (
+          <div className="sticky top-14 z-30 -mx-4 mt-4 space-y-2 bg-background/90 px-4 py-2 backdrop-blur-md sm:-mx-6 sm:px-6">
+            {filterControls}
+          </div>
+        ))}
 
-      {hasDangerItem && (
+      {hasDangerItem && !isDangerPage && (
         <Link
           href={lpDanger}
           className="mt-5 flex min-h-11 items-center gap-2 border-l-2 border-[var(--warm)] py-1 pl-4 text-sm font-bold text-[#8a3b22] hover:underline hover:underline-offset-4 dark:text-orange-200"
@@ -154,6 +189,18 @@ export function ChecklistItems({ items, showStage = false, showSponsorLinks = tr
 
       {filtered.length === 0 ? (
         <p className="py-8 text-center text-sm text-muted-foreground">{t('checklist.noTasks')}</p>
+      ) : preserveOrder ? (
+        <div className="mt-2">
+          {filtered.map((item) => (
+            <ChecklistItemCard
+              key={item.id}
+              item={item}
+              completed={Boolean(local.completed[item.id])}
+              dueDate={local.dueDate}
+              showStage={showStage}
+            />
+          ))}
+        </div>
       ) : (
         grouped.map(({ cat, groupItems }) => (
           <section key={cat.id} className="mt-10">

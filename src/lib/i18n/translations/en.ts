@@ -482,7 +482,7 @@ export const en: Record<TranslationKey, string> = {
 
   // Ads
   'ads.consentTitle': 'Ad display settings',
-  'ads.consentDescription': 'Ads are shown only if you consent. If you would like to support running costs, choose Allow ads. Without consent, no ad script is loaded.',
+  'ads.consentDescription': 'Ads are shown only if you consent, and consent also enables anonymous Google Analytics measurement (event names and page dimensions only; no search queries or checklist-item details). If you would like to support running costs, choose Allow ads. Without consent, no ad or GA script is loaded.',
   'ads.consentAccept': 'Allow ads',
   'ads.consentDecline': 'Not now',
   'ads.consentDeclinedHint': 'Ads are currently disabled. You can enable them by selecting "Allow ads".',
@@ -587,4 +587,11 @@ export const en: Record<TranslationKey, string> = {
   'content.monthGuideCta': 'Looking by month? Open the month guide',
   'content.dangerCta': 'Check warning signs & when to seek care first',
   'content.progressSummary': 'Overall progress {done}/{total}',
+  'content.filterToggle': 'Search & filters',
+  'contentFeedback.privacyNote': 'Submissions are stored to improve the service. Please do not include personal information such as your name, contact details, or health status.',
+  'analytics.optOutTitle': 'Analytics settings',
+  'analytics.optOutDescription': 'You can stop anonymous analytics (our own log and, when consented, Google Analytics). We also honor Do Not Track / Global Privacy Control signals.',
+  'analytics.optOutOn': 'Stop analytics',
+  'analytics.optOutOff': 'Resume analytics',
+  'analytics.optOutActive': 'Analytics is currently stopped.',
 };

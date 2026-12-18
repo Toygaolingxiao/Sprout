@@ -3,15 +3,16 @@ import { test, expect } from '@playwright/test';
 test.describe('内容ホーム（content-first）', () => {
   test('登録不要の内容ホームが表示される', async ({ page }) => {
     await page.goto('/');
+    await expect(page).toHaveURL(/\/ja$/);
     await expect(page.locator('h1')).toContainText('今やることが分かる');
-    await expect(page.getByText('132項目')).toBeVisible();
+    await expect(page.getByText(/164項目/).first()).toBeVisible();
     await expect(page.locator('header a[href="/login"]')).toHaveCount(0);
   });
 
   test('ステージと月別ガイドへ進める', async ({ page }) => {
     await page.goto('/');
     await page.getByRole('link', { name: /妊娠8ヶ月/ }).first().click();
-    await expect(page).toHaveURL(/\/months\/pregnancy-8$/);
+    await expect(page).toHaveURL(/\/ja\/months\/pregnancy-8$/);
     await expect(page.locator('h1')).toContainText('妊娠8ヶ月');
   });
 

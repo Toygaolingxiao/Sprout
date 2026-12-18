@@ -27,6 +27,23 @@ export const CONSENT_CHANGE_EVENT = 'sprout-consent-change';
 /** Existing ads-consent storage key; GA4 reuses the same gate. */
 export const ADS_CONSENT_KEY = 'sprout-ads-consent-v1';
 
+/** Settings opt-out flag; when set, recordAccess sends nothing at all. */
+export const ANALYTICS_OPT_OUT_KEY = 'sprout-analytics-opt-out-v1';
+
+export function analyticsOptedOut(): boolean {
+  try {
+    if (localStorage.getItem(ANALYTICS_OPT_OUT_KEY) === '1') return true;
+  } catch {
+    /* fall through to browser signals */
+  }
+  try {
+    const nav = navigator as Navigator & { globalPrivacyControl?: boolean };
+    return nav.doNotTrack === '1' || nav.doNotTrack === 'yes' || nav.globalPrivacyControl === true;
+  } catch {
+    return false;
+  }
+}
+
 export function consentGranted(): boolean {
   try {
     return localStorage.getItem(ADS_CONSENT_KEY) === 'granted';
@@ -116,6 +133,8 @@ function baseMeta(): AccessMeta {
 /** Fire-and-forget event beacon. Never throws to callers. */
 export function recordAccess(event: AccessEvent, meta: AccessMeta = {}): void {
   if (typeof window === 'undefined') return;
+  // Opt-out (settings flag / DNT / GPC) stops both the own log and GA mirror.
+  if (analyticsOptedOut()) return;
   try {
     const path = window.location.pathname.slice(0, 200);
     const merged: Record<string, MetaValue> = {};
@@ -125,8 +144,14 @@ export function recordAccess(event: AccessEvent, meta: AccessMeta = {}): void {
     const body = JSON.stringify({ event, path, sessionId: sessionId(), meta: merged });
 
     // Mirror to GA4 when loaded and consent still granted (see GaScript).
+    // Only the event name and page dimensions go to GA: search queries and
+    // checklist-item details stay in the first-party log only.
     if (typeof window.gtag === 'function' && consentGranted()) {
-      window.gtag('event', event, { page_path: path, ...merged });
+      const gaMeta: Record<string, MetaValue> = { page_path: path };
+      for (const key of ['page_type', 'stage', 'month', 'topic', 'lang'] as const) {
+        if (merged[key] !== undefined) gaMeta[key] = merged[key];
+      }
+      window.gtag('event', event, gaMeta);
     }
 
     if (typeof navigator !== 'undefined' && 'sendBeacon' in navigator) {

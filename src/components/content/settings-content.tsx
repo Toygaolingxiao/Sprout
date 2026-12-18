@@ -18,7 +18,12 @@ import {
   importLocalStateJson,
 } from '@/lib/local-progress';
 import { useTranslation } from '@/lib/i18n/context';
-import { ADS_CONSENT_KEY, CONSENT_CHANGE_EVENT } from '@/lib/analytics/access-client';
+import {
+  ADS_CONSENT_KEY,
+  ANALYTICS_OPT_OUT_KEY,
+  CONSENT_CHANGE_EVENT,
+  analyticsOptedOut,
+} from '@/lib/analytics/access-client';
 
 export function SettingsContent() {
   const { t, lp } = useTranslation();
@@ -35,6 +40,25 @@ export function SettingsContent() {
     () => null,
   );
   const adsConsent = adsOverride ?? storedAds;
+  const [optOutOverride, setOptOutOverride] = useState<boolean | null>(null);
+  const storedOptOut = useSyncExternalStore(
+    () => () => {},
+    () => localStorage.getItem(ANALYTICS_OPT_OUT_KEY) === '1',
+    () => false,
+  );
+  const browserSignal = useSyncExternalStore(
+    () => () => {},
+    () => analyticsOptedOut() && localStorage.getItem(ANALYTICS_OPT_OUT_KEY) !== '1',
+    () => false,
+  );
+  const analyticsStopped = (optOutOverride ?? storedOptOut) || browserSignal;
+  function setAnalyticsOptOut(stop: boolean) {
+    setOptOutOverride(stop);
+    if (stop) localStorage.setItem(ANALYTICS_OPT_OUT_KEY, '1');
+    else localStorage.removeItem(ANALYTICS_OPT_OUT_KEY);
+    window.dispatchEvent(new Event(CONSENT_CHANGE_EVENT));
+  }
+
   function setAdsConsent(value: 'granted' | 'denied') {
     setAdsOverride(value);
     localStorage.setItem(ADS_CONSENT_KEY, value);
@@ -206,6 +230,29 @@ export function SettingsContent() {
               {t('ads.consentDecline')}
             </Button>
           </div>
+        </CardContent>
+      </Card>
+
+      {/* Analytics opt-out */}
+      <Card>
+        <CardHeader className="pb-3">
+          <CardTitle className="text-base">{t('analytics.optOutTitle')}</CardTitle>
+        </CardHeader>
+        <CardContent className="space-y-3">
+          <p className="text-xs text-muted-foreground">{t('analytics.optOutDescription')}</p>
+          {analyticsStopped && (
+            <p role="status" className="text-xs font-medium">{t('analytics.optOutActive')}</p>
+          )}
+          <Button
+            type="button"
+            size="sm"
+            className="min-h-11"
+            variant={analyticsStopped ? 'default' : 'outline'}
+            aria-pressed={analyticsStopped}
+            onClick={() => setAnalyticsOptOut(!(optOutOverride ?? storedOptOut))}
+          >
+            {analyticsStopped && !browserSignal ? t('analytics.optOutOff') : t('analytics.optOutOn')}
+          </Button>
         </CardContent>
       </Card>
 

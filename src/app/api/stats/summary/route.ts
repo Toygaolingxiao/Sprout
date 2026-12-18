@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { timingSafeEqual } from 'node:crypto';
 import { aggregateSprout, type AccessRow } from '@/lib/analytics/aggregate';
+import { rateLimit } from '@/lib/security/rate-limit';
 
 /**
  * Observatory summary for Sprout (same scheme as KomeSomme /ops).
@@ -32,6 +33,12 @@ function tokenOk(request: Request): boolean {
 
 export async function GET(request: Request) {
   if (!tokenOk(request)) {
+    // Brute-force guard: repeated token failures from one IP get throttled.
+    const ip =
+      request.headers.get('x-forwarded-for')?.split(',')[0]?.trim() || 'unknown';
+    if (!rateLimit(`stats-auth-fail:${ip}`, 10, 60_000).ok) {
+      return NextResponse.json({ error: 'too many requests' }, { status: 429 });
+    }
     return NextResponse.json({ error: 'not found' }, { status: 404 });
   }
 

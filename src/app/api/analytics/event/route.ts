@@ -40,6 +40,17 @@ const ALLOWED_META_KEYS = new Set([
   'results',
 ]);
 const MAX_META_STRING = 120;
+const MAX_BODY_BYTES = 8192;
+/** Enum-valued meta fields: anything outside the known set is dropped. */
+const META_ENUMS: Record<string, ReadonlySet<string>> = {
+  lang: new Set(['ja', 'zh', 'en']),
+  page_type: new Set([
+    'home', 'checklists', 'stage', 'months', 'month', 'topic',
+    'settings', 'manual', 'privacy', 'terms', 'tokusho', 'other',
+  ]),
+  returning: new Set(['new', '1d', '2-7d', '8-30d', '31d+']),
+  method: new Set(['native', 'copy', 'line', 'x']),
+};
 
 type MetaValue = string | number | boolean | null;
 
@@ -54,6 +65,8 @@ function sanitizeMeta(input: unknown): Record<string, MetaValue> {
     } else if (typeof value === 'number' && Number.isFinite(value)) {
       out[safeKey] = value;
     } else if (typeof value === 'string') {
+      const enumSet = META_ENUMS[safeKey];
+      if (enumSet && !enumSet.has(value)) continue;
       // Search terms get the tightest cap; contact-like input is dropped.
       if (safeKey === 'query' && (/@/.test(value) || /\d{7,}/.test(value))) continue;
       out[safeKey] = value.slice(0, safeKey === 'query' ? 40 : MAX_META_STRING);
@@ -81,7 +94,31 @@ export async function POST(request: Request) {
       return NextResponse.json({ ok: true, skipped: true });
     }
 
-    const data = (await request.json().catch(() => null)) as {
+    // Same-origin only: browsers always send Origin on POST beacons; a
+    // mismatched Origin means a cross-site forgery attempt. Missing Origin
+    // (some privacy tools strip it) is tolerated, other guards still apply.
+    const origin = request.headers.get('origin');
+    const host = request.headers.get('host');
+    if (origin && host) {
+      let originHost: string | null = null;
+      try {
+        originHost = new URL(origin).host;
+      } catch {
+        originHost = null;
+      }
+      if (originHost !== host) {
+        return NextResponse.json({ ok: true, skipped: true });
+      }
+    }
+    const contentLength = Number(request.headers.get('content-length') ?? 0);
+    if (contentLength > MAX_BODY_BYTES) {
+      return NextResponse.json({ ok: true, skipped: true });
+    }
+    const raw = await request.text().catch(() => '');
+    if (raw.length > MAX_BODY_BYTES) {
+      return NextResponse.json({ ok: true, skipped: true });
+    }
+    const data = (JSON.parse(raw || 'null') as unknown) as {
       event?: unknown;
       path?: unknown;
       sessionId?: unknown;

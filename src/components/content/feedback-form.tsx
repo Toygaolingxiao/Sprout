@@ -32,6 +32,7 @@ export function FeedbackForm() {
     <div className="space-y-2">
       <p className="font-medium text-foreground">{t('contentFeedback.title')}</p>
       <p>{t('contentFeedback.desc')}</p>
+      <p className="text-xs">{t('contentFeedback.privacyNote')}</p>
       <div className="flex flex-col gap-2 sm:flex-row">
         <textarea
           value={body}

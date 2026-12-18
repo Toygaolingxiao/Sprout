@@ -71,8 +71,8 @@ export default async function StageChecklistPage({ params }: Props) {
         introKey={`stage.${stage.id}.period` as TranslationKey}
         itemCount={items.length}
       />
+      <ChecklistItems items={localizeItems(items, locale)} collapsibleFilters />
       <MonthGuideCta />
-      <ChecklistItems items={localizeItems(items, locale)} />
       <div className="mt-5">
         <ShareButtons
           path={`/checklists/${stage.id}`}

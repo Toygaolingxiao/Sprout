@@ -1,5 +1,8 @@
 import { NextResponse } from 'next/server';
 import { APP_VERSION } from '@/data/release-notes';
+import { rateLimit } from '@/lib/security/rate-limit';
+
+const MAX_BODY_BYTES = 8192;
 
 /**
  * Feedback goes to the shared somme-commons Supabase project (feedback table,
@@ -9,7 +12,22 @@ import { APP_VERSION } from '@/data/release-notes';
  */
 export async function POST(request: Request) {
   try {
-    const data = (await request.json().catch(() => null)) as {
+    // Abuse guards: per-IP rate limit (IP itself is never stored) and a
+    // payload size cap. Failures stay silent ({ ok: true }) by design.
+    const ip =
+      request.headers.get('x-forwarded-for')?.split(',')[0]?.trim() || 'unknown';
+    if (!rateLimit(`feedback:${ip}`, 10, 60_000).ok) {
+      return NextResponse.json({ ok: true, skipped: true });
+    }
+    const contentLength = Number(request.headers.get('content-length') ?? 0);
+    if (contentLength > MAX_BODY_BYTES) {
+      return NextResponse.json({ ok: true, skipped: true });
+    }
+    const raw = await request.text().catch(() => '');
+    if (raw.length > MAX_BODY_BYTES) {
+      return NextResponse.json({ ok: true, skipped: true });
+    }
+    const data = (JSON.parse(raw || 'null') as unknown) as {
       body?: unknown;
       page?: unknown;
     } | null;

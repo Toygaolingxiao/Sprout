@@ -237,32 +237,46 @@ export const PRIVACY_COPY: Record<LegalLocale, LegalDocumentCopy> = {
   ja: {
     heading: 'プライバシーポリシー',
     updatedAtLabel: '最終更新日',
-    updatedAt: '2026年12月18日',
+    updatedAt: '2026年12月19日',
     sections: [
       {
         title: '1. 取得する情報',
         paragraphs: [
           '本サービスはアカウント登録を不要とし、氏名・メールアドレス等の個人情報を取得しません。チェック状態・出産予定日・表示設定はお使いの端末のブラウザ内にのみ保存されます（利用状況の把握のため、どの項目がチェックされたか等の匿名イベントのみを送信する場合があります。次項参照）。',
+          'フッターのフィードバックフォームから送信された自由記述（本文・送信元ページのパス・アプリのバージョン）は、内容改善の目的で取得・保存します。フォームでは、氏名・連絡先・健康状態などの個人情報を入力しないよう案内しています。',
         ],
       },
       {
-        title: '2. アクセス解析・広告',
+        title: '2. アクセス解析・広告・フィードバックの保存先',
         paragraphs: [
           '本サービスは、利用状況の把握のために Vercel Analytics を、広告配信のために Google AdSense を利用しています。これらの事業者は、Cookie 等を用いてアクセス情報を取得する場合があります。取得情報の取り扱いは各事業者のプライバシーポリシーに従います。',
-          'あわせて、改善のための匿名アクセスログ（閲覧ページとその種別、チェックした項目、検索キーワード（40文字まで）、共有・アフィリエイトクリックの種別、参照元ドメイン、表示言語、再訪の目安、セッション内のランダムID等。IPアドレスや個人を特定する情報は保存しません）を運営者の管理するデータベースに記録します。Google Analytics は、広告表示に同意いただいた場合にのみ読み込まれます。',
+          'あわせて、改善のための匿名アクセスログを、委託先である Supabase（共有基盤 somme-commons）のデータベースに記録します。記録する項目は、閲覧ページのパスとその種別（ステージ・月別・テーマ別等の区分）、チェックした項目のIDとカテゴリ・チェック状態、検索キーワード（40文字まで。メールアドレス様・長い数字列は送信しません）、共有・アフィリエイトクリックの種別とリンク先の区分、参照元ドメイン、表示言語、URLにクエリ文字列があったかどうか、再訪の目安（初回訪問日は端末内にのみ保存し、粗い区分のみ送信）、セッションIDです。セッションIDは同一セッション内の行動を結び付ける仮名識別子であり、個人を特定する目的では使用しません。IPアドレスはアクセスログのテーブルには保存しません。ただし、配信基盤（Vercel等）や委託先プラットフォームのサーバーログには、運用上IPアドレス等が記録される場合があります。',
+          'フィードバックフォームの送信内容も、同じく委託先 Supabase（somme-commons）のデータベースに保存します。',
+          'Google Analytics は、広告表示に同意いただいた場合にのみ読み込まれます。同意時は、イベント名とページ種別などのページ情報のみを Google Analytics へ送信し、検索キーワードやチェック項目の明細は送信しません。',
+          '匿名アクセスログと Google Analytics への送信は、設定画面の「アクセス解析の設定」からいつでも停止できます（オプトアウト）。ブラウザの Do Not Track / Global Privacy Control 信号が有効な場合も、送信を停止します。',
           'アフィリエイトリンクを経由して外部サイトへ移動した場合、そのサイトのプライバシーポリシーが適用されます。',
         ],
       },
       {
         title: '3. Cookie・ローカルストレージ',
         paragraphs: [
-          '言語・テーマ・文字サイズ・チェック進捗・出産予定日の保存に、ブラウザの localStorage および Cookie を使用します。これらは端末内でのみ利用され、設定画面からいつでもリセットできます。',
+          '端末内には次のデータを保存します。いずれも設定画面やブラウザの機能から削除できます。',
+        ],
+        bulletItems: [
+          'localStorage「sprout-local-v1」：チェック進捗と出産予定日',
+          'Cookie および localStorage「sprout-locale」：表示言語',
+          'localStorage「sprout-theme」「sprout-font-size」：テーマと文字サイズ',
+          'localStorage「sprout-ads-consent-v1」：広告・Google Analytics への同意状態',
+          'localStorage「sprout-analytics-opt-out-v1」：アクセス解析のオプトアウト状態',
+          'localStorage「sprout_first_seen」：初回訪問日（再訪の目安の計算にのみ端末内で使用）',
+          'localStorage「sprout-seen-version」：新着案内を既読にしたバージョン',
+          'sessionStorage「sprout_sid」：セッションID（タブを閉じると消えます）',
         ],
       },
       {
-        title: '4. 第三者提供',
+        title: '4. 第三者提供・委託',
         paragraphs: [
-          '運営者がユーザーの個人情報を第三者に提供することはありません（取得自体を行っていないため）。法令に基づく開示請求があった場合は、法令に従って対応します。',
+          '運営者がユーザーの個人情報を第三者に提供することはありません（取得自体を行っていないため）。匿名アクセスログとフィードバックの保存は Supabase に委託しています。法令に基づく開示請求があった場合は、法令に従って対応します。',
         ],
       },
       {
@@ -276,32 +290,46 @@ export const PRIVACY_COPY: Record<LegalLocale, LegalDocumentCopy> = {
   en: {
     heading: 'Privacy Policy',
     updatedAtLabel: 'Last updated',
-    updatedAt: 'December 18, 2026',
+    updatedAt: 'December 19, 2026',
     sections: [
       {
         title: '1. Information we collect',
         paragraphs: [
           'The Service requires no account and does not collect personal information such as names or email addresses. Check states, due date and display settings are stored only in your browser (anonymous usage events, such as which item was checked, may be sent to understand usage; see the next section).',
+          'Free-text feedback submitted through the footer form (the message, the page path it was sent from, and the app version) is collected and stored to improve the content. The form asks you not to include personal information such as your name, contact details, or health status.',
         ],
       },
       {
-        title: '2. Analytics and advertising',
+        title: '2. Analytics, advertising, and where feedback is stored',
         paragraphs: [
           'We use Vercel Analytics to understand usage and Google AdSense for advertising. These providers may collect access information using cookies and similar technologies, handled under their own privacy policies.',
-          'We also keep an anonymous access log for improvement (page viewed and its type, checklist items toggled, search keywords up to 40 characters, share/affiliate click types, referrer domain, display language, a coarse returning-visitor bucket, a random per-session ID; no IP addresses or identifying information) in a database we operate. Google Analytics loads only if you consent to ad display.',
+          'We also keep an anonymous access log in a database operated by our processor Supabase (the shared somme-commons project). Recorded fields are: page path and its type (stage, month, topic and similar categories), toggled checklist item IDs with category and checked state, search keywords (up to 40 characters; email-like or long digit strings are never sent), share/affiliate click types and link categories, referrer domain, display language, whether the URL had a query string, a coarse returning-visitor bucket (the first-visit date stays on your device; only the bucket is sent), and a session ID. The session ID is a pseudonymous identifier linking actions within one session; it is not used to identify individuals. IP addresses are not stored in the access-log table, although the hosting platform (such as Vercel) and our processor may record IP addresses in their operational server logs.',
+          'Feedback form submissions are likewise stored in the Supabase (somme-commons) database.',
+          'Google Analytics loads only if you consent to ad display. When consented, only event names and page dimensions (such as page type) are sent to Google Analytics; search keywords and checklist-item details are not sent.',
+          'You can stop the anonymous access log and Google Analytics at any time from "Analytics settings" on the Settings page (opt-out). Sending also stops when your browser sends a Do Not Track / Global Privacy Control signal.',
           'When you follow an affiliate link to an external site, that site\'s privacy policy applies.',
         ],
       },
       {
         title: '3. Cookies and local storage',
         paragraphs: [
-          'We use localStorage and cookies to save language, theme, text size, checklist progress and due date on your device. You can reset them at any time in Settings.',
+          'The following data is stored on your device. All of it can be removed from Settings or your browser controls.',
+        ],
+        bulletItems: [
+          'localStorage "sprout-local-v1": checklist progress and due date',
+          'Cookie and localStorage "sprout-locale": display language',
+          'localStorage "sprout-theme" / "sprout-font-size": theme and text size',
+          'localStorage "sprout-ads-consent-v1": ad / Google Analytics consent state',
+          'localStorage "sprout-analytics-opt-out-v1": analytics opt-out state',
+          'localStorage "sprout_first_seen": first-visit date (used on-device only to compute the returning-visitor bucket)',
+          'localStorage "sprout-seen-version": version whose release notice you have seen',
+          'sessionStorage "sprout_sid": session ID (cleared when the tab closes)',
         ],
       },
       {
-        title: '4. Sharing with third parties',
+        title: '4. Sharing and processors',
         paragraphs: [
-          'We do not provide personal information to third parties (we do not collect it in the first place). Disclosure requests based on law are handled in accordance with the law.',
+          'We do not provide personal information to third parties (we do not collect it in the first place). Storage of the anonymous access log and feedback is entrusted to Supabase. Disclosure requests based on law are handled in accordance with the law.',
         ],
       },
       {
@@ -315,32 +343,46 @@ export const PRIVACY_COPY: Record<LegalLocale, LegalDocumentCopy> = {
   zh: {
     heading: '隐私政策',
     updatedAtLabel: '最后更新',
-    updatedAt: '2026年12月18日',
+    updatedAt: '2026年12月19日',
     sections: [
       {
         title: '1. 收集的信息',
         paragraphs: [
           '本服务无需注册账号，不收集姓名、邮箱等个人信息。勾选状态、预产期与显示设置仅保存在您的浏览器中（为了解使用情况，可能发送「勾选了哪一条」这类匿名事件，见下一节）。',
+          '通过页脚反馈表单发送的自由文本（正文、发送来源页面路径、应用版本）将为改进内容而收集并保存。表单已提示请勿填写姓名、联系方式、健康状况等个人信息。',
         ],
       },
       {
-        title: '2. 访问分析与广告',
+        title: '2. 访问分析、广告与反馈的保存方',
         paragraphs: [
           '本服务使用 Vercel Analytics 了解使用情况，使用 Google AdSense 投放广告。这些服务商可能通过 Cookie 等收集访问信息，其处理遵循各自的隐私政策。',
-          '此外，为改进服务，本服务会在运营方管理的数据库中记录匿名访问日志（浏览页面及其类型、勾选的条目、搜索关键词（最多40字）、分享/联盟点击类型、来源域名、显示语言、回访档位、会话内随机 ID 等；不保存 IP 地址或可识别个人的信息）。Google Analytics 仅在您同意展示广告时加载。',
+          '此外，为改进服务，本服务会在受托方 Supabase（共享基盘 somme-commons）的数据库中记录匿名访问日志。记录字段包括：浏览页面路径及其类型（阶段、月份、专题等分类）、勾选条目的 ID 与分类和勾选状态、搜索关键词（最多40字；疑似邮箱或长数字串不发送）、分享/联盟点击类型与链接分类、来源域名、显示语言、URL 是否带查询字符串、回访档位（首次访问日期仅保存在本机，只发送粗略档位）、会话 ID。会话 ID 是把同一会话内行为关联起来的假名标识，不用于识别个人。IP 地址不保存在访问日志表中；但托管平台（如 Vercel）与受托方平台的服务器日志在运营上可能记录 IP 地址等信息。',
+          '反馈表单的发送内容同样保存在 Supabase（somme-commons）的数据库中。',
+          'Google Analytics 仅在您同意展示广告时加载。同意时只向 Google Analytics 发送事件名与页面类型等页面维度，不发送搜索关键词或勾选条目明细。',
+          '匿名访问日志与向 Google Analytics 的发送，可随时在设置页「访问分析设置」中停止（opt-out）。浏览器开启 Do Not Track / Global Privacy Control 信号时也会停止发送。',
           '通过联盟链接前往外部网站时，适用该网站的隐私政策。',
         ],
       },
       {
         title: '3. Cookie 与本地存储',
         paragraphs: [
-          '语言、主题、字号、清单进度与预产期通过浏览器 localStorage 与 Cookie 保存在本机，可随时在设置中重置。',
+          '本机保存以下数据，均可通过设置页或浏览器功能删除。',
+        ],
+        bulletItems: [
+          'localStorage「sprout-local-v1」：清单进度与预产期',
+          'Cookie 与 localStorage「sprout-locale」：显示语言',
+          'localStorage「sprout-theme」「sprout-font-size」：主题与字号',
+          'localStorage「sprout-ads-consent-v1」：广告与 Google Analytics 同意状态',
+          'localStorage「sprout-analytics-opt-out-v1」：访问分析 opt-out 状态',
+          'localStorage「sprout_first_seen」：首次访问日期（仅在本机用于计算回访档位）',
+          'localStorage「sprout-seen-version」：已读更新提示的版本',
+          'sessionStorage「sprout_sid」：会话 ID（关闭标签页即消失）',
         ],
       },
       {
-        title: '4. 向第三方提供',
+        title: '4. 向第三方提供与委托',
         paragraphs: [
-          '运营方不会向第三方提供个人信息（本服务本身不收集）。基于法令的披露请求将依法处理。',
+          '运营方不会向第三方提供个人信息（本服务本身不收集）。匿名访问日志与反馈的保存委托给 Supabase。基于法令的披露请求将依法处理。',
         ],
       },
       {

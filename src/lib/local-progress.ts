@@ -33,11 +33,21 @@ function isValidState(value: unknown): value is LocalState {
   if (typeof v.completed !== 'object' || v.completed === null || Array.isArray(v.completed)) {
     return false;
   }
-  const isDateString = (x: unknown): x is string =>
-    typeof x === 'string' &&
-    /^\d{4}-\d{2}-\d{2}$/.test(x) &&
-    !Number.isNaN(new Date(`${x}T00:00:00`).getTime()) &&
-    new Date(`${x}T00:00:00`).toISOString().slice(0, 10) === x;
+  // Pure component check: parsing as local midnight and comparing via
+  // toISOString() (UTC) rejects every valid date in UTC+ timezones (JST),
+  // which silently discarded all saved progress / due dates / imports.
+  const isDateString = (x: unknown): x is string => {
+    if (typeof x !== 'string') return false;
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(x);
+    if (!m) return false;
+    const year = Number(m[1]);
+    const month = Number(m[2]);
+    const day = Number(m[3]);
+    if (month < 1 || month > 12 || day < 1) return false;
+    const leap = year % 4 === 0 && (year % 100 !== 0 || year % 400 === 0);
+    const daysInMonth = [31, leap ? 29 : 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+    return day <= daysInMonth[month - 1];
+  };
   if (!Object.values(v.completed).every(isDateString)) return false;
   if (v.dueDate !== null && !isDateString(v.dueDate)) return false;
   return true;

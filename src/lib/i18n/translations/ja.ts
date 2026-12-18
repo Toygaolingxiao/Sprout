@@ -480,7 +480,7 @@ export const ja = {
 
   // Ads
   'ads.consentTitle': '広告表示の設定',
-  'ads.consentDescription': '同意いただいた場合のみ、ページ内に広告を表示します。運営継続のためご協力いただける場合は「同意して表示する」を選択してください。同意しない場合、広告スクリプトは読み込まれません。',
+  'ads.consentDescription': '同意いただいた場合のみ、ページ内に広告を表示し、Google Analytics による匿名計測（イベント名とページ種別などのページ情報のみ。検索キーワードやチェック項目の明細は送信しません）も有効になります。運営継続のためご協力いただける場合は「同意して表示する」を選択してください。同意しない場合、広告・GAスクリプトは読み込まれません。',
   'ads.consentAccept': '同意して表示する',
   'ads.consentDecline': '今回は表示しない',
   'ads.consentDeclinedHint': '広告表示は無効です。再度「同意して表示する」を押すと有効化できます。',
@@ -585,6 +585,13 @@ export const ja = {
   'content.monthGuideCta': '月数で探すなら月別ガイドへ',
   'content.dangerCta': '危険サイン・受診の目安を先に確認',
   'content.progressSummary': '全体の進捗 {done}/{total}',
+  'content.filterToggle': '検索・絞り込み',
+  'contentFeedback.privacyNote': '送信内容は改善目的で保存されます。氏名・連絡先・健康状態などの個人情報は入力しないでください。',
+  'analytics.optOutTitle': 'アクセス解析の設定',
+  'analytics.optOutDescription': '匿名のアクセス解析（自社ログと、同意時のGoogle Analyticsへの送信）を停止できます。ブラウザの Do Not Track / Global Privacy Control 信号も尊重します。',
+  'analytics.optOutOn': '解析を停止する',
+  'analytics.optOutOff': '解析を再開する',
+  'analytics.optOutActive': '現在、アクセス解析は停止中です。',
 } as const;
 
 export type TranslationKey = keyof typeof ja;

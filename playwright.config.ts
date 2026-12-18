@@ -9,6 +9,10 @@ export default defineConfig({
   reporter: 'html',
   use: {
     baseURL: process.env.E2E_BASE_URL ?? 'http://localhost:3000',
+    // Lock to JST: the primary audience timezone; a UTC runner masked the
+    // local-progress date-validation bug that wiped saved progress in JST.
+    timezoneId: 'Asia/Tokyo',
+    locale: 'ja-JP',
     trace: 'on-first-retry',
     screenshot: 'only-on-failure',
   },

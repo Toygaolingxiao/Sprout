@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { CONSENT_CHANGE_EVENT, consentGranted } from '@/lib/analytics/access-client';
+import { CONSENT_CHANGE_EVENT, analyticsOptedOut, consentGranted } from '@/lib/analytics/access-client';
 
 const GA_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID?.trim();
 
@@ -17,7 +17,7 @@ export function GaScript() {
 
   useEffect(() => {
     if (!GA_ID) return;
-    const check = () => setGranted(consentGranted());
+    const check = () => setGranted(consentGranted() && !analyticsOptedOut());
     check();
     window.addEventListener('storage', check);
     window.addEventListener(CONSENT_CHANGE_EVENT, check);
