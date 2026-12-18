@@ -18,7 +18,7 @@ export function MonthsIndex({ monthIds }: Pick<ContentIndexProps, 'monthIds'>) {
   return (
     <div className="space-y-5">
       <div>
-        <h1 className="text-xl font-bold">🗓️ {t('content.monthsTitle')}</h1>
+        <h1 className="text-[26px] font-bold leading-snug">🗓️ {t('content.monthsTitle')}</h1>
         <p className="mt-1 text-sm text-muted-foreground">{t('content.monthsDesc')}</p>
         {!local.dueDate && (
           <p className="mt-2 text-xs text-muted-foreground">
@@ -41,7 +41,7 @@ export function MonthsIndex({ monthIds }: Pick<ContentIndexProps, 'monthIds'>) {
                   isCurrent ? 'ring-2 ring-primary/50' : ''
                 }`}
               >
-                <CardContent className="flex items-center gap-3 py-4">
+                <CardContent className="flex items-center gap-3">
                   <div className="min-w-0 flex-1">
                     <div className="flex flex-wrap items-center gap-2">
                       <p className="font-semibold">

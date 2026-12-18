@@ -95,7 +95,7 @@ export function ChecklistItems({ items, showStage = false, showSponsorLinks = tr
       <Card className="mt-5">
         <CardContent className="pt-4 pb-3">
           <ProgressOverview items={progressItems} compact />
-          <p className="mt-2 text-[11px] text-muted-foreground">{t('content.localNote')}</p>
+          <p className="mt-2 text-xs leading-relaxed text-muted-foreground">{t('content.localNote')}</p>
         </CardContent>
       </Card>
 
@@ -143,8 +143,8 @@ export function ChecklistItems({ items, showStage = false, showSponsorLinks = tr
         <p className="py-8 text-center text-sm text-muted-foreground">{t('checklist.noTasks')}</p>
       ) : (
         grouped.map(({ cat, groupItems }) => (
-          <section key={cat.id} className="mt-5">
-            <h2 className="mb-2 flex items-center gap-2 text-sm font-bold">
+          <section key={cat.id} className="mt-8">
+            <h2 className="mb-3 flex items-center gap-2 text-base font-bold">
               <span
                 aria-hidden
                 className="size-2.5 rounded-full"
@@ -155,7 +155,7 @@ export function ChecklistItems({ items, showStage = false, showSponsorLinks = tr
                 {groupItems.length}
               </span>
             </h2>
-            <div className="space-y-2">
+            <div className="space-y-3">
               {groupItems.map((item) => (
                 <ChecklistItemCard
                   key={item.id}
@@ -219,7 +219,7 @@ function ChecklistItemCard({
           : undefined
       }
     >
-      <div className="flex items-start gap-3 p-4">
+      <div className="flex items-start gap-3 p-4 sm:p-5">
         <Checkbox
           checked={completed}
           onCheckedChange={() => toggleCompleted(item.id)}
@@ -230,7 +230,7 @@ function ChecklistItemCard({
           <div className="flex flex-wrap items-center gap-1.5">
             <h3
               onClick={() => toggleCompleted(item.id)}
-              className={`cursor-pointer py-1 text-[15px] font-semibold leading-snug ${completed ? 'text-muted-foreground line-through' : ''}`}
+              className={`cursor-pointer py-1 text-base font-semibold leading-snug ${completed ? 'text-muted-foreground line-through' : ''}`}
             >
               {title}
             </h3>
@@ -259,7 +259,7 @@ function ChecklistItemCard({
               </Link>
             )}
           </div>
-          {description && <p className="mt-1 text-[13px] leading-relaxed text-muted-foreground">{description}</p>}
+          {description && <p className="mt-1.5 text-sm leading-[1.75] text-muted-foreground">{description}</p>}
           {targetDate && (
             <p className="mt-1 text-xs text-muted-foreground">
               📅 {t('content.targetDate')}: {targetDate}
@@ -292,7 +292,7 @@ function ChecklistItemCard({
       {tips && (
         <div
           hidden={!expanded}
-          className="mx-3 mb-3 ml-8 rounded-lg p-3 sm:ml-10"
+          className="mx-3 mb-4 ml-8 rounded-lg p-4 sm:mx-5 sm:ml-14"
           style={{
             background: 'var(--theme-tip-bg)',
             borderColor: 'var(--theme-tip-border)',
@@ -300,18 +300,50 @@ function ChecklistItemCard({
             borderStyle: 'solid',
           }}
         >
-          <p className="mb-1.5 text-xs font-medium" style={{ color: 'var(--theme-tip-title)' }}>
+          <p className="mb-2 text-xs font-bold tracking-wide" style={{ color: 'var(--theme-tip-title)' }}>
             {t('checklist.tipTitle')}
           </p>
-          <div
-            className="space-y-0.5 text-[13px] leading-7 whitespace-pre-line"
-            style={{ color: 'var(--theme-tip-text)' }}
-          >
-            <Linkify text={tips} />
-          </div>
+          <TipsList text={tips} />
         </div>
       )}
     </article>
+  );
+}
+
+
+/** Render tips as a structured list: one line per point in the source text.
+ *  【見出し】 lines become sub-headings, 出典/来源/Source lines become a
+ *  small source note, other lines become bullets (leading ・/- stripped). */
+function TipsList({ text }: { text: string }) {
+  const lines = text.split('\n').map((l) => l.trim()).filter(Boolean);
+  return (
+    <div style={{ color: 'var(--theme-tip-text)' }}>
+      <ul className="space-y-1.5 text-sm leading-[1.8]">
+        {lines.map((line, i) => {
+          if (/^【.+】/.test(line)) {
+            return (
+              <li key={i} className="list-none pt-1.5 font-bold first:pt-0">
+                <Linkify text={line} />
+              </li>
+            );
+          }
+          if (/^(出典|来源|Source)[:：]/.test(line)) {
+            return (
+              <li key={i} className="list-none pt-1 text-xs leading-relaxed opacity-80">
+                <Linkify text={line} />
+              </li>
+            );
+          }
+          const body = line.replace(/^[・\-•]\s*/, '');
+          return (
+            <li key={i} className="relative pl-4">
+              <span aria-hidden className="absolute left-0 top-0 opacity-60">・</span>
+              <Linkify text={body} />
+            </li>
+          );
+        })}
+      </ul>
+    </div>
   );
 }
 

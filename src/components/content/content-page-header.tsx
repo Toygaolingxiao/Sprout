@@ -25,9 +25,9 @@ export function ContentPageHeader({ emoji, titleKey, intro, introKey, itemCount,
   const { locale, t } = useTranslation();
   const introText = introKey ? t(introKey) : intro?.[locale];
   return (
-    <div className="mt-5 space-y-2">
+    <div className="mt-6 space-y-2.5">
       <div className="flex items-center justify-between gap-2">
-        <h1 className="flex min-w-0 items-center gap-2 text-2xl font-bold [word-break:keep-all] [line-break:strict]">
+        <h1 className="flex min-w-0 items-center gap-2 text-[26px] font-bold leading-snug [word-break:keep-all] [line-break:strict]">
           <span className="flex-shrink-0">{emoji}</span>
           <span>{t(titleKey)}</span>
         </h1>
@@ -35,7 +35,7 @@ export function ContentPageHeader({ emoji, titleKey, intro, introKey, itemCount,
           {badge ? badge[locale] : t('content.itemsCount', { n: itemCount })}
         </Badge>
       </div>
-      {introText && <p className="text-sm leading-7 text-muted-foreground">{introText}</p>}
+      {introText && <p className="text-[15px] leading-[1.8] text-muted-foreground">{introText}</p>}
     </div>
   );
 }

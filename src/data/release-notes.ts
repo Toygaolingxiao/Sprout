@@ -1,6 +1,15 @@
-export const APP_VERSION = '1.16.0';
+export const APP_VERSION = '1.17.0';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.17.0',
+    date: '2026-12-18',
+    items: [
+      '全体の排版を整備：要点・注意事項を構造化リスト表示にし、文字サイズと行間を読みやすく調整',
+      'ホームのカード余白、見出し階層、グループ見出しとカード間隔のリズムを統一',
+      '要点ボックスの文字色コントラストを改善',
+    ],
+  },
   {
     version: '1.16.0',
     date: '2026-12-18',

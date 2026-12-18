@@ -22,7 +22,7 @@ export function HomeContent({ total, stageIds, monthIds, topicCounts }: ContentI
     <div className="space-y-8">
       {/* Hero */}
       <section
-        className="rounded-2xl px-5 py-8 text-center"
+        className="rounded-2xl px-5 py-10 sm:px-8 text-center"
         style={{
           background:
             'linear-gradient(to bottom, var(--theme-gradient-from), var(--theme-gradient-via), var(--theme-gradient-to))',
@@ -31,7 +31,7 @@ export function HomeContent({ total, stageIds, monthIds, topicCounts }: ContentI
         <Badge variant="secondary" className="mb-3">
           🌱 {t('content.noLogin')}
         </Badge>
-        <h1 className="text-2xl font-extrabold leading-tight tracking-tight sm:text-3xl">
+        <h1 className="text-[28px] font-extrabold leading-snug tracking-tight sm:text-4xl">
           {t('content.homeHeroTitle')}
         </h1>
         <p className="mx-auto mt-3 max-w-xl text-sm leading-relaxed text-muted-foreground sm:text-base">
@@ -100,7 +100,7 @@ export function HomeContent({ total, stageIds, monthIds, topicCounts }: ContentI
 
       {/* Stages */}
       <section>
-        <h2 className="mb-3 text-lg font-bold">{t('content.stageListTitle')}</h2>
+        <h2 className="mb-4 text-xl font-bold">{t('content.stageListTitle')}</h2>
         <div className="grid grid-cols-2 gap-3">
           {STAGES.map((stage) => {
             const items = stageIds[stage.id] ?? [];
@@ -108,8 +108,8 @@ export function HomeContent({ total, stageIds, monthIds, topicCounts }: ContentI
             return (
               <Link key={stage.id} href={lp(`/checklists/${stage.id}`)}>
                 <Card className="h-full transition-shadow hover:shadow-md">
-                  <CardContent className="space-y-1.5 py-4">
-                    <span className="text-3xl">{stage.emoji}</span>
+                  <CardContent className="flex h-full flex-col space-y-1.5">
+                    <span className="text-2xl leading-none">{stage.emoji}</span>
                     <p className="font-bold">{t(`stage.${stage.id}` as TranslationKey)}</p>
                     <p className="text-xs leading-relaxed text-muted-foreground">
                       {t(`stage.${stage.id}.desc` as TranslationKey)}
@@ -119,7 +119,7 @@ export function HomeContent({ total, stageIds, monthIds, topicCounts }: ContentI
                     </p>
                     <Progress
                       value={items.length > 0 ? (stageDone / items.length) * 100 : 0}
-                      className="h-1.5"
+                      className="mt-auto h-1.5"
                     />
                   </CardContent>
                 </Card>
@@ -132,7 +132,7 @@ export function HomeContent({ total, stageIds, monthIds, topicCounts }: ContentI
       {/* Months rail */}
       <section>
         <div className="mb-1 flex items-baseline justify-between">
-          <h2 className="text-lg font-bold">{t('content.monthsTitle')}</h2>
+          <h2 className="text-xl font-bold">{t('content.monthsTitle')}</h2>
           <Link href={lp('/months')} className="text-xs font-medium text-primary hover:underline">
             {t('content.viewGuide')} ›
           </Link>
@@ -169,13 +169,13 @@ export function HomeContent({ total, stageIds, monthIds, topicCounts }: ContentI
 
       {/* Topics */}
       <section>
-        <h2 className="mb-3 text-lg font-bold">{t('content.topicsTitle')}</h2>
+        <h2 className="mb-4 text-xl font-bold">{t('content.topicsTitle')}</h2>
         <div className="grid gap-3 sm:grid-cols-3">
           {TOPICS.map((topic) => (
             <Link key={topic.slug} href={lp(`/topics/${topic.slug}`)}>
               <Card className="h-full transition-shadow hover:shadow-md">
-                <CardContent className="space-y-1 py-4">
-                  <p className="text-sm font-bold">
+                <CardContent className="space-y-1">
+                  <p className="text-[15px] font-bold leading-snug">
                     {topic.slug === 'danger-signs' ? '⚠️ ' : topic.slug === 'shopping' ? '🛒 ' : '📋 '}
                     {t(`topic.${topic.slug}` as TranslationKey)}
                   </p>
