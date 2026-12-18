@@ -61,7 +61,7 @@ export function ChecklistsIndex({ stageIds }: Pick<ContentIndexProps, 'stageIds'
             <Link
               key={month.slug}
               href={lp(`/months/${month.slug}`)}
-              className="inline-flex min-h-11 items-center rounded-full border bg-card px-3 text-sm font-medium transition-shadow hover:shadow-md"
+              className="inline-flex min-h-11 items-center border-b border-border px-1 text-sm font-semibold hover:border-primary"
             >
               {t(`month.${month.slug}` as TranslationKey)}
             </Link>
@@ -76,7 +76,7 @@ export function ChecklistsIndex({ stageIds }: Pick<ContentIndexProps, 'stageIds'
             <Link
               key={topic.slug}
               href={lp(`/topics/${topic.slug}`)}
-              className="inline-flex min-h-11 items-center rounded-full border bg-card px-3 text-sm font-medium transition-shadow hover:shadow-md"
+              className="inline-flex min-h-11 items-center border-b border-border px-1 text-sm font-semibold hover:border-primary"
             >
               {t(`topic.${topic.slug}` as TranslationKey)}
             </Link>

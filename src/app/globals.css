@@ -55,8 +55,8 @@
 :root {
   --app-font-scale: 1;
   /* Design tokens (content-first redesign) */
-  --shadow-card: 0 1px 2px oklch(0.25 0.02 50 / 0.05), 0 4px 16px oklch(0.25 0.02 50 / 0.05);
-  --shadow-raised: 0 2px 4px oklch(0.25 0.02 50 / 0.06), 0 12px 32px oklch(0.25 0.02 50 / 0.10);
+  --shadow-card: none;
+  --shadow-raised: 0 1px 0 oklch(0.25 0.02 50 / 0.08);
   /* Sprout design system v1.19: deep green + warm clay + sand */
   --brand-deep: #1e5631;
   --brand-leaf: #57a639;
@@ -106,7 +106,7 @@
   --chart-3: oklch(0.66 0.15 40);
   --chart-4: oklch(0.55 0.10 260);
   --chart-5: oklch(0.65 0.15 340);
-  --radius: 0.75rem;
+  --radius: 0.25rem;
   --sidebar: oklch(0.95 0.012 140);
   --sidebar-foreground: oklch(0.25 0.02 50);
   --sidebar-primary: oklch(0.50 0.16 145);
@@ -152,7 +152,7 @@
   --chart-3: oklch(0.65 0.15 30);
   --chart-4: oklch(0.55 0.10 260);
   --chart-5: oklch(0.65 0.15 145);
-  --radius: 0.75rem;
+  --radius: 0.25rem;
   --sidebar: oklch(0.95 0.014 352);
   --sidebar-foreground: oklch(0.25 0.02 340);
   --sidebar-primary: oklch(0.53 0.20 352);
@@ -198,7 +198,7 @@
   --chart-3: oklch(0.7 0.15 45);
   --chart-4: oklch(0.55 0.10 260);
   --chart-5: oklch(0.65 0.15 340);
-  --radius: 0.75rem;
+  --radius: 0.25rem;
   --sidebar: oklch(0.96 0.014 96);
   --sidebar-foreground: oklch(0.23 0.03 85);
   --sidebar-primary: oklch(0.52 0.13 78);
@@ -244,7 +244,7 @@
   --chart-3: oklch(0.63 0.13 250);
   --chart-4: oklch(0.60 0.09 280);
   --chart-5: oklch(0.66 0.12 165);
-  --radius: 0.75rem;
+  --radius: 0.25rem;
   --sidebar: oklch(0.95 0.012 220);
   --sidebar-foreground: oklch(0.25 0.03 220);
   --sidebar-primary: oklch(0.50 0.14 225);
@@ -290,7 +290,7 @@
   --chart-3: #e3b23c;
   --chart-4: #7f5a17;
   --chart-5: #d89f2e;
-  --radius: 0.75rem;
+  --radius: 0.25rem;
   --sidebar: #fff4d4;
   --sidebar-foreground: #3a2f12;
   --sidebar-primary: #d8921f;
@@ -401,7 +401,10 @@
 }
 /* Design system utilities (v1.19) */
 .card-lift { transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
-.card-lift:hover { transform: translateY(-2px); box-shadow: var(--shadow-raised); }
+.card-lift:hover { border-color: var(--brand-leaf); }
 .num { font-variant-numeric: tabular-nums; }
 @keyframes check-pop { 0% { transform: scale(.6); } 60% { transform: scale(1.15); } 100% { transform: scale(1); } }
 .check-pop { animation: check-pop .25s ease; }
+
+/* Editorial utilities (v1.20 de-AI redesign) */
+.eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted-foreground); }

@@ -63,11 +63,11 @@ export function ShareButtons({ path, title, compact = false }: ShareButtonsProps
   }
 
   return (
-    <div className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:items-center">
-      <Button type="button" size="sm" variant="secondary" className="min-h-11 justify-center" onClick={handleShare}>
+    <div className="flex flex-wrap items-center gap-x-5 gap-y-1">
+      <Button type="button" size="sm" variant="ghost" className="min-h-11 px-0 text-xs font-semibold text-muted-foreground hover:bg-transparent hover:text-primary" onClick={handleShare}>
         <Share2 size={14} aria-hidden="true" /> {t('content.share')}
       </Button>
-      <Button type="button" size="sm" variant="outline" className="min-h-11 justify-center" onClick={handleCopy}>
+      <Button type="button" size="sm" variant="ghost" className="min-h-11 px-0 text-xs font-semibold text-muted-foreground hover:bg-transparent hover:text-primary" onClick={handleCopy}>
         {copied ? <><Check size={14} aria-hidden="true" /> {t('content.copied')}</> : <><Link2 size={14} aria-hidden="true" /> {t('content.copyLink')}</>}
       </Button>
       <a
@@ -75,7 +75,7 @@ export function ShareButtons({ path, title, compact = false }: ShareButtonsProps
         target="_blank"
         rel="noopener noreferrer"
         onClick={() => recordAccess('share_click', { method: 'line', target: path.slice(0, 120) })}
-        className="inline-flex min-h-11 items-center justify-center rounded-md border border-input bg-background px-3 text-xs font-medium hover:bg-muted/50"
+        className="inline-flex min-h-11 items-center text-xs font-semibold text-muted-foreground hover:text-primary hover:underline hover:underline-offset-4"
       >
         {t('content.shareLine')}
       </a>
@@ -84,7 +84,7 @@ export function ShareButtons({ path, title, compact = false }: ShareButtonsProps
         target="_blank"
         rel="noopener noreferrer"
         onClick={() => recordAccess('share_click', { method: 'x', target: path.slice(0, 120) })}
-        className="inline-flex min-h-11 items-center justify-center rounded-md border border-input bg-background px-3 text-xs font-medium hover:bg-muted/50"
+        className="inline-flex min-h-11 items-center text-xs font-semibold text-muted-foreground hover:text-primary hover:underline hover:underline-offset-4"
       >
         {t('content.shareX')}
       </a>

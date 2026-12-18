@@ -1,6 +1,15 @@
-export const APP_VERSION = '1.19.1';
+export const APP_VERSION = '1.20.0';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.20.0',
+    date: '2026-12-18',
+    items: [
+      'デザイン刷新：カード型レイアウトを編集的なリスト・細罫・大きな数字の版面に変更',
+      'ホームは左揃えのマストヘッド、ステージは番号付き索引、月別は目次行に',
+      'ファビコンのキャッシュ更新',
+    ],
+  },
   {
     version: '1.19.1',
     date: '2026-12-18',

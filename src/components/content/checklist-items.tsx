@@ -5,7 +5,6 @@ import Link from 'next/link';
 import { Checkbox } from '@/components/ui/checkbox';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
-import { Card, CardContent } from '@/components/ui/card';
 import { CategoryFilter } from '@/components/checklists/category-filter';
 import { GenderFilter } from '@/components/checklists/gender-filter';
 import { SponsorLinks } from '@/components/checklists/sponsor-links';
@@ -94,12 +93,10 @@ export function ChecklistItems({ items, showStage = false, showSponsorLinks = tr
     // page <main> (which includes ad + footer); otherwise the bar gets
     // pushed up under the fixed header when scrolled to the page bottom.
     <div className="contents">
-      <Card className="mt-5">
-        <CardContent className="pt-4 pb-3">
-          <ProgressOverview items={progressItems} compact />
-          <p className="mt-2 text-xs leading-relaxed text-muted-foreground">{t('content.localNote')}</p>
-        </CardContent>
-      </Card>
+      <div className="mt-6 border-y border-border py-4">
+        <ProgressOverview items={progressItems} compact />
+        <p className="mt-2 text-xs leading-relaxed text-muted-foreground">{t('content.localNote')}</p>
+      </div>
 
       <div className="sticky top-14 z-30 -mx-4 mt-4 space-y-2 bg-background/90 px-4 py-2 backdrop-blur-md sm:-mx-6 sm:px-6">
         <input
@@ -108,7 +105,7 @@ export function ChecklistItems({ items, showStage = false, showSponsorLinks = tr
           onChange={(e) => setQuery(e.target.value)}
           placeholder={t('content.searchPlaceholder')}
           aria-label={t('content.searchPlaceholder')}
-          className="h-11 w-full rounded-md border border-input bg-background px-3 text-sm"
+          className="h-11 w-full rounded-none border-0 border-b border-input bg-transparent px-1 text-sm outline-none focus:border-primary"
         />
         <CategoryFilter value={categoryFilter} onChange={setCategoryFilter} />
         <div className="flex flex-wrap items-center gap-2">
@@ -129,14 +126,14 @@ export function ChecklistItems({ items, showStage = false, showSponsorLinks = tr
       {hasDangerItem && (
         <Link
           href={lpDanger}
-          className="card-lift mt-4 flex items-center gap-2 rounded-2xl border border-[#e5c4ae] bg-[var(--warm-soft)] px-4 py-3 text-sm font-semibold text-[#8a3b22] dark:border-orange-900/60 dark:text-orange-200"
+          className="mt-5 flex min-h-11 items-center gap-2 border-l-2 border-[var(--warm)] py-1 pl-4 text-sm font-bold text-[#8a3b22] hover:underline hover:underline-offset-4 dark:text-orange-200"
         >
           <TriangleAlert size={17} className="flex-shrink-0 text-[#b34a2e]" aria-hidden="true" /> {t('content.dangerCta')} ›
         </Link>
       )}
 
       {items.length > 0 && progressItems.every((i) => i.completed) && (
-        <p className="mt-4 rounded-xl border border-primary/30 bg-primary/5 px-4 py-3 text-center text-sm font-medium">
+        <p className="mt-5 border-y border-primary/30 py-3 text-center text-sm font-semibold">
           <PartyPopper size={16} className="mr-1.5 inline align-[-2px] text-primary" aria-hidden="true" />{t('content.completed')} {items.length}/{items.length}
         </p>
       )}
@@ -145,19 +142,13 @@ export function ChecklistItems({ items, showStage = false, showSponsorLinks = tr
         <p className="py-8 text-center text-sm text-muted-foreground">{t('checklist.noTasks')}</p>
       ) : (
         grouped.map(({ cat, groupItems }) => (
-          <section key={cat.id} className="mt-8">
-            <h2 className="mb-3 flex items-center gap-2.5 text-base font-bold">
-              <span
-                aria-hidden
-                className="h-5 w-1.5 rounded-full"
-                style={{ backgroundColor: cat.color }}
-              />
+          <section key={cat.id} className="mt-10">
+            <h2 className="flex items-baseline gap-3 border-t border-foreground/70 pt-3 text-[17px] font-extrabold tracking-tight">
+              <span aria-hidden className="size-2 shrink-0 translate-y-[-1px]" style={{ backgroundColor: cat.color }} />
               {t(`category.${cat.id}` as TranslationKey)}
-              <span className="num rounded-full bg-muted px-2 py-0.5 text-[11px] font-semibold text-muted-foreground">
-                {groupItems.length}
-              </span>
+              <span className="num ml-auto text-sm font-bold text-muted-foreground">{groupItems.length}</span>
             </h2>
-            <div className="space-y-3">
+            <div>
               {groupItems.map((item) => (
                 <ChecklistItemCard
                   key={item.id}
@@ -214,24 +205,15 @@ function ChecklistItemCard({
   return (
     <article
       id={itemAnchorId(item.id)}
-      className={`scroll-mt-56 rounded-xl border transition-all target:ring-2 target:ring-primary/60 ${
-        isDanger && !completed
-          ? 'border-[#e5c4ae] bg-[var(--warm-soft)]/60 shadow-[var(--shadow-card)] dark:border-orange-900/60'
-          : completed
-            ? 'border-primary/15'
-            : 'bg-card shadow-[var(--shadow-card)]'
-      }`}
-      style={
-        completed
-          ? { background: 'var(--theme-completed-bg)', borderColor: 'var(--theme-completed-border)' }
-          : undefined
-      }
+      className={`scroll-mt-56 border-b border-border transition-colors target:bg-primary/5 ${
+        isDanger && !completed ? 'border-l-2 border-l-[var(--warm)] pl-3' : ''
+      } ${completed ? 'opacity-75' : ''}`}
     >
-      <div className="flex items-start gap-3 p-4 sm:p-5">
+      <div className="flex items-start gap-3 py-4">
         <Checkbox
           checked={completed}
           onCheckedChange={handleToggle}
-          className={`mt-0.5 size-6 rounded-lg ${completed ? "check-pop" : ""}`}
+          className={`mt-0.5 size-6 rounded-[3px] ${completed ? "check-pop" : ""}`}
           aria-label={title}
         />
         <div className="min-w-0 flex-1">
@@ -243,14 +225,10 @@ function ChecklistItemCard({
               {title}
             </h3>
             {category && (
-              <Badge variant="outline" className="gap-1 border-transparent px-2 py-0.5 text-[11px] font-semibold text-foreground" style={{ backgroundColor: `color-mix(in srgb, ${category.color} 13%, transparent)` }}>
-                <span
-                  aria-hidden
-                  className="size-2 rounded-full"
-                  style={{ backgroundColor: category.color }}
-                />
+              <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-muted-foreground">
+                <span aria-hidden className="size-1.5" style={{ backgroundColor: category.color }} />
                 {t(`category.${category.id}` as TranslationKey)}
-              </Badge>
+              </span>
             )}
             {item.target_gender !== 'both' && (
               <Badge variant="outline" className="px-1.5 py-0 text-[10px]">
@@ -299,13 +277,7 @@ function ChecklistItemCard({
       {tips && (
         <div
           hidden={!expanded}
-          className="mx-3 mb-4 ml-8 rounded-lg p-4 sm:mx-5 sm:ml-14"
-          style={{
-            background: 'var(--theme-tip-bg)',
-            borderColor: 'var(--theme-tip-border)',
-            borderWidth: '1px',
-            borderStyle: 'solid',
-          }}
+          className="mb-5 ml-9 border-l border-border py-1 pl-4 sm:ml-9"
         >
           <p className="mb-2 text-xs font-bold tracking-wide" style={{ color: 'var(--theme-tip-title)' }}>
             {t('checklist.tipTitle')}

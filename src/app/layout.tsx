@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   keywords: ['妊活', '妊娠 チェックリスト', '出産準備', '産後 手続き', '育児', '母子手帳', '出生届', '児童手当', 'マタニティ'],
   other: adsenseClientId ? { 'google-adsense-account': adsenseClientId } : undefined,
   icons: {
-    icon: '/favicon.svg',
+    icon: '/favicon.svg?v=2',
     apple: '/icons/icon-192.png',
   },
   openGraph: {

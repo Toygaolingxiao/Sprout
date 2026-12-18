@@ -1,6 +1,5 @@
 'use client';
 
-import { Badge } from '@/components/ui/badge';
 import { useTranslation } from '@/lib/i18n/context';
 import type { TranslationKey } from '@/lib/i18n';
 import type { ReactNode } from 'react';
@@ -26,17 +25,18 @@ export function ContentPageHeader({ icon, titleKey, intro, introKey, itemCount, 
   const { locale, t } = useTranslation();
   const introText = introKey ? t(introKey) : intro?.[locale];
   return (
-    <div className="mt-6 space-y-2.5">
-      <div className="flex items-center justify-between gap-2">
-        <h1 className="flex min-w-0 items-center gap-2 text-[26px] font-bold leading-snug [word-break:keep-all] [line-break:strict]">
-          <span className="flex flex-shrink-0 items-center text-primary">{icon}</span>
-          <span>{t(titleKey)}</span>
-        </h1>
-        <Badge variant="secondary" className="flex-shrink-0">
-          {badge ? badge[locale] : t('content.itemsCount', { n: itemCount })}
-        </Badge>
+    <div className="mt-6 border-t-2 border-foreground/80 pt-4">
+      <div className="flex items-end justify-between gap-4">
+        <div className="min-w-0">
+          <p className="eyebrow flex items-center gap-2"><span className="flex items-center text-primary">{icon}</span>Sprout checklist</p>
+          <h1 className="mt-1.5 text-[28px] font-extrabold leading-tight tracking-tight [word-break:keep-all] [line-break:strict]">{t(titleKey)}</h1>
+        </div>
+        <p className="num shrink-0 text-right">
+          <span className="block text-[34px] font-extrabold leading-none tracking-tight">{itemCount}</span>
+          <span className="mt-1 block text-[11px] text-muted-foreground">{badge ? badge[locale] : t('content.itemsCount', { n: itemCount })}</span>
+        </p>
       </div>
-      {introText && <p className="text-[15px] leading-[1.8] text-muted-foreground">{introText}</p>}
+      {introText && <p className="mt-3 max-w-xl text-[15px] leading-[1.85] text-muted-foreground">{introText}</p>}
     </div>
   );
 }

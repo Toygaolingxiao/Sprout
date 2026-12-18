@@ -17,10 +17,10 @@ export function StageTabs({ active }: { active: LifeStage }) {
             key={stage.id}
             href={lp(`/checklists/${stage.id}`)}
             aria-current={stage.id === active ? 'page' : undefined}
-            className={`flex flex-shrink-0 items-center gap-1 rounded-full px-3 min-h-11 text-sm font-medium transition-all ${
+            className={`flex flex-shrink-0 items-center gap-1.5 border-b-2 px-2 min-h-11 text-sm transition-colors ${
               stage.id === active
-                ? 'bg-primary text-primary-foreground shadow-sm'
-                : 'bg-muted text-muted-foreground hover:bg-muted/80'
+                ? 'border-primary font-bold text-foreground'
+                : 'border-transparent font-medium text-muted-foreground hover:text-foreground'
             }`}
           >
             <StageIcon stage={stage.id} size={16} />

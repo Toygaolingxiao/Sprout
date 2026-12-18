@@ -39,10 +39,10 @@ export function Header() {
               <Link
                 key={item.href}
                 href={lp(item.href)}
-                className={`inline-flex min-h-11 items-center rounded-full px-3 text-sm font-medium whitespace-nowrap transition-colors ${
+                className={`inline-flex min-h-11 items-center border-b-2 px-2 text-sm whitespace-nowrap transition-colors ${
                   isActive
-                    ? 'bg-primary/12 font-semibold text-[var(--brand-deep)] dark:text-primary'
-                    : 'text-muted-foreground hover:bg-muted/50 hover:text-foreground'
+                    ? 'border-primary font-bold text-[var(--brand-deep)] dark:text-primary'
+                    : 'border-transparent font-medium text-muted-foreground hover:text-foreground'
                 }`}
               >
                 {item.label}
