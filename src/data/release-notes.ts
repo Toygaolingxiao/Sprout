@@ -1,4 +1,4 @@
-export const APP_VERSION = '1.18.0';
+export const APP_VERSION = '1.18.1';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
   {
@@ -7,6 +7,7 @@ export const RELEASE_NOTES: { version: string; date: string; items: string[] }[]
     items: [
       '自社ロゴ（芽のSVGマーク）を制定し、favicon・PWAアイコン・OG画像・ヘッダーに適用',
       '画面内の絵文字をすべて統一線画アイコン（Lucide）に置き換え、タイトル文言からも絵文字を削除',
+      'フッターの姉妹サイトリンクを撤去（テーマが異なるため相互リンクしない）',
     ],
   },
   {

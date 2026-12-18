@@ -579,7 +579,6 @@ export const zh: Record<TranslationKey, string> = {
   'content.dataTitle': '数据（仅本机）',
   'content.searchPlaceholder': '按关键词搜索（如：母子手册、住院包）',
   'content.viewInMonth': '在按月页面查看',
-  'content.sisterSite': '姐妹站：大米侍米师 KomeSomme',
   'content.monthGuideCta': '按月份找：去按月指南',
   'content.dangerCta': '先确认危险信号与就医时机',
   'content.progressSummary': '总体进度 {done}/{total}',

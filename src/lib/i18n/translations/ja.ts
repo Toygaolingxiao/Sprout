@@ -577,7 +577,6 @@ export const ja = {
   'content.dataTitle': 'データ（この端末のみ）',
   'content.searchPlaceholder': 'キーワードで探す（例：母子手帳、入院バッグ）',
   'content.viewInMonth': '月別ページで見る',
-  'content.sisterSite': '姉妹サイト：お米の侍米師 KomeSomme',
   'content.monthGuideCta': '月数で探すなら月別ガイドへ',
   'content.dangerCta': '危険サイン・受診の目安を先に確認',
   'content.progressSummary': '全体の進捗 {done}/{total}',

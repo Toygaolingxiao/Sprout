@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { useTranslation } from '@/lib/i18n/context';
 import { APP_VERSION } from '@/data/release-notes';
 import { FeedbackForm } from '@/components/content/feedback-form';
-import { TriangleAlert, Wheat } from 'lucide-react';
+import { TriangleAlert } from 'lucide-react';
 
 /** Medical disclaimer + sources + legal links. Shown on every content page (E-E-A-T). */
 export function SiteFooter() {
@@ -27,14 +27,6 @@ export function SiteFooter() {
         <Link href={lp('/manual')} className="inline-flex min-h-11 items-center hover:text-foreground">
           {t('settings.manual')}
         </Link>
-        <a
-          href="https://komesomme.jp"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex min-h-11 items-center hover:text-foreground"
-        >
-          <Wheat size={14} className="mr-1" aria-hidden="true" /> {t('content.sisterSite')}
-        </a>
         <span className="ml-auto">Sprout v{APP_VERSION}</span>
       </div>
     </footer>
