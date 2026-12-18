@@ -26,6 +26,14 @@ export function SiteFooter() {
         <Link href={lp('/manual')} className="inline-flex min-h-11 items-center hover:text-foreground">
           {t('settings.manual')}
         </Link>
+        <a
+          href="https://komesomme.jp"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex min-h-11 items-center hover:text-foreground"
+        >
+          🌾 {t('content.sisterSite')}
+        </a>
         <span className="ml-auto">Sprout v{APP_VERSION}</span>
       </div>
     </footer>

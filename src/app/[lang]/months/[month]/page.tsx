@@ -29,7 +29,7 @@ const COPY: Record<
     share: (label, n) => `${label}にやること（${n}項目）`,
   },
   zh: {
-    title: (label, weeks, n) => `${label}（${weeks}）要做的事・要买的东西・手续（${n}项）| Sprout 🌱`,
+    title: (label, weeks, n) => `${label}（${weeks}）要做的事·要买的东西·手续（${n}项）| Sprout 🌱`,
     note: '无需注册即可勾选，进度保存在本机。',
     share: (label, n) => `${label}要做的事（${n}项）`,
   },
@@ -76,7 +76,7 @@ export default async function MonthPage({ params }: Props) {
   const label = t(locale, `month.${def.slug}` as TranslationKey);
 
   return (
-    <div className="space-y-5">
+    <div className="contents">
       <ItemListJsonLd
         lang={locale}
         name={`${label} checklist`}
@@ -95,8 +95,12 @@ export default async function MonthPage({ params }: Props) {
         badge={{ ja: def.weeksJa, zh: def.weeksZh, en: def.weeksEn }}
       />
       <ChecklistItems items={localizeItems(items, locale)} showStage />
-      <ShareButtons path={`/months/${def.slug}`} title={COPY[locale].share(label, items.length)} />
-      <MonthNav slug={def.slug} />
+      <div className="mt-5">
+        <ShareButtons path={`/months/${def.slug}`} title={COPY[locale].share(label, items.length)} />
+      </div>
+      <div className="mt-5">
+        <MonthNav slug={def.slug} />
+      </div>
     </div>
   );
 }

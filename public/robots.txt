@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://sprout-rose.vercel.app/sitemap.xml

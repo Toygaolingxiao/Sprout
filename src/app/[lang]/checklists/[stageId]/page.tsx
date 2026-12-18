@@ -6,6 +6,7 @@ import { ChecklistItems } from '@/components/content/checklist-items';
 import { ContentPageHeader } from '@/components/content/content-page-header';
 import { ShareButtons } from '@/components/content/share-buttons';
 import { StageTabs } from '@/components/content/stage-tabs';
+import { MonthGuideCta } from '@/components/content/month-guide-cta';
 import { ItemListJsonLd } from '@/components/content/structured-data';
 import { pageMetadata } from '@/lib/seo';
 import { isLocale, LOCALES, t, type Locale, type TranslationKey } from '@/lib/i18n';
@@ -38,7 +39,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return pageMetadata({
     lang: locale,
     path: `/checklists/${stage.id}`,
-    title: `${label}${s.checklist}（${items.length}${s.items}）| Sprout 🌱`,
+    title: locale === 'en'
+      ? `${label} ${s.checklist} (${items.length} ${s.items}) | Sprout 🌱`
+      : `${label}${s.checklist}（${items.length}${s.items}）| Sprout 🌱`,
     description: `${t(locale, `stage.${stage.id}.period` as TranslationKey)} ${s.note}`,
   });
 }
@@ -53,7 +56,7 @@ export default async function StageChecklistPage({ params }: Props) {
   const s = SUFFIX[locale];
 
   return (
-    <div className="space-y-5">
+    <div className="contents">
       <ItemListJsonLd
         lang={locale}
         name={`${label}${s.checklist}`}
@@ -67,11 +70,14 @@ export default async function StageChecklistPage({ params }: Props) {
         introKey={`stage.${stage.id}.period` as TranslationKey}
         itemCount={items.length}
       />
+      <MonthGuideCta />
       <ChecklistItems items={localizeItems(items, locale)} />
-      <ShareButtons
-        path={`/checklists/${stage.id}`}
-        title={`${label}${s.checklist}（${items.length}${s.items}）`}
-      />
+      <div className="mt-5">
+        <ShareButtons
+          path={`/checklists/${stage.id}`}
+          title={locale === 'en' ? `${label} ${s.checklist} (${items.length} ${s.items})` : `${label}${s.checklist}（${items.length}${s.items}）`}
+        />
+      </div>
     </div>
   );
 }

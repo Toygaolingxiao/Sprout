@@ -1,6 +1,15 @@
-export const APP_VERSION = '1.14.2';
+export const APP_VERSION = '1.14.3';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.14.3',
+    date: '2026-12-18',
+    items: [
+      'チェックリストにキーワード検索とカテゴリ別見出しを追加、危険サインへの導線と月別ページへのリンクを各項目に設置',
+      'ページ最下部で絞り込みバーがヘッダーに隠れる問題、robots.txtの旧ドメイン、英語タイトルの空白・括弧、ホーム月チップの見切れを修正',
+      '広告枠は配信されるまで折りたたみ、フッターに姉妹サイトKomeSommeへのリンクを追加',
+    ],
+  },
   {
     version: '1.14.2',
     date: '2026-12-18',

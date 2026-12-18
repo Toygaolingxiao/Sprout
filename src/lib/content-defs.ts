@@ -181,7 +181,7 @@ export const TOPICS: TopicDef[] = [
     labelJa: '買い物タイムライン',
     introJa:
       '妊娠月数ごとに「買うもの・まだ買わないもの」を整理しました。大物は下見から、入院バッグは妊娠8ヶ月までに完成が目安です。',
-    introZh: '按怀孕月份整理「该买的・还不用买的」。大件先考察，住院包以怀孕8个月前完成为目标。',
+    introZh: '按怀孕月份整理“该买的·还不用买的”。大件先考察，住院包以怀孕8个月前完成为目标。',
     introEn: "What to buy — and what to wait on — by pregnancy month. Scout big items first; aim to finish the hospital bag by month 8.",
     keywordsJa: ['妊娠8ヶ月 買うもの', '出産準備 リスト', '入院バッグ 中身', 'ベビー用品 いつ買う'],
   },

@@ -577,5 +577,10 @@ export const en: Record<TranslationKey, string> = {
   'content.dueDateCleared': 'Due date cleared',
   'content.clear': 'Clear',
   'content.dataTitle': 'Data (this device only)',
+  'content.searchPlaceholder': 'Search by keyword (e.g. handbook, hospital bag)',
+  'content.viewInMonth': 'View in month guide',
+  'content.sisterSite': 'Sister site: KomeSomme, the rice guide',
+  'content.monthGuideCta': 'Looking by month? Open the month guide',
+  'content.dangerCta': 'Check warning signs & when to seek care first',
   'content.progressSummary': 'Overall progress {done}/{total}',
 };

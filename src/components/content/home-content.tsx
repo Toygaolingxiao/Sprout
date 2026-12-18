@@ -138,8 +138,8 @@ export function HomeContent({ total, stageIds, monthIds, topicCounts }: ContentI
           </Link>
         </div>
         <p className="mb-3 text-xs text-muted-foreground">{t('content.monthsDesc')}</p>
-        <div className="scroll-fade-right">
-          <div className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 scrollbar-hide">
+        <div>
+          <div className="flex flex-wrap gap-2">
             {MONTHS.map((month) => {
               const isCurrent = month.slug === currentSlug;
               const count = (monthIds[month.slug] ?? []).length;
@@ -147,7 +147,7 @@ export function HomeContent({ total, stageIds, monthIds, topicCounts }: ContentI
                 <Link
                   key={month.slug}
                   href={lp(`/months/${month.slug}`)}
-                  className={`flex-shrink-0 rounded-xl border px-3 py-2.5 text-center transition-shadow hover:shadow-md ${
+                  className={`rounded-xl border px-3 py-2.5 text-center transition-shadow hover:shadow-md ${
                     isCurrent
                       ? 'border-primary bg-primary/10 ring-2 ring-primary/40'
                       : 'bg-card'

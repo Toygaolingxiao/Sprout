@@ -25,9 +25,9 @@ export function ContentPageHeader({ emoji, titleKey, intro, introKey, itemCount,
   const { locale, t } = useTranslation();
   const introText = introKey ? t(introKey) : intro?.[locale];
   return (
-    <div className="space-y-2">
+    <div className="mt-5 space-y-2">
       <div className="flex items-center justify-between gap-2">
-        <h1 className="flex min-w-0 items-center gap-2 text-2xl font-bold">
+        <h1 className="flex min-w-0 items-center gap-2 text-2xl font-bold [word-break:keep-all] [line-break:strict]">
           <span className="flex-shrink-0">{emoji}</span>
           <span>{t(titleKey)}</span>
         </h1>

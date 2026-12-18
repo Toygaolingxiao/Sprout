@@ -11,7 +11,8 @@ import { GenderFilter } from '@/components/checklists/gender-filter';
 import { SponsorLinks } from '@/components/checklists/sponsor-links';
 import { ProgressOverview } from '@/components/checklists/progress-overview';
 import { ShareButtons } from '@/components/content/share-buttons';
-import { CATEGORY_MAP } from '@/data/seed/categories';
+import { CATEGORIES, CATEGORY_MAP } from '@/data/seed/categories';
+import { DANGER_SIGN_IDS, monthSlugForOffset } from '@/lib/content-defs';
 import { useTranslation } from '@/lib/i18n/context';
 import type { TranslationKey } from '@/lib/i18n';
 import { useLocalState, toggleCompleted } from '@/lib/local-progress';
@@ -27,11 +28,13 @@ interface ChecklistItemsProps {
 }
 
 export function ChecklistItems({ items, showStage = false, showSponsorLinks = true }: ChecklistItemsProps) {
-  const { t } = useTranslation();
+  const { t, lp } = useTranslation();
+  const lpDanger = lp('/topics/danger-signs');
   const local = useLocalState();
   const [categoryFilter, setCategoryFilter] = useState<CategoryId | 'all'>('all');
   const [genderFilter, setGenderFilter] = useState<TargetGender | 'all'>('all');
   const [onlyIncomplete, setOnlyIncomplete] = useState(false);
+  const [query, setQuery] = useState('');
 
   // Shared item links (#item-<id>) must land on the item even when hydration
   // shifts layout after the browser's initial anchor jump.
@@ -57,9 +60,26 @@ export function ChecklistItems({ items, showStage = false, showSponsorLinks = tr
           return false;
         }
         if (onlyIncomplete && local.completed[item.id]) return false;
+        const q = query.trim().toLowerCase();
+        if (q) {
+          const hay = `${item.title} ${item.description ?? ''} ${item.tips ?? ''}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
         return true;
       }),
-    [items, categoryFilter, genderFilter, onlyIncomplete, local.completed],
+    [items, categoryFilter, genderFilter, onlyIncomplete, query, local.completed],
+  );
+
+  const grouped = useMemo(
+    () =>
+      CATEGORIES.map((cat) => ({
+        cat,
+        groupItems: filtered.filter((item) => item.category_id === cat.id),
+      })).filter((g) => g.groupItems.length > 0),
+    [filtered],
+  );
+  const hasDangerItem = items.some((item) =>
+    (DANGER_SIGN_IDS as readonly string[]).includes(item.id),
   );
 
   const progressItems = items.map((item) => ({
@@ -68,15 +88,26 @@ export function ChecklistItems({ items, showStage = false, showSponsorLinks = tr
   }));
 
   return (
-    <div className="space-y-4">
-      <Card>
+    // display:contents so the sticky filter bar's containing block is the
+    // page <main> (which includes ad + footer); otherwise the bar gets
+    // pushed up under the fixed header when scrolled to the page bottom.
+    <div className="contents">
+      <Card className="mt-5">
         <CardContent className="pt-4 pb-3">
           <ProgressOverview items={progressItems} compact />
           <p className="mt-2 text-[11px] text-muted-foreground">{t('content.localNote')}</p>
         </CardContent>
       </Card>
 
-      <div className="sticky top-14 z-30 -mx-4 space-y-2 bg-background/90 px-4 py-2 backdrop-blur-md sm:-mx-6 sm:px-6">
+      <div className="sticky top-14 z-30 -mx-4 mt-4 space-y-2 bg-background/90 px-4 py-2 backdrop-blur-md sm:-mx-6 sm:px-6">
+        <input
+          type="search"
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+          placeholder={t('content.searchPlaceholder')}
+          aria-label={t('content.searchPlaceholder')}
+          className="h-11 w-full rounded-md border border-input bg-background px-3 text-sm"
+        />
         <CategoryFilter value={categoryFilter} onChange={setCategoryFilter} />
         <div className="flex flex-wrap items-center gap-2">
           <GenderFilter value={genderFilter} onChange={setGenderFilter} />
@@ -93,8 +124,17 @@ export function ChecklistItems({ items, showStage = false, showSponsorLinks = tr
         </div>
       </div>
 
+      {hasDangerItem && (
+        <Link
+          href={lpDanger}
+          className="mt-4 flex items-center gap-2 rounded-xl border border-red-300 bg-red-50 px-4 py-3 text-sm font-medium text-red-800 transition-shadow hover:shadow-md dark:bg-red-950/30 dark:text-red-200"
+        >
+          ⚠️ {t('content.dangerCta')} ›
+        </Link>
+      )}
+
       {items.length > 0 && progressItems.every((i) => i.completed) && (
-        <p className="rounded-xl border border-primary/30 bg-primary/5 px-4 py-3 text-center text-sm font-medium">
+        <p className="mt-4 rounded-xl border border-primary/30 bg-primary/5 px-4 py-3 text-center text-sm font-medium">
           🎉 {t('content.completed')} {items.length}/{items.length}
         </p>
       )}
@@ -102,20 +142,39 @@ export function ChecklistItems({ items, showStage = false, showSponsorLinks = tr
       {filtered.length === 0 ? (
         <p className="py-8 text-center text-sm text-muted-foreground">{t('checklist.noTasks')}</p>
       ) : (
-        <div className="space-y-2">
-          {filtered.map((item) => (
-            <ChecklistItemCard
-              key={item.id}
-              item={item}
-              completed={Boolean(local.completed[item.id])}
-              dueDate={local.dueDate}
-              showStage={showStage}
-            />
-          ))}
-        </div>
+        grouped.map(({ cat, groupItems }) => (
+          <section key={cat.id} className="mt-5">
+            <h2 className="mb-2 flex items-center gap-2 text-sm font-bold">
+              <span
+                aria-hidden
+                className="size-2.5 rounded-full"
+                style={{ backgroundColor: cat.color }}
+              />
+              {t(`category.${cat.id}` as TranslationKey)}
+              <span className="text-xs font-normal text-muted-foreground">
+                {groupItems.length}
+              </span>
+            </h2>
+            <div className="space-y-2">
+              {groupItems.map((item) => (
+                <ChecklistItemCard
+                  key={item.id}
+                  item={item}
+                  completed={Boolean(local.completed[item.id])}
+                  dueDate={local.dueDate}
+                  showStage={showStage}
+                />
+              ))}
+            </div>
+          </section>
+        ))
       )}
 
-      {showSponsorLinks && <SponsorLinks categoryFilter={categoryFilter} />}
+      {showSponsorLinks && (
+        <div className="mt-5">
+          <SponsorLinks categoryFilter={categoryFilter} />
+        </div>
+      )}
     </div>
   );
 }
@@ -137,6 +196,8 @@ function ChecklistItemCard({
   // Title/description/tips arrive pre-localized from the server page.
   const { title, description, tips } = item;
   const category = CATEGORY_MAP[item.category_id];
+  const isDanger = (DANGER_SIGN_IDS as readonly string[]).includes(item.id);
+  const monthSlug = monthSlugForOffset(item.days_offset);
   const targetDate =
     dueDate && item.days_offset !== null && item.days_offset !== undefined
       ? dateForOffset(dueDate, item.days_offset)
@@ -145,8 +206,12 @@ function ChecklistItemCard({
   return (
     <article
       id={itemAnchorId(item.id)}
-      className={`scroll-mt-44 rounded-xl border transition-all target:ring-2 target:ring-primary/60 ${
-        completed ? 'border-primary/15' : 'bg-card shadow-[var(--shadow-card)]'
+      className={`scroll-mt-56 rounded-xl border transition-all target:ring-2 target:ring-primary/60 ${
+        isDanger && !completed
+          ? 'border-red-300 bg-red-50/60 shadow-[var(--shadow-card)] dark:bg-red-950/20'
+          : completed
+            ? 'border-primary/15'
+            : 'bg-card shadow-[var(--shadow-card)]'
       }`}
       style={
         completed
@@ -213,6 +278,14 @@ function ChecklistItemCard({
               </button>
             )}
             <ShareButtons compact path={stagePathForItem(item)} title={title} />
+            {monthSlug && (
+              <Link
+                href={lp(`/months/${monthSlug}#${itemAnchorId(item.id)}`)}
+                className="flex min-h-11 items-center px-1 text-xs font-medium text-primary transition-colors hover:text-primary/80"
+              >
+                🗓️ {t(`month.${monthSlug}` as TranslationKey)} · {t('content.viewInMonth')} ›
+              </Link>
+            )}
           </div>
         </div>
       </div>

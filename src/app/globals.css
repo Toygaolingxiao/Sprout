@@ -360,6 +360,11 @@
   h1, h2, h3 {
     line-height: 1.35;
     letter-spacing: -0.01em;
+    /* Avoid mid-word breaks in Japanese headings (e.g. 目/安). */
+    word-break: keep-all;
+    word-break: auto-phrase;
+    overflow-wrap: break-word;
+    line-break: strict;
   }
   :focus-visible {
     outline: 2px solid var(--ring);

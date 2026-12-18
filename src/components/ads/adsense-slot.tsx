@@ -47,15 +47,16 @@ export function AdsenseSlot({
     if (!element || !slotId) return;
 
     const detectCreative = () => {
-      const html = element.innerHTML.trim();
-      if (html.length > 0) {
+      const status = element.getAttribute('data-ad-status');
+      const iframe = element.querySelector('iframe');
+      if (status === 'filled' || (iframe && iframe.offsetHeight > 0)) {
         setHasCreative(true);
       }
     };
 
     detectCreative();
     const observer = new MutationObserver(detectCreative);
-    observer.observe(element, { childList: true, subtree: true });
+    observer.observe(element, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-ad-status', 'style'] });
 
     return () => observer.disconnect();
   }, [slotId]);
@@ -64,11 +65,18 @@ export function AdsenseSlot({
     return null;
   }
 
-  void hasCreative;
   const adFormat = compact ? 'horizontal' : 'auto';
 
+  // Collapse until AdSense actually fills the slot: no empty bordered box
+  // when unfilled (consent granted but no creative / site not approved).
+  // Width stays full so AdSense can measure; height expands on fill, which
+  // can shift content below — accepted trade-off vs. a permanent empty box
+  // (slot sits below main content / in header banner area).
   return (
-    <div className="space-y-2">
+    <div
+      className={cn('overflow-hidden transition-[max-height,opacity] duration-300', hasCreative ? 'max-h-[400px] opacity-100' : 'max-h-0 opacity-0')}
+      aria-hidden={!hasCreative}
+    >
       <ins
         ref={slotRef}
         className={cn(

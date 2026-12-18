@@ -4,6 +4,7 @@ import { TOPICS, TOPIC_MAP, templatesForTopic, localizeItems, type TopicSlug } f
 import { ChecklistItems } from '@/components/content/checklist-items';
 import { ContentPageHeader } from '@/components/content/content-page-header';
 import { ShareButtons } from '@/components/content/share-buttons';
+import { MonthGuideCta } from '@/components/content/month-guide-cta';
 import { ItemListJsonLd } from '@/components/content/structured-data';
 import { pageMetadata } from '@/lib/seo';
 import { isLocale, LOCALES, t, type Locale, type TranslationKey } from '@/lib/i18n';
@@ -42,7 +43,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return pageMetadata({
     lang: locale,
     path: `/topics/${def.slug}`,
-    title: `${label}（${items.length}${ITEMS[locale]}）| Sprout 🌱`,
+    title: locale === 'en' ? `${label} (${items.length} ${ITEMS[locale]}) | Sprout 🌱` : `${label}（${items.length}${ITEMS[locale]}）| Sprout 🌱`,
     description: `${intro} ${NOTE[locale]}`,
     keywords: locale === 'ja' ? def.keywordsJa : undefined,
   });
@@ -57,7 +58,7 @@ export default async function TopicPage({ params }: Props) {
   const label = t(locale, `topic.${def.slug}` as TranslationKey);
 
   return (
-    <div className="space-y-5">
+    <div className="contents">
       <ItemListJsonLd lang={locale} name={label} path={`/topics/${def.slug}`} items={items} />
       <ContentPageHeader
         emoji={EMOJI[def.slug]}
@@ -65,8 +66,11 @@ export default async function TopicPage({ params }: Props) {
         intro={{ ja: def.introJa, zh: def.introZh, en: def.introEn }}
         itemCount={items.length}
       />
+      <MonthGuideCta />
       <ChecklistItems items={localizeItems(items, locale)} showStage showSponsorLinks={def.slug === 'shopping'} />
-      <ShareButtons path={`/topics/${def.slug}`} title={`${label}（${items.length}${ITEMS[locale]}）`} />
+      <div className="mt-5">
+        <ShareButtons path={`/topics/${def.slug}`} title={locale === 'en' ? `${label} (${items.length} ${ITEMS[locale]})` : `${label}（${items.length}${ITEMS[locale]}）`} />
+      </div>
     </div>
   );
 }
