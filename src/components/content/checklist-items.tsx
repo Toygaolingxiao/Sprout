@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { Checkbox } from '@/components/ui/checkbox';
 import { Badge } from '@/components/ui/badge';
@@ -79,6 +79,20 @@ export function ChecklistItems({ items, showStage = false, showSponsorLinks = tr
       })).filter((g) => g.groupItems.length > 0),
     [filtered],
   );
+  // Anonymous search event, debounced: term truncated, contact-like input
+  // (email / long digit runs) never leaves the device.
+  const lastSearch = useRef('');
+  useEffect(() => {
+    const q = query.trim().toLowerCase();
+    if (q.length < 2 || q === lastSearch.current) return;
+    const timer = setTimeout(() => {
+      if (/[@]/.test(q) || /\d{7,}/.test(q)) return;
+      lastSearch.current = q;
+      recordAccess('search', { query: q.slice(0, 40), results: filtered.length });
+    }, 1200);
+    return () => clearTimeout(timer);
+  }, [query, filtered.length]);
+
   const hasDangerItem = items.some((item) =>
     (DANGER_SIGN_IDS as readonly string[]).includes(item.id),
   );
@@ -198,8 +212,14 @@ function ChecklistItemCard({
 
   function handleToggle() {
     toggleCompleted(item.id);
-    // Anonymous usage event: template id + new state only, no personal data.
-    recordAccess('checklist_toggle', { item: item.id, checked: !completed });
+    // Anonymous usage event: template id + dimensions + new state only.
+    recordAccess('checklist_toggle', {
+      item: item.id,
+      stage: item.stage_id,
+      month: monthSlug,
+      category: item.category_id,
+      checked: !completed,
+    });
   }
 
   return (

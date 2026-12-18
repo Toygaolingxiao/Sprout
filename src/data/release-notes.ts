@@ -1,6 +1,14 @@
-export const APP_VERSION = '1.20.0';
+export const APP_VERSION = '1.21.0';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.21.0',
+    date: '2026-12-18',
+    items: [
+      '観測粒度を拡張：項目別チェック熱度、ステージ/月別/テーマ別閲覧、検索キーワード、商家別アフィリエイト、言語・再訪分布、期間比較を統計APIに追加',
+      'プライバシーポリシーの匿名アクセスログ説明を三言語で更新',
+    ],
+  },
   {
     version: '1.20.0',
     date: '2026-12-18',

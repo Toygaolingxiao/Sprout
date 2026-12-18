@@ -249,7 +249,7 @@ export const PRIVACY_COPY: Record<LegalLocale, LegalDocumentCopy> = {
         title: '2. アクセス解析・広告',
         paragraphs: [
           '本サービスは、利用状況の把握のために Vercel Analytics を、広告配信のために Google AdSense を利用しています。これらの事業者は、Cookie 等を用いてアクセス情報を取得する場合があります。取得情報の取り扱いは各事業者のプライバシーポリシーに従います。',
-          'あわせて、改善のための匿名アクセスログ（閲覧ページ、参照元ドメイン、表示言語、セッション内のランダムID等。IPアドレスや個人を特定する情報は保存しません）を運営者の管理するデータベースに記録します。Google Analytics は、広告表示に同意いただいた場合にのみ読み込まれます。',
+          'あわせて、改善のための匿名アクセスログ（閲覧ページとその種別、チェックした項目、検索キーワード（40文字まで）、共有・アフィリエイトクリックの種別、参照元ドメイン、表示言語、再訪の目安、セッション内のランダムID等。IPアドレスや個人を特定する情報は保存しません）を運営者の管理するデータベースに記録します。Google Analytics は、広告表示に同意いただいた場合にのみ読み込まれます。',
           'アフィリエイトリンクを経由して外部サイトへ移動した場合、そのサイトのプライバシーポリシーが適用されます。',
         ],
       },
@@ -288,7 +288,7 @@ export const PRIVACY_COPY: Record<LegalLocale, LegalDocumentCopy> = {
         title: '2. Analytics and advertising',
         paragraphs: [
           'We use Vercel Analytics to understand usage and Google AdSense for advertising. These providers may collect access information using cookies and similar technologies, handled under their own privacy policies.',
-          'We also keep an anonymous access log for improvement (page viewed, referrer domain, display language, a random per-session ID; no IP addresses or identifying information) in a database we operate. Google Analytics loads only if you consent to ad display.',
+          'We also keep an anonymous access log for improvement (page viewed and its type, checklist items toggled, search keywords up to 40 characters, share/affiliate click types, referrer domain, display language, a coarse returning-visitor bucket, a random per-session ID; no IP addresses or identifying information) in a database we operate. Google Analytics loads only if you consent to ad display.',
           'When you follow an affiliate link to an external site, that site\'s privacy policy applies.',
         ],
       },
@@ -327,7 +327,7 @@ export const PRIVACY_COPY: Record<LegalLocale, LegalDocumentCopy> = {
         title: '2. 访问分析与广告',
         paragraphs: [
           '本服务使用 Vercel Analytics 了解使用情况，使用 Google AdSense 投放广告。这些服务商可能通过 Cookie 等收集访问信息，其处理遵循各自的隐私政策。',
-          '此外，为改进服务，本服务会在运营方管理的数据库中记录匿名访问日志（浏览页面、来源域名、显示语言、会话内随机 ID 等；不保存 IP 地址或可识别个人的信息）。Google Analytics 仅在您同意展示广告时加载。',
+          '此外，为改进服务，本服务会在运营方管理的数据库中记录匿名访问日志（浏览页面及其类型、勾选的条目、搜索关键词（最多40字）、分享/联盟点击类型、来源域名、显示语言、回访档位、会话内随机 ID 等；不保存 IP 地址或可识别个人的信息）。Google Analytics 仅在您同意展示广告时加载。',
           '通过联盟链接前往外部网站时，适用该网站的隐私政策。',
         ],
       },

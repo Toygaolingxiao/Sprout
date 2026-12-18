@@ -7,14 +7,16 @@
  * somme-commons `access_events` table (project='sprout'). The session id is
  * a random value kept in sessionStorage only — no cookie, no IP/UA, no
  * personal data. Meta carries at most the referrer host, page language and
- * whether the URL had a query string.
+ * whether the URL had a query string, page language, and a coarse
+ * returning-visitor bucket (the first-visit date stays on-device).
  */
 
 export type AccessEvent =
   | 'page_view'
   | 'affiliate_click'
   | 'share_click'
-  | 'checklist_toggle';
+  | 'checklist_toggle'
+  | 'search';
 
 type MetaValue = string | number | boolean | null;
 export type AccessMeta = Record<string, MetaValue | undefined>;
@@ -67,11 +69,47 @@ function referrerHost(): string | null {
   }
 }
 
+const FIRST_SEEN_KEY = 'sprout_first_seen';
+
+/**
+ * Returning-visitor bucket from a locally stored first-visit date.
+ * Only the coarse bucket leaves the device, never the date itself.
+ */
+function returningBucket(): string {
+  try {
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+    const stored = localStorage.getItem(FIRST_SEEN_KEY);
+    if (!stored) {
+      localStorage.setItem(FIRST_SEEN_KEY, today.toISOString().slice(0, 10));
+      return 'new';
+    }
+    const first = new Date(`${stored}T00:00:00`);
+    if (Number.isNaN(first.getTime())) return 'new';
+    const days = Math.floor((today.getTime() - first.getTime()) / 86_400_000);
+    if (days <= 0) return 'new';
+    if (days === 1) return '1d';
+    if (days <= 7) return '2-7d';
+    if (days <= 30) return '8-30d';
+    return '31d+';
+  } catch {
+    return 'new';
+  }
+}
+
+function pageLang(): string | null {
+  const seg = window.location.pathname.split('/')[1];
+  if (seg === 'ja' || seg === 'zh' || seg === 'en') return seg;
+  const lang = (document.documentElement.lang || '').slice(0, 2);
+  return lang === 'ja' || lang === 'zh' || lang === 'en' ? lang : null;
+}
+
 function baseMeta(): AccessMeta {
   return {
     referrer_host: referrerHost(),
-    lang: (document.documentElement.lang || navigator.language || '').slice(0, 16) || null,
+    lang: pageLang(),
     has_query: Boolean(window.location.search),
+    returning: returningBucket(),
   };
 }
 

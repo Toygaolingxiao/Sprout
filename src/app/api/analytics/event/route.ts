@@ -17,8 +17,28 @@ const ALLOWED_EVENTS = new Set([
   'affiliate_click',
   'share_click',
   'checklist_toggle',
+  'search',
 ]);
-const MAX_META_KEYS = 12;
+/** Meta whitelist: anything not listed here is dropped server-side. */
+const ALLOWED_META_KEYS = new Set([
+  'referrer_host',
+  'lang',
+  'has_query',
+  'returning',
+  'page_type',
+  'stage',
+  'month',
+  'topic',
+  'slug',
+  'merchant',
+  'item',
+  'category',
+  'checked',
+  'method',
+  'target',
+  'query',
+  'results',
+]);
 const MAX_META_STRING = 120;
 
 type MetaValue = string | number | boolean | null;
@@ -27,14 +47,16 @@ function sanitizeMeta(input: unknown): Record<string, MetaValue> {
   if (!input || typeof input !== 'object' || Array.isArray(input)) return {};
   const out: Record<string, MetaValue> = {};
   for (const [key, value] of Object.entries(input as Record<string, unknown>)) {
-    if (Object.keys(out).length >= MAX_META_KEYS) break;
-    const safeKey = key.slice(0, 40);
+    if (!ALLOWED_META_KEYS.has(key)) continue;
+    const safeKey = key;
     if (value === null || typeof value === 'boolean') {
       out[safeKey] = value;
     } else if (typeof value === 'number' && Number.isFinite(value)) {
       out[safeKey] = value;
     } else if (typeof value === 'string') {
-      out[safeKey] = value.slice(0, MAX_META_STRING);
+      // Search terms get the tightest cap; contact-like input is dropped.
+      if (safeKey === 'query' && (/@/.test(value) || /\d{7,}/.test(value))) continue;
+      out[safeKey] = value.slice(0, safeKey === 'query' ? 40 : MAX_META_STRING);
     }
   }
   return out;
