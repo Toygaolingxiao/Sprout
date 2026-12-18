@@ -39,11 +39,12 @@ export function CategoryFilter({ value, onChange }: CategoryFilterProps) {
           onKeyDown={(e: React.KeyboardEvent) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onChange(cat.id); } }}
           style={
             value === cat.id
-              ? { backgroundColor: cat.color, borderColor: cat.color }
-              : { borderColor: cat.color, color: cat.color }
+              ? { backgroundColor: cat.color, borderColor: cat.color, color: '#fff' }
+              : undefined
           }
           onClick={() => onChange(cat.id)}
         >
+          <span aria-hidden className="mr-1.5 size-2 rounded-full" style={{ backgroundColor: value === cat.id ? '#fff' : cat.color }} />
           {t(`category.${cat.id}` as TranslationKey)}
         </Badge>
       ))}

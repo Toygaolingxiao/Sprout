@@ -61,7 +61,7 @@ export function ShareButtons({ path, title, compact = false }: ShareButtonsProps
 
   return (
     <div className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:items-center">
-      <Button type="button" size="sm" className="min-h-11 justify-center" onClick={handleShare}>
+      <Button type="button" size="sm" variant="secondary" className="min-h-11 justify-center" onClick={handleShare}>
         <Share2 size={14} aria-hidden="true" /> {t('content.share')}
       </Button>
       <Button type="button" size="sm" variant="outline" className="min-h-11 justify-center" onClick={handleCopy}>

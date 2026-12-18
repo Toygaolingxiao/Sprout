@@ -128,9 +128,9 @@ export function ChecklistItems({ items, showStage = false, showSponsorLinks = tr
       {hasDangerItem && (
         <Link
           href={lpDanger}
-          className="mt-4 flex items-center gap-2 rounded-xl border border-red-300 bg-red-50 px-4 py-3 text-sm font-medium text-red-800 transition-shadow hover:shadow-md dark:bg-red-950/30 dark:text-red-200"
+          className="card-lift mt-4 flex items-center gap-2 rounded-2xl border border-[#e5c4ae] bg-[var(--warm-soft)] px-4 py-3 text-sm font-semibold text-[#8a3b22] dark:border-orange-900/60 dark:text-orange-200"
         >
-          <TriangleAlert size={17} className="flex-shrink-0 text-red-600" aria-hidden="true" /> {t('content.dangerCta')} ›
+          <TriangleAlert size={17} className="flex-shrink-0 text-[#b34a2e]" aria-hidden="true" /> {t('content.dangerCta')} ›
         </Link>
       )}
 
@@ -145,14 +145,14 @@ export function ChecklistItems({ items, showStage = false, showSponsorLinks = tr
       ) : (
         grouped.map(({ cat, groupItems }) => (
           <section key={cat.id} className="mt-8">
-            <h2 className="mb-3 flex items-center gap-2 text-base font-bold">
+            <h2 className="mb-3 flex items-center gap-2.5 text-base font-bold">
               <span
                 aria-hidden
-                className="size-2.5 rounded-full"
+                className="h-5 w-1.5 rounded-full"
                 style={{ backgroundColor: cat.color }}
               />
               {t(`category.${cat.id}` as TranslationKey)}
-              <span className="text-xs font-normal text-muted-foreground">
+              <span className="num rounded-full bg-muted px-2 py-0.5 text-[11px] font-semibold text-muted-foreground">
                 {groupItems.length}
               </span>
             </h2>
@@ -209,7 +209,7 @@ function ChecklistItemCard({
       id={itemAnchorId(item.id)}
       className={`scroll-mt-56 rounded-xl border transition-all target:ring-2 target:ring-primary/60 ${
         isDanger && !completed
-          ? 'border-red-300 bg-red-50/60 shadow-[var(--shadow-card)] dark:bg-red-950/20'
+          ? 'border-[#e5c4ae] bg-[var(--warm-soft)]/60 shadow-[var(--shadow-card)] dark:border-orange-900/60'
           : completed
             ? 'border-primary/15'
             : 'bg-card shadow-[var(--shadow-card)]'
@@ -224,7 +224,7 @@ function ChecklistItemCard({
         <Checkbox
           checked={completed}
           onCheckedChange={() => toggleCompleted(item.id)}
-          className="mt-0.5 size-6 rounded-md"
+          className={`mt-0.5 size-6 rounded-lg ${completed ? "check-pop" : ""}`}
           aria-label={title}
         />
         <div className="min-w-0 flex-1">
@@ -236,7 +236,7 @@ function ChecklistItemCard({
               {title}
             </h3>
             {category && (
-              <Badge variant="outline" className="gap-1 px-1.5 py-0.5 text-[11px] text-foreground">
+              <Badge variant="outline" className="gap-1 border-transparent px-2 py-0.5 text-[11px] font-semibold text-foreground" style={{ backgroundColor: `color-mix(in srgb, ${category.color} 13%, transparent)` }}>
                 <span
                   aria-hidden
                   className="size-2 rounded-full"

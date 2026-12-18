@@ -30,19 +30,20 @@ export function MonthsIndex({ monthIds }: Pick<ContentIndexProps, 'monthIds'>) {
           </p>
         )}
       </div>
-      <div className="grid gap-3">
+      <div className="relative grid gap-3 before:absolute before:bottom-6 before:left-[19px] before:top-6 before:w-0.5 before:rounded before:bg-gradient-to-b before:from-[var(--brand-leaf)]/50 before:via-[var(--warm)]/40 before:to-[var(--stage-childcare)]/50 sm:before:left-[23px]">
         {MONTHS.map((month) => {
           const items = monthIds[month.slug] ?? [];
           const done = items.filter((id) => local.completed[id]).length;
           const isCurrent = month.slug === currentSlug;
           return (
-            <Link key={month.slug} href={lp(`/months/${month.slug}`)}>
+            <Link key={month.slug} href={lp(`/months/${month.slug}`)} className="relative block">
               <Card
-                className={`transition-shadow hover:shadow-md ${
-                  isCurrent ? 'ring-2 ring-primary/50' : ''
+                className={`card-lift ml-10 sm:ml-12 ${
+                  isCurrent ? 'border-[var(--warm)] ring-2 ring-[var(--warm)]/40' : ''
                 }`}
               >
-                <CardContent className="flex items-center gap-3">
+                <span aria-hidden className={`absolute left-2.5 top-1/2 z-10 size-4 -translate-y-1/2 rounded-full border-[3px] border-background sm:left-3.5 ${isCurrent ? 'bg-[var(--warm)] ring-4 ring-[var(--warm)]/25' : done === items.length && items.length > 0 ? 'bg-primary' : 'bg-muted-foreground/40'}`} />
+                  <CardContent className="flex items-center gap-3">
                   <div className="min-w-0 flex-1">
                     <div className="flex flex-wrap items-center gap-2">
                       <p className="font-semibold">
@@ -56,7 +57,7 @@ export function MonthsIndex({ monthIds }: Pick<ContentIndexProps, 'monthIds'>) {
                         value={items.length > 0 ? (done / items.length) * 100 : 0}
                         className="h-1.5 flex-1"
                       />
-                      <span className="w-14 text-right text-xs text-muted-foreground">
+                      <span className="num w-14 text-right text-xs font-medium text-muted-foreground">
                         {done}/{items.length}
                       </span>
                     </div>

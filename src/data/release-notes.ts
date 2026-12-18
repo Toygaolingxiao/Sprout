@@ -1,6 +1,15 @@
-export const APP_VERSION = '1.18.1';
+export const APP_VERSION = '1.19.0';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.19.0',
+    date: '2026-12-18',
+    items: [
+      'デザインシステムを導入：深緑＋暖色アクセント、ステージ別カラー、カテゴリ色の統一',
+      'ホームのヒーローに葉の装飾、月別ガイドをタイムライン表示に、危険サイン案内を暖色に',
+      'カードのホバー・チェック時の微アニメーションとダークモードのブランドカラー対応',
+    ],
+  },
   {
     version: '1.18.0',
     date: '2026-12-18',

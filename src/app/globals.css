@@ -57,6 +57,16 @@
   /* Design tokens (content-first redesign) */
   --shadow-card: 0 1px 2px oklch(0.25 0.02 50 / 0.05), 0 4px 16px oklch(0.25 0.02 50 / 0.05);
   --shadow-raised: 0 2px 4px oklch(0.25 0.02 50 / 0.06), 0 12px 32px oklch(0.25 0.02 50 / 0.10);
+  /* Sprout design system v1.19: deep green + warm clay + sand */
+  --brand-deep: #1e5631;
+  --brand-leaf: #57a639;
+  --warm: #c96f4a;
+  --warm-soft: #f7e8dd;
+  --sand: #f5efe3;
+  --stage-prenatal: #2f7d32;
+  --stage-pregnancy: #c96f4a;
+  --stage-postpartum: #5b7a99;
+  --stage-childcare: #b97e2c;
 }
 
 [data-font-size="small"] {
@@ -303,14 +313,14 @@
 }
 
 .dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
+  --background: oklch(0.16 0.02 150);
+  --foreground: oklch(0.95 0.01 120);
+  --card: oklch(0.205 0.022 150);
+  --card-foreground: oklch(0.95 0.01 120);
+  --popover: oklch(0.205 0.022 150);
+  --popover-foreground: oklch(0.95 0.01 120);
+  --primary: oklch(0.72 0.15 145);
+  --primary-foreground: oklch(0.18 0.03 150);
   --secondary: oklch(0.269 0 0);
   --secondary-foreground: oklch(0.985 0 0);
   --muted: oklch(0.269 0 0);
@@ -334,9 +344,10 @@
   --sidebar-accent-foreground: oklch(0.985 0 0);
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.556 0 0);
-  --theme-gradient-from: oklch(0.18 0 0);
-  --theme-gradient-via: oklch(0.16 0 0);
-  --theme-gradient-to: oklch(0.14 0 0 / 50%);
+  --theme-gradient-from: oklch(0.22 0.04 150);
+  --theme-gradient-via: oklch(0.19 0.03 150);
+  --theme-gradient-to: oklch(0.17 0.02 90 / 60%);
+  --warm-soft: oklch(0.28 0.05 45);
   --theme-completed-bg: oklch(0.22 0 0 / 40%);
   --theme-completed-border: oklch(0.30 0 0 / 50%);
   --theme-tip-bg: oklch(0.22 0.01 80 / 70%);
@@ -388,3 +399,9 @@
   mask-image: linear-gradient(to right, black 85%, transparent 100%);
   -webkit-mask-image: linear-gradient(to right, black 85%, transparent 100%);
 }
+/* Design system utilities (v1.19) */
+.card-lift { transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
+.card-lift:hover { transform: translateY(-2px); box-shadow: var(--shadow-raised); }
+.num { font-variant-numeric: tabular-nums; }
+@keyframes check-pop { 0% { transform: scale(.6); } 60% { transform: scale(1.15); } 100% { transform: scale(1); } }
+.check-pop { animation: check-pop .25s ease; }
