@@ -1,6 +1,6 @@
 /**
  * Client-safe content definitions (month/topic metadata + date helpers).
- * Split from lib/content.ts so client components don't bundle the 132-item
+ * Split from lib/content.ts so client components don't bundle the 150-item
  * template dataset or the trilingual task dictionaries.
  */
 
@@ -155,6 +155,9 @@ export const DANGER_SIGN_IDS = [
   'postpartum-13', // パタニティブルー
   'postpartum-10', // 産後の体の回復（異常な出血は受診）
   'postpartum-11', // 授乳・ミルク（乳腺炎の発熱）
+  'pregnancy-56', // 切迫早産のサイン
+  'postpartum-28', // 夜間・休日の小児救急（#8000）
+  'childcare-28', // 安全な睡眠環境（SIDS・窒息予防）
 ] as const;
 
 export const TOPICS: TopicDef[] = [

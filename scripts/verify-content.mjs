@@ -2,7 +2,7 @@
 /**
  * Content reconciliation for the content-first redesign.
  * Parses src/data/seed/templates.ts and src/lib/content-defs.ts as text and
- * verifies: 132 templates, unique stable ids, month grouping covers the
+ * verifies: 150 templates, unique stable ids, month grouping covers the
  * documented口径 with no empty month page, danger-sign ids all exist,
  * topic counts match category counts.
  */
@@ -31,7 +31,7 @@ function check(name, condition, detail = '') {
   if (!condition) failures += 1;
 }
 
-check('template total is 132', items.length === 132, `got ${items.length}`);
+check('template total is 150', items.length === 150, `got ${items.length}`);
 check('ids are unique', new Set(items.map((i) => i.id)).size === items.length);
 
 const stageCounts = {};
@@ -130,8 +130,8 @@ for (const i of items) {
     console.log(`  en missing: ${i.id} ${i.stage}/${i.sort}`);
   }
 }
-check('zh translations cover all 132 titles', zhMissing === 0, `${zhMissing} missing`);
-check('en translations cover all 132 items', enMissing === 0, `${enMissing} missing`);
+check('zh translations cover all titles', zhMissing === 0, `${zhMissing} missing`);
+check('en translations cover all items', enMissing === 0, `${enMissing} missing`);
 
 if (failures > 0) {
   console.error(`\n${failures} check(s) failed`);

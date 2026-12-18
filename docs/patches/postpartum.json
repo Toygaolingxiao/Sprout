@@ -1,0 +1,453 @@
+{
+  "updates": {
+    "postpartum-1": {
+      "description": "出生日から14日以内に市区町村へ出生届を提出します",
+      "tips": "・出生届は出生日から14日以内が期限で、遅れると過料の対象になる場合があります\n・届出先は本籍地、届出人の所在地、出生地のいずれかの市区町村窓口です\n・病院で記入された出生証明書と母子健康手帳を持参し、名前の漢字を確認します\n・同じ窓口で児童手当、医療費助成、マイナンバーカードの案内を受けられます\n・名前が未定なら追完届も可能ですが、後日の手続きが増えるため避けましょう\n・母親の休養のため、届出は夫が担当し、必要書類を事前に電話で確認します\n・出典：法務省、2026年12月確認。受付方法は自治体により異なる場合があります",
+      "zh": {
+        "title": "提交出生届",
+        "description": "在出生后14天内向市区町村提交出生届。",
+        "tips": "• 出生届的期限为出生后14天内，逾期可能被处以罚款。\n• 提交地点为户籍地、申报人所在地或出生地任一市区町村窗口。\n• 携带医院填写的出生证明书和母子健康手册，并核对名字的汉字。\n• 可在同一窗口咨询儿童津贴、医疗费补助和个人编号卡的办理。\n• 名字未定可后补申报，但会增加后续手续，应尽量避免。\n• 为让母亲休息，由丈夫负责申报，并事先电话确认所需材料。\n• 来源：法务省，2026年12月确认。受理方式可能因自治体而异。"
+      },
+      "en": {
+        "title": "Submit the birth registration",
+        "description": "Submit the birth registration to a municipality within 14 days of birth.",
+        "tips": "- The deadline is within 14 days of birth; late filing may result in a fine.\n- File at the municipality of your registered domicile, the notifier's address, or the place of birth.\n- Bring the birth certificate completed by the hospital and the Maternal and Child Health Handbook, and check the kanji in the name.\n- Ask at the same counter about the Child Allowance, medical subsidies, and the My Number card.\n- A supplementary filing is possible if the name is undecided, but avoid the extra procedure if you can.\n- The father should handle filing so the mother can rest, and confirm required documents by phone in advance.\n- Source: Ministry of Justice, checked December 2026. Procedures may vary by municipality."
+      }
+    },
+    "postpartum-2": {
+      "description": "出生後すぐに、赤ちゃんを親の健康保険の扶養に入れます",
+      "tips": "・保険証がないと1か月健診などでいったん全額自己負担になる場合があります\n・社会保険は勤務先へ被扶養者（異動）届、国民健康保険は市区町村へ加入届を出します\n・国民健康保険の届出は原則14日以内、社会保険も出生後速やかに手続きします\n・どちらの扶養に入れるかは収入や加入保険の基準で決まるため勤務先に確認します\n・加入後はマイナ保険証の利用登録や資格確認書の交付状況を確認します\n・証明が間に合わない受診は、領収書を保管し後日の精算方法を保険者に聞きます\n・夫の保険に入れる場合は夫が勤務先へ提出し、進捗を共有します\n・出典：協会けんぽ等、2026年12月確認。加入保険により異なる場合があります",
+      "zh": {
+        "title": "为宝宝加入健康保险",
+        "description": "出生后尽快将宝宝加入父母一方的健康保险扶养。",
+        "tips": "• 没有保险证明时，1个月健诊等可能需先全额自费。\n• 社会保险向工作单位提交被扶养者变更届；国民健康保险向市区町村提交加入届。\n• 国民健康保险原则上14天内申报，社会保险也应在出生后尽快办理。\n• 加入哪一方的扶养取决于收入和保险机构标准，请向工作单位确认。\n• 加入后确认个人编号保险证的利用登记或资格确认书的交付情况。\n• 证明未到时就医请保管收据，并向保险机构询问事后结算方法。\n• 如加入丈夫的保险，由丈夫向单位提交并同步进度。\n• 来源：协会健保等，2026年12月确认。可能因加入的保险而异。"
+      },
+      "en": {
+        "title": "Enroll your baby in health insurance",
+        "description": "Add your baby as a dependent to a parent's health insurance soon after birth.",
+        "tips": "- Without proof of insurance, you may have to pay in full at the one-month checkup and claim later.\n- For employee insurance, file a dependent change notice with the employer; for National Health Insurance, file with the municipality.\n- National Health Insurance is in principle within 14 days; employee insurance should also be filed promptly after birth.\n- Which parent's plan applies depends on income and insurer rules, so confirm with the employer.\n- After enrollment, check My Number insurance registration or delivery of the eligibility certificate.\n- If you see a doctor before proof arrives, keep receipts and ask the insurer how to claim repayment.\n- If the baby joins the father's plan, he files with his employer and shares progress.\n- Source: Japan Health Insurance Association and others, checked December 2026. Rules vary by insurer."
+      }
+    },
+    "postpartum-3": {
+      "description": "自治体の子ども医療費助成を、健康保険加入後に申請します",
+      "tips": "・医療費助成は自治体ごとの制度で、全国一律に無料ではありません\n・対象年齢、所得制限、自己負担の有無は住んでいる市区町村により異なります\n・赤ちゃんの健康保険加入後、市区町村窓口やオンラインで医療証を申請します\n・申請が遅れるとさかのぼって助成されない場合があるため出生後速やかに出します\n・受診時は医療証とマイナ保険証または資格確認書を提示します\n・引っ越しや保険変更の際は、医療証の再申請や返却が必要か確認します\n・夫は保険加入の完了を待たず、申請書類と期限を先に調べておきます\n・出典：こども家庭庁、2026年12月確認。自治体により異なる制度です",
+      "zh": {
+        "title": "申请婴幼儿医疗费补助（マル乳）",
+        "description": "加入健康保险后，申请自治体的儿童医疗费补助。",
+        "tips": "• 医疗费补助是各自治体的制度，并非全国统一免费。\n• 对象年龄、收入限制和是否自付因居住的市区町村而异。\n• 宝宝加入健康保险后，通过市区町村窗口或线上申请医疗证。\n• 申请太晚可能无法追溯补助，应在出生后尽快提交。\n• 就诊时出示医疗证和个人编号保险证或资格确认书。\n• 搬家或保险变更时，确认是否需重新申请或归还医疗证。\n• 丈夫不要等保险办完，先查好申请材料和期限。\n• 来源：儿童家庭厅，2026年12月确认。该制度因自治体而异。"
+      },
+      "en": {
+        "title": "Apply for child medical expense subsidies",
+        "description": "Apply for your municipality's child medical subsidy after insurance enrollment.",
+        "tips": "- Medical subsidies are municipal programs; care is not uniformly free nationwide.\n- Eligible age, income limits, and copayments vary by the municipality where you live.\n- After the baby is insured, apply for the medical certificate at the municipal counter or online.\n- Late applications may not be covered retroactively, so apply soon after birth.\n- Show the medical certificate and My Number insurance card or eligibility certificate at visits.\n- When moving or changing insurance, check whether you must reapply or return the certificate.\n- The father should research documents and deadlines before insurance enrollment is complete.\n- Source: Children and Families Agency, checked December 2026. Programs vary by municipality."
+      }
+    },
+    "postpartum-4": {
+      "description": "出生翌日から15日以内に児童手当を申請します",
+      "tips": "・児童手当は出生翌日から15日以内の申請が原則で、月末出生でも特例があります\n・申請が遅れた月の分は原則受け取れないため、里帰り中でも住民地で申請します\n・金額は3歳未満が月15,000円、3歳から高校生年代までが月10,000円です\n・第3子以降は月30,000円で、所得制限はありません\n・支給は原則、偶数月に前2か月分が申請者名義の口座へ振り込まれます\n・公務員は勤務先、それ以外は住民票のある市区町村へ申請します\n・夫が申請者になる場合は口座と必要書類をそろえ、期限内に提出します\n・出典：こども家庭庁、2026年12月確認。手続きは自治体により異なる場合があります",
+      "zh": {
+        "title": "申请儿童津贴（児童手当）",
+        "description": "在出生次日起15天内申请儿童津贴。",
+        "tips": "• 儿童津贴原则上在出生次日起15天内申请，月末出生也有特例。\n• 迟申请月份的津贴原则上无法领取，即使回娘家也要在住民地申请。\n• 金额为未满3岁每月15,000日元，3岁至高中生年龄每月10,000日元。\n• 第3个孩子起每月30,000日元，且没有收入限制。\n• 原则上在偶数月将前2个月的津贴汇入申请者名义账户。\n• 公务员向工作单位申请，其他人向住民票所在市区町村申请。\n• 如由丈夫申请，备齐账户和材料并在期限内提交。\n• 来源：儿童家庭厅，2026年12月确认。手续可能因自治体而异。"
+      },
+      "en": {
+        "title": "Apply for the Child Allowance",
+        "description": "Apply for the Child Allowance within 15 days from the day after birth.",
+        "tips": "- Apply within 15 days from the day after birth; a special rule covers births at month-end.\n- Months missed by late application are generally not paid, so apply in your municipality of residence even during a hometown stay.\n- The amount is JPY 15,000 per month under age 3 and JPY 10,000 from age 3 through high-school age.\n- From the third child it is JPY 30,000 per month, with no income limit.\n- Payment is generally made in even-numbered months for the previous two months to the applicant's account.\n- Public servants apply through their employer; others apply to their municipality of residence.\n- If the father is the applicant, he prepares the account details and documents and files on time.\n- Source: Children and Families Agency, checked December 2026. Procedures may vary by municipality."
+      }
+    },
+    "postpartum-5": {
+      "title": "出産育児一時金の差額がある場合に申請する",
+      "description": "出産費用が一時金より少ない場合だけ、差額を請求します",
+      "tips": "・差額申請は全員に必要な手続きではなく、条件に当てはまる場合だけ行います\n・直接支払制度で出産費用が一時金50万円未満だった場合に差額を受け取れます\n・産科医療補償制度未加入施設などでは一時金が48.8万円の場合があります\n・費用が一時金を超えた場合は、差額を医療機関へ支払う側になります\n・請求先は加入している健康保険で、期限は出産日の翌日から2年以内です\n・領収・明細書と直接支払制度の合意書の写しなど、必要書類を確認します\n・夫は退院時の明細を保管し、差額の有無を二人で確認します\n・出典：協会けんぽ、2026年12月確認。加入保険により異なる場合があります",
+      "zh": {
+        "title": "如有差额，申请生育育儿一次性补助的差额",
+        "description": "仅当分娩费用低于一次性补助时，才申请差额。",
+        "tips": "• 差额申请不是所有人都需要的手续，仅在符合条件时办理。\n• 使用直接支付制度且分娩费用低于50万日元补助时，可领取差额。\n• 在未加入产科医疗补偿制度的机构等，补助可能为48.8万日元。\n• 费用超过补助时，则需向医疗机构支付差额。\n• 向加入的健康保险机构申请，期限为分娩次日起2年内。\n• 确认收据明细和直接支付制度同意书复印件等所需材料。\n• 丈夫保管出院明细，并与妻子一起确认是否有差额。\n• 来源：协会健保，2026年12月确认。可能因加入的保险而异。"
+      },
+      "en": {
+        "title": "Claim the childbirth lump-sum difference, if any",
+        "description": "Claim a difference only when delivery costs were below the lump sum.",
+        "tips": "- This is not a procedure everyone needs; it applies only when the conditions are met.\n- Under direct payment, you can receive the difference if delivery costs were below the JPY 500,000 lump sum.\n- At facilities not in the obstetric compensation scheme, the lump sum may be JPY 488,000.\n- If costs exceeded the lump sum, you pay the difference to the medical facility.\n- Claim from your health insurer within two years from the day after delivery.\n- Check required documents such as the itemized receipt and a copy of the direct-payment agreement.\n- The father keeps the discharge statement and checks with the mother whether a difference exists.\n- Source: Japan Health Insurance Association, checked December 2026. Rules vary by insurer."
+      }
+    },
+    "postpartum-6": {
+      "description": "母親の育児休業給付金と上乗せ給付の条件を確認します",
+      "tips": "・雇用保険の被保険者が育休を取る場合、休業開始から180日目まで賃金の67％が目安です\n・181日目以降は50％で、上限・下限があるため全員が同じ手取りにはなりません\n・初回申請は原則、育休開始から4か月以内に事業主経由でハローワークへ行います\n・その後も原則2か月ごとに申請が必要で、勤務先の担当者と日程を共有します\n・出生後休業支援給付金は、夫婦とも対象期間に14日以上休むなどの条件で13％上乗せされます\n・上乗せは最大28日分で、67％と合わせて80％になる場合があります\n・夫の休み方が上乗せ条件に関わるため、取得日数を夫婦で早めに決めます\n・出典：厚生労働省、2026年12月確認。加入保険・勤務先により異なる場合があります",
+      "zh": {
+        "title": "准备申请育儿休业给付金",
+        "description": "确认母亲的育儿休业给付金和加发条件。",
+        "tips": "• 参加雇用保险者休育儿假时，休业开始后180天内约为工资的67%。\n• 第181天起为50%，且有上下限，并非所有人到手金额相同。\n• 首次申请原则上在育儿假开始后4个月内，经单位向公共职业安定所提交。\n• 之后原则上每2个月申请一次，与单位负责人共享日程。\n• 出生后休业支援给付金在夫妻双方于对象期间各休14天以上等条件下加发13%。\n• 加发最多28天，可能与67%合计达到80%。\n• 丈夫的休假方式关系到加发条件，夫妻应尽早决定天数。\n• 来源：厚生劳动省，2026年12月确认。可能因保险和单位而异。"
+      },
+      "en": {
+        "title": "Prepare to apply for childcare leave benefits",
+        "description": "Check the mother's childcare leave benefits and the top-up conditions.",
+        "tips": "- For employment-insurance members on childcare leave, benefits are about 67% of wages for the first 180 days.\n- From day 181 the rate is 50%, with caps and floors, so take-home amounts differ.\n- The first application is in principle filed via the employer to Hello Work within four months of leave starting.\n- Further applications are generally needed every two months; share the schedule with your employer contact.\n- The post-birth leave support benefit adds 13% when both parents take at least 14 days in the eligible period, among other conditions.\n- The top-up covers up to 28 days and may bring the total to 80% with the 67% benefit.\n- The father's leave affects eligibility, so decide the number of days together early.\n- Source: Ministry of Health, Labour and Welfare, checked December 2026. Rules vary by insurer and employer."
+      }
+    },
+    "postpartum-7": {
+      "description": "父親の産後パパ育休と給付金、上乗せ条件を確認します",
+      "tips": "・産後パパ育休は出生後8週間以内に最大28日まで、2回に分けて取得できます\n・通常の育児休業とは別枠で、申出は原則、開始の2週間前までに行います\n・給付金は賃金の67％が目安で、上限・下限があります\n・出生後休業支援給付金は、夫婦とも対象期間に14日以上休むなどの条件で13％上乗せされます\n・上乗せは最大28日分で、配偶者の就業状況などによる例外もあります\n・社会保険料免除の扱いは休業時期や日数で変わるため勤務先に確認します\n・夫は引継ぎと取得日程を早めに上司へ相談し、母親の休息に合わせて設計します\n・出典：厚生労働省、2026年12月確認。加入保険・勤務先により異なる場合があります",
+      "zh": {
+        "title": "申请育儿休业给付金（父亲）",
+        "description": "确认父亲的产后爸爸育儿假、给付金和加发条件。",
+        "tips": "• 产后爸爸育儿假可在出生后8周内最多休28天，并可分2次取得。\n• 它与普通育儿假分开计算，原则上需在开始前2周提出。\n• 给付金约为工资的67%，且有上下限。\n• 出生后休业支援给付金在夫妻双方于对象期间各休14天以上等条件下加发13%。\n• 加发最多28天，配偶就业状况等也可能适用例外。\n• 社会保险费免除因休假时期和天数而异，请向单位确认。\n• 丈夫尽早与上司商量交接和日程，并配合母亲休息来安排。\n• 来源：厚生劳动省，2026年12月确认。可能因保险和单位而异。"
+      },
+      "en": {
+        "title": "Apply for childcare leave benefits (father)",
+        "description": "Check paternity leave, benefits, and top-up conditions for fathers.",
+        "tips": "- Post-birth paternity leave allows up to 28 days within eight weeks of birth, split into two periods.\n- It is separate from regular childcare leave and is in principle requested at least two weeks before it starts.\n- Benefits are about 67% of wages, with caps and floors.\n- The post-birth leave support benefit adds 13% when both parents take at least 14 days in the eligible period, among other conditions.\n- The top-up covers up to 28 days, with exceptions based on the spouse's work situation.\n- Social insurance premium exemption depends on timing and length, so confirm with your employer.\n- The father should discuss handover and dates with his manager early and plan around the mother's rest.\n- Source: Ministry of Health, Labour and Welfare, checked December 2026. Rules vary by insurer and employer."
+      }
+    },
+    "postpartum-8": {
+      "description": "出産した年の医療費を集め、翌年の確定申告に備えます",
+      "tips": "・妊婦健診や出産などの自己負担が一定額を超えると医療費控除の対象になります\n・目安は年10万円超ですが、所得が少ない場合は所得の5％超が基準になることがあります\n・出産育児一時金など保険金で補てんされた分は、対象額から差し引きます\n・通院のための交通費は対象になる場合がありますが、入院時の食事代や差額ベッド代は原則対象外です\n・領収書と医療費通知を保管し、誰の分をいくら払ったか分かるようにします\n・申告は翌年の確定申告期間に行い、e-Taxを使うと自宅から提出できます\n・夫婦分を合算できるため、収入の多い方が申告すると有利な場合があります\n・出典：国税庁、2026年12月確認。所得や加入保険により異なる場合があります",
+      "zh": {
+        "title": "准备确定申告（医疗费扣除）",
+        "description": "汇总分娩当年的医疗费，为次年确定申告做准备。",
+        "tips": "• 产检和分娩等自付费用超过一定金额时，可适用医疗费扣除。\n• 一般标准为年10万日元以上，收入较低时可能以收入的5%以上为标准。\n• 生育育儿一次性补助等保险金补偿的部分需从对象金额中扣除。\n• 就医交通费可能属于对象，但住院餐费和差额床位费原则上不属于。\n• 保管收据和医疗费通知，并记录为谁支付了多少。\n• 在次年确定申告期间申报，使用e-Tax可在家提交。\n• 夫妻费用可合并计算，由收入较高一方申报可能更有利。\n• 来源：国税厅，2026年12月确认。可能因收入和保险而异。"
+      },
+      "en": {
+        "title": "Prepare your tax return (medical expense deduction)",
+        "description": "Gather medical costs from the birth year for next year's tax return.",
+        "tips": "- Out-of-pocket costs for prenatal checkups and delivery may qualify for the medical expense deduction above a threshold.\n- The guide is over JPY 100,000 a year, or over 5% of income when income is low.\n- Amounts reimbursed by the childbirth lump sum or other benefits are subtracted.\n- Travel costs to medical visits may qualify, but hospital meals and room upgrades generally do not.\n- Keep receipts and medical expense notices, noting who each payment was for and how much.\n- File during the following year's tax return period; e-Tax lets you file from home.\n- Spouses' costs can be combined, and filing by the higher earner may be more favorable.\n- Source: National Tax Agency, checked December 2026. Results vary by income and insurer."
+      }
+    },
+    "postpartum-9": {
+      "description": "産後1か月ごろ、母子そろって健診を受けます",
+      "tips": "・母親は子宮の回復、悪露、傷、血圧などを確認し、入浴や運動再開の目安を聞きます\n・赤ちゃんは体重増加、黄疸、股関節、先天性代謝異常等検査の結果を確認します\n・授乳の悩み、避妊、次の妊娠間隔もこの健診で相談できます\n・こころの状態を確認するEPDSが行われる場合があり、正直に答えることが大切です\n・費用は自費の場合と自治体の産婦健診助成が使える場合があるため受診券を確認します\n・母子健康手帳、保険証や資格確認書、医療証、質問リストを持参します\n・夫は送迎と荷物を持ち、気になる症状を一緒に伝えます",
+      "zh": {
+        "title": "接受产后1个月健诊",
+        "description": "产后约1个月时，母子一起接受健诊。",
+        "tips": "• 母亲确认子宫恢复、恶露、伤口和血压，并询问洗澡和运动恢复的时机。\n• 宝宝确认体重增长、黄疸、髋关节和先天性代谢异常等检查结果。\n• 哺乳烦恼、避孕和下次妊娠间隔也可在本次健诊咨询。\n• 可能进行确认心理状态的EPDS，请如实作答。\n• 费用可能自费，也可能使用自治体产妇健诊补助，请确认受诊券。\n• 携带母子健康手册、保险证或资格确认书、医疗证和问题清单。\n• 丈夫负责接送和拿行李，并一起说明在意的症状。"
+      },
+      "en": {
+        "title": "Attend the one-month postpartum checkup",
+        "description": "Mother and baby attend a checkup at about one month after birth.",
+        "tips": "- The mother has uterine recovery, lochia, wounds, and blood pressure checked, and asks when bathing and exercise can resume.\n- The baby is checked for weight gain, jaundice, hips, and newborn screening results.\n- Feeding concerns, contraception, and spacing before a next pregnancy can also be discussed.\n- The EPDS may be used to check mental health; answer honestly.\n- Costs may be out of pocket or covered by a municipal postpartum checkup subsidy, so check your voucher.\n- Bring the Maternal and Child Health Handbook, insurance proof, medical certificate, and a list of questions.\n- The father handles transport and bags and helps describe any concerning symptoms."
+      }
+    },
+    "postpartum-10": {
+      "description": "産褥期は家事を減らし、母体の回復と睡眠を優先します",
+      "tips": "・産後6〜8週間は産褥期で、子宮や傷が回復する大切な時期です\n・産後3週間ごろまでは特に休み、その後も体調を見ながら少しずつ動きます\n・悪露は4〜6週間で徐々に減りますが、大量出血や発熱、強い痛みは受診します\n・重い物を持つ、長時間の家事や外出は回復を遅らせるため避けます\n・赤ちゃんが寝ている間に母親も横になり、睡眠を最優先にします\n・来客や祖父母の訪問は体調に合わせて調整し、無理な対応をしません\n・夫は家事・育児の主担当になり、母親が休める環境を守ります",
+      "zh": {
+        "title": "专心恢复产后身体",
+        "description": "产褥期减少家务，优先恢复身体和睡眠。",
+        "tips": "• 产后6至8周是产褥期，是子宫和伤口恢复的重要时期。\n• 产后约3周内尤其要休息，之后也根据身体状况逐渐活动。\n• 恶露在4至6周内逐渐减少，如大量出血、发热或剧痛应就诊。\n• 提重物、长时间做家务或外出会延缓恢复，应避免。\n• 宝宝睡觉时母亲也躺下休息，优先保证睡眠。\n• 根据身体状况调整访客和祖父母来访，不勉强应付。\n• 丈夫担任家务和育儿的主力，守护母亲休息的环境。"
+      },
+      "en": {
+        "title": "Focus on postpartum physical recovery",
+        "description": "Reduce housework during the postpartum period and prioritize recovery and sleep.",
+        "tips": "- The first six to eight weeks are the postpartum recovery period for the uterus and wounds.\n- Rest especially for about three weeks, then increase activity gradually according to how you feel.\n- Lochia usually decreases over four to six weeks; seek care for heavy bleeding, fever, or severe pain.\n- Avoid heavy lifting, long housework, and long outings, which can delay recovery.\n- Lie down when the baby sleeps and make sleep the top priority.\n- Adjust visitors and grandparents' visits to the mother's condition; do not force yourself to host.\n- The father takes the lead on housework and baby care and protects the mother's rest."
+      }
+    },
+    "postpartum-11": {
+      "description": "母乳・混合・ミルクのどれでも、母子に合う方法を選びます",
+      "tips": "・母乳、混合、ミルクのどれでも赤ちゃんは育ち、方法で母親の価値は決まりません\n・体重増加、排尿・排便、授乳回数を目安に、健診や助産師へ相談します\n・乳房のしこり、強い痛み、発熱がある場合は乳腺炎の可能性があるため早めに受診します\n・ミルクは月齢や体重に合わせた表示量を守り、調乳と哺乳瓶の衛生を徹底します\n・授乳がつらい、眠れないほど負担が大きい場合は方法の変更も選択肢です\n・夫は夜間のミルク、げっぷ出し、おむつ替え、哺乳瓶洗浄を担当します\n・困ったときは産院、助産院、自治体の産後ケアや母乳相談を利用します",
+      "zh": {
+        "title": "确立喂养方式（母乳／奶粉）",
+        "description": "母乳、混合或奶粉都可以，选择适合母子的方式。",
+        "tips": "• 母乳、混合或奶粉都能让宝宝成长，方式不决定母亲的价值。\n• 以体重增长、排尿排便和喂奶次数为参考，向健诊医生或助产师咨询。\n• 乳房有硬块、剧痛或发热时可能是乳腺炎，应尽早就诊。\n• 奶粉按月龄和体重对应的说明量冲调，并彻底做好奶瓶卫生。\n• 如哺乳很痛苦、负担大到无法睡觉，改变方式也是选项。\n• 丈夫负责夜间喂奶、拍嗝、换尿布和清洗奶瓶。\n• 有困难时利用产院、助产院、自治体产后护理或母乳咨询。"
+      },
+      "en": {
+        "title": "Establish your feeding style (breast milk or formula)",
+        "description": "Choose breast milk, mixed feeding, or formula, whichever suits mother and baby.",
+        "tips": "- Babies grow on breast milk, mixed feeding, or formula; the method does not define a mother's worth.\n- Use weight gain, urination, stools, and feeding frequency as guides and consult at checkups or with a midwife.\n- A breast lump, severe pain, or fever may indicate mastitis, so seek care early.\n- Follow formula amounts for age and weight and keep bottles and preparation hygienic.\n- If feeding is painful or so burdensome you cannot sleep, changing methods is an option.\n- The father handles night formula feeds, burping, diaper changes, and bottle washing.\n- Use the birth facility, midwifery clinic, municipal postpartum care, or breastfeeding support when needed."
+      }
+    },
+    "postpartum-12": {
+      "description": "母親の産後うつの症状と、マタニティブルーズとの違いを知ります",
+      "tips": "・産後うつは出産した方の約10〜15％にみられるとされ、珍しいものではありません\n・主な症状は気分の落ち込み、強い不安、涙、不眠、食欲低下、赤ちゃんへの無関心です\n・マタニティブルーズは産後数日に起こり2週間以内に軽くなることが多い状態です\n・症状が2週間以上続く、日常生活や育児に支障が出る場合は相談の目安です\n・発症は産後数週間から数か月後にも起こり、治療や支援で回復が期待できます\n・この項目は症状の理解が中心で、自分での確認はEPDS、パートナーの観察は別項目で確認します\n・つらさが続くときは健診を待たず、産院や保健センターへ連絡します\n・出典：日本周産期メンタルヘルス学会等、2026年12月確認。報告により幅があります",
+      "zh": {
+        "title": "了解母亲产后抑郁的信号",
+        "description": "了解母亲产后抑郁的症状，以及与产后情绪低落的区别。",
+        "tips": "• 产后抑郁据称见于约10%至15%的产妇，并不罕见。\n• 主要症状包括情绪低落、强烈不安、流泪、失眠、食欲下降和对宝宝漠不关心。\n• 产后情绪低落多发生在产后数天，通常在2周内减轻。\n• 症状持续2周以上，或影响日常生活和育儿时，应考虑咨询。\n• 也可能在产后数周至数月发病，通过治疗和支援有望恢复。\n• 本条以理解症状为主，自查见EPDS条，伴侣观察见另一条。\n• 痛苦持续时不要等健诊，联系产院或保健中心。\n• 来源：日本周产期心理健康学会等，2026年12月确认。报告数据有差异。"
+      },
+      "en": {
+        "title": "Know the signs of postpartum depression in mothers",
+        "description": "Learn the symptoms in mothers and how they differ from the baby blues.",
+        "tips": "- Postpartum depression is reported in about 10 to 15 percent of people who give birth and is not rare.\n- Main symptoms include low mood, strong anxiety, tears, insomnia, reduced appetite, and indifference toward the baby.\n- The baby blues occur in the first few days and usually ease within two weeks.\n- Seek advice if symptoms last over two weeks or interfere with daily life and baby care.\n- Onset can also occur weeks to months after birth, and treatment and support can help recovery.\n- This item focuses on symptoms; see the EPDS item for self-checking and the partner item for observation.\n- If distress continues, contact the birth facility or health center without waiting for a checkup.\n- Source: Japanese Society of Perinatal Mental Health and others, checked December 2026. Estimates vary by report."
+      }
+    },
+    "postpartum-13": {
+      "description": "父親にも起こる産後うつの症状と相談先を知ります",
+      "tips": "・父親（パートナー）にも産後うつが約10％程度みられるという報告があります\n・症状はイライラ、無気力、集中力低下、眠れない、身体の不調、飲酒量の増加などです\n・睡眠不足、経済的不安、役割の変化、夫婦関係の緊張が背景になることがあります\n・母親と同時期だけでなく、少し遅れて症状が出る場合もあります\n・「男だから我慢する」と抱え込まず、かかりつけ医や精神科、職場の相談窓口を使います\n・夫婦で睡眠を交代し、短時間でも一人の時間や友人との交流を確保します\n・自分を傷つけたい気持ちが強い場合は、すぐに119番や相談窓口へ連絡します\n・出典：日本周産期メンタルヘルス学会等、2026年12月確認。報告により幅があります",
+      "zh": {
+        "title": "留意父亲的产后抑郁",
+        "description": "了解父亲也会发生的产后抑郁症状和咨询渠道。",
+        "tips": "• 有报告称，父亲（伴侣）中约10%也会出现产后抑郁。\n• 症状包括烦躁、无力、注意力下降、失眠、身体不适和饮酒量增加等。\n• 睡眠不足、经济不安、角色变化和夫妻关系紧张可能成为背景。\n• 症状不一定与母亲同时出现，也可能稍晚出现。\n• 不要以“男人要忍耐”而独自承受，利用家庭医生、精神科或职场咨询窗口。\n• 夫妻轮流睡觉，即使短时间也要保证独处或与朋友交流的时间。\n• 如强烈想伤害自己，立即拨打119或联系咨询窗口。\n• 来源：日本周产期心理健康学会等，2026年12月确认。报告数据有差异。"
+      },
+      "en": {
+        "title": "Watch for postpartum depression in fathers",
+        "description": "Learn symptoms and support options for postpartum depression in fathers.",
+        "tips": "- Reports suggest postpartum depression occurs in about 10 percent of fathers and partners.\n- Symptoms include irritability, low energy, poor concentration, insomnia, physical complaints, and increased drinking.\n- Sleep deprivation, money worries, role changes, and relationship strain can contribute.\n- Symptoms may appear at the same time as the mother's or somewhat later.\n- Do not endure it alone because of expectations of men; use a primary doctor, psychiatry, or workplace support.\n- Take turns sleeping and secure even short time alone or with friends.\n- If urges to harm yourself are strong, call 119 or a support line immediately.\n- Source: Japanese Society of Perinatal Mental Health and others, checked December 2026. Estimates vary by report."
+      }
+    },
+    "postpartum-14": {
+      "description": "自治体の産後ケア事業で、休息と授乳・育児相談を受けます",
+      "tips": "・産後ケアには宿泊型、通所型、訪問型があり、助産師などから支援を受けられます\n・授乳指導、赤ちゃんの預かり、母親の休息、育児相談に利用できます\n・対象時期、利用回数、自己負担、予約方法は自治体により異なります\n・人気の施設は埋まりやすいため、産前や退院後早めに申請・予約します\n・里帰り中は住民地と滞在先のどちらで使えるか、事前に確認します\n・上の子同伴の可否や夜間の体制は施設ごとに違うため申し込み時に聞きます\n・夫は申請書類、送迎、上の子の世話を担当し、母親が休める日を確保します\n・出典：こども家庭庁、2026年12月確認。自治体により異なる事業です",
+      "zh": {
+        "title": "考虑使用产后护理服务",
+        "description": "通过自治体产后护理事业获得休息和哺乳、育儿咨询。",
+        "tips": "• 产后护理有住宿型、日间型和上门型，可获得助产师等支援。\n• 可用于哺乳指导、托管宝宝、母亲休息和育儿咨询。\n• 对象时期、使用次数、自付金额和预约方式因自治体而异。\n• 热门机构容易约满，应在产前或出院后尽早申请预约。\n• 回娘家期间，事先确认可在住民地还是滞在地使用。\n• 能否带大孩子、夜间体制因机构而异，申请时询问。\n• 丈夫负责申请材料、接送和照顾大孩子，确保母亲休息日。\n• 来源：儿童家庭厅，2026年12月确认。该事业因自治体而异。"
+      },
+      "en": {
+        "title": "Consider postpartum care services",
+        "description": "Use municipal postpartum care for rest and feeding or baby-care advice.",
+        "tips": "- Postpartum care includes overnight, day-visit, and home-visit types with support from midwives and others.\n- It can help with breastfeeding guidance, baby care while you rest, and parenting questions.\n- Eligible timing, number of uses, copayments, and booking methods vary by municipality.\n- Popular facilities fill up, so apply and book before birth or soon after discharge.\n- During a hometown stay, confirm in advance whether you can use services at home or where you are staying.\n- Rules on older siblings and night staffing differ by facility, so ask when applying.\n- The father handles paperwork, transport, and older children to secure the mother's rest day.\n- Source: Children and Families Agency, checked December 2026. Programs vary by municipality."
+      }
+    },
+    "postpartum-15": {
+      "description": "夜間対応をシフト制にし、母親の連続睡眠を守ります",
+      "tips": "・夜間対応は前半・後半のシフト制にすると、互いに連続した睡眠を取りやすくなります\n・母乳の場合も夫がおむつ替え、げっぷ出し、寝かしつけを担当できます\n・ミルクの場合は夜間授乳そのものを交代し、母親が起きなくてよい時間を作ります\n・赤ちゃんは1歳まであおむけに寝かせ、固めの寝具を使い、掛け布団は避けます\n・睡眠不足は判断力低下や運転事故、産後うつのリスクにつながります\n・担当曜日と起きる範囲を事前に決め、曖昧な「手伝う」にしないことが大切です\n・夫は担当時間に責任を持ち、母親が安心して眠れる環境を作ります",
+      "zh": {
+        "title": "主动分担夜间照护",
+        "description": "夜间照护实行轮班制，守护母亲的连续睡眠。",
+        "tips": "• 夜间照护分为前半和后半轮班，更容易让双方获得连续睡眠。\n• 母乳喂养时，丈夫也可负责换尿布、拍嗝和哄睡。\n• 奶粉喂养时可轮流夜间喂奶，让母亲有不用起床的时间。\n• 宝宝1岁前仰卧睡觉，使用较硬寝具，避免盖被子。\n• 睡眠不足会导致判断力下降、驾驶事故和产后抑郁风险。\n• 事先决定负责的星期和起床范围，不要含糊地说“帮忙”。\n• 丈夫对负责时段负起责任，营造母亲安心睡觉的环境。"
+      },
+      "en": {
+        "title": "Share nighttime care proactively",
+        "description": "Use night shifts to protect the mother's uninterrupted sleep.",
+        "tips": "- Splitting the night into first and second shifts helps both parents get continuous sleep.\n- Even with breastfeeding, the father can change diapers, burp, and settle the baby.\n- With formula, parents can alternate night feeds so the mother has time when she need not wake.\n- Until age one, place the baby on their back on firm bedding and avoid loose blankets.\n- Sleep deprivation impairs judgment and raises risks of driving accidents and postpartum depression.\n- Decide assigned days and who gets up in advance rather than vaguely offering to help.\n- The father takes responsibility for his shift so the mother can sleep with confidence."
+      }
+    },
+    "postpartum-16": {
+      "title": "内祝い（お返し）の準備",
+      "description": "出産祝いへのお返しを、生後1か月ごろに準備します",
+      "tips": "・内祝いは出産祝いへのお返しで、生後1か月ごろ、お宮参りの時期に贈ることが多いです\n・金額の目安はいただいた額の3分の1から2分の1程度で、地域や関係性で調整します\n・のし紙は「内祝」とし、赤ちゃんの名前を書くのが一般的です\n・お菓子やカタログギフトなど、日持ちして相手が選びやすい品が便利です\n・誰からいくらいただいたか記録し、贈り忘れや重複を防ぎます\n・高額なお返しを無理に用意せず、感謝のメッセージを添えることが大切です\n・夫は発送手配と親族への連絡窓口を担当し、母親の負担を減らします",
+      "zh": {
+        "title": "准备内祝（回礼）",
+        "description": "在出生后约1个月准备对生育贺礼的回礼。",
+        "tips": "• 内祝是对生育贺礼的回礼，多在出生后约1个月、满月参拜时期赠送。\n• 金额一般为收到金额的三分之一至二分之一，并根据地区和关系调整。\n• 礼纸写“内祝”，通常写宝宝的名字。\n• 点心或目录礼品等保质期长、便于对方选择的物品很方便。\n• 记录谁送了多少，防止遗漏或重复。\n• 不要勉强准备高额回礼，附上感谢留言很重要。\n• 丈夫负责寄送安排和亲属联络窗口，减轻母亲负担。"
+      },
+      "en": {
+        "title": "Prepare return gifts (uchi-iwai)",
+        "description": "Prepare return gifts for baby gifts at about one month after birth.",
+        "tips": "- Uchi-iwai are return gifts for baby gifts, often sent around one month, near the shrine visit.\n- A guide is one-third to one-half of the amount received, adjusted for region and relationship.\n- The gift wrapping paper is marked uchi-iwai, usually with the baby's name.\n- Sweets or catalog gifts are convenient because they keep well and let recipients choose.\n- Record who gave how much to avoid forgetting or duplicating gifts.\n- Do not force expensive returns; a message of thanks matters.\n- The father handles shipping and family communication to reduce the mother's burden."
+      }
+    },
+    "postpartum-17": {
+      "description": "生後1か月ごろのお宮参りを、体調と天候に合わせて準備します",
+      "tips": "・伝統的には男の子は生後31日目、女の子は32日目とされますが、厳密でなくて構いません\n・赤ちゃんと母親の体調、天候を優先し、1〜3か月ごろにずらす家庭も多いです\n・初穂料は5,000〜10,000円が目安ですが、神社により異なるため事前に確認します\n・祈祷の予約、写真撮影、衣装、授乳やおむつ替えの場所を調べておきます\n・外出時間が長くならないよう、移動と食事の予定に余裕を持たせます\n・祖父母を招く場合は日程と役割を事前に調整し、当日の混乱を避けます\n・夫は荷物、抱っこ、写真や会食の手配を担当します",
+      "zh": {
+        "title": "准备满月参拜（お宮参り）",
+        "description": "根据身体状况和天气，准备出生后约1个月的满月参拜。",
+        "tips": "• 传统上男孩为出生后第31天、女孩第32天，但不必严格遵守。\n• 优先考虑宝宝和母亲的身体状况及天气，很多家庭会推迟到1至3个月左右。\n• 初穗料一般为5,000至10,000日元，但因神社而异，请事先确认。\n• 提前了解祈祷预约、拍照、服装以及哺乳和换尿布的场所。\n• 为出行和用餐留足余地，避免外出时间过长。\n• 邀请祖父母时事先协调日程和分工，避免当天混乱。\n• 丈夫负责行李、抱宝宝以及拍照和聚餐安排。"
+      },
+      "en": {
+        "title": "Prepare for the shrine visit (omiyamairi)",
+        "description": "Prepare the shrine visit at about one month, based on health and weather.",
+        "tips": "- Tradition says day 31 for boys and day 32 for girls, but exact timing is not required.\n- Prioritize the baby's and mother's condition and the weather; many families shift it to one to three months.\n- The offering is often JPY 5,000 to 10,000, but confirm with the shrine in advance.\n- Check prayer reservations, photos, clothing, and places for feeding and diaper changes.\n- Allow slack for travel and meals so the outing does not run long.\n- If grandparents are invited, coordinate schedules and roles in advance.\n- The father handles bags, holding the baby, and photo or meal arrangements."
+      }
+    },
+    "postpartum-18": {
+      "description": "マイナンバー通知、口座、保険など出生後の周辺手続きを整理します",
+      "tips": "・個人番号通知書は出生届の後に届き、マイナンバーカード申請の案内が入っています\n・カードを申請する場合は出生届と同時の特急発行など、別項目の手順を確認します\n・児童手当の貯蓄用などに赤ちゃん名義の銀行口座を開設する家庭もあります\n・パスポートは海外旅行の予定がある場合に必要で、赤ちゃんでも申請が必要です\n・生命保険の受取人や保障額は、子どもが生まれたことを機に見直します\n・教育資金は児童手当の積立や父母名義の積立など、家計に合う方法を比べます\n・夫は書類の保管場所を一か所にまとめ、期限のある手続きを一覧化します\n・出典：総務省等、2026年12月確認。自治体・金融機関により異なる場合があります",
+      "zh": {
+        "title": "出生登记后的其他手续",
+        "description": "整理个人编号通知、账户、保险等出生后的相关手续。",
+        "tips": "• 个人编号通知书在出生届之后送达，内含个人编号卡申请说明。\n• 申请卡时，确认出生届同时特急发行等另一条的步骤。\n• 有些家庭会为储蓄儿童津贴等开设宝宝名义的银行账户。\n• 有海外旅行计划时需要护照，宝宝也需申请。\n• 借孩子出生的机会，重新审视寿险受益人和保障额。\n• 教育资金可比较儿童津贴积存、父母名义积存等适合家计的方法。\n• 丈夫将文件集中保管，并列出有期限的手续清单。\n• 来源：总务省等，2026年12月确认。可能因自治体和金融机构而异。"
+      },
+      "en": {
+        "title": "Other procedures after birth registration",
+        "description": "Organize related procedures such as My Number notices, accounts, and insurance.",
+        "tips": "- The personal number notice arrives after birth registration and includes My Number card application guidance.\n- If applying for a card, check the separate item on expedited issuance with birth registration.\n- Some families open a bank account in the baby's name to save the Child Allowance.\n- A passport is needed for overseas travel, and babies must apply for their own.\n- Review life insurance beneficiaries and coverage now that a child has been born.\n- For education funds, compare saving the Child Allowance, parent-name investments, and other options that fit your budget.\n- The father keeps documents in one place and lists procedures with deadlines.\n- Source: Ministry of Internal Affairs and Communications and others, checked December 2026. Rules vary by municipality and financial institution."
+      }
+    },
+    "postpartum-19": {
+      "description": "EPDSで過去1週間のこころの状態を自分で確認します",
+      "tips": "・EPDS（エジンバラ産後うつ病質問票）は10項目で、過去1週間の状態を答えます\n・産後2週間や1か月の産婦健診などで使われ、支援が必要かを見るスクリーニングです\n・合計9点以上は、助産師や保健師と詳しく話す目安になります\n・問10の自傷に関する項目が1点以上なら、合計点にかかわらずすぐ相談します\n・EPDSは診断ではなく、点数が低くてもつらければ相談して構いません\n・よい母親に見せようとせず、実際の気持ちに近い選択肢を選びます\n・結果は一人で抱えず、健診担当者や家族と共有し、次の支援につなげます\n・出典：EPDS運用目安、2026年12月確認。実施方法は自治体により異なる場合があります",
+      "zh": {
+        "title": "用EPDS做产后抑郁自查",
+        "description": "用EPDS确认自己过去1周的心理状态。",
+        "tips": "• EPDS（爱丁堡产后抑郁量表）共10项，回答过去1周的状态。\n• 用于产后2周或1个月产妇健诊等，是判断是否需要支援的筛查。\n• 总分9分以上是与助产师或保健师详细交谈的参考。\n• 第10题自伤相关项目为1分以上时，无论总分如何都应立即咨询。\n• EPDS不是诊断，即使分数低，感到痛苦也可咨询。\n• 不要试图表现得像好母亲，选择最接近真实感受的选项。\n• 不要独自承受结果，与健诊人员或家人共享并连接后续支援。\n• 来源：EPDS运用参考，2026年12月确认。实施方式可能因自治体而异。"
+      },
+      "en": {
+        "title": "Self-check with the EPDS",
+        "description": "Use the EPDS to check your mental state over the past week.",
+        "tips": "- The EPDS (Edinburgh Postnatal Depression Scale) has 10 items about the past week.\n- It is used at two-week and one-month postpartum checkups as screening for support needs.\n- A total score of 9 or more is a guide to talk in detail with a midwife or public health nurse.\n- If item 10 on self-harm scores 1 or more, seek advice immediately regardless of the total.\n- The EPDS is screening, not diagnosis; you may seek help even with a low score.\n- Do not try to look like a good mother; choose answers closest to how you feel.\n- Share the result with checkup staff or family rather than carrying it alone, and connect to support.\n- Source: EPDS practice guidance, checked December 2026. Administration may vary by municipality."
+      }
+    },
+    "postpartum-20": {
+      "description": "パートナーが変化に気づき、休息確保と相談先への連絡を担います",
+      "tips": "・パートナーは、眠れない、食べられない、泣くことが増えた、赤ちゃんを避けるなどの変化を見ます\n・家事や育児が急にできなくなった、強い不安や自責が続く場合も注意が必要です\n・「頑張って」と励ますより、夜間対応や家事を引き受けて休息時間を確保します\n・相談先は産院、市区町村のこども家庭センター、保健センターなどです\n・本人が連絡できないときは、パートナーが電話や同行をして支援につなげます\n・自分や赤ちゃんを傷つけそうな恐れがある場合は、すぐに119番へ連絡します\n・点数で診断しようとせず、観察した変化を具体的に専門家へ伝えます",
+      "zh": {
+        "title": "伴侣如何观察并求助",
+        "description": "伴侣留意变化，负责确保休息并联系咨询渠道。",
+        "tips": "• 伴侣观察睡不着、吃不下、哭泣增多、回避宝宝等变化。\n• 突然无法做家务或育儿、强烈不安或自责持续时也需注意。\n• 与其说“加油”鼓励，不如接手夜间照护和家务，确保休息时间。\n• 咨询渠道包括产院、市区町村儿童家庭中心和保健中心等。\n• 本人无法联系时，由伴侣打电话或陪同，连接支援。\n• 如担心会伤害自己或宝宝，立即拨打119。\n• 不要用分数做诊断，把观察到的变化具体告诉专家。"
+      },
+      "en": {
+        "title": "How partners can notice signs and get help",
+        "description": "Partners notice changes, secure rest, and contact support services.",
+        "tips": "- Partners watch for changes such as not sleeping, not eating, more crying, or avoiding the baby.\n- Also be alert if housework or baby care suddenly becomes impossible, or strong anxiety and self-blame continue.\n- Rather than saying try harder, take over night care and housework to secure rest.\n- Support options include the birth facility, municipal child and family center, and health center.\n- If the mother cannot make contact, the partner calls or accompanies her to connect with support.\n- If there is a risk of harm to herself or the baby, call 119 immediately.\n- Do not try to diagnose by score; describe observed changes concretely to professionals."
+      }
+    },
+    "postpartum-21": {
+      "description": "母体の回復と授乳のため、食事と水分を意識します",
+      "tips": "・授乳中は普段よりエネルギーが必要で、食事摂取基準では約350kcalの付加が目安です\n・出産で失った血液の回復のため、肉・魚・卵・大豆製品など鉄とたんぱく質を取ります\n・カルシウムは乳製品や小魚、葉物野菜から取り、骨の健康も意識します\n・水分はのどが渇く前にこまめに取り、授乳のたびに飲む習慣が便利です\n・カフェインや飲酒は授乳への影響があるため、量やタイミングを医師・助産師に確認します\n・急な食事制限は回復や授乳に影響するため避け、まず三食を確保します\n・夫は買い物、調理、宅配や冷凍食品の手配を担当し、母親が食べる時間を作ります",
+      "zh": {
+        "title": "注意产后饮食均衡",
+        "description": "为母体恢复和哺乳，留意饮食和水分。",
+        "tips": "• 哺乳期需要比平时更多能量，饮食摄取标准以约增加350千卡为参考。\n• 为恢复分娩失血，摄取肉、鱼、蛋、大豆制品等铁和蛋白质。\n• 从乳制品、小鱼和绿叶蔬菜摄取钙，也留意骨骼健康。\n• 在口渴前勤喝水，养成每次哺乳时喝水的习惯很方便。\n• 咖啡因和饮酒会影响哺乳，请向医生或助产师确认量和时机。\n• 急剧节食会影响恢复和哺乳，应避免，先保证三餐。\n• 丈夫负责购物、做饭、订外卖或冷冻食品，为母亲留出吃饭时间。"
+      },
+      "en": {
+        "title": "Mind your postpartum nutrition",
+        "description": "Pay attention to food and fluids for recovery and breastfeeding.",
+        "tips": "- Breastfeeding needs extra energy; dietary reference intakes suggest about 350 kcal more.\n- Eat iron and protein from meat, fish, eggs, and soy products to recover from blood loss.\n- Get calcium from dairy, small fish, and leafy greens, and mind bone health.\n- Drink fluids regularly before feeling thirsty; drinking at each feed is a handy habit.\n- Caffeine and alcohol can affect breastfeeding, so check amounts and timing with a doctor or midwife.\n- Avoid sudden dieting, which can affect recovery and feeding; secure three meals first.\n- The father handles shopping, cooking, delivery, or frozen meals so the mother has time to eat."
+      }
+    },
+    "postpartum-22": {
+      "description": "交代制と家事の削減で、夫婦の睡眠を確保します",
+      "tips": "・睡眠不足は回復を遅らせ、判断力低下や産後うつのリスクを高めます\n・赤ちゃんが寝たら母親も横になり、家事より休息を優先します\n・夜間対応を前半・後半に分け、互いに連続して眠れる時間を作ります\n・家事は最低限にし、宅配、家電、産後ケアや家族の支援を活用します\n・短い昼寝でも疲労感の軽減に役立つため、無理に起き続けません\n・眠れない、気分が落ち込む状態が続く場合は産院や保健センターへ相談します\n・夫は夜間シフトと朝の担当を固定し、母親の睡眠を守ります",
+      "zh": {
+        "title": "想办法保证睡眠",
+        "description": "通过轮班和减少家务，保证夫妻睡眠。",
+        "tips": "• 睡眠不足会延缓恢复，并提高判断力下降和产后抑郁的风险。\n• 宝宝睡觉时母亲也躺下，优先休息而非家务。\n• 夜间照护分前半和后半，为双方创造连续睡眠时间。\n• 家务降到最低，利用外卖、家电、产后护理或家人支援。\n• 短暂午睡也有助于减轻疲劳，不要勉强一直醒着。\n• 如持续睡不着或情绪低落，向产院或保健中心咨询。\n• 丈夫固定夜间轮班和早晨分工，守护母亲睡眠。"
+      },
+      "en": {
+        "title": "Find ways to secure sleep",
+        "description": "Use shifts and reduce housework to secure sleep for both parents.",
+        "tips": "- Sleep deprivation delays recovery and raises risks of impaired judgment and postpartum depression.\n- Lie down when the baby sleeps and prioritize rest over housework.\n- Split night care into first and second halves so both can sleep continuously.\n- Keep housework minimal and use delivery, appliances, postpartum care, or family help.\n- Even a short nap can reduce fatigue; do not force yourself to stay awake.\n- If insomnia or low mood continues, consult the birth facility or health center.\n- The father fixes his night shift and morning duties to protect the mother's sleep."
+      }
+    },
+    "postpartum-23": {
+      "description": "1か月健診後から、半年から1年かけてゆるやかに体重を戻します",
+      "tips": "・産後すぐの厳しいダイエットは母体回復や授乳に影響するため避けます\n・1か月健診で問題がなければ、散歩など軽い運動から少しずつ始めます\n・体重は半年から1年かけて妊娠前に近づける程度が現実的な目安です\n・授乳中の消費エネルギーは個人差が大きく、食事を極端に減らさないことが大切です\n・骨盤底筋の運動は痛みや出血がない範囲で行い、違和感があれば相談します\n・間食や飲み物の見直しなど、続けやすい小さな変更から始めます\n・夫は育児時間を交代し、母親が運動や休息の時間を取れるようにします",
+      "zh": {
+        "title": "产后减重不急于一时",
+        "description": "1个月健诊后，用半年到1年慢慢恢复体重。",
+        "tips": "• 产后立即严格减肥会影响母体恢复和哺乳，应避免。\n• 1个月健诊无问题后，从散步等轻运动逐渐开始。\n• 用半年到1年接近孕前体重是现实的参考。\n• 哺乳期能量消耗个体差异大，不要极端减少饮食。\n• 盆底肌运动在无痛、无出血范围内进行，如有不适请咨询。\n• 从调整零食和饮料等容易坚持的小改变开始。\n• 丈夫轮换育儿时间，让母亲能运动和休息。"
+      },
+      "en": {
+        "title": "Plan postpartum weight loss without rushing",
+        "description": "After the one-month checkup, return toward your previous weight over six months to a year.",
+        "tips": "- Strict dieting right after birth can affect recovery and breastfeeding, so avoid it.\n- If the one-month checkup is fine, start gradually with light exercise such as walking.\n- A realistic guide is approaching your pre-pregnancy weight over six months to a year.\n- Energy use while breastfeeding varies widely; do not cut food drastically.\n- Do pelvic floor exercises only without pain or bleeding, and seek advice if something feels wrong.\n- Start with small sustainable changes such as snacks and drinks.\n- The father takes turns with baby care so the mother can exercise and rest."
+      }
+    },
+    "postpartum-24": {
+      "description": "妊婦のための支援給付の2回目として、子ども1人5万円を申請します",
+      "tips": "・妊婦のための支援給付は、妊娠時の5万円とは別に、出産後に子ども1人5万円が支給されます\n・双子ならこの回は10万円で、胎児の数に応じて金額が変わります\n・申請期限は原則、出産予定日の8週間前を起算日として2年以内です\n・流産や死産などの場合は、確認した日から2年以内が期限になります\n・申請先は住民票のある市区町村で、産後の訪問や面談時に案内されることが多いです\n・振込先や必要書類は自治体で異なるため、案内が届いたら早めに確認します\n・夫は案内書類を保管し、母親と一緒に申請漏れがないか確認します\n・出典：こども家庭庁、2026年12月確認。手続きは自治体により異なる場合があります",
+      "zh": {
+        "title": "申请孕妇支援给付（产后每名孩子5万日元）",
+        "description": "作为孕妇支援给付的第2次，申请每名孩子5万日元。",
+        "tips": "• 孕妇支援给付除妊娠时5万日元外，分娩后每名孩子再发5万日元。\n• 双胞胎时本次为10万日元，金额随胎儿数量变化。\n• 申请期限原则上以预产期前8周为起算日，2年内。\n• 流产或死产等情况下，期限为确认之日起2年内。\n• 向住民票所在市区町村申请，常在产后访问或面谈时告知。\n• 汇款账户和所需材料因自治体而异，收到通知后尽早确认。\n• 丈夫保管通知文件，与母亲一起确认没有漏申请。\n• 来源：儿童家庭厅，2026年12月确认。手续可能因自治体而异。"
+      },
+      "en": {
+        "title": "Apply for the pregnancy support benefit (JPY 50,000 per child after birth)",
+        "description": "Apply for the second pregnancy support payment of JPY 50,000 per child.",
+        "tips": "- Separate from JPY 50,000 during pregnancy, the pregnancy support benefit pays JPY 50,000 per child after birth.\n- For twins this payment is JPY 100,000, varying with the number of babies.\n- The deadline is in principle within two years from eight weeks before the due date.\n- After miscarriage or stillbirth, the deadline is within two years from confirmation.\n- Apply to your municipality of residence; guidance often comes at postpartum visits or interviews.\n- Bank details and documents vary by municipality, so check guidance promptly when it arrives.\n- The father keeps the guidance documents and checks with the mother that nothing is missed.\n- Source: Children and Families Agency, checked December 2026. Procedures may vary by municipality."
+      }
+    },
+    "postpartum-25": {
+      "description": "出生後1か月は、実際の消耗ペースを見て買い足します",
+      "tips": "・おむつやおしりふきはサイズアウトが早いため、まとめ買いは様子を見てからにします\n・授乳用品は母乳・混合・ミルクの状況が固まってから買い足すと無駄が減ります\n・搾乳器や哺乳瓶の本数は、夜間対応や外出の頻度に合わせて調整します\n・衣類は季節と成長に合わせて少量ずつそろえ、洗濯の回転も考えます\n・抱っこ紐やベビーカー用品は外出計画が決まってからでも間に合います\n・在庫が切れる前に補充できるよう、残量の目安を夫婦で共有します\n・夫は消耗品の在庫確認と補充を担当し、母親の買い物負担を減らします",
+      "zh": {
+        "title": "出生后1个月按消耗补购用品",
+        "description": "出生后1个月，根据实际消耗速度补购。",
+        "tips": "• 尿布和湿巾很快会小一号，囤货前先观察使用情况。\n• 哺乳用品等母乳、混合或奶粉方式稳定后再补购，可减少浪费。\n• 吸奶器和奶瓶数量根据夜间照护和外出频率调整。\n• 衣物按季节和成长少量准备，并考虑洗衣周转。\n• 背带和婴儿车用品等外出计划确定后再买也来得及。\n• 夫妻共享剩余量参考，以便在用完前补充。\n• 丈夫负责确认消耗品库存并补充，减轻母亲购物负担。"
+      },
+      "en": {
+        "title": "Restock in the first month based on actual use",
+        "description": "In the first month, restock based on how fast you actually use supplies.",
+        "tips": "- Diapers and wipes are outgrown quickly, so wait and see before buying in bulk.\n- Buying feeding supplies after breast, mixed, or formula feeding settles reduces waste.\n- Adjust pump and bottle numbers to night care and how often you go out.\n- Buy clothes little by little for season and growth, considering laundry turnaround.\n- Carrier and stroller accessories can wait until outing plans are clear.\n- Share a reorder point as a couple so supplies are replaced before running out.\n- The father checks and restocks consumables to reduce the mother's shopping burden."
+      }
+    }
+  },
+  "new_items": [
+    {
+      "id": "postpartum-26",
+      "category_id": "health",
+      "target_gender": "female",
+      "title": "産後2週間健診とEPDSチェックを受ける",
+      "days_offset": 14,
+      "description": "産後2週間ごろ、母親の体とこころ、授乳の状態を確認します",
+      "tips": "・産後2週間健診では血圧、傷、悪露、授乳の状態と、こころのつらさを確認します\n・EPDSでこころの状態を確認する場合があり、正直に答えることが支援につながります\n・自治体の産婦健診助成が使える場合がありますが、対象施設や自己負担は自治体により異なります\n・予約は退院時に確認し、里帰り先で受けられるかも事前に聞いておきます\n・赤ちゃんの体重や黄疸も相談できる施設がありますが、内容は施設により異なります\n・大量出血、発熱、強い痛み、眠れないほどの不安は健診日を待たず連絡します\n・夫は送迎と同席をし、家庭での様子や質問を一緒に伝えます\n・出典：こども家庭庁、2026年12月確認。自治体により異なる場合があります",
+      "zh": {
+        "title": "接受产后2周健诊和EPDS检查",
+        "description": "产后约2周确认母亲身体、心理和哺乳状态。",
+        "tips": "• 产后2周健诊确认血压、伤口、恶露、哺乳状态和心理痛苦。\n• 可能用EPDS确认心理状态，如实作答有助于获得支援。\n• 可能使用自治体产妇健诊补助，但对象机构和自付因自治体而异。\n• 出院时确认预约，并事先询问能否在回娘家所在地接受。\n• 有些机构也可咨询宝宝体重和黄疸，但内容因机构而异。\n• 大量出血、发热、剧痛或焦虑到无法睡觉时，不要等健诊日，立即联系。\n• 丈夫负责接送并陪同，一起说明家中情况和问题。\n• 来源：儿童家庭厅，2026年12月确认。可能因自治体而异。"
+      },
+      "en": {
+        "title": "Attend the two-week postpartum checkup and EPDS screening",
+        "description": "At about two weeks, check the mother's body, mind, and feeding.",
+        "tips": "- The two-week checkup covers blood pressure, wounds, lochia, feeding, and emotional distress.\n- The EPDS may be used to check mental health; honest answers help connect you to support.\n- A municipal postpartum checkup subsidy may apply, but eligible facilities and copayments vary by municipality.\n- Confirm the appointment at discharge and ask in advance whether it can be done during a hometown stay.\n- Some facilities can also advise on baby weight and jaundice, but services vary.\n- For heavy bleeding, fever, severe pain, or anxiety that prevents sleep, contact care without waiting.\n- The father provides transport, attends, and helps describe life at home and questions.\n- Source: Children and Families Agency, checked December 2026. Programs vary by municipality."
+      }
+    },
+    {
+      "id": "postpartum-27",
+      "category_id": "health",
+      "target_gender": "both",
+      "title": "ビタミンK2シロップの投与スケジュールを確認する",
+      "days_offset": 7,
+      "description": "ビタミンK欠乏性出血を防ぐため、投与日程を退院時に確認します",
+      "tips": "・新生児はビタミンKが不足しやすく、欠乏すると頭蓋内出血などを起こすことがあります\n・提言では哺乳確立時、生後1週か退院時の早い時期、その後は3か月まで週1回投与します\n・施設により3回法など方法が異なるため、退院時の指示とシロップの本数を必ず確認します\n・1か月健診時点で人工栄養が半分以上の場合は、その後中止できることがあります\n・飲ませ忘れた、吐いた場合は自己判断で倍量にせず、産院や小児科へ相談します\n・母子健康手帳の便色カードを使い、白っぽい便や黄疸が続く場合は早めに受診します\n・夫は投与曜日をリマインダーに入れ、母子手帳へ記録する担当を決めます\n・出典：日本小児科学会等、2026年12月確認。施設により異なります",
+      "zh": {
+        "title": "确认维生素K2糖浆的服用日程",
+        "description": "为预防维生素K缺乏性出血，出院时确认服用日程。",
+        "tips": "• 新生儿容易缺乏维生素K，缺乏时可能引起颅内出血等严重出血。\n• 建议在哺乳确立时、出生后1周或出院时较早者服用，之后到3个月每周1次。\n• 各机构方法不同，如3次法，务必确认出院指示和糖浆瓶数。\n• 1个月健诊时人工喂养占一半以上的情况下，之后可能停止。\n• 忘记服用或吐出时不要自行加倍，向产院或儿科咨询。\n• 使用母子健康手册的便色卡，如大便发白或黄疸持续，尽早就诊。\n• 丈夫把服用星期设为提醒，并决定谁记录到母子手册。\n• 来源：日本小儿科学会等建议，2026年12月确认。可能因机构而异。"
+      },
+      "en": {
+        "title": "Check the vitamin K2 syrup schedule",
+        "description": "Confirm the schedule at discharge to prevent vitamin K deficiency bleeding.",
+        "tips": "- Newborns are prone to vitamin K deficiency, which can cause serious bleeding such as intracranial hemorrhage.\n- The recommendation is a dose when feeding is established, at one week or discharge whichever is earlier, then weekly until three months.\n- Facilities may use a three-dose method or other schedules, so confirm discharge instructions and the number of bottles.\n- If formula is about half or more of feeding at the one-month checkup, doses may be stopped after that.\n- If a dose is missed or vomited, do not double it on your own; ask the birth facility or pediatrician.\n- Use the stool color card in the handbook and seek care early for pale stools or persistent jaundice.\n- The father sets a weekly reminder and the couple decides who records doses in the handbook.\n- Source: recommendations by the Japan Pediatric Society and others, checked December 2026. Schedules vary by facility."
+      }
+    },
+    {
+      "id": "postpartum-28",
+      "category_id": "health",
+      "target_gender": "both",
+      "title": "夜間・休日の小児救急（#8000）と受診の目安を知る",
+      "days_offset": 7,
+      "description": "夜間・休日に受診すべきか迷ったときの相談先と目安を知ります",
+      "tips": "・こども医療でんわ相談（#8000）は夜間・休日に看護師などへ相談できる窓口です\n・受付時間や対応方法は都道府県により異なるため、住んでいる地域の案内を確認します\n・生後3か月未満で38℃以上の発熱がある場合は、元気そうでも速やかに受診・相談します\n・けいれん、呼吸困難、反応が弱い、水分が取れずぐったりする場合は119番へ連絡します\n・日本小児科学会の「こどもの救急」サイトでも受診の目安を確認できます\n・受診時は母子健康手帳、保険証や資格確認書、医療証、診察券を持参します\n・夫は電話相談と運転を分担し、症状の経過と体温をメモしておきます\n・出典：こども家庭庁、日本小児科学会、2026年12月確認。自治体により異なる場合があります",
+      "zh": {
+        "title": "了解夜间和休息日小儿急救（#8000）与就诊参考",
+        "description": "了解夜间和休息日犹豫是否就诊时的咨询渠道和参考。",
+        "tips": "• 儿童医疗电话咨询（#8000）可在夜间和休息日向护士等咨询症状。\n• 受理时间和应对方式因都道府县而异，请确认居住地区说明。\n• 未满3个月发热38℃以上时，即使看起来精神好也应迅速就诊或咨询。\n• 抽搐、呼吸困难、反应弱、无法摄取水分且萎靡时，拨打119或联系急救。\n• 也可通过日本小儿科学会的“儿童急救”网站确认就诊参考。\n• 就诊时携带母子健康手册、保险证或资格确认书、医疗证和就诊卡。\n• 丈夫分担电话咨询和驾驶，并记录症状经过和体温。\n• 来源：儿童家庭厅、日本小儿科学会，2026年12月确认。可能因自治体而异。"
+      },
+      "en": {
+        "title": "Know pediatric emergency advice (#8000) and when to seek care",
+        "description": "Learn where to call and when to seek care at night or on holidays.",
+        "tips": "- The child medical phone service (#8000) lets you consult nurses and others about symptoms at night and on holidays.\n- Hours and arrangements vary by prefecture, so check guidance for where you live.\n- If a baby under three months has a fever of 38 degrees Celsius or higher, seek care or advice promptly even if they seem well.\n- For seizures, breathing difficulty, weak responsiveness, or inability to take fluids with lethargy, call 119 or emergency care.\n- The Japan Pediatric Society child emergency website also gives guidance on when to seek care.\n- Bring the Maternal and Child Health Handbook, insurance proof, medical certificate, and clinic card.\n- The father shares phone calls and driving and notes symptoms and temperature.\n- Source: Children and Families Agency and Japan Pediatric Society, checked December 2026. Services vary by municipality."
+      }
+    },
+    {
+      "id": "postpartum-29",
+      "category_id": "health",
+      "target_gender": "both",
+      "title": "産後の避妊を夫婦で相談する",
+      "days_offset": 30,
+      "description": "1か月健診を目安に、再開時期と避妊方法を夫婦で相談します",
+      "tips": "・性生活の再開は産後1か月健診で異常がなく、母親の気持ちの準備ができてからが目安です\n・月経が戻る前に排卵が起こるため、授乳中でも妊娠する可能性があります\n・再開初回から避妊が必要で、コンドームは産後すぐから使える方法です\n・ピルや子宮内避妊具（IUD・IUS）は授乳、血栓リスク、挿入時期を医師に相談します\n・避妊の費用は原則自己負担で、方法により金額が大きく異なります\n・帝王切開の場合は次の妊娠までの間隔も医師に確認します\n・夫は避妊を母親任せにせず、方法と費用を一緒に決めて協力します\n・避妊に失敗した可能性がある場合は、早めに婦人科へ相談します",
+      "zh": {
+        "title": "夫妻商量产后避孕",
+        "description": "以1个月健诊为参考，夫妻商量恢复时机和避孕方法。",
+        "tips": "• 性生活恢复以产后1个月健诊无异常、母亲心理准备好为参考。\n• 排卵发生在月经恢复之前，哺乳期也可能怀孕。\n• 从恢复的第一次起就需要避孕，避孕套是产后可立即使用的方法。\n• 避孕药或宫内节育器（IUD、IUS）需向医生咨询哺乳、血栓风险和放置时机。\n• 避孕费用原则上自付，金额因方法差异很大。\n• 剖宫产时，也向医生确认下次妊娠的间隔。\n• 丈夫不要把避孕全交给母亲，一起决定方法、费用并配合。\n• 如可能避孕失败，尽早向妇科咨询。"
+      },
+      "en": {
+        "title": "Discuss postpartum contraception as a couple",
+        "description": "Use the one-month checkup as a guide to discuss timing and contraception.",
+        "tips": "- Resuming sex is generally after a normal one-month checkup and when the mother feels ready.\n- Ovulation occurs before menstruation returns, so pregnancy is possible while breastfeeding.\n- Contraception is needed from the first time; condoms can be used right after birth.\n- For pills or intrauterine devices (IUD or IUS), ask a doctor about breastfeeding, clot risk, and timing.\n- Contraception costs are generally out of pocket and vary greatly by method.\n- After a cesarean birth, also ask the doctor about spacing before a next pregnancy.\n- The father should not leave contraception to the mother; decide the method and costs together and cooperate.\n- If contraception may have failed, consult a gynecologist promptly."
+      }
+    },
+    {
+      "id": "postpartum-30",
+      "category_id": "procedure",
+      "target_gender": "both",
+      "title": "赤ちゃんのマイナンバーカードを申請する",
+      "days_offset": 21,
+      "description": "出生届と同時の特急発行など、赤ちゃんのカード申請方法を確認します",
+      "tips": "・マイナンバーカードは、出生届と同時に特急発行申請ができる場合があります\n・1歳未満は顔写真なしで初回発行は無料、申請から1週間程度で郵送されるのが目安です\n・同時申請しなかった場合は、個人番号通知書に同封の申請書などで後日申請します\n・後日の特急発行は赤ちゃん本人と法定代理人の来庁が必要になる場合があります\n・カードが届いたら、健康保険加入後にマイナ保険証の利用登録状況を確認します\n・暗証番号は親が安全に保管し、カードの有効期限や更新時期も記録します\n・夫が出生届を出す場合は、同時申請できるか窓口で確認して手続きします\n・出典：総務省・自治体案内、2026年12月確認。自治体により異なる場合があります",
+      "zh": {
+        "title": "申请宝宝的个人编号卡",
+        "description": "确认出生届同时特急发行等宝宝卡片申请方法。",
+        "tips": "• 个人编号卡可在提交出生届的同时申请特急发行。\n• 未满1岁无照片，首次发行免费，申请后约1周邮寄为参考。\n• 未同时申请时，用个人编号通知书内附申请书等日后申请。\n• 日后特急发行可能需要宝宝本人和法定代理人到场。\n• 卡片送达后，加入健康保险后确认个人编号保险证利用登记情况。\n• 密码由父母安全保管，并记录卡片有效期和更新时期。\n• 丈夫提交出生届时，向窗口确认能否同时申请并办理。\n• 来源：总务省和自治体说明，2026年12月确认。可能因自治体而异。"
+      },
+      "en": {
+        "title": "Apply for your baby's My Number card",
+        "description": "Check how to apply, including expedited issuance with birth registration.",
+        "tips": "- A My Number card may be requested through expedited issuance at the same time as birth registration.\n- Under age one there is no photo, first issuance is free, and mailing takes about one week as a guide.\n- If you did not apply at the same time, apply later using the form enclosed with the personal number notice.\n- Later expedited issuance may require the baby and a legal representative to visit in person.\n- When the card arrives, check My Number insurance registration after health insurance enrollment.\n- Parents keep the PIN safely and record the card expiry and renewal timing.\n- If the father files the birth registration, he asks the counter about simultaneous application and completes it.\n- Source: Ministry of Internal Affairs and Communications and municipal guidance, checked December 2026. Procedures vary by municipality."
+      }
+    }
+  ]
+}

@@ -1,0 +1,862 @@
+{
+  "updates": {
+    "pregnancy-1": {
+      "description": "産院で妊娠を確認したら、住所地の市区町村へ届け出て母子健康手帳と妊婦健診の受診票を受け取ります。",
+      "tips": "・時期は心拍確認後の妊娠6〜10週頃が目安。産院でもらう妊娠届出書を持参する\n・窓口は住民票のある市区町村の保健センター等。予約や面談が必要な自治体もあるため事前に確認\n・母子健康手帳と妊婦健診14回程度分の補助券・受診票を受け取る。無料ではなく、補助を超える分は自己負担\n・本人確認書類とマイナンバーが分かるものを持参。代理申請の可否は自治体により異なる\n・面談では体調や不安、支援給付5万円の申請方法も案内される。夫も同席できれば分担や相談先を共有できる\n・引っ越しや里帰りの予定があれば、受診票の扱いをこの時点で聞いておく",
+      "zh": {
+        "title": "提交怀孕申报并领取母子健康手册",
+        "description": "在产院确认怀孕后，向住所所在市区町村申报，领取母子健康手册和孕妇健诊受诊票。",
+        "tips": "・时间以确认胎心后的怀孕6～10周左右为参考，携带产院给的怀孕申报书\n・窗口为住民票所在市区町村的保健中心等，有些自治体需预约或面谈，请提前确认\n・领取母子健康手册和约14次孕妇健诊的补助券、受诊票。并非免费，超出补助部分需自付\n・携带本人确认证件和能确认个人编号的材料，能否代理申请因自治体而异\n・面谈时会说明身体状况、不安事项和5万日元支援给付的申请方法，丈夫能同席可共享分工与咨询渠道\n・如有搬家或回老家分娩计划，此时就问清受诊票如何处理"
+      },
+      "en": {
+        "title": "File the pregnancy notification and receive the maternal handbook",
+        "description": "After pregnancy is confirmed at a clinic, notify your municipality to receive the handbook and prenatal checkup vouchers.",
+        "tips": "- Timing is around weeks 6-10, after the heartbeat is confirmed; bring the notification form from the clinic\n- Go to the health center or similar office of the municipality where you are registered; some require a reservation or interview\n- You receive the Maternal and Child Health Handbook and vouchers for about 14 prenatal checkups; care is not free, and amounts beyond the subsidy are out of pocket\n- Bring ID and something showing your My Number; whether a proxy may apply varies by municipality\n- The interview covers your condition, concerns, and how to apply for the 50,000 yen support benefit; a partner who attends can share roles and contacts\n- If you plan to move or give birth at your family home, ask then how the vouchers will be handled"
+      }
+    },
+    "pregnancy-2": {
+      "description": "分娩予約は妊娠初期に埋まる施設もあるため、希望条件と通院のしやすさを比べて早めに決めます。",
+      "tips": "・人気施設は妊娠8〜12週頃に分娩枠が埋まることも。候補を2〜3か所に絞り早めに問い合わせる\n・比べる点は自宅からの距離、夜間・休日対応、無痛分娩の有無、立ち会い可否、個室料などの費用\n・総合病院はハイリスクやNICU連携に強く、クリニックは待ち時間や雰囲気、助産院は自然分娩向きで医療介入が少ない\n・里帰り出産を考える場合は、里帰り先の予約時期と紹介状の要否も同時に確認する\n・緊急時の転院先と移動手段・所要時間を夫婦で把握し、健診先と分娩先が違う場合は連携方法を聞く\n・費用は一時金50万円でまかなえる範囲か、差額の見込みを産院に確認する",
+      "zh": {
+        "title": "决定分娩医院",
+        "description": "有些设施的分娩名额在怀孕初期就满，应比较希望条件和通院便利性，尽早决定。",
+        "tips": "・热门设施可能在怀孕8～12周左右分娩名额已满，先选2～3家候选并尽早询问\n・比较距家距离、夜间与休息日对应、有无无痛分娩、能否陪产、单间费等费用\n・综合医院擅长高风险和NICU联动，诊所等待时间与氛围较好，助产院适合自然分娩且医疗干预较少\n・考虑回老家分娩时，同时确认当地预约时间和是否需要介绍信\n・夫妻共同确认紧急时转院地点、交通方式和所需时间，健诊与分娩医院不同时问清联动方式\n・向产院确认费用能否在50万日元一次性补助内覆盖，以及预计差额"
+      },
+      "en": {
+        "title": "Choose where to give birth",
+        "description": "Some facilities fill their delivery slots early in pregnancy, so compare your priorities and access and decide early.",
+        "tips": "- Popular facilities may fill delivery slots around weeks 8-12; shortlist two or three and ask early\n- Compare distance from home, night and holiday coverage, painless delivery, partner attendance, and costs such as private rooms\n- General hospitals handle high-risk care and NICU links; clinics may mean shorter waits; midwifery homes suit natural birth with less intervention\n- If considering birth at your family home, also check booking timing there and whether a referral letter is needed\n- Agree on the emergency transfer hospital, transport, and travel time; if checkups and delivery are elsewhere, ask how they coordinate\n- Ask the facility whether costs fit within the 500,000 yen lump-sum benefit and what difference to expect"
+      }
+    },
+    "pregnancy-3": {
+      "description": "体調と職種に合わせて上司へ報告し、産休・育休と引き継ぎの見通しを早めに共有します。",
+      "tips": "・報告は安定期の16週頃が一つの目安だが、つわりや体調不良、体を使う仕事では早めに相談してよい\n・母性健康管理指導事項連絡カードを使えば、時差通勤・休憩・作業軽減などの措置を職場に求められる\n・産前休業は出産予定日の6週間前（多胎は14週間前）から、産後は8週間。取得方法と給与・手当の扱いを人事に確認\n・引き継ぎリストと不在期間の担当者を早めに作り、健診で休む日も含めて共有する\n・育休取得の意向と復職希望時期も伝え、必要書類と提出期限を一覧にする\n・夫も自分の職場へ育休予定を伝え、夫婦の休み方が重ならないか調整する",
+      "zh": {
+        "title": "向职场报告怀孕并办理产假手续",
+        "description": "结合身体状况和工种向上司报告，尽早共享产假、育儿假和交接安排。",
+        "tips": "・报告可参考安定期16周左右，但孕吐严重、身体不适或体力工作时可更早商量\n・使用母性健康管理指导事项联络卡，可要求职场提供错峰通勤、休息、减轻作业等措施\n・产前休假从预产期前6周（多胎14周）起，产后8周，向人事确认取得方法和工资、津贴处理\n・尽早制作交接清单和缺席期间负责人，并共享包括健诊请假日在内的安排\n・说明育儿假意向和希望复职时间，列出所需文件与提交期限\n・丈夫也向自己职场说明育儿假计划，协调夫妻休假方式是否重叠"
+      },
+      "en": {
+        "title": "Tell your workplace and arrange maternity leave",
+        "description": "Report to your manager based on your health and job, and share leave and handover plans early.",
+        "tips": "- Around week 16 is one guide, but tell them sooner if nausea, poor health, or physical work makes it necessary\n- The maternal health guidance card can support staggered commuting, breaks, and lighter duties at work\n- Prenatal leave starts 6 weeks before the due date (14 for multiples) and postnatal leave is 8 weeks; confirm procedures and pay or allowances with HR\n- Prepare a handover list and cover arrangements early, including days off for checkups\n- Share childcare leave intentions and hoped return timing, and list required documents and deadlines\n- Your partner should also tell their workplace about leave plans so you can coordinate how you both take time off"
+      }
+    },
+    "pregnancy-4": {
+      "description": "育休や出産前後の休暇を取るなら、期限から逆算して上司へ早めに相談し引き継ぎを準備します。",
+      "tips": "・産後パパ育休は出生後8週間以内に最大28日、2回まで分割可。申出は原則開始2週間前まで\n・通常の育児休業は原則1か月前までの申出。会社の就業規則と必要書類を人事に確認する\n・出産予定日前後の有給や立ち会いの可能性も含め、休み方を上司と具体的にすり合わせる\n・業務引き継ぎリスト、緊急連絡先、復帰時期の見通しを用意すると相談が進めやすい\n・給付は育休開始から180日目まで賃金の67％が目安で上限あり。家計の見通しを妻と共有する\n・制度は加入保険・勤務先により異なる点もあるため、口頭だけでなく書面でも確認する",
+      "zh": {
+        "title": "向职场报告将成为父亲",
+        "description": "如要休育儿假或分娩前后假期，应从期限倒推，尽早与上司商量并准备交接。",
+        "tips": "・产后爸爸育儿假在出生后8周内最多28天，可分2次，原则上开始前2周提出申请\n・通常育儿假原则上提前1个月申请，向人事确认公司就业规则和所需文件\n・包括预产期前后年假和陪产可能性，与上司具体协调休假方式\n・准备业务交接清单、紧急联系方式和复职时间预期，商量更顺利\n・给付以育儿假开始后180天内工资的67％为参考且有上限，与妻子共享家庭收支预期\n・制度也因加入保险和工作单位而异，不仅口头确认，也要书面确认"
+      },
+      "en": {
+        "title": "Tell your workplace you are becoming a father",
+        "description": "If taking childcare or birth-related leave, work back from deadlines, consult your manager early, and prepare handover.",
+        "tips": "- Postpartum paternity leave is up to 28 days within 8 weeks of birth, in up to two blocks; apply in principle at least 2 weeks before starting\n- Regular childcare leave generally requires notice 1 month ahead; confirm company rules and documents with HR\n- Discuss annual leave around the due date and possible attendance at the birth in concrete terms\n- A handover list, emergency contacts, and expected return timing make the conversation easier\n- Benefits are about 67 percent of wages for the first 180 days, with a cap; share the household budget outlook with your partner\n- Details vary by insurance and employer, so confirm in writing as well as verbally"
+      }
+    },
+    "pregnancy-5": {
+      "description": "妊婦健診は出産までに14回程度が目安です。補助券を使っても自己負担が出る場合があります。",
+      "tips": "・標準のリズムは妊娠23週まで約4週に1回、24〜35週は約2週に1回、36週以降は約1週に1回\n・健診では血圧・尿・体重、超音波、血液検査などで母子の状態を確認する\n・公費助成は全市区町村で14回以上あるが、助成額と自己負担は自治体・医療機関により異なる\n・補助券の対象外検査や追加検査は自費になることがある。会計前に内訳を確認し領収書を保管する\n・出血、強い腹痛、胎動減少など気になる症状は次回健診を待たず産院へ連絡する\n・夫は重要な回の同行や送迎を担い、結果と次回予約を二人で共有する",
+      "zh": {
+        "title": "定期接受孕妇健诊",
+        "description": "孕妇健诊到分娩约14次为参考，即使使用补助券也可能有自付费用。",
+        "tips": "・标准节奏为怀孕23周前约每4周1次，24～35周约每2周1次，36周后约每周1次\n・健诊通过血压、尿、体重、超声、血液检查等确认母子状态\n・所有市区町村都有14次以上公费补助，但补助额和自付额因自治体、医疗机构而异\n・补助券范围外或追加检查可能自费，付款前确认明细并保存收据\n・出血、强烈腹痛、胎动减少等症状不要等下次健诊，联系产院\n・丈夫承担重要健诊陪同或接送，夫妻共享结果和下次预约"
+      },
+      "en": {
+        "title": "Attend prenatal checkups regularly",
+        "description": "About 14 prenatal checkups before birth is the guide; some costs may remain even with vouchers.",
+        "tips": "- The standard rhythm is about every 4 weeks to week 23, every 2 weeks at weeks 24-35, and weekly from week 36\n- Checkups review blood pressure, urine, weight, ultrasound, and blood tests for mother and baby\n- All municipalities subsidize at least 14 checkups, but subsidy and out-of-pocket amounts vary by municipality and provider\n- Tests outside the voucher or extra tests may be self-paid; check the breakdown and keep receipts\n- For bleeding, strong abdominal pain, or reduced fetal movement, contact the clinic rather than waiting\n- Partners can attend key visits or provide transport and share results and the next appointment"
+      }
+    },
+    "pregnancy-6": {
+      "description": "つわりは妊娠5〜16週頃に多い症状です。食べ方と水分の工夫をし、脱水のサインでは受診します。",
+      "tips": "・空腹で悪化しやすいため、少量を頻回に食べ、枕元にクラッカーなど食べやすいものを置く\n・冷たいもの、酸味のあるもの、炭水化物が通りやすい人もいる。無理に栄養バランスを整えなくてよい時期\n・水分は一口ずつこまめに。飲めない、尿が少ない、めまい、体重が急に減る場合は妊娠悪阻の可能性があり受診する\n・吐き気止めなど使える薬もあるため、我慢せず産院に相談する。市販薬は自己判断で飲まない\n・におい対策として換気し、調理や買い物、家事は夫が引き受ける\n・つわりが軽い・ないこと自体は異常ではない。不安なら健診で確認する\n・出典：日本産科婦人科学会・こども家庭庁（2026年12月確認）",
+      "zh": {
+        "title": "了解孕吐对策",
+        "description": "孕吐多见于怀孕5～16周左右，通过饮食和补水想办法，出现脱水迹象时就医。",
+        "tips": "・空腹时容易加重，少量多次进食，枕边放饼干等容易吃的东西\n・有些人更容易吃冷的、酸的或碳水化合物，此时不必勉强追求营养均衡\n・小口频繁补水，喝不下、尿少、头晕、体重骤减时可能是妊娠剧吐，应就医\n・也有可用的止吐药等，不要忍耐，咨询产院，不要自行服用非处方药\n・为应对气味注意通风，做饭、购物和家务由丈夫承担\n・孕吐轻或没有本身并非异常，不安时在健诊确认\n・来源：日本产科妇人科学会、儿童家庭厅（2026年12月确认）"
+      },
+      "en": {
+        "title": "Know how to cope with morning sickness",
+        "description": "Nausea is common around weeks 5-16; adjust food and fluids, and seek care for dehydration signs.",
+        "tips": "- An empty stomach can worsen nausea, so eat small amounts often and keep crackers by the bed\n- Cold, sour, or carbohydrate foods may go down easier; perfect balance is not required in this phase\n- Sip fluids often; inability to drink, little urine, dizziness, or rapid weight loss may mean hyperemesis and needs care\n- Usable anti-nausea medicines exist, so ask the clinic instead of enduring it; do not self-treat with over-the-counter drugs\n- Ventilate against smells, and partners should take over cooking, shopping, and housework\n- Little or no nausea is not itself abnormal; ask at a checkup if worried\n- Source: Japan Society of Obstetrics and Gynecology; Children and Families Agency (checked Dec 2026)"
+      }
+    },
+    "pregnancy-7": {
+      "description": "つわりの時期は家事と食事の負担を夫が引き受け、休める環境を作ることが一番の支えです。",
+      "tips": "・においに敏感になるため、強い香りの料理や香水を避け、換気とゴミ出しを担当する\n・料理・掃除・洗濯・買い物を具体的に引き受け、妻が横になれる時間を確保する\n・食べられそうなものを少量ずつ用意し、食べられない日があっても責めない\n・水が飲めない、尿が少ない、めまい、急な体重減少があれば産院への連絡と受診付き添いを担う\n・「大丈夫？」だけでなく、何をしてほしいかを聞き、希望をそのまま実行する\n・職場の調整が必要なら早めに相談し、健診や緊急受診に付き添える体制を作る",
+      "zh": {
+        "title": "支持伴侣应对孕吐",
+        "description": "孕吐期间丈夫承担家务和饮食负担，创造能休息的环境是最重要的支持。",
+        "tips": "・对气味敏感，避免浓香料理和香水，负责通风和倒垃圾\n・具体承担做饭、打扫、洗衣、购物，确保妻子能躺下休息的时间\n・少量准备可能吃得下的食物，即使有吃不下的日子也不责备\n・喝不下水、尿少、头晕、体重骤减时，负责联系产院并陪同就医\n・不只问“没事吧”，还要问希望做什么，并照希望去做\n・如需调整工作尽早商量，建立能陪同健诊和紧急就医的安排"
+      },
+      "en": {
+        "title": "Support your partner through morning sickness",
+        "description": "During nausea, partners help most by taking on housework and meals and protecting rest.",
+        "tips": "- Sensitivity to smells rises, so avoid strong food and perfume and handle ventilation and trash\n- Take over cooking, cleaning, laundry, and shopping in concrete terms so she can lie down\n- Offer small amounts of foods that might stay down, without blame on days she cannot eat\n- If she cannot drink, urinates little, feels dizzy, or loses weight quickly, call the clinic and accompany her\n- Ask what she wants done, not only whether she is okay, and do exactly that\n- Arrange work early if needed so you can attend checkups and urgent visits"
+      }
+    },
+    "pregnancy-8": {
+      "description": "生ものやアルコールなど、感染や胎児への影響が心配な食品を確認し、加熱と手洗いを徹底します。",
+      "tips": "・生肉・生ハム、加熱不十分な肉や卵はトキソプラズマ等のリスクがあり避ける。肉・卵・魚介は十分に加熱する\n・加熱していないナチュラルチーズや生乳製品はリステリア菌の心配があり、表示を確認する\n・アルコールは少量でも避ける。喫煙と受動喫煙も避け、夫も禁煙・分煙を徹底する\n・カフェインは1日200mg程度までが目安。コーヒー、紅茶、エナジードリンクの合計で考える\n・水銀の多い大型魚は頻繁に大量に食べない。刺身は鮮度と体調を考え、迷えば産院に確認する\n・野菜・果物はよく洗い、調理前後の手洗いとまな板の使い分けで食中毒を防ぐ。猫のトイレや土いじりは夫が担当する",
+      "zh": {
+        "title": "确认怀孕期间应避免的食物",
+        "description": "确认生食和酒精等可能感染或影响胎儿的食物，彻底加热并洗手。",
+        "tips": "・生肉、生火腿、加热不充分的肉和蛋有弓形虫等风险，应避免，肉、蛋、海鲜要充分加热\n・未加热的天然奶酪和生乳制品有李斯特菌风险，确认标签\n・酒精少量也避免，也避免吸烟和二手烟，丈夫也要彻底戒烟或分开吸烟\n・咖啡因以每天200mg左右为参考，按咖啡、红茶、能量饮料总量计算\n・含汞较多的大型鱼不要频繁大量食用，刺身考虑新鲜度和身体状况，犹豫时咨询产院\n・蔬菜水果洗净，烹饪前后洗手并分开砧板防食物中毒，猫厕所和园艺土活由丈夫承担"
+      },
+      "en": {
+        "title": "Check foods to avoid in pregnancy",
+        "description": "Review raw foods, alcohol, and other infection or fetal risks, and be strict about cooking and handwashing.",
+        "tips": "- Avoid raw meat, cured ham, and undercooked meat or eggs due to toxoplasmosis and other risks; cook meat, eggs, and seafood thoroughly\n- Unheated natural cheese and raw dairy raise listeria concern, so check labels\n- Avoid alcohol even in small amounts, plus smoking and secondhand smoke; partners should quit or smoke away completely\n- Keep caffeine to about 200 mg a day in total across coffee, tea, and energy drinks\n- Do not eat large high-mercury fish often or in quantity; consider freshness and health for sashimi and ask the clinic if unsure\n- Wash produce, wash hands, and separate boards to prevent food poisoning; partners handle cat litter and gardening soil"
+      }
+    },
+    "pregnancy-9": {
+      "description": "妊娠糖尿病と妊娠高血圧症候群は健診で早く見つけることが母子の安全につながります。",
+      "tips": "・妊娠糖尿病は妊婦の約10％にみられるとされ、自覚症状が少なく血糖スクリーニングで見つかることが多い\n・妊娠高血圧症候群は全妊娠の約5〜10％に発症するとされ、毎回の血圧と尿蛋白チェックが重要\n・家庭で測る場合は同じ条件で記録し、140/90mmHg以上が続く、急にむくむ、体重が急増する場合は相談する\n・激しい頭痛、視界の異常、右上腹部痛、胎動減少は様子を見ず産院へ連絡する\n・食事は塩分と糖分を控えめにし、医師の許可範囲で歩く。自己判断の極端な制限はしない\n・夫は減塩の食事作りや健診付き添いを担い、数値の記録を一緒に確認する\n・出典：日本産科婦人科学会・こども家庭庁（2026年12月確認）",
+      "zh": {
+        "title": "了解妊娠糖尿病和妊娠高血压综合征",
+        "description": "通过健诊尽早发现妊娠糖尿病和妊娠高血压综合征，有助于母子安全。",
+        "tips": "・妊娠糖尿病据称见于约10％孕妇，自觉症状少，多通过血糖筛查发现\n・妊娠高血压综合征据称发生于全部妊娠的约5～10％，每次血压和尿蛋白检查很重要\n・在家测量时在相同条件下记录，140/90mmHg以上持续、突然水肿、体重骤增时咨询\n・剧烈头痛、视野异常、右上腹痛、胎动减少不要观察，联系产院\n・饮食控制盐分和糖分，在医生允许范围内散步，不要自行极端限制\n・丈夫承担减盐做饭或陪同健诊，一起确认数值记录\n・来源：日本产科妇人科学会、儿童家庭厅（2026年12月确认）"
+      },
+      "en": {
+        "title": "Learn about gestational diabetes and hypertensive disorders",
+        "description": "Early detection at checkups helps keep mother and baby safe.",
+        "tips": "- Gestational diabetes is reported in about 10 percent of pregnant people, often with few symptoms and found by glucose screening\n- Hypertensive disorders of pregnancy are reported in about 5-10 percent of all pregnancies, so blood pressure and urine protein checks matter\n- If measuring at home, record under the same conditions and consult if readings stay at or above 140/90 mmHg, swelling is sudden, or weight jumps\n- Severe headache, vision changes, right upper abdominal pain, or reduced fetal movement should prompt immediate contact\n- Keep salt and sugar moderate and walk within your doctor's advice; avoid extreme self-imposed restriction\n- Partners can cook lower-salt meals, attend checkups, and review records together\n- Source: Japan Society of Obstetrics and Gynecology; Children and Families Agency (checked Dec 2026)"
+      }
+    },
+    "pregnancy-10": {
+      "description": "医師に確認した上で、歩く・ヨガ・水中運動など無理のない運動を続けると体力と睡眠に役立ちます。",
+      "tips": "・運動を始める前に健診で許可を確認する。出血、強い張り、切迫早産の指示がある場合は控える\n・ウォーキング、マタニティヨガ、水中運動など、お腹を圧迫せず転倒リスクの低いものが向く\n・息が上がりすぎない強さで短時間から始め、水分補給と休憩をこまめに入れる\n・お腹の張り、痛み、出血、めまい、胎動の変化があれば中止し、必要なら産院へ連絡する\n・サウナや熱い風呂での過熱、接触・転倒リスクの高い運動は避ける\n・夫も一緒に歩くなど、続けやすい形にし、家事負担を減らして休む時間も確保する",
+      "zh": {
+        "title": "坚持适度运动",
+        "description": "经医生确认后，坚持散步、瑜伽、水中运动等不过度运动，有助于体力和睡眠。",
+        "tips": "・开始运动前在健诊确认许可，出血、强烈宫缩、有先兆早产指示时避免\n・散步、孕妇瑜伽、水中运动等不压迫腹部且跌倒风险低的运动较适合\n・以不过度气喘的强度从短时间开始，频繁补水和休息\n・出现腹部发紧、疼痛、出血、头晕、胎动变化时停止，必要时联系产院\n・避免桑拿、热水澡过热，以及接触和跌倒风险高的运动\n・丈夫一起散步等形成易坚持的方式，同时减少家务负担确保休息时间"
+      },
+      "en": {
+        "title": "Keep up moderate exercise",
+        "description": "With your doctor's OK, walking, yoga, or water exercise can help stamina and sleep.",
+        "tips": "- Confirm permission at a checkup first; avoid exercise with bleeding, strong contractions, or threatened preterm labor instructions\n- Walking, maternity yoga, and water exercise suit pregnancy because they avoid abdominal pressure and high fall risk\n- Start short at an intensity that does not leave you breathless, with frequent fluids and breaks\n- Stop for contractions, pain, bleeding, dizziness, or fetal movement changes, and contact the clinic if needed\n- Avoid overheating in saunas or hot baths and sports with contact or fall risk\n- Partners walking together makes it sustainable, while reducing housework protects rest"
+      }
+    },
+    "pregnancy-11": {
+      "description": "自治体や産院の両親学級で、出産の流れと沐浴・おむつ替えを夫婦で練習しておきます。",
+      "tips": "・自治体主催は無料のことが多く人気で埋まりやすい。産院主催はその施設の出産方法に沿う内容が多い\n・申し込み時期と対象週数を確認し、夫婦で参加できる回を早めに予約する\n・沐浴、おむつ替え、抱っこ、授乳の基礎を実習し、夫が一人でもできるようにする\n・陣痛時の呼吸・リラックス法、入院のタイミング、連絡方法も確認する\n・オンライン開催や動画教材もある。参加できない場合は自治体・産院の資料で補う\n・費用や持ち物は主催者により異なるため案内を確認し、体調が悪い日は無理をしない",
+      "zh": {
+        "title": "参加双亲学级、母亲学级",
+        "description": "在自治体或产院的双亲学级中，夫妻一起练习分娩流程、洗澡和换尿布。",
+        "tips": "・自治体主办多为免费且热门易满，产院主办多按该设施分娩方式讲解\n・确认报名时间和对象周数，尽早预约夫妻能参加的场次\n・实操洗澡、换尿布、抱宝宝、哺乳基础，让丈夫也能独立完成\n・确认阵痛时呼吸和放松方法、住院时机、联系方式\n・也有线上举办和视频教材，不能参加时用自治体、产院资料补充\n・费用和携带物品因主办方而异，确认通知，身体不适时不要勉强"
+      },
+      "en": {
+        "title": "Attend parents' or mothers' classes",
+        "description": "Practice the birth process, bathing, and diaper changes together at municipal or clinic classes.",
+        "tips": "- Municipal classes are often free and fill quickly; clinic classes usually follow that facility's birth approach\n- Check application timing and eligible weeks and reserve a session both partners can attend\n- Practice bathing, diapers, holding, and feeding basics so the partner can do them alone\n- Confirm breathing and relaxation, when to go to hospital, and how to contact them\n- Online sessions and videos exist; use municipal or clinic materials if you cannot attend\n- Fees and items to bring vary by organizer, and do not force attendance when unwell"
+      }
+    },
+    "pregnancy-12": {
+      "description": "妊娠中は歯肉炎になりやすく、歯周病は早産リスクとの関連が指摘されます。中期に健診を受けましょう。",
+      "tips": "・多くの自治体で妊婦歯科健診の補助があるが、無料か自己負担かは自治体により異なる\n・受診票の有無、対象医療機関、期限を母子健康手帳交付時の案内で確認する\n・治療が必要な場合は妊娠中期（5〜7か月頃）が比較的受けやすい時期とされる\n・つわりで歯磨きがつらい時は小さめのブラシ、無理のない時間帯、うがいを組み合わせる\n・歯ぐきの腫れ・出血、痛み、発熱がある場合は歯科と産院の両方に妊娠週数を伝えて相談する\n・夫も歯科健診を受け、食器共有を避けるなど家庭内の口腔ケアをそろえる",
+      "zh": {
+        "title": "接受孕妇牙科健诊",
+        "description": "怀孕期间容易牙龈炎，牙周病被指出与早产风险有关，建议中期接受健诊。",
+        "tips": "・许多自治体有孕妇牙科健诊补助，但免费还是自付因自治体而异\n・在领取母子健康手册时的通知中确认有无受诊票、对象医疗机构和期限\n・需要治疗时，怀孕中期（5～7个月左右）相对容易接受治疗\n・孕吐导致刷牙困难时，使用小牙刷、选择不勉强的时间并配合漱口\n・牙龈肿胀出血、疼痛、发热时，向牙科和产院说明怀孕周数并咨询\n・丈夫也接受牙科健诊，避免共用餐具等，统一家庭口腔护理"
+      },
+      "en": {
+        "title": "Get a maternity dental checkup",
+        "description": "Gingivitis is more likely in pregnancy and periodontal disease is linked to preterm risk, so attend in mid-pregnancy.",
+        "tips": "- Many municipalities subsidize maternity dental checkups, but free versus self-paid varies by municipality\n- Check vouchers, eligible clinics, and deadlines in the guidance given with the handbook\n- If treatment is needed, mid-pregnancy around months 5-7 is generally easier\n- If nausea makes brushing hard, use a smaller brush, a better time of day, and rinsing\n- For swollen or bleeding gums, pain, or fever, tell both dentist and clinic your pregnancy week\n- Partners should also get dental checks and align home oral care, including not sharing utensils"
+      }
+    },
+    "pregnancy-13": {
+      "description": "夫が妊娠週数ごとの変化と出産の流れを知ると、不安が減り具体的な支え方が見えてきます。",
+      "tips": "・週数ごとの赤ちゃんの成長と母体の変化、健診の目的を本や自治体・産院の資料で学ぶ\n・陣痛から分娩、入院中の流れ、帝王切開になる場合の説明も事前に理解する\n・危険サインと産院の連絡先、夜間・休日の受診方法を自分のスマホにも保存する\n・妊娠アプリや健診記録を共有し、次回健診日と質問事項を二人で確認する\n・家事・買い物・送迎など自分が担うことを具体化し、言葉だけでなく行動で支える\n・分からないことはネットの断片情報で判断せず、健診で医師・助産師に直接聞く",
+      "zh": {
+        "title": "掌握怀孕和分娩知识",
+        "description": "丈夫了解各孕周变化和分娩流程，能减少不安并看清具体支持方式。",
+        "tips": "・通过书籍和自治体、产院资料学习各周宝宝成长、母体变化和健诊目的\n・提前理解阵痛到分娩、住院流程，以及剖宫产情况的说明\n・把危险信号、产院联系方式、夜间休息日就医方法也存到自己手机\n・共享怀孕应用或健诊记录，夫妻确认下次健诊日和问题事项\n・具体化自己承担的家务、购物、接送，用行动而非只用语言支持\n・不懂的不要靠网络碎片判断，在健诊直接问医生和助产师"
+      },
+      "en": {
+        "title": "Learn about pregnancy and birth",
+        "description": "When partners understand weekly changes and the birth process, anxiety falls and support becomes concrete.",
+        "tips": "- Learn weekly baby growth, maternal changes, and checkup purposes from books and municipal or clinic materials\n- Understand labor, delivery, hospital stay, and what happens if a cesarean is needed\n- Save warning signs, clinic contacts, and night or holiday care routes on your own phone\n- Share a pregnancy app or checkup record and confirm the next visit and questions together\n- Make housework, shopping, and transport your concrete jobs, supporting by action not words alone\n- Do not judge by online fragments; ask doctors or midwives directly at checkups"
+      }
+    },
+    "pregnancy-14": {
+      "description": "出産育児一時金は1児につき原則50万円です。直接支払制度と差額の扱いを事前に確認します。",
+      "tips": "・対象は妊娠4か月（85日）以上の出産で、早産・死産・流産も含む場合がある。双子以上は胎児数分\n・金額は原則50万円、産科医療補償制度未加入施設や妊娠22週未満の出産は48.8万円\n・直接支払制度を使えば一時金が産院へ直接払われ、窓口負担は差額分が中心になる\n・費用が一時金より少なければ差額を保険者へ申請できる。領収書と明細を保管する\n・妻が被扶養者なら夫の健康保険から家族出産育児一時金として支給される\n・申請先と期限は加入保険により異なるため、産院と保険者に事前に確認する。退職後も条件次第で対象になる場合がある",
+      "zh": {
+        "title": "确认分娩育儿一次性补助",
+        "description": "分娩育儿一次性补助原则上每名孩子50万日元，提前确认直接支付制度和差额处理。",
+        "tips": "・对象为怀孕4个月（85天）以上分娩，也可能包括早产、死产、流产，双胞胎以上按胎儿数\n・金额原则上50万日元，未加入产科医疗补偿制度的设施或怀孕22周未满分娩为48.8万日元\n・使用直接支付制度，一次性补助直接付给产院，窗口负担以差额为主\n・费用少于一次性补助时可向保险者申请差额，保存收据和明细\n・妻子为被扶养人时，由丈夫的健康保险作为家族分娩育儿一次性补助支付\n・申请地点和期限因加入保险而异，提前向产院和保险者确认，离职后满足条件也可能符合"
+      },
+      "en": {
+        "title": "Check the childbirth lump-sum benefit",
+        "description": "The benefit is in principle 500,000 yen per child; confirm direct payment and any difference in advance.",
+        "tips": "- It covers births at 4 months (85 days) or later of pregnancy, sometimes including preterm birth, stillbirth, and miscarriage; multiples count per fetus\n- The amount is generally 500,000 yen, or 488,000 yen at facilities outside the obstetric compensation scheme or for births before 22 weeks\n- With direct payment, the benefit goes straight to the facility and you mainly pay any difference\n- If costs are below the benefit, claim the difference from the insurer and keep receipts and itemized bills\n- If the mother is a dependent, it is paid as a family benefit through the partner's health insurance\n- Where and by when to apply varies by insurer, so confirm with the facility and insurer; post-resignation cases may still qualify"
+      }
+    },
+    "pregnancy-15": {
+      "description": "出産手当金は健康保険加入者が産休で休んだ期間の所得補償です。対象と計算方法を確認します。",
+      "tips": "・対象は勤務先の健康保険に加入し、産前42日（多胎98日）から産後56日までの休業で給与が支払われない場合など\n・支給額は標準報酬日額の3分の2に休業日数を掛けた額が目安。加入保険により細部が異なる\n・国民健康保険と被扶養者には原則支給されないため、家計計画では混同しない\n・申請は産後に勤務先経由が一般的。産院の証明、振込先、提出期限を人事に確認する\n・退職後も、資格喪失前の加入期間など条件を満たせば受給できる場合がある\n・入金は申請から時間がかかるため、夫婦で産休中の支出と貯蓄の取り崩し計画を立てる",
+      "zh": {
+        "title": "确认分娩津贴",
+        "description": "分娩津贴是健康保险加入者在产假期间的收入补偿，确认对象和计算方法。",
+        "tips": "・对象为加入工作单位健康保险，在产前42天（多胎98天）至产后56天休假且未支付工资等情况\n・支付额以标准报酬日额的三分之二乘休假天数为参考，细节因加入保险而异\n・国民健康保险和被扶养人原则上不支付，家庭计划时不要混淆\n・申请一般在产后经工作单位，向人事确认产院证明、汇款账户和提交期限\n・离职后如满足资格丧失前加入期间等条件，也可能领取\n・汇款在申请后需要时间，夫妻制定产假期间支出和动用储蓄计划"
+      },
+      "en": {
+        "title": "Check the maternity allowance",
+        "description": "This allowance replaces income during maternity leave for employees in health insurance; check eligibility and calculation.",
+        "tips": "- It applies to employees in workplace health insurance who take leave from 42 days before birth (98 for multiples) to 56 days after without salary, among other conditions\n- The amount is about two-thirds of the standard daily remuneration times leave days; details vary by insurer\n- National Health Insurance members and dependents generally do not receive it, so do not confuse it in budgeting\n- Applications usually go through the employer after birth; confirm clinic certification, bank details, and deadlines with HR\n- After resignation, you may still qualify if prior coverage and other conditions are met\n- Payment takes time after applying, so plan spending and savings use during leave together"
+      }
+    },
+    "pregnancy-16": {
+      "description": "帝王切開や切迫早産の入院など、保険診療の自己負担が高額な月は上限を超えた分が戻ります。",
+      "tips": "・高額療養費制度は、月の保険診療自己負担が所得区分ごとの上限を超えた分を支給する制度\n・限度額適用認定証を事前に保険者へ申請しておくと、窓口負担を上限程度に抑えられる\n・帝王切開や切迫早産の入院は保険適用のため対象になり得るが、正常分娩費用や個室料は対象外\n・入院が月をまたぐと月ごとに計算されるため、請求書と領収書を月別に保管する\n・マイナ保険証で限度額情報が確認できる場合もある。産院と加入保険に事前に聞く\n・夫は申請書類と期限を管理し、妻の入院中でも手続きが止まらないようにする",
+      "zh": {
+        "title": "确认高额疗养费制度",
+        "description": "剖宫产或先兆早产住院等保险诊疗自付较高的月份，超出上限部分会返还。",
+        "tips": "・高额疗养费制度支付每月保险诊疗自付超过按收入区分上限的部分\n・提前向保险者申请限额适用认定证，可把窗口负担控制在上限左右\n・剖宫产和先兆早产住院适用保险可能符合，但正常分娩费和单间费不在对象内\n・住院跨月时按月计算，按月份保存账单和收据\n・有时可通过个人编号保险证确认限额信息，提前询问产院和加入保险\n・丈夫管理申请文件和期限，确保妻子住院期间手续也不中断"
+      },
+      "en": {
+        "title": "Check the high-cost medical expense system",
+        "description": "For insured care such as cesarean or threatened preterm admission, amounts above a monthly cap are reimbursed.",
+        "tips": "- The system pays the part of monthly insured out-of-pocket costs above a cap set by income category\n- Applying in advance to the insurer for a limit certificate can keep counter payments near the cap\n- Cesarean and threatened preterm admission are insured and may qualify, while normal delivery and private room fees do not\n- Stays crossing months are calculated monthly, so keep bills and receipts by month\n- My Number insurance cards may confirm limit information; ask the facility and insurer in advance\n- Partners should manage documents and deadlines so procedures continue during admission"
+      }
+    },
+    "pregnancy-17": {
+      "description": "妊婦健診や出産費用、通院交通費は医療費控除の対象になり得ます。領収書を捨てずに集めます。",
+      "tips": "・年間の医療費が原則10万円を超えた分が所得控除の対象。所得により基準が下がる場合がある\n・対象は妊婦健診、出産・入院費用、不妊治療、通院の電車・バス代など。タクシーは緊急時など条件がある\n・出産育児一時金など補填された金額は差し引く。出産手当金は差し引かない扱いが一般的\n・領収書、明細、交通費メモを月ごとに保管し、夫婦どちらで申告するかも含めて整理する\n・確定申告は翌年2〜3月が原則。還付申告は期限が別にあるため税務署案内を確認する\n・金額や対象は税制改正で変わることがあるため、申告前に国税庁の案内で再確認する",
+      "zh": {
+        "title": "记录医疗费扣除对象",
+        "description": "孕妇健诊、分娩费用、通院交通费可能属于医疗费扣除对象，保存收据不要丢弃。",
+        "tips": "・年医疗费原则上超过10万日元的部分为所得扣除对象，依收入标准可能降低\n・对象包括孕妇健诊、分娩住院费、不孕治疗、通院电车巴士费等，出租车需紧急等条件\n・扣除分娩育儿一次性补助等已补偿金额，分娩津贴一般不扣除\n・按月保存收据、明细、交通费记录，并整理夫妻由谁申报\n・确定申告原则上次年2～3月，还付申告期限不同，确认税务署通知\n・金额和对象可能因税制改革变化，申报前在国税厅通知中再确认"
+      },
+      "en": {
+        "title": "Track expenses for the medical expense deduction",
+        "description": "Prenatal checkups, birth costs, and travel to care may be deductible; keep every receipt.",
+        "tips": "- In principle, annual medical costs above 100,000 yen are deductible; the threshold may be lower depending on income\n- Eligible items include prenatal checkups, birth and hospital costs, fertility treatment, and train or bus fares; taxis have conditions such as emergencies\n- Subtract reimbursed amounts such as the childbirth lump sum; maternity allowance is generally not subtracted\n- Keep receipts, itemized bills, and travel notes by month, and decide which partner will file\n- Tax returns are generally filed the following February-March; refund claims have a different deadline, so check tax office guidance\n- Amounts and eligibility can change with tax reform, so recheck National Tax Agency guidance before filing"
+      }
+    },
+    "pregnancy-18": {
+      "description": "お腹が目立ち始める頃に、締め付けない服と安定した靴へ切り替え、産後も使えるものを選びます。",
+      "tips": "・マタニティパンツやワンピースは少量から。体型変化に合わせて買い足す方が無駄が少ない\n・授乳兼用ブラジャーや前開きの服は産後も使える。サイズは試着して締め付けがないか確認する\n・腹帯はお腹の支えや冷え対策として好みで使う。きつく巻きすぎず、張りや痛みがあれば外して相談する\n・靴は安定感のある低めのものにし、転倒を防ぐ。むくみに合わせて調整できるタイプが便利\n・冬はお腹を覆えるレギンス、夏は通気性のよい素材など季節に合わせる\n・夫は買い物や洗濯を引き受け、重い荷物を持たせない。費用は家計の範囲で優先順位をつける",
+      "zh": {
+        "title": "准备孕妇装",
+        "description": "腹部开始明显时，换成不勒的衣服和稳定的鞋，选择产后也能用的款式。",
+        "tips": "・孕妇裤和连衣裙先少量购买，按体型变化添购更少浪费\n・哺乳兼用内衣和前开衣服产后也能用，试穿确认不勒\n・腹带按喜好用于支撑腹部和防冷，不要缠太紧，发紧或疼痛时取下并咨询\n・鞋选择稳定低跟防跌倒，可按水肿调整的款式方便\n・冬天选能覆盖腹部的打底裤，夏天选透气材质，按季节调整\n・丈夫承担购物和洗衣，不让妻子拿重物，费用在家庭预算内排优先顺序"
+      },
+      "en": {
+        "title": "Prepare maternity wear",
+        "description": "When the belly shows, switch to non-restrictive clothes and stable shoes, choosing items usable after birth.",
+        "tips": "- Start with a few maternity pants or dresses and add as your shape changes to avoid waste\n- Nursing bras and front-opening clothes remain useful after birth; try sizes to avoid tightness\n- Belly bands are optional for support and warmth; do not wrap tightly, and remove and consult if contractions or pain occur\n- Choose stable low shoes to prevent falls; adjustable types help with swelling\n- Match the season, such as leggings covering the belly in winter and breathable fabrics in summer\n- Partners should handle shopping and laundry and heavy bags, prioritizing costs within the household budget"
+      }
+    },
+    "pregnancy-19": {
+      "description": "ベビー用品は最低限から揃え、大物は置き場所・車への適合・レンタル可否を比べて決めます。",
+      "tips": "・最低限は肌着、おむつ、おしりふき、ガーゼ、退院時の衣類など。買いすぎず少量から始める\n・チャイルドシートは車で退院する場合に必須。車種適合と取り付け方法を購入前に確認する\n・ベビーベッドやベビーカーは家の寸法、収納、移動手段を測ってから選ぶ。レンタルやお下がりも選択肢\n・おむつや粉ミルクは赤ちゃんに合うか分からないため大容量を買いだめしない\n・全部揃えると費用が膨らむため、必須・後でよい・借りるに分けて予算を決める\n・夫は寸法測定、比較表、設置練習を担当し、妻の体調に合わせて買い物を分担する",
+      "zh": {
+        "title": "制作婴儿用品准备清单",
+        "description": "婴儿用品先备最低限度，大件比较放置空间、车辆适配和能否租赁后决定。",
+        "tips": "・最低限度包括内衣、尿布、湿巾、纱布、出院衣物等，先少量不要买太多\n・乘车出院时儿童安全座椅必需，购买前确认车型适配和安装方法\n・婴儿床和婴儿车测量家中尺寸、收纳、移动方式后选择，也可租赁或用二手赠予\n・尿布和奶粉不知是否适合宝宝，不要囤大容量\n・全部备齐费用会膨胀，分必需、以后再说、借用并定预算\n・丈夫负责测量尺寸、比较表、安装练习，按妻子身体状况分担购物"
+      },
+      "en": {
+        "title": "Make a baby supplies list",
+        "description": "Start with essentials and compare space, car fit, and rental options before buying large items.",
+        "tips": "- Essentials include onesies, diapers, wipes, gauze, and going-home clothes; start small\n- A child seat is essential if leaving by car; confirm vehicle fit and installation before buying\n- Measure home space, storage, and transport before choosing a crib or stroller; rental and hand-me-downs are options\n- Do not stockpile large packs of diapers or formula before knowing what suits the baby\n- Costs grow if buying everything, so sort into essential, later, and borrow, with a budget\n- Partners can measure, compare, and practice setup while sharing shopping around her health"
+      }
+    },
+    "pregnancy-20": {
+      "description": "入院バッグは36週頃までに産院の持ち物リストに合わせて用意し、すぐ持ち出せる場所に置きます。",
+      "tips": "・必須は母子健康手帳、健康保険証やマイナ保険証、診察券、入院書類、支払い手段\n・前開きパジャマ、産褥ショーツ、授乳ブラ、スリッパ、洗面用具、充電器を入れる\n・お産パッドや産褥用品は産院で用意されることが多いため、リストで要否を確認してから買う\n・退院時の赤ちゃんの肌着とドレスオール、季節に合うおくるみも用意する\n・ストロー付きカップ、飲み物、軽食、乳頭ケア用品があると陣痛中・産後に役立つ場合がある\n・夫がバッグの場所と中身を把握し、陣痛時に妻が指示しなくても持ち出せるようにする",
+      "zh": {
+        "title": "准备住院包",
+        "description": "住院包在36周左右按产院携带清单准备，放在能马上拿走的地方。",
+        "tips": "・必需品为母子健康手册、健康保险证或个人编号保险证、诊察券、住院文件、支付方式\n・放入前开睡衣、产褥内裤、哺乳内衣、拖鞋、洗漱用品、充电器\n・产垫和产褥用品常由产院准备，按清单确认是否需要再购买\n・准备出院时宝宝的内衣和连体衣、适合季节的包巾\n・带吸管杯、饮料、轻食、乳头护理用品可能在阵痛中和产后有用\n・丈夫掌握包的位置和内容，阵痛时无需妻子指示也能拿走"
+      },
+      "en": {
+        "title": "Prepare the hospital bag",
+        "description": "Pack by about week 36 using the facility list and keep it where it can be grabbed immediately.",
+        "tips": "- Essentials are the handbook, insurance card or My Number insurance card, clinic card, admission papers, and payment method\n- Add front-opening pajamas, postpartum underwear, nursing bra, slippers, toiletries, and charger\n- Birth pads and postpartum supplies are often provided, so check the list before buying\n- Prepare baby onesies, an outfit for discharge, and a season-appropriate wrap\n- A straw cup, drinks, snacks, and nipple care items may help during labor and after birth\n- Partners should know the bag's place and contents so they can grab it without instructions during labor"
+      }
+    },
+    "pregnancy-21": {
+      "description": "出生届は生後14日以内です。使える文字を確認しながら、夫婦で候補を絞っておきます。",
+      "tips": "・出生届の期限は出生日を含め14日以内。産後に慌てないよう候補を数点に絞っておく\n・使える文字は常用漢字、人名用漢字、ひらがな、カタカナなど。戸籍で使えるか市区町村に確認できる\n・読み方に法律上の制限は少ないが、将来本人が説明しやすい読みかどうかも考える\n・名字との響き、画数、意味、同名の家族や著名人との重なりを夫婦で話し合う\n・候補と読み、漢字の組み合わせをメモし、出生届の記入例も事前に見ておく\n・決めごとは妻の意向を尊重し、周囲の意見で押し切らない。夫は届出を担えるよう書類を確認する",
+      "zh": {
+        "title": "考虑宝宝名字",
+        "description": "出生申报在出生后14天内，确认可用文字的同时夫妻缩小候选。",
+        "tips": "・出生申报期限为包括出生日在内14天内，为免产后慌乱先缩小到几个候选\n・可用文字为常用汉字、人名用汉字、平假名、片假名等，可向市区町村确认户籍能否使用\n・读法法律限制较少，但考虑将来本人是否容易说明\n・夫妻讨论与姓氏的音韵、笔画、含义、与同名家人或名人重叠\n・记录候选、读法、汉字组合，提前看出生申报填写示例\n・决定尊重妻子意向，不被周围意见强推，丈夫确认文件以便承担申报"
+      },
+      "en": {
+        "title": "Think about the baby's name",
+        "description": "Birth registration is due within 14 days, so narrow candidates together while checking usable characters.",
+        "tips": "- Registration is due within 14 days including the birth day; shortlist a few names to avoid postpartum rush\n- Usable characters include common and personal-name kanji, hiragana, and katakana; municipalities can confirm registry use\n- Readings have few legal limits, but consider whether the child can explain it easily later\n- Discuss sound with the surname, stroke count, meaning, and overlap with relatives or famous people\n- Note candidates, readings, and kanji combinations and review a sample registration form\n- Respect the mother's wishes and do not let others override; partners should confirm documents to file the registration"
+      }
+    },
+    "pregnancy-22": {
+      "description": "陣痛や破水のときに慌てないよう、産院・移動手段・家族・職場の連絡先を一覧にします。",
+      "tips": "・産院の電話番号は夜間・休日用も含め、夫婦両方のスマホと紙に保存する\n・陣痛タクシーや送迎してくれる人の連絡先、所要時間、支払い方法を確認する\n・両実家、上の子の預け先、職場の連絡先と連絡する順番を決める\n・夫が不在・連絡がつかない場合の代替者と、妻が一人で電話できない場合の合図を決める\n・入院バッグの場所、母子健康手帳、保険証の保管場所も一覧に書く\n・連絡先は冷蔵庫など目立つ場所にも貼り、定期的に番号が変わっていないか確認する",
+      "zh": {
+        "title": "制作分娩时联系人清单",
+        "description": "为免阵痛或破水时慌乱，列出产院、交通、家人、职场联系方式。",
+        "tips": "・产院电话包括夜间休息日用，夫妻双方手机和纸上都保存\n・确认阵痛出租车或接送人联系方式、所需时间和支付方式\n・决定双方父母家、哥哥姐姐托管处、职场联系方式和联系顺序\n・决定丈夫不在或联系不上时的替代者，以及妻子无法独自打电话时的信号\n・清单也写住院包位置、母子健康手册和保险证存放处\n・联系方式贴在冰箱等显眼处，定期确认号码未变化"
+      },
+      "en": {
+        "title": "Make a birth contact list",
+        "description": "List clinic, transport, family, and workplace contacts so labor or water breaking does not cause panic.",
+        "tips": "- Save clinic numbers including night and holiday lines on both phones and on paper\n- Confirm labor taxi or driver contacts, travel time, and payment method\n- Decide contacts and order for both families, older child care, and workplaces\n- Choose a backup if the partner is away or unreachable and a signal if she cannot call alone\n- Include the hospital bag location and where the handbook and insurance card are kept\n- Post the list somewhere visible such as the fridge and check numbers periodically"
+      }
+    },
+    "pregnancy-23": {
+      "description": "立ち会い出産を希望する場合は、産院のルールと当日の役割、持ち物を事前に確認します。",
+      "tips": "・立ち会い可否、入室できる時間、人数、感染症対策など産院のルールを健診で確認する\n・陣痛から分娩までの流れと、腰をさする、水分を渡す、声をかけるなど具体的な支え方を学ぶ\n・妻が希望する声かけと、してほしくないことを事前に聞いておく\n・出産は長時間になることもあるため、夫自身の食事・飲み物・着替えも用意する\n・撮影の可否と範囲を産院と妻に確認し、医療スタッフの指示を最優先にする\n・立ち会えない場合の連絡方法と、産後すぐ面会できる条件も確認しておく",
+      "zh": {
+        "title": "准备陪产",
+        "description": "希望陪产时，提前确认产院规则、当天角色和携带物品。",
+        "tips": "・在健诊确认能否陪产、可进入时间、人数、感染症对策等产院规则\n・学习阵痛到分娩流程，以及揉腰、递水、说话鼓励等具体支持方式\n・提前询问妻子希望的鼓励方式和不希望做的事\n・分娩可能很长，丈夫也准备自己的食物、饮料和换洗衣物\n・向产院和妻子确认能否拍摄及范围，医疗人员指示最优先\n・确认不能陪产时的联系方法和产后立即见面的条件"
+      },
+      "en": {
+        "title": "Prepare to attend the birth",
+        "description": "If attending, confirm facility rules, your role on the day, and what to bring in advance.",
+        "tips": "- Ask at checkups about attendance, entry times, number of people, and infection rules\n- Learn labor to delivery and concrete support such as rubbing her back, offering fluids, and encouragement\n- Ask in advance what words she wants and what she does not want\n- Birth can take long, so bring your own food, drink, and change of clothes\n- Confirm photography permission and scope with facility and partner, following staff instructions first\n- Also confirm contact methods and immediate postpartum visiting if attendance is not possible"
+      }
+    },
+    "pregnancy-24": {
+      "description": "産後は母体の回復が最優先です。家事・食事・支援先を出産前に具体化しておきます。",
+      "tips": "・産後1か月は家事を最小限にし、誰が何を担うか、外注するかまで夫婦で決める\n・冷凍食品、レトルト、ネットスーパー、宅配の登録を済ませ、買い物に行けない日を想定する\n・実家や義実家の支援は、来てもらう日、頼む作業、休ませてもらう時間を具体的に相談する\n・自治体の産後ケア、産前産後ヘルパー、ファミリー・サポートは申請や登録に時間がかかる場合がある\n・費用と回数上限は自治体により異なるため、妊娠中に窓口へ確認する\n・夫は夜間対応と家事の主担当を担い、妻のまとまった睡眠を守る計画にする",
+      "zh": {
+        "title": "想象产后生活并做准备",
+        "description": "产后母体恢复最优先，分娩前具体化家务、饮食和支援渠道。",
+        "tips": "・产后1个月家务最小化，夫妻决定谁承担什么、是否外包\n・完成冷冻食品、即食食品、网上超市、宅配注册，设想无法购物日子\n・父母或公婆支援具体商量来访日、拜托作业、让产妇休息时间\n・自治体产后护理、产前产后帮手、家庭支持中心申请或注册可能需要时间\n・费用和次数上限因自治体而异，怀孕期间向窗口确认\n・丈夫承担夜间应对和家务主担当，制定保护妻子整段睡眠计划"
+      },
+      "en": {
+        "title": "Picture and prepare for postpartum life",
+        "description": "Recovery comes first after birth, so specify housework, meals, and support before delivery.",
+        "tips": "- Keep housework minimal for the first month and decide who does what or what to outsource\n- Stock frozen and ready meals and register online grocery or delivery for days you cannot shop\n- Discuss family help concretely: days, tasks, and protected rest time\n- Municipal postpartum care, helpers, and family support may take time to apply for or register\n- Fees and session limits vary by municipality, so ask during pregnancy\n- Partners should lead night care and housework and protect uninterrupted sleep"
+      }
+    },
+    "pregnancy-25": {
+      "description": "妊娠線は急な体重増加や皮膚の伸びでできやすく、保湿と体重管理で目立ちにくくします。",
+      "tips": "・妊娠5か月頃からお腹、胸、お尻、太ももなど伸びる部位を朝晩保湿する\n・クリームやオイルは肌に合うものを選び、かゆみや発疹が出たら中止して相談する\n・急激な体重増加は妊娠線の要因になるため、健診の目安に沿って食事と活動を調整する\n・一度できた妊娠線は薄くなっても完全には消えにくい。予防を過度に保証する商品に頼らない\n・かゆみが強い、湿疹が広がる場合は妊娠性痒疹などもあるため産院や皮膚科に相談する\n・夫は背中や塗りにくい部位を手伝い、保湿用品の補充も担う",
+      "zh": {
+        "title": "开始妊娠纹护理",
+        "description": "妊娠纹易因体重骤增和皮肤拉伸形成，通过保湿和体重管理使其不明显。",
+        "tips": "・怀孕5个月左右起，早晚保湿腹部、胸部、臀部、大腿等拉伸部位\n・选择适合皮肤的乳霜或油，出现瘙痒或疹子时停止并咨询\n・体重骤增是妊娠纹因素，按健诊参考调整饮食和活动\n・已形成的妊娠纹即使变淡也难以完全消失，不要依赖过度保证预防的产品\n・瘙痒强、湿疹扩散时也可能是妊娠性痒疹，咨询产院或皮肤科\n・丈夫帮忙涂背部等难涂部位，并负责补充保湿用品"
+      },
+      "en": {
+        "title": "Start stretch mark care",
+        "description": "Stretch marks follow rapid weight gain and skin stretching; moisturize and manage weight to reduce prominence.",
+        "tips": "- From around month 5, moisturize belly, breasts, hips, and thighs morning and evening\n- Choose cream or oil that suits your skin and stop and consult if itching or rash occurs\n- Rapid weight gain contributes, so adjust food and activity to checkup guidance\n- Existing marks may fade but rarely disappear completely; do not rely on products promising prevention\n- Strong itching or spreading rash may be a pregnancy skin condition, so consult the clinic or dermatologist\n- Partners can help with hard-to-reach areas and restock moisturizer"
+      }
+    },
+    "pregnancy-26": {
+      "description": "夫が妊婦健診に付き添うと、赤ちゃんの成長と妻の体調を直接確認でき、質問も共有できます。",
+      "tips": "・初回、心拍確認、妊娠中期の超音波など重要な回は仕事を調整して同行する\n・同行可否や人数、4D超音波の予約・費用は産院により異なるため事前に確認する\n・医師への質問を事前に二人でメモし、説明の要点と次回予約を記録する\n・血圧、体重、検査結果の意味を一緒に聞くと、食事や家事分担に反映しやすい\n・同行できない回は結果を共有してもらい、気になる点は次回に質問する\n・送迎や待ち時間の負担を減らし、健診後の食事や休息も計画する",
+      "zh": {
+        "title": "陪同孕妇健诊",
+        "description": "丈夫陪同孕妇健诊，能直接确认宝宝成长和妻子身体状况，并共享问题。",
+        "tips": "・初次、确认胎心、怀孕中期超声等重要场次调整工作陪同\n・能否陪同、人数、4D超声预约和费用因产院而异，提前确认\n・提前夫妻记录要问医生的问题，记录说明要点和下次预约\n・一起听血压、体重、检查结果含义，更容易反映到饮食和家务分工\n・不能陪同的场次请共享结果，关心点下次提问\n・减少接送和等待负担，计划健诊后饮食和休息"
+      },
+      "en": {
+        "title": "Accompany prenatal checkups",
+        "description": "Attending lets partners see growth and health directly and share questions.",
+        "tips": "- Adjust work for key visits such as the first, heartbeat confirmation, and mid-pregnancy ultrasound\n- Attendance, number of people, and 4D ultrasound booking and fees vary by facility\n- Note questions together beforehand and record key explanations and the next appointment\n- Hearing blood pressure, weight, and test meanings together helps adjust meals and housework\n- If you cannot attend, have results shared and ask concerns next time\n- Reduce transport and waiting burdens and plan food and rest after visits"
+      }
+    },
+    "pregnancy-27": {
+      "description": "妊娠中の体重増加は妊娠前のBMIで目安が異なります。増えすぎも増えなさすぎも健診で相談します。",
+      "tips": "・推奨増加量の目安は、BMI18.5未満で12〜15kg、18.5〜25未満で10〜13kg、25〜30未満で7〜10kg、30以上で5〜7kg\n・これは厚生労働省の目安で、体調や胎児の成長により個別に調整される\n・1週間に500g以上の急な増加、強いむくみ、血圧上昇があれば妊娠高血圧の心配があり相談する\n・つわりや食べづわりで増減しやすい時期は、無理な制限をせず健診で経過を見る\n・毎日同じ時間に測って記録すると変化に気づきやすい。数字だけで一喜一憂しない\n・夫は食事作りや一緒に歩くことで支え、体重を責める言い方をしない",
+      "zh": {
+        "title": "开始体重管理",
+        "description": "怀孕期间体重增加参考因孕前BMI而异，增太多或太少都在健诊咨询。",
+        "tips": "・推荐增加量参考为BMI18.5未满12～15kg、18.5～25未满10～13kg、25～30未满7～10kg、30以上5～7kg\n・这是厚生劳动省参考，会按身体状况和胎儿成长个别调整\n・1周增加500g以上、强烈水肿、血压上升时担心妊娠高血压，应咨询\n・孕吐或吃孕吐导致增减明显时期，不要勉强限制，在健诊观察过程\n・每天同一时间测量记录容易发现变化，不要只因数字忽喜忽忧\n・丈夫通过做饭或一起散步支持，不要责备体重"
+      },
+      "en": {
+        "title": "Start weight management",
+        "description": "Recommended gain depends on pre-pregnancy BMI; consult at checkups for too much or too little gain.",
+        "tips": "- Guide ranges are 12-15 kg for BMI under 18.5, 10-13 kg for 18.5 to under 25, 7-10 kg for 25 to under 30, and 5-7 kg for 30 or above\n- These are Ministry of Health, Labour and Welfare guides and are adjusted individually for health and fetal growth\n- Gain of 500 g or more in a week, strong swelling, or rising blood pressure raises hypertensive concern and needs consultation\n- During nausea or eating to ease nausea, avoid forced restriction and follow progress at checkups\n- Weighing at the same time daily makes changes visible; do not react to numbers alone\n- Partners can cook or walk together and never blame her for weight"
+      }
+    },
+    "pregnancy-28": {
+      "description": "妊娠中は眠気や寝苦しさが出やすく、7〜9時間程度の睡眠と短い昼寝で補います。",
+      "tips": "・妊娠初期の強い眠気はホルモンの影響で起こることがある。無理をせず休む時間を確保する\n・中期以降はお腹の大きさ、頻尿、こむら返りで目覚めやすい。抱き枕やシムスの体位を試す\n・寝る前の水分は控えめにしつつ、脱水にならない範囲で調整する。カフェインは午後以降避ける\n・昼寝は15〜20分程度を目安にし、夜の睡眠を妨げないようにする\n・いびき、無呼吸、強い不眠、気分の落ち込みが続く場合は健診で相談する\n・夫は夜間の家事や上の子の対応を担い、妻がまとまって眠れる環境を作る",
+      "zh": {
+        "title": "确保充足睡眠",
+        "description": "怀孕期间容易困倦和睡不好，用7～9小时左右睡眠和短午睡补充。",
+        "tips": "・怀孕初期强烈困倦可能受激素影响，不要勉强，确保休息时间\n・中期以后因腹部大小、尿频、抽筋容易醒，尝试抱枕或左侧卧位\n・睡前水分适量控制但避免脱水，下午以后避免咖啡因\n・午睡以15～20分钟左右为参考，不妨碍夜间睡眠\n・打鼾、呼吸暂停、严重失眠、情绪低落持续时在健诊咨询\n・丈夫承担夜间家务和哥哥姐姐应对，创造妻子能整段睡眠环境"
+      },
+      "en": {
+        "title": "Get enough sleep",
+        "description": "Sleepiness and discomfort are common; aim for about 7-9 hours plus short naps.",
+        "tips": "- Strong early sleepiness can reflect hormonal changes; protect rest without forcing yourself\n- Later, belly size, frequent urination, and cramps wake you easily; try a body pillow or side-lying position\n- Moderate fluids before bed without dehydration, and avoid caffeine after the afternoon\n- Keep naps to about 15-20 minutes so night sleep is not disturbed\n- Consult at checkups for snoring, apnea, severe insomnia, or persistent low mood\n- Partners should handle night housework and older children to protect consolidated sleep"
+      }
+    },
+    "pregnancy-29": {
+      "description": "量を2人分に増やすのではなく、鉄・カルシウム・葉酸・たんぱく質を意識してバランスを整えます。",
+      "tips": "・葉酸は妊娠初期まで食事に加えサプリ等から1日400μgが望ましいとされる。上限を超える重ね飲みに注意\n・鉄は中期以降需要が増える。肉、魚、大豆製品、小松菜などを組み合わせ、貧血検査で確認する\n・カルシウムは牛乳・ヨーグルト・小魚・大豆製品、たんぱく質は肉・魚・卵・大豆から取る\n・DHAを含む青魚は役立つが、水銀の多い大型魚の食べ過ぎには注意する\n・食物繊維と水分で便秘を防ぐ。水分量は体調や医師の指示に合わせて調整する\n・夫は買い物と調理を分担し、サプリや薬の重なりがないか一緒に確認する",
+      "zh": {
+        "title": "注意怀孕期间营养管理",
+        "description": "不是吃两人份量，而是注意铁、钙、叶酸、蛋白质并保持均衡。",
+        "tips": "・叶酸到怀孕初期为止，除饮食外通过补充剂等每天400μg为宜，注意不要叠加超过上限\n・铁在中期以后需求增加，组合肉、鱼、大豆制品、小松菜等，通过贫血检查确认\n・钙从牛奶、酸奶、小鱼、大豆制品摄取，蛋白质从肉、鱼、蛋、大豆摄取\n・含DHA的青鱼有益，但注意不要过量吃含汞多的大型鱼\n・用食物纤维和水分预防便秘，水分量按身体状况和医生指示调整\n・丈夫分担购物和烹饪，一起确认补充剂和药物是否重叠"
+      },
+      "en": {
+        "title": "Manage nutrition in pregnancy",
+        "description": "Do not eat for two in volume; focus on iron, calcium, folate, protein, and balance.",
+        "tips": "- Folate of 400 micrograms a day from supplements in addition to food is advised through early pregnancy; avoid stacking above limits\n- Iron needs rise from mid-pregnancy; combine meat, fish, soy, and leafy greens and confirm with anemia tests\n- Get calcium from milk, yogurt, small fish, and soy, and protein from meat, fish, eggs, and soy\n- Oily fish provide DHA, but avoid excess large high-mercury fish\n- Fiber and fluids help constipation; adjust fluids to health and medical advice\n- Partners share shopping and cooking and check supplements and medicines for overlap"
+      }
+    },
+    "pregnancy-30": {
+      "description": "妊娠検査薬が陽性なら産婦人科を予約します。腹痛や出血がある場合は待たずに受診します。",
+      "tips": "・生理が規則的で腹痛・出血がなければ、生理予定日の1〜2週間後が受診の目安\n・強い腹痛、出血、めまい、肩の痛みがある場合や生理不順の場合は子宮外妊娠の心配もあり早めに受診する\n・初診では子宮内に妊娠しているか、心拍があるか、週数を確認する。費用は保険適用外のことが多い\n・最終月経日、基礎体温、服用中の薬、持病、過去の妊娠・手術歴をメモして持参する\n・受診までは飲酒・喫煙を避け、薬やサプリは自己判断で増減しない\n・夫は予約や付き添いを担い、結果と次の受診・届出の時期を共有する\n・出典：日本産科婦人科学会・こども家庭庁（2026年12月確認）",
+      "zh": {
+        "title": "怀孕试纸阳性后预约妇产科",
+        "description": "怀孕试纸阳性就预约妇产科，有腹痛或出血时不要等待就医。",
+        "tips": "・月经规律且无腹痛出血时，预定月经日后1～2周为就医参考\n・强烈腹痛、出血、头晕、肩痛或月经不规律时也担心宫外孕，尽早就医\n・初诊确认是否宫内怀孕、有无胎心和周数，费用多不适用保险\n・记录末次月经日、基础体温、正在服用药物、既往病、过去怀孕和手术史并携带\n・就医前避免饮酒吸烟，不要自行增减药物和补充剂\n・丈夫承担预约和陪同，共享结果与下次就医、申报时间\n・来源：日本产科妇人科学会、儿童家庭厅（2026年12月确认）"
+      },
+      "en": {
+        "title": "Book an obstetrics visit after a positive test",
+        "description": "Book care after a positive pregnancy test, and do not wait if there is pain or bleeding.",
+        "tips": "- If cycles are regular without pain or bleeding, 1-2 weeks after the expected period is a guide\n- Strong abdominal pain, bleeding, dizziness, shoulder pain, or irregular cycles raise ectopic concern and need early care\n- The first visit confirms intrauterine pregnancy, heartbeat, and weeks; costs are often outside insurance\n- Bring notes on last period, basal temperature, medicines, conditions, and past pregnancies or surgery\n- Avoid alcohol and smoking and do not change medicines or supplements on your own before the visit\n- Partners can book and attend and share results and timing for follow-up and notification\n- Source: Japan Society of Obstetrics and Gynecology; Children and Families Agency (checked Dec 2026)"
+      }
+    },
+    "pregnancy-31": {
+      "description": "妊婦のための支援給付は妊娠時に5万円、出産後に胎児数×5万円です。期限は原則2年間です。",
+      "tips": "・1回目は胎児の心拍確認後に妊婦給付認定を申請し、5万円が支給される\n・2回目は胎児の数の届出後に子ども1人につき5万円。単胎なら合計10万円、双胎なら合計15万円\n・申請期限は原則として起算日から2年間。1回目と2回目で起算日が違うため案内を確認する\n・申請先は住民票のある市区町村で、妊娠届出時の面談と連動して案内されることが多い\n・振込先口座、本人確認書類、申請用二次元コードなどを紛失しないよう保管する\n・夫は期限と書類を管理し、里帰りや引っ越しがある場合は申請先を事前に確認する",
+      "zh": {
+        "title": "申请孕妇支援给付（怀孕时5万日元）",
+        "description": "孕妇支援给付怀孕时5万日元，分娩后按胎儿数×5万日元，期限原则上2年。",
+        "tips": "・第一次在确认胎儿心跳后申请孕妇给付认定，支付5万日元\n・第二次在申报胎儿数后每名孩子5万日元，单胎合计10万日元，双胎合计15万日元\n・申请期限原则上从起算日起2年，第一次和第二次起算日不同，确认通知\n・申请地点为住民票所在市区町村，常与怀孕申报面谈联动说明\n・保存汇款账户、本人确认文件、申请二维码等不要丢失\n・丈夫管理期限和文件，如回老家或搬家提前确认申请地点"
+      },
+      "en": {
+        "title": "Apply for the pregnancy support benefit (50,000 yen)",
+        "description": "The benefit pays 50,000 yen in pregnancy and 50,000 yen per fetus after birth, generally within 2 years.",
+        "tips": "- The first payment is 50,000 yen after applying for certification following heartbeat confirmation\n- The second is 50,000 yen per child after reporting the number of fetuses: 100,000 yen total for one, 150,000 yen for twins\n- The deadline is generally 2 years from the start date, which differs between payments, so check guidance\n- Apply to the municipality of residence, often introduced during the pregnancy notification interview\n- Keep bank details, ID, and application QR code safe\n- Partners manage deadlines and documents and confirm where to apply if moving or giving birth away"
+      }
+    },
+    "pregnancy-32": {
+      "description": "妊婦健診は14回以上の公費助成がありますが、無料とは限らず自己負担が出る場合があります。",
+      "tips": "・補助券・受診票の枚数、1回あたりの助成額、使える医療機関は自治体により異なる\n・全国平均の公費負担は妊婦1人あたり約11万円だが、自治体で幅があり、超える分は自己負担\n・超音波や血液検査など対象範囲も自治体・産院で違うため、会計前に内訳を確認する\n・委託外医療機関や里帰り先ではいったん自費で払い、後から償還払いを申請する場合がある\n・償還払いの期限と必要書類は自治体により異なるため、領収書と明細を必ず保管する\n・夫は受診票の残り枚数と領収書を管理し、医療費控除にも使えるよう整理する",
+      "zh": {
+        "title": "确认孕妇健诊补助券和自付费用",
+        "description": "孕妇健诊有14次以上公费补助，但不一定免费，可能有自付费用。",
+        "tips": "・补助券、受诊票张数、每次补助额、可用医疗机构因自治体而异\n・全国平均公费负担每名孕妇约11万日元，但自治体有差异，超出部分自付\n・超声和血液检查等对象范围也因自治体、产院不同，付款前确认明细\n・在非委托医疗机构或回老家分娩地可能先自费，之后申请偿还支付\n・偿还支付期限和所需文件因自治体而异，务必保存收据和明细\n・丈夫管理受诊票剩余张数和收据，整理以便医疗费扣除使用"
+      },
+      "en": {
+        "title": "Check prenatal vouchers and out-of-pocket costs",
+        "description": "At least 14 checkups are subsidized, but care is not necessarily free and costs may remain.",
+        "tips": "- Voucher count, subsidy per visit, and eligible providers vary by municipality\n- Average public support is about 110,000 yen per pregnant person nationally, with local variation; excess is out of pocket\n- Coverage for ultrasound and blood tests varies by municipality and facility, so check itemized bills\n- Non-contracted providers or care at a family-home location may require paying first and claiming reimbursement later\n- Reimbursement deadlines and documents vary by municipality, so keep receipts and itemized bills\n- Partners can track remaining vouchers and receipts for the medical expense deduction"
+      }
+    },
+    "pregnancy-33": {
+      "description": "妊娠中の薬は自己判断で止めたり始めたりせず、産科医・薬剤師に週数を伝えて確認します。",
+      "tips": "・鎮痛薬、風邪薬、漢方、サプリメントは飲む前に産科医か薬剤師へ妊娠週数を伝えて確認する\n・持病の処方薬は自己判断で止めると母子に影響する場合があるため、主治医と産科医の両方に相談する\n・発熱、痛み、感染を我慢しすぎない。妊娠中でも使える薬があるため早めに相談する\n・お薬手帳と服用中の一覧を持ち歩き、薬の名前、量、飲んだ時間を記録する\n・サプリは葉酸など必要なものを適量にし、ビタミンAなど過剰摂取が心配な成分の重ね飲みを避ける\n・夫は薬の在庫と受診時の質問を管理し、夜間・休日の相談先も確認する",
+      "zh": {
+        "title": "确认怀孕期间用药方法",
+        "description": "怀孕期间药物不要自行停用或开始，向产科医生、药剂师说明周数确认。",
+        "tips": "・止痛药、感冒药、汉方、补充剂服用前向产科医生或药剂师说明怀孕周数确认\n・既往病处方药自行停用可能影响母子，咨询主治医生和产科医生双方\n・不要过度忍耐发热、疼痛、感染，怀孕期间也有可用药物，尽早咨询\n・携带用药手册和正在服用清单，记录药名、量、服用时间\n・补充剂适量服用叶酸等必需品，避免叠加维生素A等担心过量成分\n・丈夫管理药物库存和就医问题，也确认夜间休息日咨询渠道"
+      },
+      "en": {
+        "title": "Check medicine use in pregnancy",
+        "description": "Do not start or stop medicines on your own; tell obstetricians and pharmacists your pregnancy week.",
+        "tips": "- Check painkillers, cold medicines, herbal products, and supplements with an obstetrician or pharmacist before use\n- Stopping prescribed medicines for existing conditions can affect mother and baby, so consult both doctors\n- Do not endure fever, pain, or infection; usable medicines exist in pregnancy, so ask early\n- Carry your medicine notebook and list, recording names, doses, and times taken\n- Take needed supplements such as folate in appropriate amounts and avoid stacking ingredients such as vitamin A\n- Partners can manage stock and questions and confirm night and holiday advice routes"
+      }
+    },
+    "pregnancy-34": {
+      "description": "危険サインがあれば様子を見ず産院へ連絡します。重症や連絡がつかない場合は119です。",
+      "tips": "・大量の出血、鮮血、血の塊、強い腹痛、休んでも続く規則的なお腹の張りはすぐ連絡する\n・水のようなものが流れ続ける破水の疑い、胎動が明らかに減った・感じられない場合も連絡する\n・激しい頭痛、視界のかすみやチカチカ、急なむくみ、右上腹部の痛みは妊娠高血圧の危険サイン\n・高熱、寒気、息苦しさ、胸の痛み、けいれん、意識がもうろうとする場合は119を検討する\n・嘔吐で水が飲めない、尿が少ない、めまい、転倒やお腹をぶつけた場合も受診を相談する\n・夫は連絡先と移動手段を把握し、妻が電話できない場合は代わりに連絡して付き添う\n・出典：日本産科婦人科学会・こども家庭庁（2026年12月確認）",
+      "zh": {
+        "title": "了解危险信号：立即联系产院，严重时拨打119",
+        "description": "出现危险信号不要观察，联系产院，严重或联系不上时拨打119。",
+        "tips": "・大量出血、鲜血、血块、强烈腹痛、休息也不停的规律腹部发紧立即联系\n・怀疑破水如水样液体持续流出、胎动明显减少或感觉不到也联系\n・剧烈头痛、视野模糊或闪烁、突然水肿、右上腹痛是妊娠高血压危险信号\n・高热、寒战、呼吸困难、胸痛、抽搐、意识模糊时考虑拨打119\n・呕吐喝不下水、尿少、头晕、跌倒或撞到腹部也咨询就医\n・丈夫掌握联系方式和交通方式，妻子无法打电话时代替联系并陪同\n・来源：日本产科妇人科学会、儿童家庭厅（2026年12月确认）"
+      },
+      "en": {
+        "title": "Know warning signs: call the clinic, or 119 if severe",
+        "description": "Do not wait with warning signs; call the clinic, or 119 if severe or unreachable.",
+        "tips": "- Call immediately for heavy bleeding, fresh blood, clots, strong pain, or regular contractions that continue with rest\n- Also call for suspected water breaking with continuing fluid, or clearly reduced or absent fetal movement\n- Severe headache, blurred or flashing vision, sudden swelling, and right upper abdominal pain are hypertensive warning signs\n- Consider 119 for high fever, chills, breathlessness, chest pain, seizures, or clouded consciousness\n- Consult for vomiting without drinking, little urine, dizziness, falls, or blows to the abdomen\n- Partners should know contacts and transport and call and accompany her if she cannot\n- Source: Japan Society of Obstetrics and Gynecology; Children and Families Agency (checked Dec 2026)"
+      }
+    },
+    "pregnancy-35": {
+      "description": "出生前検査は受けるかどうかも含め夫婦で決めるものです。分かることと費用を事前に確認します。",
+      "tips": "・検査には胎児超音波、母体血清マーカー、NIPTなどがあり、対象週数と分かる範囲が異なる\n・NIPTは認証施設と非認証施設があり、陽性の場合は確定検査が必要になることがある\n・多くは自己負担で費用は医療機関により異なる。自治体助成の有無も確認する\n・結果が出た場合の選択肢、育てる場合の支援、家族で話す範囲を事前に夫婦で話し合う\n・受ける・受けないはどちらも尊重される選択で、妻の意向を最優先にする\n・夫は情報収集と予約、費用の準備を担い、結論を急がせない",
+      "zh": {
+        "title": "夫妻讨论产前检查",
+        "description": "产前检查包括是否接受都由夫妻决定，提前确认能了解的内容和费用。",
+        "tips": "・检查包括胎儿超声、母体血清标志物、NIPT等，对象周数和了解范围不同\n・NIPT有认证设施和非认证设施，阳性时可能需要确诊检查\n・多为自付，费用因医疗机构而异，也确认有无自治体补助\n・夫妻提前讨论结果出来后的选择、养育支援、与家人谈的范围\n・接受或不接受都是应尊重的选择，妻子意向最优先\n・丈夫承担信息收集、预约、费用准备，不催促结论"
+      },
+      "en": {
+        "title": "Discuss prenatal testing as a couple",
+        "description": "Whether to test is a couple's decision; confirm what it can show and costs in advance.",
+        "tips": "- Options include fetal ultrasound, maternal serum markers, and NIPT, with different timing and scope\n- NIPT is offered at certified and non-certified facilities, and positive results may need confirmatory testing\n- Most testing is self-paid and fees vary by provider; check municipal subsidies\n- Discuss options after results, support for raising the child, and what to share with family beforehand\n- Testing or not are both respected choices, with the mother's wishes first\n- Partners can research, book, and prepare costs without rushing a conclusion"
+      }
+    },
+    "pregnancy-36": {
+      "description": "胎動のいつものパターンを知っておくと、明らかな減少に早く気づいて連絡できます。",
+      "tips": "・胎動は妊娠5〜6か月頃から感じ始めることが多く、週数とともに強さや頻度が変わる\n・よく動く時間帯、食後や就寝前など「いつものパターン」を夫婦で共有する\n・明らかに動きが減った、感じられない、普段と違う場合は様子を見ず産院へ連絡する\n・胎動カウントの方法は産院により案内が異なるため、健診で確認する\n・お腹の張りや出血を伴う場合は胎動の様子にかかわらず連絡する\n・夫もお腹に手を当てて一緒に感じ、変化に気づいたら連絡を後押しする\n・出典：日本産科婦人科学会・こども家庭庁（2026年12月確認）",
+      "zh": {
+        "title": "记住胎动模式",
+        "description": "了解胎动平常模式，能尽早发现明显减少并联系。",
+        "tips": "・胎动多从怀孕5～6个月左右开始感觉，强度和频率随周数变化\n・夫妻共享常动时间段、饭后或睡前等“平常模式”\n・明显活动减少、感觉不到、与平时不同时不要观察，联系产院\n・胎动计数方法因产院说明而异，在健诊确认\n・伴随腹部发紧或出血时，无论胎动情况都联系\n・丈夫也把手放在腹部一起感受，发现变化时推动联系\n・来源：日本产科妇人科学会、儿童家庭厅（2026年12月确认）"
+      },
+      "en": {
+        "title": "Learn the fetal movement pattern",
+        "description": "Knowing the usual pattern helps you notice a clear reduction and call early.",
+        "tips": "- Movement is often felt from months 5-6, changing in strength and frequency with weeks\n- Share the usual pattern, such as active times after meals or before bed\n- If movement clearly decreases, cannot be felt, or feels different, contact the clinic without waiting\n- Counting methods vary by facility, so confirm at checkups\n- Call regardless of movement if contractions or bleeding occur\n- Partners can feel movements together and encourage calling when something changes\n- Source: Japan Society of Obstetrics and Gynecology; Children and Families Agency (checked Dec 2026)"
+      }
+    },
+    "pregnancy-37": {
+      "description": "妊娠24〜28週頃の血糖スクリーニングで、妊娠糖尿病を症状が出る前に見つけます。",
+      "tips": "・妊娠初期と中期（24〜28週頃）に血糖スクリーニングが行われるのが一般的\n・妊娠糖尿病は妊婦の約10％にみられるとされ、自覚症状がほとんどない\n・スクリーニングで基準を超えた場合は75gOGTTなど精密検査で診断する\n・検査当日は食事の指示がある場合があるため、産院の案内を事前に確認する\n・診断された場合は食事療法が基本で、血糖測定や内科連携が必要になることもある\n・夫は食事作りや散歩を一緒にし、妻だけが制限を背負わないようにする\n・出典：日本産科婦人科学会・こども家庭庁（2026年12月確認）",
+      "zh": {
+        "title": "接受妊娠糖尿病筛查（24～28周左右）",
+        "description": "通过怀孕24～28周左右血糖筛查，在症状出现前发现妊娠糖尿病。",
+        "tips": "・一般在怀孕初期和中期（24～28周左右）进行血糖筛查\n・妊娠糖尿病据称见于约10％孕妇，几乎没有自觉症状\n・筛查超过标准时，通过75gOGTT等精密检查诊断\n・检查当天可能有饮食指示，提前确认产院通知\n・确诊后以饮食疗法为基础，也可能需要血糖测量和内科联动\n・丈夫一起做饭和散步，不让妻子独自承担限制\n・来源：日本产科妇人科学会、儿童家庭厅（2026年12月确认）"
+      },
+      "en": {
+        "title": "Have gestational diabetes screening (around weeks 24-28)",
+        "description": "Glucose screening around weeks 24-28 finds gestational diabetes before symptoms.",
+        "tips": "- Glucose screening is generally done in early pregnancy and again at weeks 24-28\n- Gestational diabetes is reported in about 10 percent of pregnant people, usually without symptoms\n- If screening exceeds thresholds, diagnosis uses detailed testing such as a 75 g OGTT\n- There may be food instructions on the test day, so check clinic guidance in advance\n- If diagnosed, diet therapy is central and glucose monitoring or internal medicine referral may be needed\n- Partners should cook and walk together so restrictions are not hers alone\n- Source: Japan Society of Obstetrics and Gynecology; Children and Families Agency (checked Dec 2026)"
+      }
+    },
+    "pregnancy-38": {
+      "description": "GBS検査は妊娠35〜37週頃が目安です。36週以降は健診が週1回になります。",
+      "tips": "・GBS（B群溶血性レンサ球菌）検査は妊娠35〜37週頃に行われることが多い。施設により前後する\n・陽性の場合は分娩時に抗菌薬を使うことで、新生児への感染リスクを下げる\n・妊娠36週以降は健診が約1週に1回になり、NSTや内診を行うこともある\n・胎位、子宮口の状態、血圧、尿、胎動を毎回確認し、入院の目安を聞いておく\n・破水や陣痛、出血、胎動減少があれば健診日を待たず連絡する\n・夫は送迎と連絡体制を整え、入院バッグと移動手段を最終確認する",
+      "zh": {
+        "title": "确认GBS检查和36周后健诊节奏",
+        "description": "GBS检查以怀孕35～37周左右为参考，36周后健诊每周1次。",
+        "tips": "・GBS（B群溶血性链球菌）检查多在怀孕35～37周左右进行，因设施前后不同\n・阳性时分娩时使用抗菌药，降低新生儿感染风险\n・怀孕36周后健诊约每周1次，也可能做NST和内诊\n・每次确认胎位、宫口状态、血压、尿、胎动，询问住院参考\n・破水、阵痛、出血、胎动减少时不要等健诊日，立即联系\n・丈夫整备接送和联系体制，最终确认住院包和交通方式"
+      },
+      "en": {
+        "title": "Check GBS testing and the rhythm after week 36",
+        "description": "GBS testing is around weeks 35-37, and checkups become weekly from week 36.",
+        "tips": "- GBS (group B streptococcus) testing is often at weeks 35-37, varying by facility\n- If positive, antibiotics during labor reduce newborn infection risk\n- From week 36, checkups are about weekly and may include NST or internal examination\n- Each visit checks presentation, cervix, blood pressure, urine, and movement; ask admission guidance\n- Call without waiting for the visit for water breaking, labor, bleeding, or reduced movement\n- Partners should prepare transport and contacts and finally check the hospital bag and travel plan"
+      }
+    },
+    "pregnancy-39": {
+      "description": "陣痛の間隔、破水、出血のときにどう電話しどう移動するかを、産院の案内で決めておきます。",
+      "tips": "・陣痛が10分間隔（経産婦は15分間隔）になったら産院へ電話するのが一つの目安\n・破水したら入浴せず清潔なナプキンを当て、すぐ電話する。横になって移動するよう指示される場合がある\n・大量出血、強い腹痛、胎動減少、発熱があれば間隔を待たず連絡する\n・電話では週数、陣痛間隔、破水・出血の有無、胎動、既往症を伝える\n・移動手段は自家用車、陣痛タクシー、救急車の使い分けを事前に確認する\n・夫は入院バッグ、母子健康手帳、保険証を持ち、妻を一人で運転させない\n・出典：日本産科婦人科学会・こども家庭庁（2026年12月確認）",
+      "zh": {
+        "title": "确认阵痛、破水时的应对",
+        "description": "按产院通知决定阵痛间隔、破水、出血时如何打电话和移动。",
+        "tips": "・阵痛10分钟间隔（经产妇15分钟间隔）时给产院打电话是一个参考\n・破水后不要洗澡，垫清洁卫生巾立即打电话，可能被指示躺着移动\n・大量出血、强烈腹痛、胎动减少、发热时不要等间隔，立即联系\n・电话说明周数、阵痛间隔、有无破水出血、胎动、既往病\n・提前确认自家车、阵痛出租车、救护车交通方式区别\n・丈夫拿住院包、母子健康手册、保险证，不让妻子独自开车\n・来源：日本产科妇人科学会、儿童家庭厅（2026年12月确认）"
+      },
+      "en": {
+        "title": "Confirm what to do for labor or water breaking",
+        "description": "Decide from clinic guidance how to call and travel for contractions, water breaking, or bleeding.",
+        "tips": "- Calling when contractions are 10 minutes apart (15 for multiparous people) is one guide\n- If water breaks, do not bathe, use a clean pad, and call immediately; you may be told to travel lying down\n- Call without waiting for heavy bleeding, strong pain, reduced movement, or fever\n- On the phone, give weeks, contraction interval, water or bleeding, movement, and medical history\n- Confirm in advance when to use a private car, labor taxi, or ambulance\n- Partners carry the bag, handbook, and insurance card and never let her drive alone\n- Source: Japan Society of Obstetrics and Gynecology; Children and Families Agency (checked Dec 2026)"
+      }
+    },
+    "pregnancy-40": {
+      "description": "夜間対応、家事、来客、睡眠の分担を出産前に具体的に決めると、産後の衝突を減らせます。",
+      "tips": "・夜間授乳・おむつ替え・寝かしつけの担当を時間帯や曜日でシフト化する\n・家事は産後1か月最小限にし、料理、洗濯、掃除、買い物を誰が担うか決める\n・来客の受け入れ範囲、滞在時間、断り方を先に決め、母親の休息を守る\n・母親のまとまった睡眠を最優先にし、夫がその間の赤ちゃん対応を担う\n・実家や義実家との連絡窓口は夫が担い、妻が直接調整で疲れないようにする\n・決めた分担は産後の体調で見直す前提にし、週1回短く話し合う",
+      "zh": {
+        "title": "决定产后分工（夜间、家务、来客、睡眠）",
+        "description": "分娩前具体决定夜间应对、家务、来客、睡眠分工，减少产后冲突。",
+        "tips": "・夜间哺乳、换尿布、哄睡负责人按时间段或星期轮班\n・产后1个月家务最小化，决定做饭、洗衣、打扫、购物由谁承担\n・提前决定来客接受范围、停留时间、拒绝方式，保护母亲休息\n・母亲整段睡眠最优先，丈夫承担期间宝宝应对\n・与父母、公婆联系窗口由丈夫承担，不让妻子直接协调疲惫\n・决定分工以产后身体状况可调整为前提，每周短暂讨论"
+      },
+      "en": {
+        "title": "Decide postpartum sharing (nights, housework, visitors, sleep)",
+        "description": "Specifying night care, housework, visitors, and sleep before birth reduces postpartum conflict.",
+        "tips": "- Shift night feeding, diapers, and settling by time blocks or days\n- Minimize housework for the first month and assign cooking, laundry, cleaning, and shopping\n- Decide visitor limits, stay length, and how to decline in advance to protect rest\n- Prioritize the mother's consolidated sleep, with the partner covering baby care then\n- Partners should be the contact window for both families so she is not coordinating while exhausted\n- Treat the plan as revisable with postpartum health and review briefly weekly"
+      }
+    },
+    "pregnancy-41": {
+      "description": "妊娠中の気分の変化は珍しくありません。話を聞くことと家事・睡眠を守ることが支えになります。",
+      "tips": "・まず話を聞き、「気にしすぎ」「大げさ」と言わない。不安の理由を一緒に整理する\n・家事や買い物を具体的に引き受け、睡眠を守ることが一番の支えになる\n・落ち込み、不安、不眠、食欲低下が2週間以上続く場合は健診で産科医に伝える\n・自治体のこども家庭センターや保健師、産院の助産師など相談先を事前に保存する\n・自分を傷つけたい気持ちが出たら、ためらわず緊急の相談先や119へ連絡する\n・喧嘩になったら一度冷まし、深夜に大きな決定をしない。体のことは妻の意向を尊重する\n・出典：日本産科婦人科学会・こども家庭庁（2026年12月確認）",
+      "zh": {
+        "title": "了解怀孕期间情绪变化和咨询渠道",
+        "description": "怀孕期间情绪变化并不罕见，倾听并保护家务和睡眠是支持。",
+        "tips": "・先倾听，不说“想太多”“夸张”，一起整理不安原因\n・具体承担家务和购物，保护睡眠是最重要的支持\n・情绪低落、不安、失眠、食欲下降持续2周以上时在健诊告诉产科医生\n・提前保存自治体儿童家庭中心、保健师、产院助产师等咨询渠道\n・出现想伤害自己的想法时，不要犹豫联系紧急咨询渠道或119\n・吵架时先冷静，深夜不做重大决定，身体事项尊重妻子意向\n・来源：日本产科妇人科学会、儿童家庭厅（2026年12月确认）"
+      },
+      "en": {
+        "title": "Know mood changes in pregnancy and where to consult",
+        "description": "Mood changes are common; listening and protecting housework and sleep help most.",
+        "tips": "- Listen first without saying she is overthinking or exaggerating, and sort worries together\n- Taking housework and shopping concretely and protecting sleep is the strongest support\n- If low mood, anxiety, insomnia, or appetite loss lasts over 2 weeks, tell the obstetrician\n- Save contacts for the municipal child and family center, public health nurse, and clinic midwives\n- If thoughts of self-harm appear, contact emergency support or 119 without hesitation\n- Cool down after arguments and avoid major decisions late at night; respect her wishes about her body\n- Source: Japan Society of Obstetrics and Gynecology; Children and Families Agency (checked Dec 2026)"
+      }
+    },
+    "pregnancy-42": {
+      "description": "妊娠中の性生活は、医師の禁止指示がなく本人が望む場合に限ります。不安は健診で確認します。",
+      "tips": "・出血、破水、前置胎盤、切迫早産などで医師から禁止指示がある場合は控える\n・本人が望まない場合は無理をしない。体調や気持ちを最優先にする\n・お腹を圧迫しない体位で、痛みや張りがあれば中止する\n・感染予防のためコンドーム使用を検討し、おりものの異常やかゆみがあれば相談する\n・性交後に出血、強い腹痛、破水の疑い、胎動減少があれば産院へ連絡する\n・夫は妻の意向を確認し、不安な点は健診で医師に直接聞くことを後押しする",
+      "zh": {
+        "title": "确认怀孕期间性生活注意事项",
+        "description": "怀孕期间性生活仅限医生无禁止指示且本人希望时，不安在健诊确认。",
+        "tips": "・出血、破水、前置胎盘、先兆早产等医生禁止时避免\n・本人不希望时不要勉强，身体状况和心情最优先\n・采用不压迫腹部体位，疼痛或发紧时停止\n・考虑使用避孕套预防感染，白带异常或瘙痒时咨询\n・性交后出血、强烈腹痛、怀疑破水、胎动减少时联系产院\n・丈夫确认妻子意向，推动在健诊直接问医生不安点"
+      },
+      "en": {
+        "title": "Check cautions for sex in pregnancy",
+        "description": "Sex in pregnancy is only when not medically prohibited and she wants it; ask at checkups if unsure.",
+        "tips": "- Avoid sex if a doctor prohibits it for bleeding, ruptured membranes, placenta previa, threatened preterm labor, or similar\n- Do not press if she does not want it; health and feelings come first\n- Use positions without abdominal pressure and stop for pain or contractions\n- Consider condoms for infection prevention and consult for abnormal discharge or itching\n- Call the clinic for bleeding, strong pain, suspected rupture, or reduced movement after sex\n- Partners should confirm her wishes and support asking the doctor directly"
+      }
+    },
+    "pregnancy-43": {
+      "description": "妊娠中期の貧血・便秘・腰痛・こむら返り・睡眠の不調は、生活の工夫と健診相談で対処します。",
+      "tips": "・貧血は鉄分を意識し血液検査で確認する。ふらつきや息切れが強い場合は相談する\n・便秘は水分、食物繊維、適度な運動で対策し、薬が必要なら産科で処方してもらう\n・腰痛は姿勢、抱き枕、腹帯を活用し、重い物を持たない。しびれや強い痛みは相談する\n・こむら返りは寝る前のストレッチと水分で予防し、頻繁なら健診で伝える\n・睡眠はシムスの体位や抱き枕で楽な姿勢を探し、昼寝は短めにする\n・夫は家事と買い物を分担し、妻が横になれる時間を確保する",
+      "zh": {
+        "title": "应对怀孕中期身体不适（贫血、便秘、腰痛、抽筋、睡眠）",
+        "description": "怀孕中期贫血、便秘、腰痛、抽筋、睡眠不适通过生活办法和健诊咨询应对。",
+        "tips": "・贫血注意铁分并通过血液检查确认，头晕或气喘强时咨询\n・便秘用水分、食物纤维、适度运动对策，需要药物时请产科开处方\n・腰痛利用姿势、抱枕、腹带，不拿重物，麻木或强烈疼痛时咨询\n・抽筋通过睡前拉伸和水分预防，频繁时在健诊说明\n・睡眠用左侧卧位或抱枕寻找舒服姿势，午睡短一些\n・丈夫分担家务和购物，确保妻子能躺下休息时间"
+      },
+      "en": {
+        "title": "Manage mid-pregnancy symptoms (anemia, constipation, back pain, cramps, sleep)",
+        "description": "Use lifestyle measures and checkup advice for common mid-pregnancy symptoms.",
+        "tips": "- Watch iron for anemia and confirm with blood tests; consult for strong dizziness or breathlessness\n- For constipation, use fluids, fiber, and moderate exercise, and ask obstetrics for medicine if needed\n- For back pain, use posture, pillows, and a belly band and avoid heavy lifting; consult for numbness or severe pain\n- Prevent cramps with bedtime stretching and fluids, and mention frequent cramps at checkups\n- Find a comfortable side-lying position with pillows and keep naps short\n- Partners share housework and shopping and protect time for her to lie down"
+      }
+    },
+    "pregnancy-44": {
+      "description": "健診記録を一か所にまとめると、緊急時や里帰り先でも経過を正確に伝えられます。",
+      "tips": "・健診日、妊娠週数、血圧、体重、検査結果、処方薬を母子健康手帳と合わせて記録する\n・次回健診の予約、質問したいこと、産院からの指示をメモする\n・パートナーも内容を把握しておくと、緊急受診や入院手続きで役立つ\n・里帰りや転院の可能性がある場合は、紹介状に必要な検査結果の写しを保管する\n・個人情報を含むため、共有アプリや紙の保管場所は夫婦で決め、第三者に見せない\n・決めごとは妻の意向を尊重し、二人で確認してから進める",
+      "zh": {
+        "title": "把健诊记录汇总到一处",
+        "description": "把健诊记录汇总一处，紧急时或回老家分娩地也能准确说明过程。",
+        "tips": "・记录健诊日、怀孕周数、血压、体重、检查结果、处方药，并与母子健康手册一起\n・记录下次健诊预约、想问事项、产院指示\n・伴侣也掌握内容，紧急就医或住院手续时有用\n・可能回老家或转院时，保存介绍信所需检查结果复印件\n・包含个人信息，夫妻决定共享应用或纸质保管处，不给第三方看\n・决定尊重妻子意向，夫妻确认后推进"
+      },
+      "en": {
+        "title": "Keep checkup records in one place",
+        "description": "Consolidated records help convey progress accurately in emergencies or at another facility.",
+        "tips": "- Record visit dates, weeks, blood pressure, weight, test results, and medicines with the handbook\n- Note the next appointment, questions, and clinic instructions\n- Partner knowledge helps in urgent care and admission procedures\n- If transfer or family-home birth is possible, keep copies of results needed for referral\n- Records contain personal information, so decide shared app or paper storage and do not show third parties\n- Respect her wishes and confirm decisions together before proceeding"
+      }
+    },
+    "pregnancy-45": {
+      "description": "妊娠1〜2か月は必需品を少量だけ揃え、大物やまとめ買いは体調と経過が安定してからにします。",
+      "tips": "・買うものは妊娠検査薬、葉酸サプリ、締め付けない下着、母子健康手帳ケース程度で十分\n・つわり対策に食べやすいものを少量ずつ用意し、電解質飲料は医師の指示があれば使う\n・まだ買わないものはマタニティウェアのまとめ買い、ベビーベッド、ベビーカーなどの大物\n・産院の初診費用は保険適用外のことが多いため、現金やカードの準備をしておく\n・ブランド指定はせず、家のスペースと産院の案内に合わせて選ぶ\n・夫は買い物と家事を担い、妻が休めるようにする。重い荷物を持たせない",
+      "zh": {
+        "title": "怀孕1～2个月：要买的和暂不买的",
+        "description": "怀孕1～2个月只少量备必需品，大件和囤货等身体与过程稳定后。",
+        "tips": "・要买的包括验孕棒、叶酸补充剂、不勒内衣、母子健康手册套就足够\n・为孕吐少量准备容易吃的食物，电解质饮料在医生指示时使用\n・暂不买孕妇装囤货、婴儿床、婴儿车等大件\n・产院初诊费用多不适用保险，准备现金或卡\n・不指定品牌，按家中空间和产院通知选择\n・丈夫承担购物和家务，让妻子休息，不拿重物"
+      },
+      "en": {
+        "title": "Months 1-2: buy now and not yet",
+        "description": "Buy only small essentials in months 1-2; leave large items and bulk buying until things stabilize.",
+        "tips": "- Enough to buy: pregnancy tests, folate supplements, non-restrictive underwear, and a handbook case\n- Keep small amounts of foods that ease nausea; use electrolyte drinks if a doctor advises\n- Not yet: bulk maternity wear, cribs, strollers, and other large items\n- First clinic visits are often outside insurance, so prepare cash or card\n- Choose by home space and clinic guidance, not brands\n- Partners handle shopping and housework and heavy bags so she can rest"
+      }
+    },
+    "pregnancy-46": {
+      "description": "妊娠3か月は体型変化に合わせた最小限の買い足しにとどめ、分娩施設の費用比較を始めます。",
+      "tips": "・買うものはゆったりしたパンツ、マタニティショーツ少量、滑りにくい靴など\n・妊娠線ケア用品は好みで使い、必須ではない。肌に合わない場合は中止する\n・分娩病院の費用、個室料、無痛分娩の有無を比べ、一時金との差額を見積もる\n・まだ買わないものは粉ミルクやおむつの大容量パック、季節が合わないベビー服の買いだめ\n・母子健康手帳と補助券の保管場所を決め、健診の領収書を集め始める\n・夫は施設比較表と家計の見通しを作り、妻の体調に合わせて買い物を分担する",
+      "zh": {
+        "title": "怀孕3个月：要买的和暂不买的",
+        "description": "怀孕3个月只按体型变化最小添购，开始比较分娩设施费用。",
+        "tips": "・要买的包括宽松裤子、少量孕妇内裤、防滑鞋等\n・妊娠纹护理用品按喜好使用，并非必需，不适合皮肤时停止\n・比较分娩医院费用、单间费、有无无痛分娩，估算与一次性补助差额\n・暂不买奶粉和尿布大容量包、季节不合宝宝衣服囤货\n・决定母子健康手册和补助券保管处，开始收集健诊收据\n・丈夫制作设施比较表和家庭收支预期，按妻子身体状况分担购物"
+      },
+      "en": {
+        "title": "Month 3: buy now and not yet",
+        "description": "Add only minimal items for body changes in month 3 and start comparing delivery facility costs.",
+        "tips": "- Buy loose pants, a few maternity briefs, and non-slip shoes\n- Stretch mark products are optional; stop if they do not suit your skin\n- Compare delivery fees, private rooms, and painless delivery, estimating the gap from the lump sum\n- Not yet: large formula or diaper packs and out-of-season baby clothes in bulk\n- Decide where to keep the handbook and vouchers and start collecting checkup receipts\n- Partners can make comparison and budget tables and share shopping around her health"
+      }
+    },
+    "pregnancy-47": {
+      "description": "妊娠4か月はマタニティウェアを少量揃え、大物は寸法と適合の下見にとどめます。",
+      "tips": "・買うものは体型に合わせたマタニティウェア少量、抱き枕、授乳兼用ブラジャーなど\n・腹帯は腰やお腹がつらい場合に買えば十分で、きつく巻かない\n・ベビーベッド、ベビーカー、チャイルドシートは置き場所と車種適合を測って比較だけする\n・歯科健診の時期でもあるため、自治体の補助と対象医療機関を確認する\n・安定期に入っても出血や張りがあれば運動や外出を控え、産院に相談する\n・夫は寸法測定と比較表を担当し、重い買い物を持ち帰る",
+      "zh": {
+        "title": "怀孕4个月：要买的和大件只先看",
+        "description": "怀孕4个月少量备孕妇装，大件只先看尺寸和适配。",
+        "tips": "・要买的包括合体型孕妇装少量、抱枕、哺乳兼用内衣等\n・腹带在腰或腹部难受时买就足够，不要缠太紧\n・婴儿床、婴儿车、儿童安全座椅测量放置处和车型适配，只比较\n・也是牙科健诊时期，确认自治体补助和对象医疗机构\n・即使进入安定期，出血或发紧时避免运动外出，咨询产院\n・丈夫负责测量尺寸和比较表，拿回重购物"
+      },
+      "en": {
+        "title": "Month 4: buy now and only preview large items",
+        "description": "Buy a little maternity wear in month 4 and only preview large items for size and fit.",
+        "tips": "- Buy a few maternity clothes that fit, a body pillow, and nursing bras\n- A belly band is enough only if back or belly feels strained; do not wrap tightly\n- Measure space and car fit for cribs, strollers, and child seats and only compare\n- It is also dental checkup timing; confirm municipal subsidy and eligible clinics\n- Even in the stable phase, avoid exercise and outings and consult for bleeding or contractions\n- Partners measure, compare, and carry heavy shopping"
+      }
+    },
+    "pregnancy-48": {
+      "description": "妊娠5か月は安産祈願を希望する場合のみ行い、大物は買う前に家と車の寸法を測ります。",
+      "tips": "・安産祈願は希望する場合のみで、体調と相談して無理のない日程にする。費用は神社により異なる\n・大物リストを作り、ベビーベッドやベビーカーの置き場所、玄関や車の寸法を測る\n・チャイルドシートは車種への適合、ISOFIX対応、シートベルト固定の可否を必ず確認する\n・マタニティウェアと下着は体型に合わせて買い足し、締め付けがないか試着する\n・胎動を感じ始める時期のため、いつものパターンを夫婦で共有し始める\n・夫は寸法測定と候補比較を担い、妻の外出負担を減らす",
+      "zh": {
+        "title": "怀孕5个月：安产祈愿和大件尺寸确认",
+        "description": "怀孕5个月安产祈愿仅希望时进行，大件购买前测量家和车尺寸。",
+        "tips": "・安产祈愿仅希望时，结合身体状况安排不勉强日程，费用因神社而异\n・制作大件清单，测量婴儿床、婴儿车放置处、玄关和车尺寸\n・儿童安全座椅务必确认车型适配、ISOFIX对应、能否安全带固定\n・孕妇装和内衣按体型添购，试穿确认不勒\n・开始感觉胎动时期，夫妻开始共享平常模式\n・丈夫承担测量尺寸和候选比较，减少妻子外出负担"
+      },
+      "en": {
+        "title": "Month 5: safe-birth prayer and measuring large items",
+        "description": "Pray for safe birth only if desired in month 5, and measure home and car before buying large items.",
+        "tips": "- Safe-birth prayer is optional; schedule around health, and fees vary by shrine\n- List large items and measure space for crib and stroller, doorway, and car\n- Confirm child seat vehicle fit, ISOFIX, and seatbelt installation\n- Add maternity clothes and underwear as shape changes and try for tightness\n- Fetal movement begins around now, so start sharing the usual pattern\n- Partners measure and compare candidates to reduce her outings"
+      }
+    },
+    "pregnancy-49": {
+      "description": "妊娠6か月は大物を揃えると後期が楽になります。消耗品は少量の試用分にとどめます。",
+      "tips": "・ベビーベッド、ベビーカー、チャイルドシートはセールや在庫を見てこの頃に決める\n・おむつや粉ミルクは赤ちゃんに合うか分からないため、少量の試用分だけ用意する\n・入院用品リストを産院に確認し、産院で用意されるものと買うものを分ける\n・妊娠線ケアは必須ではないため、無理に高額なものを揃えない\n・里帰り出産の場合は、里帰り先で必要なものと自宅に置くものを分けて考える\n・夫は配送受け取り、組み立て、設置場所の確保を担当する",
+      "zh": {
+        "title": "怀孕6个月：备齐大件时期",
+        "description": "怀孕6个月备齐大件后期更轻松，消耗品只少量试用。",
+        "tips": "・婴儿床、婴儿车、儿童安全座椅看促销和库存此时决定\n・尿布和奶粉不知是否适合宝宝，只准备少量试用\n・向产院确认住院用品清单，分清产院准备和需购买物品\n・妊娠纹护理非必需，不勉强备高价产品\n・回老家分娩时，分开考虑当地需要和家中放置物品\n・丈夫负责收货、组装、确保安装场所"
+      },
+      "en": {
+        "title": "Month 6: time to get large items",
+        "description": "Getting large items in month 6 eases late pregnancy; keep consumables to small trial amounts.",
+        "tips": "- Decide crib, stroller, and child seat around now, watching sales and stock\n- Keep only small trial diapers and formula until you know what suits the baby\n- Confirm the hospital list and separate provided items from purchases\n- Stretch mark care is optional, so do not force expensive products\n- For family-home birth, separate items needed there from those at home\n- Partners handle delivery, assembly, and securing space"
+      }
+    },
+    "pregnancy-50": {
+      "description": "妊娠7か月は新生児用品を少量揃え、入院バッグを詰め始めます。衣類の買いすぎに注意します。",
+      "tips": "・買うものは新生児衣類少量（50〜60サイズ）、ガーゼ、おくるみ、爪切り、体温計、ベビーバスなど\n・新生児サイズはすぐ着られなくなるため、肌着を中心に少量から始める\n・入院バッグを詰め始め、母子健康手帳や保険証の場所を夫婦で共有する\n・赤ちゃん用洗濯洗剤など消耗品は少量から試し、肌に合うか様子を見る\n・妊娠糖尿病スクリーニングの時期でもあるため、検査の案内と食事指示を確認する\n・夫はベビー用品の洗濯や設置を担い、妻の体調に合わせて買い物を分担する",
+      "zh": {
+        "title": "怀孕7个月：少量备新生儿用品",
+        "description": "怀孕7个月少量备新生儿用品，开始装住院包，注意衣服不要买太多。",
+        "tips": "・要买的包括新生儿衣物少量（50～60码）、纱布、包巾、指甲剪、体温计、婴儿浴盆等\n・新生儿码很快穿不了，以内衣为中心少量开始\n・开始装住院包，夫妻共享母子健康手册和保险证位置\n・宝宝洗衣液等消耗品少量试用，观察是否适合皮肤\n・也是妊娠糖尿病筛查时期，确认检查通知和饮食指示\n・丈夫承担宝宝用品洗涤和安装，按妻子身体状况分担购物"
+      },
+      "en": {
+        "title": "Month 7: gather newborn items in small amounts",
+        "description": "Gather a few newborn items and start the hospital bag in month 7; avoid too many clothes.",
+        "tips": "- Buy a few newborn clothes (size 50-60), gauze, wrap, nail clippers, thermometer, and baby bath\n- Newborn sizes are outgrown quickly, so start with a few onesies\n- Start packing the hospital bag and share handbook and insurance card locations\n- Trial baby laundry detergent and consumables in small amounts for skin fit\n- It is also gestational diabetes screening time; confirm test guidance and food instructions\n- Partners wash and set up baby items and share shopping around her health"
+      }
+    },
+    "pregnancy-51": {
+      "description": "妊娠8か月は産院の持ち物リストに合わせて入院バッグを完成させ、退院時の移動も確認します。",
+      "tips": "・産褥用品、授乳ブラ、乳頭ケア用品、ストロー付きカップ、充電器など不足を埋める\n・産院で用意されるものは買わず、リストにない高額用品も無理に揃えない\n・退院時の移動手段、チャイルドシートの設置、付き添う人を決める\n・ベビーベッドの寝具、おむつ、おしりふきは少量だけ用意し、産後に買い足す\n・搾乳器や哺乳瓶は少量かレンタルで様子見し、セットで買いだめしない\n・夫が入院バッグの場所と中身を把握し、陣痛時にすぐ持ち出せるようにする",
+      "zh": {
+        "title": "怀孕8个月：完成住院包",
+        "description": "怀孕8个月按产院携带清单完成住院包，也确认出院交通。",
+        "tips": "・补齐产褥用品、哺乳内衣、乳头护理用品、带吸管杯、充电器等不足\n・产院准备的不买，清单外高价用品也不勉强备齐\n・决定出院交通、儿童安全座椅安装、陪同人员\n・婴儿床寝具、尿布、湿巾只少量准备，产后添购\n・吸奶器和奶瓶少量或租赁观察，不囤套装\n・丈夫掌握住院包位置和内容，阵痛时能立即拿走"
+      },
+      "en": {
+        "title": "Month 8: complete the hospital bag",
+        "description": "Complete the bag from the facility list in month 8 and confirm discharge transport.",
+        "tips": "- Fill gaps such as postpartum supplies, nursing bra, nipple care, straw cup, and charger\n- Do not buy provided items or force expensive items not on the list\n- Decide discharge transport, child seat installation, and who accompanies you\n- Prepare only small amounts of crib bedding, diapers, and wipes and add after birth\n- Trial breast pumps and bottles in small amounts or rental; do not stockpile sets\n- Partners know the bag's place and contents for immediate grab during labor"
+      }
+    },
+    "pregnancy-52": {
+      "description": "妊娠9か月はチャイルドシートの設置練習と産後の備蓄、育休引き継ぎを済ませます。",
+      "tips": "・チャイルドシートを実際に車へ取り付け、説明書通りに固定できるか夫婦で練習する\n・ベビーベッドを設置し、固めの寝具を整える。掛け布団や柔らかい枕は窒息リスクに注意する\n・冷凍食品、日用品、おむつ少量を備蓄し、産後の買い物を減らす\n・育休や産休の引き継ぎ、職場への連絡方法、出産報告の範囲を決める\n・粉ミルクは授乳計画と産院の案内に合わせて、小さい缶を1つだけ検討する\n・陣痛タクシーや送迎手段、入院バッグ、連絡先リストを最終確認する",
+      "zh": {
+        "title": "怀孕9个月：安装练习和储备",
+        "description": "怀孕9个月完成儿童安全座椅安装练习、产后储备和育儿假交接。",
+        "tips": "・实际把儿童安全座椅装到车上，夫妻练习能否按说明书固定\n・安装婴儿床，整备较硬寝具，注意被子和软枕窒息风险\n・储备冷冻食品、日用品、少量尿布，减少产后购物\n・决定育儿假产假交接、职场联系方式、分娩报告范围\n・奶粉按哺乳计划和产院通知，只考虑1小罐\n・最终确认阵痛出租车或接送方式、住院包、联系人清单"
+      },
+      "en": {
+        "title": "Month 9: installation practice and stocking up",
+        "description": "Practice child seat installation, stock for postpartum, and finish leave handover in month 9.",
+        "tips": "- Install the child seat in the car and practice fixing it by the manual together\n- Set up the crib with firm bedding; beware suffocation risk from blankets and soft pillows\n- Stock frozen food, daily goods, and a few diapers to reduce postpartum shopping\n- Decide leave handover, workplace contact, and scope of birth announcements\n- Consider only one small formula tin according to feeding plans and clinic guidance\n- Finally check labor taxi or transport, hospital bag, and contact list"
+      }
+    },
+    "pregnancy-53": {
+      "description": "妊娠10か月は大きな買い物を終え、不足分の補充と入院・移動の最終確認に集中します。",
+      "tips": "・この時期は不足分の補充だけにし、大きな買い物や重い荷物の運搬はしない\n・車内に防水シートやタオルを用意し、破水時の移動に備える\n・緊急連絡先カード、産院の電話番号、支払い方法、入院書類を確認する\n・冷蔵庫の食材、産後用品、おむつ少量の最終確認をし、夫が買い足しを担う\n・陣痛の間隔、破水、出血、胎動減少の連絡基準を夫婦で再確認する\n・体調が悪い日は無理をせず休み、気になる症状は健診日を待たず産院へ連絡する\n・出典：日本産科婦人科学会・こども家庭庁（2026年12月確認）",
+      "zh": {
+        "title": "怀孕10个月：只补不足部分",
+        "description": "怀孕10个月结束大件购物，集中补充不足和住院移动最终确认。",
+        "tips": "・此时只补充不足，不做大件购物或搬重物\n・车内准备防水垫和毛巾，为破水移动做准备\n・确认紧急联系卡、产院电话、支付方式、住院文件\n・最终确认冰箱食材、产后用品、少量尿布，丈夫承担添购\n・夫妻再确认阵痛间隔、破水、出血、胎动减少联系标准\n・身体不适日不要勉强休息，关心症状不要等健诊日联系产院\n・来源：日本产科妇人科学会、儿童家庭厅（2026年12月确认）"
+      },
+      "en": {
+        "title": "Month 10: only fill gaps",
+        "description": "Finish large shopping by month 10 and focus on gaps and final admission and travel checks.",
+        "tips": "- Only fill gaps now; avoid large shopping and carrying heavy loads\n- Keep waterproof sheets and towels in the car for travel after water breaking\n- Check emergency contact card, clinic number, payment method, and admission papers\n- Finally check fridge food, postpartum supplies, and a few diapers; partners buy extras\n- Recheck call criteria for contraction interval, rupture, bleeding, and reduced movement together\n- Rest when unwell and contact the clinic for concerning symptoms without waiting\n- Source: Japan Society of Obstetrics and Gynecology; Children and Families Agency (checked Dec 2026)"
+      }
+    }
+  },
+  "new_items": [
+    {
+      "id": "pregnancy-54",
+      "category_id": "health",
+      "target_gender": "female",
+      "title": "RSウイルス母子免疫ワクチンを接種する（妊娠28〜36週）",
+      "days_offset": -56,
+      "description": "2026年4月から定期接種となり、妊娠28週0日から36週6日までに1回接種します。産院で案内を確認しましょう。",
+      "tips": "・2026年4月1日から定期接種となり、対象は妊娠28週0日から36週6日までの妊婦で接種は1回\n・赤ちゃんのRSウイルス感染による重症化を防ぐ目的で、母体の抗体が胎児へ移行する\n・窓口はかかりつけ産院や自治体の案内。接種券の有無、予約方法、費用は自治体により異なる\n・28週に入る前に健診で希望を伝え、体調不良や他のワクチンとの間隔も確認する\n・接種後は接種部位の痛みや発熱が出ることがある。強い症状や胎動減少があれば産院へ連絡する\n・夫は予約日と週数の期限を管理し、付き添いや体調変化の見守りを担う",
+      "zh": {
+        "title": "接种RS病毒母子免疫疫苗（怀孕28～36周）",
+        "description": "2026年4月起成为定期接种，怀孕28周0天至36周6天接种1次，向产院确认通知。",
+        "tips": "・2026年4月1日起成为定期接种，对象为怀孕28周0天至36周6天孕妇，接种1次\n・目的是预防宝宝RS病毒感染重症化，母体抗体传递给胎儿\n・窗口为常去产院或自治体通知，有无接种券、预约方法、费用因自治体而异\n・进入28周前在健诊表达希望，也确认身体不适和与其他疫苗间隔\n・接种后可能接种部位疼痛或发热，强烈症状或胎动减少时联系产院\n・丈夫管理预约日和周数期限，承担陪同和观察身体变化"
+      },
+      "en": {
+        "title": "Get the RSV maternal vaccine (weeks 28-36)",
+        "description": "It became routine in April 2026, given once from week 28 day 0 to week 36 day 6; check clinic guidance.",
+        "tips": "- From 1 April 2026 it is routine vaccination, once for pregnant people from week 28 day 0 to week 36 day 6\n- It aims to prevent severe RSV in the baby as maternal antibodies pass to the fetus\n- Ask your clinic or municipality; vouchers, booking, and fees vary by municipality\n- Express your wish at a checkup before week 28 and confirm illness and spacing with other vaccines\n- Injection-site pain or fever may occur; call the clinic for strong symptoms or reduced movement\n- Partners track the appointment and week deadline and accompany and watch for changes"
+      }
+    },
+    {
+      "id": "pregnancy-55",
+      "category_id": "procedure",
+      "target_gender": "both",
+      "title": "里帰り出産の予約と紹介状・受診票の扱いを確認する",
+      "days_offset": -140,
+      "description": "里帰り先の分娩予約は妊娠初期から、初診時期と紹介状、受診票の償還払いを事前に確認します。",
+      "tips": "・分娩予約は妊娠8〜12週頃から問い合わせる施設もあり、里帰り枠の有無を早めに確認する\n・里帰り先の初診は妊娠32〜34週頃までが目安の施設が多いが、施設により異なる\n・紹介状（診療情報提供書）と母子健康手帳、検査結果を持参し、重複検査を避ける\n・妊婦健診の受診票は住民票のある自治体のもののため、県外では自費後に償還払いになる場合がある\n・償還払いの上限、期限、必要書類は自治体により異なるため、領収書と明細を保管する\n・移動時期と交通手段、夫の滞在・連絡体制、産後の健診や手続き先も決めておく",
+      "zh": {
+        "title": "确认回老家分娩预约与介绍信、受诊票处理",
+        "description": "回老家分娩地预约从怀孕初期开始，提前确认初诊时间、介绍信和受诊票偿还支付。",
+        "tips": "・有些设施怀孕8～12周左右开始询问分娩预约，尽早确认有无回老家名额\n・回老家分娩地初诊许多设施以怀孕32～34周左右前为参考，因设施而异\n・携带介绍信（诊疗信息提供书）、母子健康手册、检查结果，避免重复检查\n・孕妇健诊受诊票是住民票所在自治体的，县外可能先自费后偿还支付\n・偿还支付上限、期限、所需文件因自治体而异，保存收据和明细\n・决定移动时间和交通、丈夫停留联系体制、产后健诊和手续地点"
+      },
+      "en": {
+        "title": "Check family-home birth booking, referral, and vouchers",
+        "description": "Book early in pregnancy and confirm first visit timing, referral letter, and voucher reimbursement.",
+        "tips": "- Some facilities take delivery inquiries from weeks 8-12; check family-home slots early\n- Many facilities guide a first visit by around weeks 32-34, varying by facility\n- Bring the referral letter, handbook, and test results to avoid duplicate testing\n- Vouchers belong to your registered municipality, so care in another prefecture may be self-paid then reimbursed\n- Reimbursement caps, deadlines, and documents vary by municipality; keep receipts and itemized bills\n- Decide travel timing and transport, partner stay and contact plan, and postpartum checkup and procedure locations"
+      }
+    },
+    {
+      "id": "pregnancy-56",
+      "category_id": "health",
+      "target_gender": "both",
+      "title": "切迫早産のサインと受診の目安を知る",
+      "days_offset": -112,
+      "description": "規則的な張り、出血、破水の疑い、発熱などは切迫早産のサインです。休んでも続く場合は産院へ連絡します。",
+      "tips": "・切迫早産は妊娠22週0日から36週6日までに、早産につながる症状や子宮頸管の変化がある状態\n・規則的なお腹の張りや痛みが休んでもおさまらない、間隔が短くなる場合は連絡する\n・出血、水っぽいおりものが流れ出る破水の疑い、発熱、強い腹痛も受診の目安\n・自覚症状がなく健診で頸管長短縮が見つかることもあるため、健診を欠かさない\n・安静や入院、薬の指示が出たら自己判断で活動量を増やさず、家事は夫や支援先が担う\n・夫は連絡先と移動手段を把握し、夜間・休日でもためらわず電話できる体制を作る\n・出典：日本産科婦人科学会・こども家庭庁（2026年12月確認）",
+      "zh": {
+        "title": "了解先兆早产信号和就医参考",
+        "description": "规律发紧、出血、怀疑破水、发热等是先兆早产信号，休息仍持续时联系产院。",
+        "tips": "・先兆早产是怀孕22周0天至36周6天期间，有可能导致早产的症状或宫颈变化状态\n・规律腹部发紧或疼痛休息也不缓解、间隔缩短时联系\n・出血、水样分泌物流出的破水怀疑、发热、强烈腹痛也是就医参考\n・也可能无自觉症状在健诊发现宫颈管缩短，不要缺席健诊\n・有安静、住院、用药指示时不要自行增加活动量，家务由丈夫或支援方承担\n・丈夫掌握联系方式和交通，建立夜间休息日也不犹豫打电话体制\n・来源：日本产科妇人科学会、儿童家庭厅（2026年12月确认）"
+      },
+      "en": {
+        "title": "Know signs of threatened preterm labor and when to seek care",
+        "description": "Regular contractions, bleeding, suspected rupture, or fever are signs; call if they continue with rest.",
+        "tips": "- Threatened preterm labor is symptoms or cervical change from week 22 day 0 to week 36 day 6 that could lead to preterm birth\n- Call if regular tightening or pain does not settle with rest or intervals shorten\n- Bleeding, watery discharge suggesting rupture, fever, and strong pain are also reasons to seek care\n- Short cervix may be found at checkups without symptoms, so do not miss visits\n- If rest, admission, or medicine is advised, do not increase activity on your own; partners or support handle housework\n- Partners know contacts and transport so you can call at night or on holidays without hesitation\n- Source: Japan Society of Obstetrics and Gynecology; Children and Families Agency (checked Dec 2026)"
+      }
+    },
+    {
+      "id": "pregnancy-57",
+      "category_id": "other",
+      "target_gender": "both",
+      "title": "陣痛タクシー・送迎手段を登録しておく",
+      "days_offset": -42,
+      "description": "陣痛や破水のときにすぐ移動できるよう、陣痛タクシーや送迎者を事前に登録・確認します。",
+      "tips": "・陣痛タクシーは事前登録制の会社が多く、住所、産院名、予定日、連絡先を登録する\n・対応エリア、夜間・休日の配車可否、料金、支払い方法、破水時の防水シート対応を確認する\n・自家用車の場合は運転する人、駐車場、所要時間を決め、妻が一人で運転しないようにする\n・夫が不在の場合の代替送迎者と、救急車を呼ぶ基準も産院の案内で確認する\n・登録完了の連絡先を夫婦両方のスマホと紙の連絡先リストに保存する\n・臨月に入ったら登録内容と産院までの経路を再確認し、入院バッグの場所も共有する",
+      "zh": {
+        "title": "注册阵痛出租车和接送方式",
+        "description": "为阵痛或破水时能立即移动，提前注册确认阵痛出租车或接送人。",
+        "tips": "・阵痛出租车多为提前注册制，注册地址、产院名、预产期、联系方式\n・确认对应区域、夜间休息日能否派车、费用、支付方式、破水时防水垫对应\n・自家车时决定驾驶人、停车场、所需时间，不让妻子独自开车\n・确认丈夫不在时替代接送者和按产院通知叫救护车标准\n・注册完成联系方式保存到夫妻双方手机和纸质联系人清单\n・进入临月再确认注册内容和到产院路线，也共享住院包位置"
+      },
+      "en": {
+        "title": "Register a labor taxi and transport plan",
+        "description": "Register a labor taxi or driver in advance so you can move immediately for labor or rupture.",
+        "tips": "- Many labor taxis require advance registration of address, facility, due date, and contact details\n- Confirm service area, night and holiday dispatch, fare, payment, and waterproof sheet handling for rupture\n- If using a private car, decide driver, parking, and travel time; she should not drive alone\n- Confirm a backup driver if the partner is away and ambulance criteria from clinic guidance\n- Save registration contacts on both phones and the paper contact list\n- In the final month, recheck registration, route to the facility, and hospital bag location"
+      }
+    },
+    {
+      "id": "pregnancy-58",
+      "category_id": "shopping",
+      "target_gender": "both",
+      "title": "チャイルドシートを選んで設置練習をする",
+      "days_offset": -21,
+      "description": "車で退院する場合はチャイルドシートが必須です。車種適合を確認し、出産前に設置練習をします。",
+      "tips": "・新生児から使えるタイプか、身長・体重の適合範囲、ISOFIX対応と車種適合を購入前に確認する\n・自治体の補助やレンタルがある場合があるため、費用と期間を窓口や事業者で確認する\n・説明書通りに実際に車へ取り付け、ベルトの緩みや角度を夫婦で練習する\n・退院日に病院で確認される場合もあるため、取り付けた状態で迎えに行けるようにする\n・中古品は事故歴、部品欠品、使用期限が不明なものを避ける\n・夫が設置と取り外しの主担当になり、妻が重いシートを持ち運ばないようにする",
+      "zh": {
+        "title": "选择儿童安全座椅并练习安装",
+        "description": "乘车出院时儿童安全座椅必需，确认车型适配并在分娩前练习安装。",
+        "tips": "・购买前确认是否新生儿可用、身高体重适配范围、ISOFIX对应和车型适配\n・自治体可能有补助或租赁，向窗口或业者确认费用和期间\n・按说明书实际装到车上，夫妻练习安全带松紧和角度\n・出院日医院也可能确认，确保能以安装状态去接\n・二手品避免事故史、部件缺失、使用期限不明\n・丈夫成为安装拆卸主担当，不让妻子搬重座椅"
+      },
+      "en": {
+        "title": "Choose and practice installing a child seat",
+        "description": "A child seat is essential for discharge by car; confirm vehicle fit and practice before birth.",
+        "tips": "- Before buying, confirm newborn use, height and weight range, ISOFIX, and vehicle fit\n- Municipal subsidies or rentals may exist; check fees and periods with the office or provider\n- Install it in the car by the manual and practice belt tightness and angle together\n- Hospitals may check on discharge day, so be ready to arrive with it installed\n- Avoid used seats with unknown crash history, missing parts, or expiry\n- Partners should lead installation and removal so she does not carry the heavy seat"
+      }
+    },
+    {
+      "id": "pregnancy-59",
+      "category_id": "other",
+      "target_gender": "both",
+      "title": "出産直前の最終確認（入院バッグ・連絡網・書類）",
+      "days_offset": -7,
+      "description": "出産直前は入院バッグ、連絡網、書類、移動手段を夫婦で最終確認し、すぐ動ける状態にします。",
+      "tips": "・入院バッグの中身と場所、母子健康手帳、保険証、診察券、入院書類、支払い手段を確認する\n・産院の電話番号、陣痛タクシー、家族、職場への連絡順番を夫婦両方のスマホで確認する\n・陣痛の間隔、破水、出血、胎動減少の連絡基準と、電話で伝える内容を再確認する\n・退院時の衣類、チャイルドシート設置、迎えの担当者を決める\n・出生届、児童手当、医療証など産後手続きの期限と必要書類を一覧にしておく\n・夫は妻が指示しなくても連絡・移動・持ち出しができるよう、役割を声に出して確認する",
+      "zh": {
+        "title": "分娩前最终确认（住院包、联系网、文件）",
+        "description": "分娩前夫妻最终确认住院包、联系网、文件、交通方式，保持能立即行动状态。",
+        "tips": "・确认住院包内容和位置、母子健康手册、保险证、诊察券、住院文件、支付方式\n・夫妻双方手机确认产院电话、阵痛出租车、家人、职场联系顺序\n・再确认阵痛间隔、破水、出血、胎动减少联系标准和电话说明内容\n・决定出院衣物、儿童安全座椅安装、接送负责人\n・列出出生申报、儿童津贴、医疗证等产后手续期限和所需文件\n・丈夫出声确认角色，确保妻子无需指示也能联系、移动、拿包"
+      },
+      "en": {
+        "title": "Final check before birth (bag, contacts, documents)",
+        "description": "Finally check bag, contacts, documents, and transport together so you can move immediately.",
+        "tips": "- Check bag contents and location, handbook, insurance card, clinic card, admission papers, and payment\n- Confirm clinic number, labor taxi, family, and workplace contact order on both phones\n- Recheck call criteria for contractions, rupture, bleeding, and reduced movement and what to say by phone\n- Decide discharge clothes, child seat installation, and who will collect you\n- List postpartum procedure deadlines and documents such as birth registration, child allowance, and medical certificate\n- Partners should say roles aloud so contact, travel, and bag pickup happen without her instructions"
+      }
+    }
+  ]
+}

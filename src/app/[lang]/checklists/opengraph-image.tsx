@@ -10,6 +10,6 @@ export const contentType = 'image/png';
 
 export default async function Image({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
-  if (lang !== 'ja') return makeOgImage('Pregnancy & baby checklists', '132 items - no sign-up, progress on your device');
-  return makeOgImage('チェックリスト一覧', '妊活から育児まで132項目・登録不要');
+  if (lang !== 'ja') return makeOgImage('Pregnancy & baby checklists', '150 items - no sign-up, progress on your device');
+  return makeOgImage('チェックリスト一覧', '妊活から育児まで150項目・登録不要');
 }

@@ -1,0 +1,480 @@
+{
+  "updates": {
+    "childcare-1": {
+      "description": "生後2か月から始まる定期接種を、期限のあるものから計画します。",
+      "tips": "・生後2か月から五種混合・肺炎球菌（PCV15/20）・B型肝炎・ロタウイルスの定期接種が始まります\n・ロタウイルス初回は生後14週6日まで。過ぎると接種できないため最優先で予約を\n・BCGは生後5〜8か月が標準、MRと水痘は1歳から。おたふくかぜ・インフルエンザ（6か月〜）は任意接種です\n・自治体から届く接種券と予診票、母子健康手帳を持参。費用や予約方法は自治体・医療機関で確認を\n・接種後は発熱や機嫌の変化を見守り、強い症状は医療機関や#8000へ相談します\n・夫は予約・同行・接種記録の共有を担当し、次回日程を二人で確認しましょう",
+      "zh": {
+        "title": "管理预防接种日程",
+        "description": "从出生后2个月开始的定期接种，先安排有期限的项目。",
+        "tips": "・出生后2个月起开始五联疫苗、肺炎球菌疫苗（PCV15/20）、乙肝疫苗和轮状病毒疫苗的定期接种\n・轮状病毒疫苗首剂须在出生后14周6天前接种，过期无法补种，应最优先预约\n・卡介苗标准时间为出生后5～8个月，麻腮风（MR）和水痘疫苗从1岁开始；腮腺炎、流感（6个月起）为自愿接种\n・携带自治体寄来的接种券、预诊表和母子健康手册；费用与预约方式请向自治体和医疗机构确认\n・接种后观察发热和精神状态，出现严重症状时咨询医疗机构或拨打#8000\n・丈夫负责预约、陪同和共享接种记录，两人一起确认下一次日期"
+      },
+      "en": {
+        "title": "Manage the vaccination schedule",
+        "description": "Plan routine vaccinations from 2 months, starting with those that have deadlines.",
+        "tips": "- Routine shots from 2 months include the five-in-one vaccine, pneumococcal vaccine (PCV15/20), hepatitis B, and rotavirus\n- Give the first rotavirus dose by 14 weeks 6 days; after that it cannot be given, so book it first\n- BCG is standard at 5-8 months, and MR and varicella start at age 1; mumps and flu (from 6 months) are optional\n- Bring the municipal vouchers, screening form, and Maternal and Child Health Handbook; check fees and booking locally\n- Watch for fever or unusual fussiness afterwards, and call the clinic or #8000 for severe symptoms\n- Fathers can own booking, attending, and sharing records, then confirm the next date together"
+      }
+    },
+    "childcare-2": {
+      "description": "首すわりや股関節、体重の増え方を自治体の健診で確認します。",
+      "tips": "・3〜4か月健診は多くの自治体で集団健診として案内が届きます。日時と持ち物を事前に確認を\n・母子健康手帳、質問票、普段の授乳・睡眠・便の様子をメモして持参すると相談しやすくなります\n・首のすわり、目で物を追うか、あやし笑い、股関節の開き具合などを診てもらいます\n・体重は出生時から順調に増えているか、授乳量やミルクの足し方も相談できます\n・気になる発達や皮膚、頭の形などは遠慮なく質問し、必要なら再診や紹介先を確認しましょう\n・夫も休みを調整して同行し、結果と次の予防接種・健診日程を共有します",
+      "zh": {
+        "title": "参加乳儿健康检查（3～4个月）",
+        "description": "在自治体健检中确认抬头、髋关节和体重增长情况。",
+        "tips": "・3～4个月健检在许多自治体以集体健检形式通知，请提前确认日期和携带物品\n・带上母子健康手册和问卷，并记录日常哺乳、睡眠和排便情况，便于咨询\n・医生会检查抬头、追视、逗笑反应以及髋关节活动情况\n・也可以咨询体重增长是否顺利，以及母乳量或配方奶补充方式\n・对发育、皮肤、头型等有疑问时尽管提出，必要时确认复诊或转诊去向\n・丈夫也调整休息陪同参加，共同确认结果及下一次接种和健检日期"
+      },
+      "en": {
+        "title": "Attend the 3-4 month baby checkup",
+        "description": "Check head control, hips, and weight gain at the municipal checkup.",
+        "tips": "- Many municipalities invite families to a group checkup at 3-4 months; confirm the date and what to bring\n- Bring the health handbook and questionnaire, plus notes on feeding, sleep, and stools\n- Staff check head control, visual tracking, social smiling, and hip movement\n- You can also ask about weight gain and how much breast milk or formula to give\n- Ask freely about development, skin, or head shape, and confirm follow-up or referrals if needed\n- Fathers should adjust work to attend and share the results and next vaccination dates"
+      }
+    },
+    "childcare-3": {
+      "description": "お座りや離乳食の進み具合を確認し、不安を相談する機会です。",
+      "tips": "・6〜7か月健診は自治体により受診票の有無や費用が異なります。案内を確認して予約しましょう\n・寝返り、お座りの安定、物を掴む様子、歯の生え始めなどを診てもらいます\n・離乳食の量・固さ・進め方や、授乳・ミルクとのバランスを相談できます\n・BCGなど予防接種の打ち忘れがないか、母子健康手帳で一緒に確認しましょう\n・発達には個人差があります。できないことだけでなく、普段できる様子を伝えると判断しやすくなります\n・夫は予約と送迎を分担し、相談したいことを二人で事前に書き出しておきます",
+      "zh": {
+        "title": "参加6～7个月健康检查",
+        "description": "确认独坐和辅食进展，也是咨询不安的好机会。",
+        "tips": "・6～7个月健检的受诊票和费用因自治体而异，请查看通知后预约\n・医生会检查翻身、独坐稳定性、抓握和出牙情况\n・可以咨询辅食的量、软硬程度、推进方式，以及与母乳或配方奶的平衡\n・请用母子健康手册一起确认卡介苗等疫苗是否有遗漏\n・发育存在个体差异；除了不会做的事，也请告诉医生平时能做到的表现\n・丈夫分担预约和接送，两人提前写下想咨询的问题"
+      },
+      "en": {
+        "title": "Attend the 6-7 month checkup",
+        "description": "Review sitting, weaning progress, and any concerns.",
+        "tips": "- Vouchers and fees for the 6-7 month checkup vary by municipality; check the notice and book ahead\n- Staff check rolling, sitting stability, grasping, and emerging teeth\n- Ask about weaning amounts, texture, pacing, and balance with breast milk or formula\n- Use the health handbook to confirm no vaccines, such as BCG, have been missed\n- Development varies; describe what your baby can do at home as well as what is not yet happening\n- Fathers can share booking and transport, and list questions together beforehand"
+      }
+    },
+    "childcare-4": {
+      "description": "生後5〜6か月頃のサインを見て、少量から無理なく始めます。",
+      "tips": "・首がすわり支えると座れる、食べ物に興味を示す、スプーンを口に入れても押し出さない頃が目安です\n・最初はなめらかな10倍がゆを小さじ1から、機嫌のよい午前中に1日1回で始めます\n・新しい食材は1日1種類を少量ずつ。体調の悪い日は無理に進めず、様子を記録しましょう\n・7〜8か月は舌でつぶせる固さ、9〜11か月は歯ぐきでつぶせる固さへ、月齢と食べ方に合わせて進めます\n・はちみつはボツリヌス症予防のため1歳未満に与えません。塩分・糖分の多い味付けも避けます\n・夫は作り置きや食材の下処理、食べた量の記録を担当し、準備を一人に寄せないようにします",
+      "zh": {
+        "title": "开始添加辅食（5～6个月左右）",
+        "description": "观察出生后5～6个月左右的信号，从少量开始，不勉强推进。",
+        "tips": "・能抬头、扶坐稳定、对食物感兴趣、勺子入口不再推出，是可以开始的信号\n・先从细腻的10倍粥一小勺开始，在心情好的上午每天一次\n・新食材每天只加一种、少量尝试；身体不适时不要勉强，并记录反应\n・7～8个月过渡到可用舌头压碎的软硬度，9～11个月过渡到可用牙龈压碎的程度\n・1岁前不要喂蜂蜜，以预防肉毒杆菌中毒；也避免高盐、高糖调味\n・丈夫负责备餐、处理食材和记录进食量，不要让准备工作只落在一个人身上"
+      },
+      "en": {
+        "title": "Start weaning foods (around 5-6 months)",
+        "description": "Watch for readiness signs around 5-6 months and start small, without forcing it.",
+        "tips": "- Signs include steady head control, supported sitting, interest in food, and not pushing the spoon out\n- Begin with one teaspoon of smooth 10-times-water rice porridge once a day, in the morning when your baby is well\n- Introduce one new food a day in a small amount, pause when unwell, and keep a simple record\n- Move to tongue-mashable texture at 7-8 months and gum-mashable texture at 9-11 months, following your baby's pace\n- Never give honey before age 1 because of botulism risk, and avoid salty or sugary seasoning\n- Fathers can batch-cook, prep ingredients, and log amounts so preparation is shared"
+      }
+    },
+    "childcare-5": {
+      "description": "歩行や言葉、歯の状態を確認する自治体の法定健診です。",
+      "tips": "・1歳6か月児健診は自治体から案内が届きます。質問票を記入し、母子健康手帳を持参しましょう\n・ひとり歩き、指差し、意味のある言葉、積み木など発達の様子を確認します\n・歯科検診があり、自治体によりフッ素塗布や歯みがき指導を受けられます\n・MR・水痘など予防接種の接種状況も確認し、未接種があれば予約先を相談します\n・言葉や歩行の遅れが心配な場合は、経過観察や相談先を具体的に聞いておくと安心です\n・夫も同行して普段の様子を伝え、結果と家庭での関わり方を共有しましょう",
+      "zh": {
+        "title": "参加1岁6个月健康检查",
+        "description": "这是自治体的法定健检，确认行走、语言和牙齿情况。",
+        "tips": "・1岁6个月健检会收到自治体通知，请填写问卷并携带母子健康手册\n・检查独走、指物、有意义的词语、搭积木等发育表现\n・包含牙科检查，部分自治体还提供氟化物涂布和刷牙指导\n・同时确认麻腮风、水痘等疫苗接种情况，未接种时咨询预约去向\n・如果担心语言或行走迟缓，请具体询问观察安排和咨询窗口\n・丈夫也陪同参加，说明日常表现，并共享结果和家庭陪伴方式"
+      },
+      "en": {
+        "title": "Attend the 18-month checkup",
+        "description": "A statutory municipal checkup for walking, language, and teeth.",
+        "tips": "- The municipality sends an invitation; complete the questionnaire and bring the health handbook\n- Staff review independent walking, pointing, meaningful words, and block play\n- A dental check is included, and some municipalities offer fluoride application and brushing advice\n- Confirm MR and varicella vaccination status and ask where to book any missed doses\n- If speech or walking worries you, ask concretely about follow-up and where to consult\n- Fathers should attend, describe everyday behavior, and share the results and home approach"
+      }
+    },
+    "childcare-6": {
+      "description": "視力・聴力・言葉・社会性を総合的に確認する法定健診です。",
+      "tips": "・3歳児健診は自治体から案内が届きます。事前に家庭で視力・聴力検査の練習をしておくとスムーズです\n・尿検査があるため、朝の尿を採って持参します。採れない場合は案内の指示を確認しましょう\n・二語文が出ているか、名前や年齢を言えるか、他の子との関わりなどを確認します\n・歯科検診ではむし歯やかみ合わせを診てもらい、仕上げみがきの方法も相談できます\n・日本脳炎など3歳から始まる予防接種の予定も、母子健康手帳で確認しておきます\n・夫も参加し、園での様子や家庭での困りごとを二人で伝えて相談先を持ち帰りましょう",
+      "zh": {
+        "title": "参加3岁健康检查",
+        "description": "这是综合确认视力、听力、语言和社交能力的法定健检。",
+        "tips": "・3岁健检会收到自治体通知，提前在家练习视力和听力检查会更顺利\n・需要尿检，请采集晨尿带来；采不到时查看通知说明\n・检查是否会说双词句、能否说出姓名年龄、与同伴互动等情况\n・牙科检查查看蛀牙和咬合，也可以咨询家长帮忙刷牙的方法\n・用母子健康手册确认3岁开始的乙型脑炎等疫苗计划\n・丈夫也参加，两人一起说明幼儿园和家庭中的困扰，并带回咨询窗口信息"
+      },
+      "en": {
+        "title": "Attend the 3-year checkup",
+        "description": "A statutory checkup covering vision, hearing, language, and social development.",
+        "tips": "- The municipality sends an invitation; practicing the vision and hearing tests at home helps\n- A urine sample is required, so bring morning urine or follow the notice if you cannot collect it\n- Staff check two-word phrases, saying name and age, and interaction with other children\n- The dental check covers cavities and bite, and you can ask about parent-assisted brushing\n- Check the handbook for vaccines starting at age 3, such as Japanese encephalitis\n- Fathers should attend too, share nursery and home concerns, and bring home consultation contacts"
+      }
+    },
+    "childcare-7": {
+      "description": "普段の受診先と、夜間・休日の相談先を先に決めておきます。",
+      "tips": "・自宅から通いやすく、予防接種や乳児健診の予約が取りやすい小児科を候補にします\n・診療時間、Web予約の可否、駐車場、きょうだい同伴の可否を確認しておきましょう\n・健康保険証（資格確認書類）と自治体の医療証、母子健康手帳、お薬手帳をすぐ出せる場所にまとめます\n・夜間・休日は#8000（小児救急電話相談）や自治体の救急案内、二次救急病院の場所を共有します\n・月齢が小さいうちの発熱、ぐったりしている、呼吸が苦しそうなときは早めに相談・受診を\n・夫も連絡先と受診の目安をスマホに登録し、どちらか一人でも連れて行けるようにします",
+      "zh": {
+        "title": "确定常去的儿科医生",
+        "description": "提前定好日常就诊地点，以及夜间和休息日的咨询去向。",
+        "tips": "・选择离家方便、容易预约疫苗和乳儿健检的儿科诊所\n・确认诊疗时间、能否网上预约、停车场和能否带兄弟姐妹同行\n・把健康保险资格文件、自治体医疗证、母子健康手册和药物手册放在随手可取处\n・共享夜间和休息日的#8000儿童急救电话、自治体急救指南和二级急救医院位置\n・月龄较小时发热、精神萎靡或呼吸困难，应尽早咨询或就诊\n・丈夫也把联系方式和就诊标准存入手机，确保任何一人都能带孩子去"
+      },
+      "en": {
+        "title": "Choose a regular pediatrician",
+        "description": "Decide your usual clinic and after-hours contacts in advance.",
+        "tips": "- Pick a pediatric clinic that is easy to reach and book for vaccines and checkups\n- Check hours, online booking, parking, and whether siblings may come along\n- Keep insurance documents, the municipal medical certificate, health handbook, and medicine notebook together\n- Share #8000, local emergency guidance, and the nearest secondary emergency hospital for nights and holidays\n- Seek advice early for fever in a young infant, lethargy, or breathing difficulty\n- Fathers should save contacts and care thresholds too, so either parent can take the child in"
+      }
+    },
+    "childcare-8": {
+      "description": "月齢で変わる事故を先回りして防ぐ、家庭内の基本点検です。",
+      "tips": "・直径約4cmより小さい物は口に入るおそれがあります。ボタン電池・マグネット・薬は手の届かない場所へ\n・ベッドやソファ、抱っこ中の転落に注意し、柵を上げる、目を離すときは安全な場所へ寝かせます\n・熱い飲み物・汁物・炊飯器の蒸気は子どもの手や顔から離し、台所にゲートを検討しましょう\n・コンセントカバー、家具の転倒防止、コードやブラインドのひもを届かない高さにまとめます\n・お風呂の残り湯は抜き、浴室やトイレの扉は閉めるなど、水回りの事故を防ぎます\n・夫婦で月1回、子どもの目線で部屋を点検し、成長に合わせて置き場所を見直しましょう",
+      "zh": {
+        "title": "婴儿安全对策（事故预防）",
+        "description": "提前防范随月龄变化的事故，做好家庭基本检查。",
+        "tips": "・直径约4厘米以下的小物可能被放入口中；纽扣电池、磁铁和药品要放在够不到的地方\n・注意从床、沙发和怀抱中跌落；升起护栏，离开视线时把孩子放在安全处\n・热饮、汤和电饭煲蒸汽要远离孩子的手和脸，可考虑厨房围栏\n・安装插座盖、固定家具防倾倒，把电线和百叶窗绳收至够不到的高度\n・排掉浴缸余水、关好浴室和厕所门，预防涉水事故\n・夫妻每月一次以孩子的视角检查房间，随成长调整物品摆放"
+      },
+      "en": {
+        "title": "Baby safety measures (accident prevention)",
+        "description": "A basic home check to prevent accidents that change with age.",
+        "tips": "- Objects under about 4 cm across can enter the mouth; keep button batteries, magnets, and medicine out of reach\n- Guard against falls from beds, sofas, and arms; raise rails and use a safe place when you look away\n- Keep hot drinks, soup, and rice-cooker steam away from hands and faces, and consider a kitchen gate\n- Use outlet covers, anchor furniture, and keep cords and blind strings out of reach\n- Drain bath water and keep bathroom and toilet doors closed to prevent water accidents\n- Walk through the home monthly at child height together and rearrange as your child grows"
+      }
+    },
+    "childcare-9": {
+      "description": "産後1か月健診の許可後に、痛みや睡眠を優先して少しずつ戻します。",
+      "tips": "・運動再開は産後1か月健診で確認してから。出血が増える、強い痛みがあるときは中止して相談を\n・まずは呼吸と骨盤底筋の軽い運動、短い散歩から。半年〜1年かけて戻すくらいの気持ちで十分です\n・尿漏れ、骨盤の重さ、腰痛が続く場合は自己流で我慢せず、産婦人科や理学療法士に相談しましょう\n・授乳中は食事を極端に減らさず、睡眠不足の時期に無理なダイエットを重ねないことが大切です\n・子連れ可の産後ヨガや自治体の産後ケア事業を使う場合は、費用と予約方法を事前に確認します\n・夫は運動や休息の時間を週に何回か確保できるよう、家事と育児を交代で担いましょう",
+      "zh": {
+        "title": "产后体型恢复",
+        "description": "产后1个月健检许可后，优先考虑疼痛和睡眠，慢慢恢复。",
+        "tips": "・产后1个月健检确认后再恢复运动；出血增多或剧痛时停止并咨询\n・先从呼吸、轻柔的盆底肌运动和短距离散步开始，用半年到一年慢慢恢复即可\n・漏尿、盆腔沉重感或腰痛持续时不要硬撑，请咨询妇产科或物理治疗师\n・哺乳期不要极端节食，睡眠不足时更不要叠加过度减肥\n・使用可带孩子的产后瑜伽或自治体产后护理服务前，确认费用和预约方式\n・丈夫轮流承担家务和育儿，让妻子每周有几次运动或休息时间"
+      },
+      "en": {
+        "title": "Postpartum body recovery",
+        "description": "After clearance at the 1-month checkup, recover gradually, putting pain and sleep first.",
+        "tips": "- Restart exercise only after the 1-month postpartum checkup; stop and seek advice for increased bleeding or severe pain\n- Start with breathing, gentle pelvic-floor work, and short walks, aiming to recover over six months to a year\n- Do not endure ongoing leakage, pelvic heaviness, or back pain; ask an obstetrician or physical therapist\n- While breastfeeding, avoid extreme dieting, especially when sleep is short\n- If using baby-friendly postpartum yoga or municipal postnatal care, check fees and booking first\n- Fathers should take turns with housework and childcare so exercise and rest time happens weekly"
+      }
+    },
+    "childcare-10": {
+      "description": "歯が生えたらケアを始め、仕上げみがきを毎日の習慣にします。",
+      "tips": "・最初の歯が生えたら、ガーゼや専用シートで表面を拭くことから始めます\n・歯ブラシに慣れたら、保護者が仕上げみがきを行い、奥歯や歯と歯ぐきの境目を丁寧に\n・フッ素入り歯みがき剤は、6か月〜2歳は米粒大、3〜5歳はグリーンピース大が目安です\n・甘い飲み物や寝る前のミルク・ジュースはむし歯の原因になりやすいため、回数と時間に注意を\n・自治体の歯科健診やかかりつけ歯科で、フッ素塗布とみがき方を定期的に確認しましょう\n・夫も仕上げみがきを担当できるようにし、どちらがやっても同じ手順にそろえます",
+      "zh": {
+        "title": "开始刷牙习惯",
+        "description": "出牙后开始护理，把家长帮忙刷牙变成每天的习惯。",
+        "tips": "・第一颗牙长出后，先用纱布或专用湿巾擦拭牙面\n・适应牙刷后由家长帮忙刷完，仔细刷后牙和牙龈交界处\n・含氟牙膏用量：6个月～2岁约一粒米大小，3～5岁约一颗豌豆大小\n・甜饮料以及睡前牛奶、果汁容易导致蛀牙，要注意次数和时间\n・通过自治体牙科健检或常去的牙科，定期确认氟化物涂布和刷牙方法\n・丈夫也要能帮忙刷牙，两人使用相同的步骤"
+      },
+      "en": {
+        "title": "Start a tooth-brushing habit",
+        "description": "Begin care when teeth appear and make parent-assisted brushing a daily habit.",
+        "tips": "- When the first tooth appears, wipe its surface with gauze or a dedicated sheet\n- Once used to a brush, a parent should finish brushing, especially back teeth and the gumline\n- Use fluoride toothpaste about a grain of rice at 6 months-2 years and a pea size at ages 3-5\n- Sweet drinks and milk or juice before bed raise cavity risk, so watch frequency and timing\n- Use municipal dental checkups or a regular dentist to review fluoride and brushing technique\n- Fathers should also do the finishing brush, following the same routine"
+      }
+    },
+    "childcare-11": {
+      "description": "入園希望月から逆算し、夏頃から見学と条件比較を始めます。",
+      "tips": "・4月入園を目指す場合、申込は前年10〜12月頃が中心です。夏頃から募集要項と見学を始めましょう\n・認可保育園は自治体へ申し込み、保育料は主に所得で決まります。認可外は施設へ直接申し込みます\n・幼稚園は3歳からが中心で預かり保育の有無を確認、認定こども園は保育と教育の両方を行います\n・見学では保育時間、延長保育、給食・アレルギー対応、園庭や通園のしやすさを比べます\n・入所の指数（点数）や希望園の書き方は自治体の「入園のしおり」が基準です\n・夫も見学に参加し、送迎時間と勤務形態を踏まえて希望順位を一緒に決めましょう",
+      "zh": {
+        "title": "调查保育园、幼儿园和认定儿童园",
+        "description": "从希望入园月份倒推，夏天左右开始参观和比较条件。",
+        "tips": "・希望4月入园时，申请多在前一年10～12月；请从夏天左右开始看招生简章和参观\n・认可保育园向自治体申请，保育费主要按收入决定；非认可园直接向机构申请\n・幼儿园以3岁起为主，要确认是否有延时托管；认定儿童园兼具保育和教育\n・参观时比较保育时间、延时保育、餐食与过敏应对、园庭和接送便利性\n・入所指数（分数）和希望园填写方式以自治体《入园指南》为准\n・丈夫也参加参观，结合接送时间和工作形态一起决定志愿顺序"
+      },
+      "en": {
+        "title": "Research nurseries, kindergartens, and certified childcare centers",
+        "description": "Work back from your start month and begin tours and comparisons in summer.",
+        "tips": "- For April entry, applications usually fall in October-December of the previous year, so start tours in summer\n- Apply to the municipality for licensed nurseries, where fees mainly depend on income; unlicensed centers take direct applications\n- Kindergartens mainly start at age 3, so check extended care; certified centers combine childcare and education\n- On tours, compare hours, extended care, meals and allergy handling, outdoor space, and the commute\n- Admission points and how to list preferences follow the municipal enrollment guide\n- Fathers should join tours and decide rankings together around drop-off times and work patterns"
+      }
+    },
+    "childcare-12": {
+      "description": "4月入園は前年10〜12月頃が申込期。書類の写し保管までが申込です。",
+      "tips": "・申込期間と必要書類は自治体ごとに異なります。「入園のしおり」で締切と提出先を確認しましょう\n・就労証明書は勤務先の発行に時間がかかるため、早めに依頼し、記載漏れがないか点検します\n・希望園は通える範囲で複数書き、指数（点数）の加点要素は事実に基づいて漏れなく申告を\n・提出前に申込書の全ページの写しを保管します。育休延長の確認で必要になる場合があります\n・2025年4月から育休延長の確認が厳しくなり、落選狙いの申込では延長が認められません\n・結果は1〜2月頃が目安です。夫婦で二次募集や認可外の並行申込、復職時期の代替案も用意しましょう",
+      "zh": {
+        "title": "申请保育园",
+        "description": "4月入园的申请期在前一年10～12月左右，保管申请书复印件也是申请的一部分。",
+        "tips": "・申请期间和所需材料因自治体而异，请在《入园指南》中确认截止日期和提交地点\n・就业证明由工作单位开具需要时间，请尽早申请并检查有无漏填\n・在可接送范围内填写多个希望园，加分要素要如实、完整申报\n・提交前保管申请书全部页面的复印件，育儿休假延期确认时可能需要\n・2025年4月起育休延期审查更严格，以落选为目的的申请不会被认可延期\n・结果多在1～2月公布；夫妻还要准备二次招生、非认可园并行申请和复职时间备选方案"
+      },
+      "en": {
+        "title": "Apply for nursery school",
+        "description": "April entry applications run around October-December; keeping copies is part of applying.",
+        "tips": "- Periods and documents differ by municipality; check the enrollment guide for deadlines and where to submit\n- Employment certificates take time from employers, so request early and check for missing entries\n- List several nurseries you can actually reach, and declare point-adding factors truthfully and completely\n- Keep copies of every page before submitting; they may be needed to extend childcare leave\n- Since April 2025, leave-extension checks are stricter, and applying only to be rejected will not qualify\n- Results usually arrive around January-February; prepare second-round, unlicensed, and return-to-work alternatives together"
+      }
+    },
+    "childcare-13": {
+      "description": "復帰日、時短、急な呼び出し対応を勤務先と家庭で先に決めます。",
+      "tips": "・復帰日と勤務時間は勤務先と早めに相談し、慣らし保育の期間を見込んで決めましょう\n・3歳未満の子がいる場合の短時間勤務などの制度は、就業規則と法令で確認します\n・2025年4月から育児時短就業給付金が始まりました。対象や手続きは勤務先・ハローワークで確認を\n・発熱時の呼び出しは、どちらが迎えに行くか、職場への連絡方法を夫婦で決めておきます\n・病児保育やファミリーサポートは復職前に事前登録し、利用条件と料金を把握しておきましょう\n・復職前に朝の支度と送迎を試し、夫婦の担当と前夜準備を固定すると初週が安定します",
+      "zh": {
+        "title": "准备复职",
+        "description": "提前与单位和家人定好复职日期、缩短工时和紧急接孩子安排。",
+        "tips": "・尽早与单位商量复职日期和工作时间，并预留适应保育的时间\n・孩子未满3岁时的短时间工作等制度，请通过就业规则和法规确认\n・2025年4月起实施育儿短时就业给付金，对象和手续请向单位或Hello Work确认\n・发热被叫去接孩子时，提前决定谁去接、如何联系单位\n・复职前预先登记病儿保育和家庭支援服务，了解使用条件和费用\n・复职前试运行早晨准备和接送，固定夫妻分工和前夜准备，第一周会更稳定"
+      },
+      "en": {
+        "title": "Prepare to return to work",
+        "description": "Decide the return date, shorter hours, and emergency pickup plan with your employer and family first.",
+        "tips": "- Discuss your return date and hours early, allowing time for gradual nursery settling-in\n- Check shorter-hours and related systems for children under 3 in work rules and the law\n- A childcare shorter-hours benefit began in April 2025; confirm eligibility and procedures with your employer or Hello Work\n- Decide in advance who collects a feverish child and how each workplace is contacted\n- Pre-register for sick-child care and family support before returning, and learn conditions and fees\n- Trial the morning routine and commute, fixing roles and night-before prep so the first week is steadier"
+      }
+    },
+    "childcare-14": {
+      "description": "復職の有無だけで決めず、母子の様子に合わせて徐々に進めます。",
+      "tips": "・卒乳は子が自然に離れること、断乳は時期を決めてやめることです。どちらも家庭の選択です\n・復職しても搾乳や朝晩の授乳で続けられる場合があります。勤務先の搾乳環境も確認しましょう\n・急にやめると乳腺炎のリスクが上がるため、回数を少しずつ減らし、張りが強いときは相談を\n・寝かしつけは絵本や抱っこなど代替手段を先に作り、夜間対応は夫と交代します\n・離乳食と水分が十分とれているか、体重や機嫌も見ながら進めると安心です\n・つらさや痛みが続く場合は助産師や産婦人科、自治体の母乳相談を利用しましょう",
+      "zh": {
+        "title": "制定断奶计划",
+        "description": "不要只按是否复职决定，要结合母子状态逐步推进。",
+        "tips": "・自然离乳是孩子自然不再吃，断奶是定下时间停止，两者都是家庭的选择\n・复职后也可以通过挤奶或早晚哺乳继续，请确认单位的挤奶环境\n・突然停止会增加乳腺炎风险，应逐渐减少次数，胀痛明显时及时咨询\n・先建立绘本、抱哄等替代哄睡方式，夜间由丈夫轮流照顾\n・同时观察辅食和水分是否充足，以及体重和精神状态\n・痛苦或疼痛持续时，可利用助产士、妇产科或自治体的母乳咨询"
+      },
+      "en": {
+        "title": "Plan weaning from breastfeeding",
+        "description": "Decide by mother and child's readiness, not only by returning to work, and proceed gradually.",
+        "tips": "- Child-led weaning means the child stops naturally; planned weaning sets a time. Either is a family choice\n- Returning to work does not always require stopping; pumping or morning/evening feeds may work, so check facilities\n- Stopping suddenly raises mastitis risk, so reduce feeds gradually and seek advice for painful fullness\n- Build alternatives such as books and cuddling first, and share night waking with your partner\n- Watch that weaning foods and fluids are enough, along with weight and mood\n- For ongoing pain or distress, use a midwife, obstetrician, or municipal breastfeeding consultation"
+      }
+    },
+    "childcare-15": {
+      "description": "使う時期と金額を決め、預貯金・保険・投資の性質を比べて積み立てます。",
+      "tips": "・まず教育費を使う時期と目標額を決め、生活防衛資金と老後資金を圧迫しない月額にします\n・児童手当を子ども用口座に分けて積み立てる方法は、値動きがなく続けやすい選択肢です\n・学資保険は保障と貯蓄を兼ねますが、返戻率や途中解約時の元本割れ、払込期間を確認しましょう\n・親名義のNISAなど投資を使う場合は、元本保証がないこと、長期・分散が前提であることを理解してから\n・大学費用は進学先や一人暮らしの有無で大きく変わります。公的支援や奨学金も含めて見直しを\n・夫婦で名義・口座・積立額を共有し、収入や保育料が変わるたびに年1回点検しましょう",
+      "zh": {
+        "title": "开始积攒学资保险和教育资金",
+        "description": "定好使用时间和金额，比较存款、保险和投资的性质后再积攒。",
+        "tips": "・先决定教育费用途时间和目标金额，月供不要挤压生活应急资金和养老资金\n・把儿童津贴存入孩子专用账户，是一种没有价格波动、容易坚持的方法\n・学资保险兼具保障和储蓄，要确认返还率、中途解约是否亏本和缴费期间\n・使用父母名义NISA等投资前，要理解本金不保、需长期分散的前提\n・大学费用因学校和是否独住差异很大，也要把公共支援和奖学金纳入复盘\n・夫妻共享名义、账户和积攒金额，收入或保育费变化时每年检查一次"
+      },
+      "en": {
+        "title": "Start saving for education, including education insurance",
+        "description": "Set the timing and target amount, then compare savings, insurance, and investing before committing.",
+        "tips": "- Decide when the money is needed and the target, keeping monthly saving from squeezing emergency and retirement funds\n- Saving the child allowance in a separate account is a no-market-risk option that is easy to maintain\n- Education insurance combines cover and saving; check the return rate, early-cancellation loss, and payment period\n- If investing through a parent's NISA or similar account, understand there is no principal guarantee and it assumes long-term diversification\n- University costs vary greatly by school and living away from home; include public support and scholarships in reviews\n- Share account names and amounts as a couple and review yearly when income or childcare fees change"
+      }
+    },
+    "childcare-16": {
+      "description": "3〜5歳の保育料無償化と、対象外費用・認定手続きを確認します。",
+      "tips": "・3〜5歳は認可保育園・認定こども園・幼稚園の保育料が原則無償です\n・認可外保育施設は月37,000円まで、幼稚園は月25,700円までが無償化の上限です\n・幼稚園の預かり保育は、保育の必要性の認定がある場合に月11,300円まで対象になります\n・0〜2歳は住民税非課税世帯が対象です。自治体独自の軽減がある場合もあります\n・給食の副食費や行事費、バス代などは対象外のことが多いため、園の請求内訳を確認しましょう\n・認定申請の提出先と期限は自治体・施設で異なります。夫婦で書類と更新時期を共有します",
+      "zh": {
+        "title": "确认幼儿教育免费化内容",
+        "description": "确认3～5岁保育费免费化，以及不涵盖的费用和认定手续。",
+        "tips": "・3～5岁在认可保育园、认定儿童园和幼儿园的保育费原则上免费\n・非认可保育设施每月最高37000日元，幼儿园每月最高25700日元为免费化上限\n・幼儿园延时托管在获得保育必要性认定时，每月最高11300日元纳入对象\n・0～2岁以居民税非课税家庭为对象，部分自治体还有独自减免\n・餐食副食费、活动费、校车费等常不在对象内，请确认园方账单明细\n・认定申请的提交地点和期限因自治体和机构而异，夫妻共享材料和更新时间"
+      },
+      "en": {
+        "title": "Check free early childhood education",
+        "description": "Confirm free childcare for ages 3-5, excluded costs, and certification procedures.",
+        "tips": "- For ages 3-5, fees at licensed nurseries, certified centers, and kindergartens are free in principle\n- Caps are 37,000 yen a month for unlicensed facilities and 25,700 yen for kindergartens\n- Kindergarten extended care is covered up to 11,300 yen a month when childcare need is certified\n- Ages 0-2 are covered for resident-tax-exempt households, and some municipalities add their own reductions\n- Side-dish meal fees, event fees, and bus fees are often excluded, so check the itemized bill\n- Where and when to apply for certification varies; share documents and renewal timing as a couple"
+      }
+    },
+    "childcare-17": {
+      "description": "月齢と安全表示に合わせて選び、買いすぎず遊びを広げます。",
+      "tips": "・0〜3か月は白黒など高コントラストの絵やモビール、3〜6か月は握りやすいおもちゃが目安です\n・6〜12か月はつみきやコップ重ね、1歳以降は型はめやお絵かきなど手先を使う遊びが増えます\n・対象年齢と安全表示を確認し、小さな部品やひも、ボタン電池のあるおもちゃは誤飲・窒息に注意を\n・絵本は短い言葉の繰り返しから。図書館や子育て支援センターで試してから買うと無駄が減ります\n・音や光の強いおもちゃばかりにせず、布・木・紙など素材の違いも楽しめるようにします\n・夫も読み聞かせや遊びの担当を持ち、子の反応を二人で見て次の買い物を決めましょう",
+      "zh": {
+        "title": "准备适龄玩具和绘本",
+        "description": "按月龄和安全标识选择，不囤积，拓宽游戏体验。",
+        "tips": "・0～3个月可看黑白等高对比图案或床铃，3～6个月适合易抓握的玩具\n・6～12个月适合积木和叠杯，1岁后增加形状配对、画画等手部游戏\n・确认适用年龄和安全标识，小零件、绳子和纽扣电池玩具要注意误食和窒息\n・绘本从短句重复开始；先在图书馆或育儿支援中心试读再购买，减少浪费\n・不要只有声光强的玩具，也让孩子体验布、木、纸等不同材质\n・丈夫也负责读绘本和陪玩，两人观察孩子反应再决定下一次购买"
+      },
+      "en": {
+        "title": "Prepare age-appropriate toys and picture books",
+        "description": "Choose by age and safety labeling, avoid overbuying, and broaden play.",
+        "tips": "- At 0-3 months, high-contrast images and mobiles suit babies; at 3-6 months, easy-to-grasp toys help\n- At 6-12 months try blocks and stacking cups; after age 1 add shape sorters and drawing\n- Check age and safety labels, and watch small parts, strings, and button batteries for choking risks\n- Start books with short repeated phrases, and try them at libraries or support centers before buying\n- Mix in cloth, wood, and paper textures rather than only loud, flashing toys\n- Fathers should share reading and play, and decide purchases from the child's reactions together"
+      }
+    },
+    "childcare-18": {
+      "description": "サイズと季節を先読みし、必要な分だけ用意します。",
+      "tips": "・サイズ目安は新生児50cm、3か月60cm、6か月70cm、1歳80cmですが、体格差が大きい時期です\n・ワンシーズンで着られなくなるため、まとめ買いは控え、洗い替えの枚数から逆算します\n・お下がりやフリマアプリを使う場合は、ひもやボタン、汚れ・破損がないか確認しましょう\n・保育園用は着脱しやすく名前を付けられる服を。園の指定や持ち物リストを先に確認します\n・ファーストシューズは歩き始めてから足長を測って選び、つま先に少し余裕を持たせます\n・夫婦で衣替えとサイズアウトの整理を分担し、次に買うサイズを共有しておきましょう",
+      "zh": {
+        "title": "随成长更换衣物尺码",
+        "description": "提前预判尺码和季节，只准备需要的数量。",
+        "tips": "・尺码参考为新生儿50厘米、3个月60厘米、6个月70厘米、1岁80厘米，但个体差异很大\n・一个季节后可能就穿不下，不要囤货，按换洗件数倒推购买量\n・使用二手衣物或二手平台时，检查绳子、纽扣、污渍和破损\n・保育园衣物要易穿脱、能写名字，先确认园方指定和物品清单\n・第一双鞋在开始走路后量脚长再选，鞋头留一点余量\n・夫妻分担换季和整理穿不下的衣物，共享下一次要买的尺码"
+      },
+      "en": {
+        "title": "Size up clothing as your child grows",
+        "description": "Plan ahead for size and season, and buy only what you need.",
+        "tips": "- Rough sizes are 50 cm for newborns, 60 cm at 3 months, 70 cm at 6 months, and 80 cm at age 1, with wide variation\n- Children outgrow clothes in a season, so avoid bulk buying and work back from laundry needs\n- For hand-me-downs or resale apps, check strings, buttons, stains, and damage\n- For nursery, choose easy-on clothes that can be labeled, and check the nursery's list first\n- Buy first shoes after walking begins, measuring foot length and leaving a little toe room\n- Share seasonal sorting and outgrown-clothes cleanup, and note the next size to buy"
+      }
+    },
+    "childcare-19": {
+      "description": "生後100日頃に、食べ物に困らないよう願う家庭行事です。",
+      "tips": "・お食い初めは生後100日頃に行い、鯛や赤飯、お吸い物などの祝い膳を用意する家庭が多いです\n・実際に食べさせるのではなく、食べさせるまねをします。口に無理に入れないようにしましょう\n・歯固め石は丈夫な歯を願うもので、地域や家庭により形が異なります\n・自宅、料亭、通販セットなど予算と体力に合わせて選び、予約や受け取り日時を決めます\n・小さな飾りや箸などは誤飲・けがに注意し、撮影後は手の届かない場所へ片付けます\n・夫は買い出しや予約、写真撮影を担当し、祖父母を招く場合は日時と役割を先に共有しましょう",
+      "zh": {
+        "title": "举行百日宴（100天庆祝）",
+        "description": "在出生后100天左右，祝愿孩子一生不愁吃喝的家庭仪式。",
+        "tips": "・百日宴多在出生后100天左右举行，准备鲷鱼、红豆饭、清汤等庆祝膳食\n・只是做喂食的样子，并不真的喂，不要强行塞入口中\n・固齿石寓意牙齿坚固，形式因地区和家庭而异\n・可按预算和体力选择在家、餐厅或网购套餐，并定好预约或取货时间\n・注意小装饰和筷子等误食、受伤风险，拍照后收至够不到的地方\n・丈夫负责采购、预约和拍照；邀请祖父母时提前共享日期和分工"
+      },
+      "en": {
+        "title": "Hold the 100-day celebration (okuizome)",
+        "description": "A family rite around day 100 wishing the baby a life without want of food.",
+        "tips": "- Okuizome is held around 100 days, often with sea bream, red rice, and clear soup\n- You only mime feeding; do not actually put food in the baby's mouth\n- The tooth-hardening stone wishes for strong teeth, and customs vary by region and family\n- Choose home, restaurant, or a delivered set by budget and energy, and fix booking or pickup times\n- Keep small decorations and chopsticks away after photos to prevent choking or injury\n- Fathers can handle shopping, booking, and photos, and share timing and roles if grandparents join"
+      }
+    },
+    "childcare-20": {
+      "description": "子どもの健やかな成長を願う初節句を、無理のない形で祝います。",
+      "tips": "・男の子は5月5日の端午の節句、女の子は3月3日のひな祭りが初節句の目安です\n・兜や五月人形、雛人形は母方の祖父母が贈る慣習もありますが、家庭により異なります\n・人形は転倒や小さな部品の誤飲に注意して飾り、子どもの手が届かない場所に置きます\n・ちらし寿司やちまきなどの行事食は大人が中心に食べ、子には月齢に合った食事を用意します\n・写真スタジオを使う場合は予約と衣装、予算を早めに決め、当日の昼寝時間も考慮しましょう\n・夫は飾り付けと片付け、家族への連絡を担当し、祝い方の希望を事前にすり合わせます",
+      "zh": {
+        "title": "庆祝初次节日",
+        "description": "以不勉强的方式庆祝祝愿孩子健康成长的初次节日。",
+        "tips": "・男孩以5月5日端午节、女孩以3月3日女儿节为初次节日的参考\n・头盔、五月人偶或雏人偶有由外祖父母赠送的习俗，但因家庭而异\n・摆放人偶时注意倾倒和小零件误食，放在孩子够不到的地方\n・散寿司、粽子等节日食物主要由大人吃，孩子准备适龄餐食\n・使用摄影工作室时尽早定预约、服装和预算，并考虑当天午睡时间\n・丈夫负责布置、收拾和联系家人，提前商量庆祝方式的期望"
+      },
+      "en": {
+        "title": "Celebrate the first seasonal festival",
+        "description": "Mark the first festival wishing healthy growth, in a way that fits your family.",
+        "tips": "- Boys' first festival is around May 5 and girls' around March 3\n- Helmets, May dolls, or hina dolls are sometimes gifts from maternal grandparents, but customs vary\n- Display dolls where they cannot topple or be reached, watching small parts\n- Festival foods such as chirashi sushi or chimaki are mainly for adults; serve age-appropriate food to the child\n- If using a photo studio, book early, set a budget, and plan around naps\n- Fathers can handle decorating, cleanup, and family contact, aligning expectations beforehand"
+      }
+    },
+    "childcare-21": {
+      "description": "1歳の節目を祝いながら、予防接種など次の予定も確認します。",
+      "tips": "・一升餅は約1.8kgの餅を背負わせる行事です。重さで泣く子もいるため無理をさせません\n・選び取りはそろばん、筆、はさみなどから選ばせ、将来を占う遊びとして楽しみます\n・スマッシュケーキは糖分やアレルギー食材を確認し、食べ過ぎや窒息に注意しましょう\n・手形・足形や家族写真は、機嫌のよい時間帯に短時間で撮ると負担が少なくなります\n・1歳からはMR・水痘などの予防接種が始まります。誕生日前後に予約状況を確認しておきます\n・夫は会場や食事、写真の準備を分担し、祖父母への共有方法も決めておきましょう",
+      "zh": {
+        "title": "庆祝1岁生日",
+        "description": "庆祝1岁里程碑的同时，确认疫苗等下一步安排。",
+        "tips": "・背一升饼是让孩子背约1.8公斤年糕的仪式，孩子哭闹时不要勉强\n・抓周从算盘、毛笔、剪刀等物品中选择，作为占卜未来的游戏来享受\n・抓蛋糕要注意糖分和过敏食材，防止吃太多和窒息\n・手印、脚印和全家福在心情好的时段短时间完成，负担更小\n・1岁起开始麻腮风、水痘等疫苗接种，生日前后确认预约情况\n・丈夫分担场地、餐食和拍照准备，并决定向祖父母分享的方式"
+      },
+      "en": {
+        "title": "Celebrate the first birthday",
+        "description": "Celebrate age one while also checking next steps such as vaccinations.",
+        "tips": "- The issho-mochi rite has the child carry about 1.8 kg of mochi; do not force it if they cry\n- Erabitoti lets the child choose items such as an abacus, brush, or scissors as a playful fortune-telling\n- For a smash cake, check sugar and allergens, and watch overeating and choking\n- Take handprints, footprints, and family photos briefly when your child is in a good mood\n- MR and varicella vaccinations start at age 1, so check bookings around the birthday\n- Fathers can share venue, food, and photo preparation, and decide how to share with grandparents"
+      }
+    },
+    "childcare-22": {
+      "description": "睡眠を削らず、一時保育や交代制で二人の時間と一人の時間を作ります。",
+      "tips": "・まずは睡眠と休息を優先し、夫婦の時間は短時間でも定期的に確保する形が続きやすくなります\n・一時保育やファミリーサポートを使う場合は、登録・予約・料金を自治体や施設で確認します\n・お互いのひとり時間も交代で作り、どちらかだけが自由時間を持たないようにしましょう\n・育児や家計の不満は溜めず、議題を決めて話し合う時間を月1回ほど持つと整理しやすくなります\n・感謝は「ありがとう」だけでなく、具体的に何が助かったかを伝え合うと伝わりやすくなります\n・夫婦どちらも疲れている日は無理に外出せず、家で休む選択を二人で認め合いましょう",
+      "zh": {
+        "title": "创造夫妻时间和个人时间",
+        "description": "不牺牲睡眠，用临时保育和轮换制创造两人时间和个人时间。",
+        "tips": "・先优先睡眠和休息，夫妻时间即使短也要定期安排，更容易坚持\n・使用临时保育或家庭支援时，向自治体或机构确认登记、预约和费用\n・轮流创造彼此的独处时间，不要只有一方有自由时间\n・育儿和家计的不满不要积压，每月一次定好议题商量，更容易理清\n・感谢时不只说谢谢，也具体说出什么帮了忙，更容易传达\n・两人都疲惫时不要勉强外出，互相认可在家休息的选择"
+      },
+      "en": {
+        "title": "Make time as a couple and for yourselves",
+        "description": "Use temporary care and taking turns, without cutting sleep, for couple and solo time.",
+        "tips": "- Put sleep and rest first; short but regular couple time is easier to sustain\n- If using temporary childcare or family support, check registration, booking, and fees locally\n- Take turns for solo time so only one partner does not get all the freedom\n- Do not let childcare or money frustrations build up; a monthly talk with set topics helps\n- Say thanks specifically, naming what helped, not only a general thank-you\n- When both are exhausted, agree that resting at home is a valid choice instead of forcing an outing"
+      }
+    },
+    "childcare-23": {
+      "description": "「手伝う」ではなく、担当を持って一人で完結できる育児を増やします。",
+      "tips": "・沐浴・お風呂、寝かしつけ、夜間対応、通院、消耗品の補充など、担当を具体的に決めましょう\n・担当は準備から片付けまで一人で完結させ、妻が指示や確認をしなくて済む形を目指します\n・予防接種や健診の予約、保育園の連絡など、見えない管理業務も分担に入れます\n・休日に子どもと二人で外出する時間を増やすと、判断力と信頼が育ち、妻の休息にもなります\n・育児方針で迷う場面は母親任せにせず、調べた内容を持ち寄って二人で決めます\n・仕事の調整が必要な日は早めに職場へ相談し、家庭の担当表を夫婦で見直しましょう",
+      "zh": {
+        "title": "积极参与育儿",
+        "description": "不是“帮忙”，而是承担固定职责，能独立完成育儿任务。",
+        "tips": "・具体定好洗澡、哄睡、夜间照顾、就诊、补充消耗品等职责\n・负责的事项从准备到收拾独立完成，不需要妻子指示或确认\n・疫苗和健检预约、与保育园联系等看不见的管理工作也要分担\n・增加休息日单独带孩子外出的时间，既培养判断力和信任，也让妻子休息\n・育儿方针犹豫时不要全推给母亲，各自查资料后共同决定\n・需要调整工作时尽早与单位商量，夫妻一起复盘家庭分工表"
+      },
+      "en": {
+        "title": "Be actively involved in childcare",
+        "description": "Do not just help; own tasks and complete them independently.",
+        "tips": "- Assign concrete duties such as bathing, bedtime, night waking, clinic visits, and restocking supplies\n- Complete owned tasks from preparation to cleanup, without needing instructions or checking\n- Include invisible management work such as vaccine and checkup booking and nursery communication\n- More solo outings on days off build judgment and trust, and give your partner rest\n- Do not leave parenting decisions to the mother; bring research and decide together\n- Talk to your workplace early when adjustments are needed, and review the family rota together"
+      }
+    },
+    "childcare-24": {
+      "description": "困る前に、地域の相談先と預け先を登録しておきます。",
+      "tips": "・子育て支援センターは無料で遊べる場所が多く、育児相談や同月齢の親との交流もできます\n・ファミリーサポートは事前登録と説明会が必要な自治体が多く、料金や依頼方法を確認しましょう\n・一時保育はリフレッシュ目的でも使える場合があります。予約開始日と持ち物を把握しておきます\n・自治体のこども家庭センターや保健師は、発達・授乳・メンタル面の相談窓口になります\n・民間のベビーシッターを使う場合は、資格・料金・キャンセル規定を事前に比べます\n・夫も登録者や連絡先に入り、急なときにどちらからでも依頼できるようにしておきましょう",
+      "zh": {
+        "title": "登记地区育儿支援服务",
+        "description": "在遇到困难前，先登记地区的咨询窗口和托育去向。",
+        "tips": "・育儿支援中心多可免费游玩，也能咨询育儿、与同月龄家长交流\n・家庭支援在许多自治体需要预先登记和参加说明会，请确认费用和委托方式\n・临时保育有时也可用于放松休息，请了解预约开始日和携带物品\n・自治体的儿童家庭中心和保健师是发育、哺乳和心理方面的咨询窗口\n・使用民间保姆时，提前比较资格、费用和取消规定\n・丈夫也登记为联系人，紧急时任何一方都能委托"
+      },
+      "en": {
+        "title": "Register for local childcare support services",
+        "description": "Register local consultation and care options before you are in trouble.",
+        "tips": "- Child-rearing support centers often offer free play, advice, and contact with parents of similar-age children\n- Family support often requires advance registration and an orientation; check fees and how to request help\n- Temporary childcare may be available for respite; learn booking start dates and what to bring\n- Municipal child and family centers and public health nurses advise on development, feeding, and mental health\n- If using private babysitters, compare qualifications, fees, and cancellation rules in advance\n- Fathers should also be registered contacts so either parent can request help in a pinch"
+      }
+    },
+    "childcare-25": {
+      "title": "離乳食のアレルギー対策と卵の進め方",
+      "description": "開始を遅らせず、卵は少量から進め、湿疹がある子は先に相談します。",
+      "tips": "・食物アレルギーを心配して離乳食の開始を遅らせても、予防効果の科学的根拠はありません\n・卵はおかゆや野菜、豆腐などに慣れたら、固ゆでした卵黄をごく少量から始め、慣れたら全卵へ進めます\n・湿疹やアトピー性皮膚炎がある場合は、始める前に小児科へ相談し、進め方を決めましょう\n・新しい食材は体調のよい平日の午前中に少量を試し、食後2時間ほど様子を見て記録します\n・じんましん、嘔吐、呼吸の苦しさなどが出たら受診し、重い症状は迷わず119番へ連絡を\n・夫も食べた食材と反応を共有し、保育園や預け先へ正確に伝えられるようにしておきます",
+      "zh": {
+        "title": "辅食过敏对策与鸡蛋的添加方法",
+        "description": "不要推迟开始，鸡蛋从少量推进，有湿疹的孩子先咨询医生。",
+        "tips": "・因担心食物过敏而推迟添加辅食，并没有预防效果的科学依据\n・适应粥、蔬菜、豆腐后，鸡蛋从全熟蛋黄极少量开始，适应后再过渡到全蛋\n・有湿疹或特应性皮炎时，开始前先咨询儿科，决定推进方式\n・新食材在身体状况好的平日上午少量尝试，食后观察约2小时并记录\n・出现荨麻疹、呕吐、呼吸困难等症状时就诊，严重症状立即拨打119\n・丈夫也共享吃过的食材和反应，确保能准确告知保育园和托管方"
+      },
+      "en": {
+        "title": "Weaning allergy measures and how to introduce egg",
+        "description": "Do not delay starting; introduce egg in tiny amounts, and consult a doctor first if eczema is present.",
+        "tips": "- Delaying weaning foods out of allergy concern has no scientific evidence of prevention\n- After porridge, vegetables, and tofu, start egg with a tiny amount of hard-boiled yolk, then move to whole egg\n- If eczema or atopic dermatitis is present, consult a pediatrician before starting to agree on the approach\n- Try new foods in small amounts on a weekday morning when well, watch for about two hours, and record reactions\n- Seek care for hives, vomiting, or breathing difficulty, and call 119 without hesitation for severe symptoms\n- Fathers should share food and reaction records so nursery and caregivers get accurate information"
+      }
+    },
+    "childcare-26": {
+      "description": "朝の光と夜のルーティンで、無理のない生活リズムを作ります。",
+      "tips": "・朝は決まった時間に起こしてカーテンを開け、光を浴びることで体内時計を整えます\n・昼は散歩や遊びで活動し、昼寝は月齢に合わせて長すぎないよう調整しましょう\n・入浴、授乳やミルク、絵本、就寝など、毎晩同じ順番のルーティンを作ります\n・夜間授乳や夜泣きは月齢により正常なことも多く、無理に一晩中寝かせようとしなくて大丈夫です\n・テレビやスマホの光と音は就寝前に控え、寝室は暗く静かに保ちます\n・夫婦で夜間対応を交代し、親の睡眠も含めて家族全体のリズムを整えましょう",
+      "zh": {
+        "title": "调整孩子的生活节奏",
+        "description": "用晨光和夜间 routine，建立不勉强的生活节奏。",
+        "tips": "・早上固定时间叫醒并拉开窗帘，晒光来调整生物钟\n・白天散步和玩耍活动身体，午睡按月龄调整，不要过长\n・建立每晚相同顺序的 routine，如洗澡、哺乳或奶粉、绘本、睡觉\n・夜间哺乳和夜哭在许多月龄是正常的，不必勉强整夜不醒\n・睡前减少电视和手机的光与声音，卧室保持暗而安静\n・夫妻轮流夜间照顾，把父母睡眠也纳入全家节奏"
+      },
+      "en": {
+        "title": "Set your child's daily rhythm",
+        "description": "Use morning light and a bedtime routine for a sustainable daily rhythm.",
+        "tips": "- Wake at a regular time and open curtains so light resets the body clock\n- Be active with walks and play in the day, and keep naps age-appropriate rather than too long\n- Create the same nightly sequence, such as bath, feed, book, then bed\n- Night feeds and waking are normal at many ages; you do not need to force sleeping through\n- Reduce TV and phone light and sound before bed, keeping the bedroom dark and quiet\n- Share night duties and include parents' sleep in the whole family's rhythm"
+      }
+    },
+    "childcare-27": {
+      "description": "親の健診・歯科・睡眠を後回しにせず、受診時間を交代で作ります。",
+      "tips": "・年1回の健康診断やがん検診、歯科検診の案内を確認し、予約を先に入れておきましょう\n・睡眠不足が続く場合は家事を減らし、家族や一時保育、地域サービスに頼る計画を立てます\n・食事は簡単でも3食を意識し、授乳中や疲れている時期は鉄分や水分も不足しがちです\n・インフルエンザなど大人の予防接種も、子を守るためにかかりつけ医と相談して検討します\n・気分の落ち込みや強い不安が続くときは、自治体の相談窓口や医療機関へ早めに連絡を\n・夫婦で互いの受診日を共有し、その時間の育児を交代で担って後回しにしないようにします",
+      "zh": {
+        "title": "持续做好父母自身的健康管理",
+        "description": "不要拖延父母的健检、牙科和睡眠，轮流创造就诊时间。",
+        "tips": "・确认每年一次的健康检查、癌症筛查和牙科检查通知，提前预约\n・持续睡眠不足时减少家务，计划依靠家人、临时保育或地区服务\n・饮食再简单也要意识三餐，哺乳期或疲惫时容易缺铁和水分\n・流感等成人疫苗也为保护孩子，可与常去医生商量考虑\n・情绪低落或强烈不安持续时，尽早联系自治体咨询窗口或医疗机构\n・夫妻共享彼此就诊日期，轮流照顾孩子，不要一拖再拖"
+      },
+      "en": {
+        "title": "Keep up parents' own health care",
+        "description": "Do not postpone parents' checkups, dental care, and sleep; take turns making time.",
+        "tips": "- Check annual health checks, cancer screening, and dental notices, and book ahead\n- If sleep deprivation continues, cut housework and plan help from family, temporary care, or local services\n- Eat three simple meals, watching iron and fluids while breastfeeding or exhausted\n- Consider adult vaccines such as flu with your doctor to protect your child\n- For persistent low mood or strong anxiety, contact municipal consultation or a medical institution early\n- Share each other's appointment dates and cover childcare in turns so care is not postponed"
+      }
+    }
+  },
+  "new_items": [
+    {
+      "id": "childcare-28",
+      "category_id": "health",
+      "target_gender": "both",
+      "title": "安全な睡眠環境を作る（SIDS・窒息予防）",
+      "days_offset": 0,
+      "description": "こども家庭庁の推奨に沿って、寝かせ方と寝具を整えます。",
+      "tips": "・1歳になるまでは、寝かせるときはあおむけにします。うつぶせ寝はSIDSのリスクを高めます\n・敷布団・マットレスは赤ちゃん用の固めのものを使い、枕・ぬいぐるみ・柔らかい物は寝床に入れません\n・掛け布団は使わず、服の枚数で温度調整します。顔が覆われないよう寝具の隙間もなくしましょう\n・ベビーベッドの柵は常に上げ、大人用ベッドやソファでの添い寝、抱いたままの居眠りに注意を\n・できるだけ母乳で育てること、保護者等がたばこをやめることも、こども家庭庁が勧めています\n・夫婦で夜間の寝かせ方をそろえ、交代で見守るときも同じ安全基準を守りましょう",
+      "zh": {
+        "title": "营造安全的睡眠环境（预防SIDS和窒息）",
+        "description": "按照儿童家庭厅的建议，整理睡姿和寝具。",
+        "tips": "・1岁前睡觉时仰卧；俯卧会增加婴儿猝死综合征（SIDS）风险\n・床垫使用婴儿用偏硬的，枕头、毛绒玩具和柔软物品不要放进睡床\n・不使用盖被，用衣物件数调节温度；消除寝具缝隙，避免遮住脸\n・婴儿床护栏始终升起，注意在成人床或沙发上同睡、抱着睡着的风险\n・儿童家庭厅也建议尽量母乳喂养，监护人戒烟\n・夫妻统一夜间哄睡方式，轮流看护时也遵守相同安全标准"
+      },
+      "en": {
+        "title": "Create a safe sleep environment (SIDS and suffocation prevention)",
+        "description": "Arrange sleep position and bedding following Children and Families Agency guidance.",
+        "tips": "- Place babies on their backs to sleep until age 1; prone sleeping raises SIDS risk\n- Use a firm baby mattress, and keep pillows, stuffed toys, and soft items out of the sleep space\n- Use clothing layers instead of a loose blanket, and remove gaps so the face cannot be covered\n- Keep crib rails up, and beware co-sleeping on adult beds or sofas and falling asleep while holding the baby\n- The Children and Families Agency also recommends breastfeeding where possible and parents quitting smoking\n- Align nighttime practice as a couple and keep the same safety standard when taking turns"
+      }
+    },
+    {
+      "id": "childcare-29",
+      "category_id": "other",
+      "target_gender": "both",
+      "title": "病児保育・ファミリーサポートに事前登録する",
+      "days_offset": 120,
+      "description": "発熱した朝に慌てないよう、預け先と連絡手順を先に用意します。",
+      "tips": "・病児保育は事前登録が必要な施設が多く、利用条件・定員・予約開始時刻を自治体や施設で確認します\n・ファミリーサポートは説明会と会員登録が必要な場合があります。料金や依頼できる内容を把握しましょう\n・かかりつけ医の連絡票や薬の預かりなど、施設ごとに必要な書類と持ち物を一覧にしておきます\n・空きが保証される制度ではないため、病児保育・ファミサポ・家族など候補を複数用意します\n・発熱時の迎え、職場への連絡、翌日の欠勤判断の順番を夫婦で決めておくと朝が安定します\n・夫も登録と送迎担当に入り、どちらが休むかをその日の仕事量で交代できるようにしましょう",
+      "zh": {
+        "title": "预先登记病儿保育和家庭支援服务",
+        "description": "提前准备托管去向和联系步骤，发热的早晨不慌乱。",
+        "tips": "・病儿保育许多机构需要预先登记，请向自治体或机构确认使用条件、名额和预约开始时间\n・家庭支援可能需要参加说明会和会员登记，了解费用和可委托内容\n・把常去医生的联系表、药物托管等各机构所需材料和物品列成清单\n・这类制度不保证有空位，要准备病儿保育、家庭支援、家人等多个候选\n・提前决定发热时接孩子、联系单位、判断次日缺勤的顺序，早晨更稳定\n・丈夫也登记并负责接送，按当天工作量轮流决定谁休息"
+      },
+      "en": {
+        "title": "Pre-register for sick-child care and family support",
+        "description": "Prepare care options and contact steps before a feverish morning arrives.",
+        "tips": "- Many sick-child care facilities require advance registration; check conditions, capacity, and booking times locally\n- Family support may require an orientation and membership registration; learn fees and what help can be requested\n- List each facility's required documents and items, such as a doctor's contact form and medicine handling\n- Places are not guaranteed, so prepare several options: sick-child care, family support, and family\n- Decide the order for pickup, workplace contact, and next-day absence decisions to steady the morning\n- Fathers should register and share transport, taking turns to stay home based on that day's workload"
+      }
+    },
+    {
+      "id": "childcare-30",
+      "category_id": "health",
+      "target_gender": "both",
+      "title": "月齢別の事故防止を見直す（転落・誤飲・やけど）",
+      "days_offset": 180,
+      "description": "寝返り・はいはい・つかまり立ちのたびに、危険の形が変わります。",
+      "tips": "・寝返りが始まったら、ベッドやソファ、オムツ替え台から目を離さず、転落を防ぎます\n・はいはい期は直径約4cm以下の小物、ボタン電池、マグネット、薬や洗剤を手の届かない場所へ\n・つかまり立ち期はテーブルクロスや熱い飲み物を引っ張る事故、台所のやけどに注意しましょう\n・歩き始めたら階段・ドア・浴室の水回りが危険になります。ゲートや扉の開閉を見直します\n・誤飲やけがのときは#8000や医療機関へ相談し、意識がない・呼吸が苦しい場合は119番へ\n・夫婦で月1回、子どもの目線で点検し、成長に合わせて家具固定や置き場所を更新しましょう",
+      "zh": {
+        "title": "按月龄复查事故预防（跌落、误食、烫伤）",
+        "description": "每次翻身、爬行、扶站，危险的形式都会变化。",
+        "tips": "・开始翻身后，不要让孩子离开视线地躺在床、沙发或换尿布台上，防止跌落\n・爬行期把直径约4厘米以下小物、纽扣电池、磁铁、药品和洗涤剂放在够不到处\n・扶站期注意拉扯桌布和热饮的事故，以及厨房烫伤\n・开始走路后，楼梯、门和浴室涉水区变得危险，复查围栏和门开关\n・误食或受伤时咨询#8000或医疗机构，无意识或呼吸困难时拨打119\n・夫妻每月一次以孩子视角检查，随成长更新家具固定和物品摆放"
+      },
+      "en": {
+        "title": "Review accident prevention by age (falls, choking, burns)",
+        "description": "Risks change with rolling, crawling, and pulling to stand.",
+        "tips": "- Once rolling starts, never leave your baby unattended on beds, sofas, or changing tables\n- During crawling, keep objects under about 4 cm, button batteries, magnets, medicine, and detergent out of reach\n- When pulling to stand, watch tablecloth and hot-drink pulls and kitchen burns\n- Once walking, stairs, doors, and bathroom water become hazards; review gates and door habits\n- For ingestion or injury, call #8000 or a medical institution, and 119 if unconscious or struggling to breathe\n- Inspect monthly at child height together, updating furniture anchoring and storage as your child grows"
+      }
+    },
+    {
+      "id": "childcare-31",
+      "category_id": "other",
+      "target_gender": "both",
+      "title": "1歳以降の発達・イヤイヤ期への向き合い方を知る",
+      "days_offset": 365,
+      "description": "個人差を前提に、言葉・遊び・自己主張の伸びを支えます。",
+      "tips": "・1歳以降は指差し、模倣、意味のある言葉が増えますが、時期には大きな個人差があります\n・イヤイヤは自己主張の芽生えでもあります。安全を確保したうえで、選択肢を2つ示すと落ち着きやすいです\n・叱る前に、眠い・空腹・暑いなど体の状態と、触ってはいけない物が届く環境を見直しましょう\n・絵本の読み聞かせやごっこ遊び、公園での体を使った遊びが言葉と社会性の土台になります\n・言葉や発達が心配な場合は、1歳6か月児健診や自治体の発達相談で早めに相談できます\n・夫婦で対応の約束をそろえ、どちらか一方が悪者にならないよう交代で関わりましょう",
+      "zh": {
+        "title": "了解1岁后的发育与叛逆期应对方式",
+        "description": "以个体差异为前提，支持语言、游戏和自我主张的发展。",
+        "tips": "・1岁后指物、模仿和有意义的词语增多，但时间个体差异很大\n・说“不要”也是自我主张的萌芽；确保安全后给出两个选择，更容易平静\n・责备前先检查困倦、饥饿、炎热等身体状态，以及危险物品是否够得到的环境\n・读绘本、角色游戏和公园里的身体活动，是语言和社交能力的基础\n・担心语言或发育时，可在1岁6个月健检或自治体发育咨询中尽早咨询\n・夫妻统一应对约定，轮流陪伴，避免一方成为“坏人”"
+      },
+      "en": {
+        "title": "Understand development and the 'no' phase after age 1",
+        "description": "Support language, play, and emerging independence, expecting wide individual differences.",
+        "tips": "- After age 1, pointing, imitation, and meaningful words increase, but timing varies widely\n- Saying no is also emerging self-assertion; ensure safety, then offer two choices to help calm down\n- Before scolding, check sleepiness, hunger, heat, and whether forbidden objects are within reach\n- Picture books, pretend play, and active park play build language and social skills\n- If language or development worries you, consult early at the 18-month checkup or municipal development services\n- Align responses as a couple and take turns so one parent is not always the bad guy"
+      }
+    },
+    {
+      "id": "childcare-32",
+      "category_id": "other",
+      "target_gender": "both",
+      "title": "慣らし保育と復職直後の分担を決める",
+      "days_offset": 300,
+      "description": "園に慣れる期間と、家庭の朝・呼び出し対応を具体的に決めます。",
+      "tips": "・慣らし保育の期間は園や子により異なります。1〜2週間を目安に、復職日より前に始めましょう\n・送迎担当を曜日ごとに決め、朝の支度は前夜に済ませるなど、家庭の手順を固定します\n・発熱時の呼び出しは、迎えに行く順番と職場への連絡文を夫婦で共有しておきます\n・病児保育やファミリーサポートの候補、祖父母への依頼可否を復職前に確認しておきましょう\n・復職直後は家事を最低限にし、宅配や家事代行など外部の力も予算内で検討します\n・夫婦とも早退や休暇を交代で使えるよう、職場への事前共有と担当表の見直しを続けましょう",
+      "zh": {
+        "title": "决定适应保育和复职初期的分工",
+        "description": "具体决定适应幼儿园的期间，以及家庭早晨和紧急接孩子的安排。",
+        "tips": "・适应保育的期间因园和孩子而异，以1～2周为参考，在复职日前开始\n・按星期决定接送负责人，早晨准备前夜完成，固定家庭流程\n・发热被叫去接时，夫妻共享接孩子顺序和联系单位的话术\n・复职前确认病儿保育、家庭支援候选，以及能否请祖父母帮忙\n・复职初期家务降到最低，在预算内考虑宅配或家政代行等外部力量\n・夫妻都能轮流早退或休假，提前与单位共享并持续复盘分工表"
+      },
+      "en": {
+        "title": "Decide settling-in care and roles right after returning to work",
+        "description": "Plan the nursery settling-in period and concrete morning and pickup roles at home.",
+        "tips": "- Settling-in length varies by nursery and child; allow about 1-2 weeks and start before your return date\n- Assign drop-off and pickup by weekday, and fix the routine with night-before preparation\n- Share the pickup order and workplace contact wording for fever calls in advance\n- Confirm sick-child care, family support, and grandparent options before returning\n- Keep housework to a minimum at first, and consider delivery or housekeeping help within budget\n- Both parents should be able to leave early or take leave in turns; brief workplaces and keep reviewing the rota"
+      }
+    }
+  ]
+}

@@ -1,0 +1,424 @@
+{
+  "updates": {
+    "prenatal_care-1": {
+      "description": "毎朝の基礎体温から、排卵のリズムをつかむ手がかりを得る",
+      "tips": "・起床後すぐ、体を起こす前に婦人体温計を舌の下に入れて測り、同じ時刻にそろえるのが基本です\n・アプリや基礎体温表に睡眠時間、生理、体調も一緒に残すと、後で医師に見せやすくなります\n・2〜3周期続けると低温期と高温期の境目が見えやすくなり、タイミングの目安になります\n・夜更かし、飲酒、発熱、測り忘れの日は値がぶれるため、無理に一日の数値で判断しません\n・高温期が続かない、周期が極端に不規則な場合は自己判断せず、産婦人科で相談しましょう\n・夫は測定を急かさず、休日の起床時刻をそろえる、記録を見返す時間を一緒に取る形で支えます",
+      "zh": {
+        "title": "开始记录基础体温",
+        "description": "通过每天早晨的基础体温，了解排卵节律的线索",
+        "tips": "・起床后先不要起身，把基础体温计放在舌下测量，尽量每天在同一时间进行\n・在应用或基础体温表里同时记录睡眠、月经和身体状况，之后更容易给医生看\n・连续记录2～3个周期后，低温期与高温期的分界会更清楚，可作为把握时机的参考\n・熬夜、饮酒、发热或漏测都会让数值波动，不要只凭某一天的数据下判断\n・如果高温期不持续，或周期极不规律，不要自行判断，应去妇产科咨询\n・丈夫不要催促测量，可配合统一周末起床时间，并一起留出时间回看记录"
+      },
+      "en": {
+        "title": "Start tracking basal body temperature",
+        "description": "Use morning basal body temperature as a clue to your ovulation rhythm",
+        "tips": "• Measure with a basal thermometer under your tongue right after waking, before getting up, at about the same time daily\n• Record sleep, periods, and how you feel in an app or chart so it is easy to show a doctor later\n• After 2-3 cycles, the shift from the low to the high phase usually becomes clearer and helps with timing\n• Late nights, alcohol, fever, or missed readings can skew values, so do not judge by a single day\n• If the high phase does not last or cycles are very irregular, consult a gynecologist instead of guessing\n• The husband can help by keeping weekend wake-up times steady and reviewing the chart together, without rushing her"
+      }
+    },
+    "prenatal_care-2": {
+      "description": "妊娠前から葉酸400μg/日を、食事に加えてサプリメントなどでとる",
+      "tips": "・厚生労働省は、妊娠を計画する方などに、通常の食事に加え葉酸1日400μgを勧めています\n・目安は妊娠1か月以上前から妊娠3か月までで、神経管が作られる早い時期に備えるためです\n・十分な摂取で神経管閉鎖障害のリスクを下げられるとされますが、完全になくなるわけではありません\n・葉酸入りの食品や複数のサプリを重ねると上限を超えることがあるため、成分表示を確認します\n・てんかんなど持病がある、薬を飲んでいる場合は、量や飲み合わせを先に医師へ相談しましょう\n・夫は買い置きと飲み忘れ確認を担当し、通院時には服用中のサプリ名を一緒に伝えられるようにします",
+      "zh": {
+        "title": "开始服用叶酸补充剂",
+        "description": "从怀孕前开始，在日常饮食之外通过补充剂等摄取叶酸400μg/天",
+        "tips": "・厚生劳动省建议计划怀孕的人等，在日常饮食之外每天摄取叶酸400μg\n・参考时期是怀孕前1个月以上到怀孕3个月，为神经管形成的早期阶段做准备\n・充足摄取被认为可降低神经管缺陷的风险，但并不能完全消除风险\n・强化食品与多种补充剂叠加可能超过上限，服用前要确认成分表\n・有癫痫等慢性病或正在服药时，应先向医生咨询剂量与相互作用\n・丈夫可负责备货和提醒漏服，就诊时也能一起说明正在服用的补充剂名称"
+      },
+      "en": {
+        "title": "Start taking a folic acid supplement",
+        "description": "Take 400 mcg of folic acid a day from supplements, on top of food, before pregnancy",
+        "tips": "• Japan's health ministry recommends 400 mcg a day from supplements, in addition to a normal diet, for people planning pregnancy\n• The guide period is from at least 1 month before pregnancy through month 3, ahead of early neural tube formation\n• Adequate intake is considered to lower the risk of neural tube defects, but it does not remove the risk entirely\n• Fortified foods plus several supplements can exceed the upper limit, so check labels before combining products\n• If you have a condition such as epilepsy or take medicine, ask your doctor first about dose and interactions\n• The husband can keep stock on hand, check for missed doses, and help report supplement names at appointments"
+      }
+    },
+    "prenatal_care-3": {
+      "description": "夫婦そろって妊活前の検査を受け、治療が要る項目を先に知る",
+      "tips": "・女性は産婦人科で子宮・卵巣、ホルモン、感染症など、男性は泌尿器科や不妊クリニックで精液検査を受けます\n・AMHなど追加検査は目的と費用を確認してから選び、結果の読み方もその場で聞いておきましょう\n・自費が中心で、女性1〜3万円、男性5,000〜1.5万円程度が目安です。施設と項目で大きく変わります\n・自治体の妊活・ブライダルチェック助成がある場合もあるため、予約前に市区町村の案内を確認します\n・異常が見つかっても妊娠できないと決まったわけではなく、治療や経過観察の方針を医師と決めます\n・夫婦で同じ週に予約し、結果は二人で聞く約束にすると、片方だけが抱え込む形を避けられます",
+      "zh": {
+        "title": "接受婚前检查（备孕体检）",
+        "description": "夫妻一起做备孕前检查，提前了解需要治疗的项目",
+        "tips": "・女性在妇产科检查子宫、卵巢、激素和感染等，男性在泌尿科或不孕诊所做精液检查\n・AMH等追加项目应先确认目的和费用再选，并当场问清结果该如何理解\n・以自费为主，女性约1～3万日元、男性约5,000～1.5万日元为参考，因机构和项目差异很大\n・有些自治体有备孕或婚前检查补助，预约前先查看市区町村的说明\n・即使发现异常，也不等于不能怀孕，应与医生决定治疗或随访方案\n・夫妻约在同一周检查，并约定一起听结果，避免只有一方独自承受"
+      },
+      "en": {
+        "title": "Get a preconception health check",
+        "description": "Both partners get checked before trying, so anything needing care is found early",
+        "tips": "• Women see a gynecologist for uterus, ovaries, hormones, and infections; men get semen testing at urology or a fertility clinic\n• For add-ons such as AMH, confirm the purpose and cost first, and ask how the result should be interpreted\n• Mostly self-paid: roughly 10,000-30,000 yen for women and 5,000-15,000 yen for men, varying widely by clinic and items\n• Some municipalities subsidize preconception checks, so check your city or ward guidance before booking\n• An abnormal result does not mean pregnancy is impossible; decide treatment or follow-up with the doctor\n• Book in the same week and agree to hear results together, so neither partner carries it alone"
+      }
+    },
+    "prenatal_care-4": {
+      "description": "精子の数や運動率などを調べ、男性側の要因を早めに把握する",
+      "tips": "・不妊の要因は女性だけとは限らないため、妊活の早い段階で男性も検査を受けるのが近道です\n・泌尿器科や不妊クリニックで予約し、採取方法、禁欲期間、結果説明の流れを事前に確認します\n・禁欲期間は施設の指示に従い、目安として2〜7日とされることが多いため、自己流にしないでください\n・自費の場合は3,000〜5,000円程度が目安で、再検査や追加検査では別途費用がかかります\n・数値は体調や採取条件でぶれるため、一回の結果だけで決めつけず、必要なら医師の指示で再検査します\n・夫本人だけでなく妻も結果説明に同席できると、生活改善や次の検査を二人で決めやすくなります",
+      "zh": {
+        "title": "接受精液检查",
+        "description": "检查精子数量、活动率等，尽早把握男性方面的因素",
+        "tips": "・不孕因素不只在女性一方，备孕早期男性也接受检查往往是捷径\n・在泌尿科或不孕诊所预约，事先确认取样方法、禁欲时间和结果说明流程\n・禁欲时间应遵从机构指示，常见参考为2～7天，不要自行决定\n・自费时约3,000～5,000日元为参考，复查或追加检查需另付费用\n・数值会受身体状况和取样条件影响，不要只凭一次结果定论，必要时按医生指示复查\n・妻子也能一起听结果说明的话，更容易共同决定生活改善和下一步检查"
+      },
+      "en": {
+        "title": "Get a semen analysis",
+        "description": "Check sperm count and motility so male factors are understood early",
+        "tips": "• Infertility factors are not only on the woman's side, so testing the man early is often the shortest route\n• Book at urology or a fertility clinic and confirm collection method, abstinence period, and how results are explained\n• Follow the clinic's abstinence guidance, often around 2-7 days, rather than deciding on your own\n• Self-paid testing is roughly 3,000-5,000 yen as a guide, with retests or extra tests costing more\n• Values vary with health and collection conditions, so do not conclude from one result; retest if the doctor advises\n• If the wife can also attend the results visit, lifestyle changes and next tests are easier to decide together"
+      }
+    },
+    "prenatal_care-5": {
+      "description": "妊娠初期の風疹感染を防ぐため、夫婦で抗体を確認する",
+      "tips": "・風疹ワクチンは生ワクチンのため妊娠中は接種できず、抗体確認は妊娠前に済ませる必要があります\n・産婦人科、内科、自治体の検査事業などで受けられ、無料クーポンや助成の有無は自治体により異なります\n・抗体が低い場合は妊娠前に接種し、接種後2か月程度は夫婦で避妊期間を確保するのが目安です\n・特に接種機会が少なかった年代の男性は抗体が低いことがあるため、夫も同じ時期に検査します\n・麻疹・水痘についても接種歴と抗体を合わせて確認し、必要なワクチンは医師に相談して決めます\n・夫は自分の母子手帳や接種記録を探し、検査予約と2か月の避妊期間の管理を妻任せにしません",
+      "zh": {
+        "title": "接受风疹抗体检查",
+        "description": "为预防妊娠初期风疹感染，夫妻双方确认抗体",
+        "tips": "・风疹疫苗是活疫苗，妊娠期间不能接种，抗体确认必须在怀孕前完成\n・可在妇产科、内科或自治体检查项目中进行，免费券或补助因自治体而异\n・抗体低时应在怀孕前接种，接种后约2个月内夫妻共同做好避孕\n・接种机会较少的年代男性抗体可能偏低，丈夫也应在同一时期检查\n・麻疹、水痘也一并确认接种史和抗体，是否需要接种请咨询医生决定\n・丈夫应自己查找母子手册或接种记录，不把预约和2个月避孕期的管理都推给妻子"
+      },
+      "en": {
+        "title": "Check rubella immunity",
+        "description": "Both partners check rubella antibodies to prevent infection in early pregnancy",
+        "tips": "• The rubella vaccine is a live vaccine and cannot be given during pregnancy, so check immunity beforehand\n• Testing is available at gynecology or internal medicine clinics and municipal programs; free coupons or subsidies vary by municipality\n• If antibodies are low, vaccinate before pregnancy and use contraception as a couple for about 2 months afterward\n• Men in age groups with fewer vaccination opportunities may have low immunity, so the husband should test at the same time\n• Also review measles and chickenpox records and antibodies, and decide any vaccines with a doctor\n• The husband should find his own vaccination records and share booking and tracking of the 2-month contraception period"
+      }
+    },
+    "prenatal_care-6": {
+      "title": "歯科検診を受ける（女性）",
+      "description": "妊娠中は治療の選択肢が限られるため、虫歯や歯周病を先に治す",
+      "tips": "・妊娠中はホルモンの変化で歯ぐきが腫れやすく、歯周病が進みやすい時期だとされています\n・近くの歯科で妊活中であることを伝え、虫歯、歯石、親知らず、かみ合わせをまとめて確認します\n・レントゲンや麻酔、薬を使う治療は妊娠前に終えておくと、妊娠中の不安と通院負担が減ります\n・費用は保険診療の範囲では自己負担3割が目安で、自由診療の材料や処置は事前に見積もりを取ります\n・痛みや腫れがある場合は妊活の予定より治療を優先し、産婦人科と歯科の両方に状況を伝えます\n・夫は通院日の家事を代わり、治療が長引く場合は妊活開始時期を二人で見直す材料にします",
+      "zh": {
+        "title": "接受牙科检查（女性）",
+        "description": "妊娠期间治疗选择受限，提前治好蛀牙和牙周病",
+        "tips": "・妊娠期间激素变化会使牙龈更容易肿胀，牙周病也更容易进展\n・去附近牙科并说明正在备孕，一并检查蛀牙、牙结石、智齿和咬合\n・需要X光、麻醉或药物的治疗在怀孕前完成，可减少孕期不安和就诊负担\n・保险诊疗范围内自付约3成为参考，自由诊疗材料或处置应事先拿到报价\n・有疼痛或肿胀时应优先治疗，并把情况告诉妇产科和牙科双方\n・丈夫可在就诊日分担家务；治疗拖长时，把它作为两人重新商量备孕开始时间的依据"
+      },
+      "en": {
+        "title": "Get a dental checkup (women)",
+        "description": "Treat cavities and gum disease first, since options narrow during pregnancy",
+        "tips": "• Hormonal changes in pregnancy can make gums swell and gum disease progress more easily\n• Tell a local dentist you are trying to conceive and check cavities, tartar, wisdom teeth, and bite together\n• Finishing treatment that needs X-rays, anesthesia, or medicine before pregnancy reduces worry and visits later\n• Within insurance care, expect about 30% out of pocket as a guide; get estimates first for non-insured materials or work\n• If there is pain or swelling, prioritize treatment and inform both your gynecologist and dentist\n• The husband can cover housework on appointment days and revisit the trying timeline together if treatment runs long"
+      }
+    },
+    "prenatal_care-7": {
+      "title": "歯科検診を受ける（男性）",
+      "description": "父親の口腔ケアで、赤ちゃんへの虫歯菌のうつりを減らす備えをする",
+      "tips": "・虫歯菌は唾液を介して親から子へうつることがあるため、父親の口の中を整える意味があります\n・歯科で虫歯治療、歯石除去、歯周病の確認を受け、妊活中から定期検診の間隔も決めておきます\n・毎日の歯みがきに加え、歯間ブラシやフロスを使い、舌や歯ぐきの状態もセルフチェックします\n・費用は保険診療では自己負担3割が目安で、検診だけなら数千円程度のことが多いとされます\n・口臭、出血、痛みを放置すると治療回数が増えるため、妻の妊娠が分かる前に済ませるのが理想です\n・夫自身が予約と通院を完結させ、結果と次回検診月を妻と共有して、家庭の予定表に入れます",
+      "zh": {
+        "title": "接受牙科检查（男性）",
+        "description": "通过父亲的口腔护理，为减少蛀牙菌传给宝宝做准备",
+        "tips": "・蛀牙菌可能通过唾液由父母传给孩子，因此整理父亲的口腔状况有意义\n・在牙科治疗蛀牙、清除牙结石、确认牙周病，并从备孕期起定好定期检查间隔\n・除每天刷牙外，使用牙间刷或牙线，也自查舌头和牙龈状态\n・保险诊疗自付约3成为参考，只做检查时多为数千日元左右\n・口臭、出血、疼痛拖着不管会增加治疗次数，最好在妻子怀孕前完成\n・丈夫自己完成预约和就诊，把结果和下次检查月份与妻子共享并记入家庭日程"
+      },
+      "en": {
+        "title": "Get a dental checkup (men)",
+        "description": "The father's oral care helps reduce passing cavity bacteria to the baby",
+        "tips": "• Cavity bacteria can pass from parent to child through saliva, so the father's mouth matters too\n• Get cavities treated, tartar removed, and gums checked, and set a regular checkup interval from the trying stage\n• Besides daily brushing, use interdental brushes or floss and check your tongue and gums\n• Expect about 30% out of pocket under insurance as a guide; a checkup alone is often a few thousand yen\n• Leaving odor, bleeding, or pain untreated adds visits, so finish before your wife becomes pregnant if possible\n• The husband should book and attend himself, then share results and the next checkup month on the family calendar"
+      }
+    },
+    "prenatal_care-8": {
+      "description": "喫煙と飲酒を見直し、夫婦で妊娠に向けた体調を整える",
+      "tips": "・喫煙は卵子や精子の質、妊娠経過に悪影響が知られており、受動喫煙も避ける必要があります\n・禁煙は妊活開始と同時に決め、禁煙外来や自治体の相談窓口、禁煙補助薬の可否は医師に確認します\n・女性は妊娠の可能性がある時期から飲酒を控え、男性も量と頻度を減らす約束を具体的に決めます\n・カフェインは1日200mg程度までを目安とし、コーヒー、紅茶、エナジードリンクの合計で数えます\n・急に全部を我慢して反動が出ないよう、代替の飲み物や運動など、続けられる置き換えを用意します\n・夫は家の中と車内を禁煙にし、飲み会の頻度も自分から減らして、妻だけの努力にしません",
+      "zh": {
+        "title": "调整生活习惯（戒烟·控酒）",
+        "description": "重新审视吸烟和饮酒，夫妻一起调理备孕状态",
+        "tips": "・吸烟已知会影响卵子、精子质量和妊娠过程，也应避免二手烟\n・戒烟从开始备孕时就决定，戒烟门诊、自治体咨询窗口及戒烟辅助药是否可用请问医生\n・女性从可能怀孕的时期起避免饮酒，男性也具体约定减少酒量和频率\n・咖啡因以每天约200mg为参考，把咖啡、红茶、能量饮料合计计算\n・为免一下子全忍导致反弹，准备替代饮料或运动等可持续的替换方式\n・丈夫应让家中和车内禁烟，并主动减少聚餐喝酒，不让努力只落在妻子身上"
+      },
+      "en": {
+        "title": "Review lifestyle habits (quit smoking, cut alcohol)",
+        "description": "Revisit smoking and drinking so both partners prepare for pregnancy",
+        "tips": "• Smoking is known to harm egg and sperm quality and pregnancy outcomes, and secondhand smoke should also be avoided\n• Decide to quit when you start trying; ask a doctor about cessation clinics, municipal support, and whether aids are suitable\n• Women should avoid alcohol once pregnancy is possible, and men should agree concrete cuts in amount and frequency\n• Use about 200 mg of caffeine a day as a guide, counting coffee, tea, and energy drinks together\n• Prepare sustainable substitutes, such as alternative drinks or exercise, so strict bans do not rebound\n• The husband should keep home and car smoke-free and cut his own drinking occasions, not leave the effort to his wife"
+      }
+    },
+    "prenatal_care-9": {
+      "description": "熱、睡眠不足、座りっぱなしを避け、精子が育つ環境を整える",
+      "tips": "・精子は熱に弱いとされるため、長風呂、サウナ、膝の上でのノートパソコン使用を控えめにします\n・締め付けの強い下着や長時間の座りっぱなしを避け、1時間に一度は立って歩く習慣を作ります\n・亜鉛やたんぱく質を含む食事、十分な睡眠、適度な運動を土台にし、極端な筋トレは避けます\n・喫煙、過度な飲酒、睡眠不足が重なると改善が見えにくいため、まず一つずつ減らしていきます\n・精子の状態が気になる場合はサプリより先に精液検査を受け、結果をもとに医師へ相談します\n・夫本人が生活記録を付け、妻は監視役にならず、週末の運動や食事を一緒に楽しむ形で支えます",
+      "zh": {
+        "title": "改善有助精子质量的生活习惯",
+        "description": "避免高温、睡眠不足和久坐，营造精子发育的环境",
+        "tips": "・精子被认为怕热，应减少长时间泡澡、桑拿和把笔记本电脑放在膝上使用\n・避免过紧内裤和长时间久坐，养成每小时站起来走动的习惯\n・以含锌和蛋白质的饮食、充足睡眠和适度运动为基础，避免极端力量训练\n・吸烟、过量饮酒和睡眠不足叠加时改善难以显现，应先逐一减少\n・担心精子状态时，应先做精液检查再考虑补充剂，并根据结果咨询医生\n・丈夫自己记录生活，妻子不做监督者，而是以一起运动、吃饭的方式支持"
+      },
+      "en": {
+        "title": "Build habits that support sperm quality",
+        "description": "Avoid heat, poor sleep, and long sitting to support sperm production",
+        "tips": "• Sperm are considered sensitive to heat, so limit long baths, saunas, and laptop use on your lap\n• Avoid very tight underwear and long sitting; stand and walk once an hour\n• Build on meals with zinc and protein, enough sleep, and moderate exercise, avoiding extreme training\n• Smoking, heavy drinking, and poor sleep together hide improvement, so cut them one by one\n• If sperm quality worries you, get a semen analysis before supplements and consult a doctor on the result\n• The husband keeps his own log; the wife supports by enjoying weekend exercise and meals together, not by policing"
+      }
+    },
+    "prenatal_care-10": {
+      "description": "痩せすぎ・太りすぎの両方を避け、緩やかに適正範囲へ近づける",
+      "tips": "・BMI18.5〜25未満が一般的な適正範囲の目安で、範囲外では排卵や妊娠経過に影響することがあります\n・体重は週に数回、同じ条件で測り、食事と運動の記録と合わせて1か月単位で変化を見ます\n・急激な減量や極端な食事制限は月経や体調を崩すため、月1〜2kg程度の緩やかな変化を目安にします\n・持病がある、薬を飲んでいる、摂食の悩みがある場合は、自己流で進めず医師に相談してください\n・妊娠後の体重増加の目安は妊娠前のBMIで変わるため、今の数値を母子手帳の相談材料として残します\n・夫は体型を責める言葉を使わず、買い物、調理、散歩を分担して続けやすい環境を作ります",
+      "zh": {
+        "title": "争取适宜体重",
+        "description": "避免过瘦和过胖，缓慢接近适宜范围",
+        "tips": "・BMI 18.5～25未满是一般适宜范围的参考，范围外可能影响排卵和妊娠过程\n・每周测几次体重并保持条件一致，结合饮食运动记录，以月为单位看变化\n・快速减重或极端节食会扰乱月经和身体状况，以每月1～2kg的缓慢变化为参考\n・有慢性病、正在服药或有进食困扰时，不要自行推进，应咨询医生\n・孕期增重参考因孕前BMI而异，把现在的数值留作母子手册咨询材料\n・丈夫不要用责备体型的话，应分担采购、做饭和散步，营造容易坚持的环境"
+      },
+      "en": {
+        "title": "Aim for a healthy weight",
+        "description": "Avoid both underweight and overweight, moving gradually toward a healthy range",
+        "tips": "• A BMI of 18.5 to under 25 is the usual healthy guide; outside it can affect ovulation and pregnancy\n• Weigh yourself a few times a week under similar conditions and review change monthly with food and exercise notes\n• Rapid loss or extreme dieting can disrupt periods and health, so aim for a gradual 1-2 kg a month\n• If you have a condition, take medicine, or struggle with eating, consult a doctor instead of doing it alone\n• Recommended pregnancy weight gain depends on pre-pregnancy BMI, so keep your current figure for later consultations\n• The husband should avoid body-shaming comments and share shopping, cooking, and walks to make it sustainable"
+      }
+    },
+    "prenatal_care-11": {
+      "description": "無症状の感染症を夫婦で確認し、妊娠前に治療を終える",
+      "tips": "・クラミジアや淋菌は自覚症状が乏しいまま卵管などに影響することがあるため、検査で確認します\n・産婦人科、泌尿器科、性感染症専門クリニックで受けられ、検査項目と費用を予約時に確認します\n・HIV、梅毒、B型肝炎などは保健所の無料・匿名検査がある場合もあり、自治体の案内を確認しましょう\n・自費検査は項目数で数千円から1万円超まで幅がある目安で、保険適用の条件は施設に聞きます\n・陽性だった場合は自己判断で薬を使わず、医師の指示で夫婦同時に治療し、再検査まで終えます\n・夫も同じ週に検査を受け、結果を責め合う材料にせず、治療と再検査の日程を一緒に管理します",
+      "zh": {
+        "title": "接受性传播感染（STI）检查",
+        "description": "夫妻确认无症状感染，在怀孕前完成治疗",
+        "tips": "・衣原体和淋菌可能在几乎无症状时影响输卵管等，因此要用检查确认\n・可在妇产科、泌尿科或性病专科诊所进行，预约时确认项目和费用\n・HIV、梅毒、乙肝等有时可在保健所免费匿名检查，请查看自治体说明\n・自费检查因项目数不同，约数千到一万多日元为参考，保险适用条件请问机构\n・阳性时不要自行用药，应按医生指示夫妻同时治疗，并完成复查\n・丈夫也在同一周检查，不把结果当作互相责备的材料，一起管理治疗和复查日程"
+      },
+      "en": {
+        "title": "Get tested for sexually transmitted infections (STIs)",
+        "description": "Both partners check for symptomless infections and finish treatment before pregnancy",
+        "tips": "• Chlamydia and gonorrhea can affect the fallopian tubes with few symptoms, so testing is how you know\n• Testing is available at gynecology, urology, and STI clinics; confirm items and cost when booking\n• HIV, syphilis, and hepatitis B may be free and anonymous at public health centers; check municipal guidance\n• Self-paid tests range from a few thousand to over 10,000 yen depending on items; ask about insurance conditions\n• If positive, do not self-medicate; treat both partners at the same time under a doctor and complete retesting\n• The husband tests in the same week, and you manage treatment and retest dates together without blame"
+      }
+    },
+    "prenatal_care-12": {
+      "description": "保険適用の条件と自己負担、自治体助成を先に把握する",
+      "tips": "・2022年4月から人工授精や体外受精などが保険適用になりましたが、年齢や回数に条件があります\n・体外受精などは治療開始時に女性が43歳未満であること、回数は年齢により上限が定められています\n・保険診療では自己負担は原則3割で、高額療養費制度の上限も関係するため、窓口で確認します\n・先進医療や保険外の検査・薬は全額自己負担になる場合があり、1回あたりの見積もりを先に取ります\n・自治体の上乗せ助成は金額、回数、所得などの条件が自治体により異なるため、住む市区町村で確認します\n・夫は費用表と通院日程を一緒に管理し、医療費控除に必要な領収書を月ごとにまとめて保管します",
+      "zh": {
+        "title": "了解不孕治疗费用与补助",
+        "description": "先把握保险适用条件、自付额和自治体补助",
+        "tips": "・2022年4月起人工授精、体外受精等纳入保险，但年龄和次数有条件\n・体外受精等要求治疗开始时女性未满43岁，次数上限因年龄而定\n・保险诊疗原则上自付3成，也涉及高额疗养费制度上限，请在窗口确认\n・先进医疗及保险外检查、药物可能全额自付，应先拿到每次治疗的报价\n・自治体追加补助的金额、次数、收入等条件因自治体而异，请向居住的市区町村确认\n・丈夫一起管理费用表和就诊日程，按月整理保管医疗费扣除所需的收据"
+      },
+      "en": {
+        "title": "Research fertility treatment costs and subsidies",
+        "description": "Understand insurance conditions, out-of-pocket costs, and municipal subsidies first",
+        "tips": "• Since April 2022, artificial insemination and IVF are covered by insurance, with age and cycle conditions\n• For IVF and similar treatment, the woman must be under 43 when treatment starts, and cycle limits depend on age\n• Insured care is generally 30% out of pocket, and the high-cost medical expense cap may apply; confirm at the desk\n• Advanced medical care and non-insured tests or drugs can be fully self-paid, so get per-cycle estimates first\n• Municipal top-up subsidies differ by municipality in amount, cycles, and income conditions; check where you live\n• The husband should co-manage the cost sheet and visit schedule and file receipts monthly for the medical expense deduction"
+      }
+    },
+    "prenatal_care-13": {
+      "description": "妊娠後は加入や保障に制限が付きやすいため、先に確認する",
+      "tips": "・医療保険は妊娠が分かってからの加入では、妊娠・出産に関する保障に制限が付く場合があります\n・既加入の保険は入院、手術、帝王切開、切迫早産などの給付条件と免責期間を証券で確認します\n・帝王切開は全分娩の約2割を占め、2023年の施設調査では23.0%とされるため、珍しいことではありません\n・新規加入は保険料と保障のバランスを見て、貯蓄で備える選択肢とも比べてから決めましょう\n・告知は正確に行い、妊活中であることや治療歴を隠すと給付を受けられないおそれがあります\n・夫婦で証券を一か所にまとめ、請求に必要な診断書や領収書の保管場所も先に決めておきます",
+      "zh": {
+        "title": "确认·考虑加入医疗保险",
+        "description": "怀孕后投保和保障容易受限，应提前确认",
+        "tips": "・医疗保险在确认怀孕后投保时，妊娠、分娩相关保障可能受到限制\n・已投保的应查看保单，确认住院、手术、剖宫产、先兆早产等的给付条件和免责期\n・剖宫产约占全部分娩的2成，2023年机构调查为23.0%，并不罕见\n・新投保应权衡保费与保障，并与用储蓄准备的选项比较后再决定\n・告知必须准确，隐瞒备孕或治疗史可能导致无法获得给付\n・夫妻把保单集中放在一处，并提前决定诊断书和收据的保管地点"
+      },
+      "en": {
+        "title": "Review or consider medical insurance",
+        "description": "Check before pregnancy, since enrollment and coverage often become restricted afterward",
+        "tips": "• Joining medical insurance after pregnancy is known can limit coverage related to pregnancy and childbirth\n• For existing policies, check payment conditions and waiting periods for hospitalization, surgery, cesarean, and threatened preterm labor\n• Cesarean births are about 20% of deliveries, 23.0% in a 2023 facility survey, so they are not unusual\n• For new policies, weigh premiums against coverage and compare with simply saving the money\n• Disclose accurately; hiding fertility treatment or history can lead to benefits being denied\n• Keep policies in one place as a couple and decide in advance where certificates and receipts for claims will be stored"
+      }
+    },
+    "prenatal_care-14": {
+      "description": "出産費用、用品、休業中の収入減まで含めて家計の見通しを立てる",
+      "tips": "・出産育児一時金は原則50万円で、施設や条件により48.8万円の場合があるため、差額を見積もります\n・妊婦健診の公費助成は14回以上ありますが、助成額と自己負担は自治体・医療機関により異なります\n・ベビー用品の初期費用は10〜20万円、月々の消耗品は1〜2万円程度を目安に、譲り受けも活用します\n・産休・育休中は給付金の入金が遅れる時期があるため、数か月分の生活費を別枠で確保します\n・教育費は進路で大きく変わるため、今は月々の積立額だけ決め、細かい試算は毎年見直します\n・夫は固定費の見直しと口座の整理を担当し、妻の収入減を前提にした月次予算を一緒に作ります",
+      "zh": {
+        "title": "估算生育到育儿的费用",
+        "description": "把分娩费用、用品和休假期间收入减少都纳入家计展望",
+        "tips": "・生育育儿一次性金原则上为50万日元，因机构和条件也可能是48.8万日元，要估算差额\n・孕妇健诊公费补助有14次以上，但补助额和自付额因自治体、医疗机构而异\n・婴儿用品初期费用约10～20万日元、每月消耗品约1～2万日元为参考，也可利用二手转赠\n・产假、育儿假期间给付金入金会有延迟，应另行预留数月生活费\n・教育费因升学路径差异很大，现在只定每月积攒额，详细试算每年再看\n・丈夫负责梳理固定支出和账户，与妻子一起做以收入减少为前提的月度预算"
+      },
+      "en": {
+        "title": "Estimate costs from birth through child-rearing",
+        "description": "Plan household finances including birth costs, supplies, and income dips during leave",
+        "tips": "• The childbirth lump sum is generally 500,000 yen, or 488,000 yen depending on facility and conditions, so estimate the gap\n• Public support covers 14 or more prenatal checkups, but amounts and out-of-pocket costs vary by municipality and clinic\n• Budget roughly 100,000-200,000 yen for initial baby goods and 10,000-20,000 yen a month for consumables, using hand-me-downs too\n• Benefit payments can lag during maternity and childcare leave, so set aside several months of living costs separately\n• Education costs vary greatly by path; for now set a monthly savings amount and review detailed estimates yearly\n• The husband should review fixed costs and accounts and build a monthly budget assuming reduced income, together"
+      }
+    },
+    "prenatal_care-15": {
+      "description": "時期、治療の範囲、お金の上限、不安を先に言葉にして共有する",
+      "tips": "・いつ頃から始めるか、仕事や引っ越しなどの予定とどう重なるかを、まず二人で確認します\n・検査や不妊治療をどこまで受けるか、費用の上限と見直す時期を、始める前に話しておきます\n・妊娠しなかった月をどう過ごすか、親や職場にどこまで伝えるかも、先に決めると楽になります\n・家事、通院、情報収集の分担を具体的に決め、どちらかだけが妊活を背負う形を避けましょう\n・意見が合わない項目は結論を急がず、医師や自治体の相談窓口で情報を得てから再び話します\n・夫は自分の希望だけでなく不安も言葉にし、妻の体調や気持ちを聞く時間を定期的に取ります",
+      "zh": {
+        "title": "和伴侣谈备孕计划",
+        "description": "提前把时期、治疗范围、费用上限和不安说出来共享",
+        "tips": "・先确认两人何时开始，以及与工作、搬家等计划如何重叠\n・检查和不孕治疗做到什么程度、费用上限和重新商量的时间，应在开始前谈好\n・没有怀孕的月份如何度过、向父母和职场透露到什么程度，提前决定会更轻松\n・具体决定家务、就诊、信息收集的分担，避免只有一人背负备孕\n・意见不一致的项目不要急于结论，先从医生或自治体咨询窗口获取信息再谈\n・丈夫不仅说自己的希望，也说出不安，并定期留时间听妻子的身体和心情"
+      },
+      "en": {
+        "title": "Talk through family planning with your partner",
+        "description": "Put timing, treatment scope, budget limits, and worries into words early",
+        "tips": "• First confirm when to start and how it overlaps with work, moving, and other plans\n• Discuss how far to go with testing and fertility treatment, the budget cap, and when to review, before starting\n• Deciding in advance how to spend months without pregnancy and what to tell parents and work makes it easier\n• Assign housework, appointments, and research concretely so one partner does not carry trying to conceive alone\n• Do not force conclusions where you disagree; get information from a doctor or municipal consultation desk, then talk again\n• The husband should voice his own worries, not only hopes, and regularly make time to hear how his wife feels"
+      }
+    },
+    "prenatal_care-16": {
+      "description": "通院、妊娠中、産後の働き方と使える制度を先に調べる",
+      "tips": "・勤務先の産休・育休、時短勤務、不妊治療と仕事の両立支援の有無を、就業規則で確認します\n・通院は平日昼間に重なることが多いため、有給や時間単位休暇の使い方を先に想定しておきます\n・上司へ伝える時期は体調と業務の引継ぎを見て決め、伝える範囲も自分で選んでよいものです\n・妊娠中の体調変化や切迫早産などで急に休む可能性も含め、代わりの担当者を想定しておきます\n・収入が減る時期と保育園の申込時期を家計表に重ね、復帰時期の候補を複数持っておきましょう\n・夫は自分の育休や時短の可否も同時に調べ、妻の職場調整だけに頼る計画にしないでください",
+      "zh": {
+        "title": "考虑工作与备孕·育儿的兼顾方案",
+        "description": "提前了解就诊、孕期和产后的工作方式及可用制度",
+        "tips": "・在就业规则中确认单位的产假、育儿假、短时工作，以及不孕治疗与工作兼顾支援\n・就诊多集中在平日白天，应提前设想年假或小时假的使用方式\n・告诉上司的时机应看身体状况和工作交接，透露范围也可由自己选择\n・把孕期身体变化、先兆早产等突然休息的可能性也算进去，设想替代负责人\n・把收入减少时期和保育园申请时期叠在家计表上，准备多个复职时间候选\n・丈夫也同时了解自己的育儿假和短时工作可能性，不要让计划只依赖妻子的职场调整"
+      },
+      "en": {
+        "title": "Plan how to balance work with pregnancy and parenting",
+        "description": "Research appointments, pregnancy, and post-birth work options and systems early",
+        "tips": "• Check work rules for maternity and childcare leave, shorter hours, and support for balancing fertility treatment with work\n• Appointments often fall on weekday daytime, so plan how to use paid leave or hourly leave in advance\n• Choose when to tell your manager based on health and handover needs, and decide yourself how much to share\n• Assume sudden absence is possible from pregnancy symptoms or threatened preterm labor, and picture a backup person\n• Overlay income-dip periods and nursery application timing on your budget, keeping several return-to-work options\n• The husband should research his own leave and shorter-hours options too, so the plan does not rely only on her workplace"
+      }
+    },
+    "prenatal_care-17": {
+      "description": "産後パパ育休と通常の育休、給付金の条件を先に把握する",
+      "tips": "・産後パパ育休は子の出生後8週間以内に最大28日まで、2回に分けて取得できる別枠の制度です\n・通常の育児休業は原則子が1歳になるまでで、条件により延長できる場合があります\n・育児休業給付金は開始から180日目まで賃金の67%、181日目以降50%が目安で、上限・下限があります\n・夫婦ともに一定期間に14日以上の育休を取るなどの条件で、13%が上乗せされる給付もあります\n・申出期限や必要書類は制度と勤務先で異なるため、妊娠前から人事に確認し、引継ぎ計画を作ります\n・夫本人が上司相談と業務整理を主導し、妻が産後に手続きを催促しなくて済む状態にしておきます",
+      "zh": {
+        "title": "了解育儿休假制度",
+        "description": "提前把握产后爸爸育儿假、普通育儿假和给付金条件",
+        "tips": "・产后爸爸育儿假可在孩子出生后8周内最多休28天，分2次取得，是单独的制度\n・普通育儿假原则上到孩子满1岁为止，符合条件时可延长\n・育儿休业给付金以开始后180天内工资的67%、第181天起50%为参考，有上限和下限\n・夫妻双方在一定期间各休14天以上等条件满足时，还有13%上浮的给付\n・申请期限和所需文件因制度和单位而异，应在怀孕前向人事确认并做交接计划\n・丈夫本人主导与上司沟通和工作整理，让妻子产后不必催促手续"
+      },
+      "en": {
+        "title": "Research childcare leave",
+        "description": "Understand post-birth paternity leave, regular childcare leave, and benefit conditions early",
+        "tips": "• Post-birth paternity leave allows up to 28 days within 8 weeks of birth, split into 2 parts, as a separate system\n• Regular childcare leave generally runs until the child turns 1, and can be extended if conditions are met\n• Childcare leave benefits are about 67% of wages for the first 180 days and 50% from day 181, with caps and floors\n• If both parents take at least 14 days of leave in the relevant period, an extra 13% benefit may apply\n• Deadlines and documents differ by system and employer, so ask HR before pregnancy and plan handover\n• The husband should lead talks with his manager and work organization so his wife need not chase paperwork after birth"
+      }
+    },
+    "prenatal_care-18": {
+      "description": "食事を土台に、不足しがちな栄養素をサプリで補うか検討する",
+      "tips": "・亜鉛、ビタミンE、コエンザイムQ10などは男性向け製品に多い成分ですが、効果には個人差があります\n・まず食事、睡眠、禁煙、運動を整え、サプリは不足を補う位置づけとして考えましょう\n・複数製品を重ねると成分が上限を超えることがあるため、表示量を合計して確認します\n・持病がある、薬を飲んでいる場合は、飲み合わせを医師や薬剤師に相談してから始めます\n・費用は月数千円程度が目安で、続ける期間と見直す時期を先に決めると惰性で買い続けずに済みます\n・夫自身が成分と費用を調べ、妻に選定や購入を任せきりにせず、精液検査の結果と合わせて判断します",
+      "zh": {
+        "title": "考虑男性备孕补充剂",
+        "description": "以饮食为基础，考虑是否用补充剂补足易缺营养素",
+        "tips": "・锌、维生素E、辅酶Q10等是男性产品常见成分，但效果因人而异\n・先整理饮食、睡眠、戒烟和运动，把补充剂定位为补足不足\n・多种产品叠加可能使成分超过上限，要合计查看标示量\n・有慢性病或正在服药时，先咨询医生或药剂师相互作用再开始\n・费用以每月数千日元为参考，提前定好服用期间和复查时间，避免惯性购买\n・丈夫自己查成分和费用，不把选择购买都推给妻子，并结合精液检查结果判断"
+      },
+      "en": {
+        "title": "Consider supplements for men trying to conceive",
+        "description": "Build on diet first, then consider supplements for nutrients that may be lacking",
+        "tips": "• Zinc, vitamin E, and coenzyme Q10 are common in men's products, but effects vary by person\n• Fix diet, sleep, smoking, and exercise first, treating supplements as a way to fill gaps\n• Combining products can push ingredients over upper limits, so add up labeled amounts\n• If you have a condition or take medicine, ask a doctor or pharmacist about interactions before starting\n• Expect a few thousand yen a month as a guide, and set a period and review date to avoid buying on autopilot\n• The husband should research ingredients and cost himself and judge alongside semen results, not leave it to his wife"
+      }
+    },
+    "prenatal_care-19": {
+      "description": "起床時刻をそろえ、夫婦で眠れる環境を作る",
+      "tips": "・睡眠不足は体調やホルモンのリズムを崩しやすいため、まず起床時刻を毎日そろえます\n・就寝1時間前からスマホや強い光を減らし、入浴、ストレッチなど眠る前の流れを固定します\n・寝室は暗く涼しく保ち、寝具や枕が合わない場合は妊活の早い段階で見直しておきましょう\n・カフェインは午後以降控えめにし、夕食や飲酒の時刻も睡眠を妨げない範囲に調整します\n・いびき、無呼吸、強い眠気がある場合は放置せず、医療機関で相談することも検討します\n・夫婦で消灯時刻を共有し、夫の夜更かしやゲーム音が妻の睡眠を削らないよう約束します",
+      "zh": {
+        "title": "调整睡眠节奏（早睡早起）",
+        "description": "统一起床时间，夫妻一起营造能睡好的环境",
+        "tips": "・睡眠不足容易扰乱身体和激素节律，先把每天起床时间统一\n・睡前1小时减少手机和强光，固定洗澡、拉伸等睡前流程\n・卧室保持黑暗凉爽，寝具或枕头不合适时在备孕早期就调整\n・下午以后减少咖啡因，晚餐和饮酒时间也调整到不妨碍睡眠的范围\n・有打鼾、呼吸暂停或强烈困意时不要放任，可考虑去医疗机构咨询\n・夫妻共享熄灯时间，约定丈夫的熬夜或游戏声音不削减妻子的睡眠"
+      },
+      "en": {
+        "title": "Fix your sleep rhythm (early to bed, early to rise)",
+        "description": "Align wake-up times and build a sleep-friendly routine as a couple",
+        "tips": "• Poor sleep can disturb health and hormone rhythms, so start by keeping wake-up time consistent\n• Reduce phones and bright light an hour before bed and fix a wind-down routine such as bathing and stretching\n• Keep the bedroom dark and cool, and review bedding or pillows early if they do not suit you\n• Cut caffeine from the afternoon and adjust dinner and alcohol timing so they do not disturb sleep\n• If snoring, apnea, or strong daytime sleepiness occurs, consider consulting a medical facility\n• Share a lights-out time and agree the husband's late nights or game sounds will not cut into his wife's sleep"
+      }
+    },
+    "prenatal_care-20": {
+      "description": "主食・主菜・副菜をそろえ、不足しがちな栄養素を意識する",
+      "tips": "・一汁三菜を目安に、ご飯、魚や肉や大豆製品、野菜をそろえると栄養の偏りが減ります\n・葉酸、鉄分、亜鉛、カルシウムは不足しやすいため、食品の組み合わせで意識してとります\n・加工食品や甘い飲み物が多い場合は、まず週の回数を減らすなど続けられる形で見直します\n・生肉や加熱不足の食品は妊娠中の感染対策として、妊活中から扱い方と加熱の習慣を整えます\n・極端な糖質制限や単品ダイエットは避け、持病がある場合は医師や管理栄養士に相談します\n・夫は買い物と調理を分担し、外食や惣菜に頼る日も野菜やたんぱく質を足す工夫を担当します",
+      "zh": {
+        "title": "注意均衡饮食",
+        "description": "备齐主食、主菜、副菜，留意易缺的营养素",
+        "tips": "・以一汤三菜为参考，备齐米饭、鱼肉或大豆制品和蔬菜，可减少营养偏颇\n・叶酸、铁、锌、钙容易不足，要通过食物搭配有意识地摄取\n・加工食品和甜饮料较多时，先减少每周次数，以可持续的方式调整\n・生肉和加热不足食品涉及孕期感染对策，从备孕期就整理处理和加热习惯\n・避免极端控糖或单一食物减肥，有慢性病时咨询医生或注册营养师\n・丈夫分担采购和做饭，外食或买熟食的日子也负责补上蔬菜和蛋白质"
+      },
+      "en": {
+        "title": "Eat a balanced diet",
+        "description": "Combine staple, main, and side dishes and watch nutrients that run low",
+        "tips": "• Use one soup and three dishes as a guide: rice, fish, meat or soy, and vegetables reduce nutritional imbalance\n• Folate, iron, zinc, and calcium often run low, so combine foods with them in mind\n• If processed food and sweet drinks are frequent, first cut weekly frequency in a sustainable way\n• For infection prevention in pregnancy, build habits for handling and thoroughly cooking raw meat from the trying stage\n• Avoid extreme carb restriction or single-food diets, and consult a doctor or dietitian if you have a condition\n• The husband shares shopping and cooking and adds vegetables and protein even on takeout days"
+      }
+    },
+    "prenatal_care-21": {
+      "description": "冷えでつらい日を減らし、体を温める習慣を無理なく続ける",
+      "tips": "・冷えそのものが不妊の原因と断定はできませんが、体調を整える習慣として取り入れます\n・腹巻きや温かいインナー、靴下でお腹、腰、足首を冷やさない工夫を日常に組み込みます\n・シャワーだけで済ませず、ぬるめの湯船に短時間つかるなど、続けられる入浴習慣を作ります\n・冷たい飲み物が多い場合は白湯や温かいお茶に置き換え、食事も温かいものを選ぶ日を増やします\n・手足の冷えにしびれ、むくみ、強い倦怠感が伴う場合は、自己判断せず医療機関で相談します\n・夫は暖房や寝具の調整、入浴後の家事を分担し、妻がゆっくり温まれる時間を確保します",
+      "zh": {
+        "title": "开始防寒保暖",
+        "description": "减少因寒冷难受的日子，无负担地坚持保暖习惯",
+        "tips": "・不能断定寒冷本身是不孕原因，但可作为调理身体的习惯引入\n・用肚兜、保暖内衣和袜子，不让腹部、腰部和脚踝受凉，融入日常\n・不要只淋浴，养成在温水浴缸短时间浸泡等可持续的洗澡习惯\n・冷饮多时换成白开水或热茶，增加选择温热食物的日子\n・手脚冰凉伴随麻木、浮肿或强烈倦怠时，不要自行判断，应去医疗机构咨询\n・丈夫分担暖气、寝具调整和洗澡后的家务，确保妻子能慢慢暖身的时间"
+      },
+      "en": {
+        "title": "Start measures against feeling cold",
+        "description": "Reduce days troubled by cold with sustainable warming habits",
+        "tips": "• Feeling cold cannot be declared a cause of infertility, but warming habits can support general condition\n• Use belly warmers, warm innerwear, and socks to keep abdomen, lower back, and ankles from chilling\n• Do not rely only on showers; build a sustainable bath habit, such as short soaks in lukewarm water\n• If cold drinks are frequent, switch to warm water or tea and choose warm meals more often\n• If cold hands and feet come with numbness, swelling, or strong fatigue, consult a medical facility\n• The husband can adjust heating and bedding and cover housework after baths so his wife can warm up slowly"
+      }
+    },
+    "prenatal_care-22": {
+      "description": "処方薬・市販薬・漢方・サプリを全部書き出し、医師に確認する",
+      "tips": "・薬の名前、量、飲む頻度、処方した医療機関を一覧にし、お薬手帳と一緒に持参します\n・市販の風邪薬、痛み止め、胃薬、漢方、サプリ、プロテインなども漏らさず書き出します\n・自己判断で処方薬を止めると持病が悪化することがあるため、変更は医師と一緒に決めます\n・妊娠前から相談すれば、妊娠中も続けやすい薬への切替など選択肢を早めに検討できます\n・夫の服用薬やサプリも同じ一覧に加え、二人分を一度に確認できる形にしておきましょう\n・夫は自分の薬の情報を集める担当を担い、妻が一覧作りを一人で抱えないようにします",
+      "zh": {
+        "title": "把正在服用的药物·中药·补充剂列成清单请医生确认",
+        "description": "把处方药、非处方药、中药、补充剂全部写出请医生确认",
+        "tips": "・把药名、剂量、服用频率和开药机构列成清单，与用药手册一起带去\n・非处方感冒药、止痛药、胃药、中药、补充剂、蛋白粉等也不要漏写\n・自行停用处方药可能使慢性病恶化，更改应与医生一起决定\n・怀孕前咨询，可尽早考虑换成孕期更易继续服用的药物等选项\n・丈夫的药物和补充剂也加入同一清单，做成两人份可一次确认的形式\n・丈夫负责收集自己的用药信息，不让妻子独自承担清单制作"
+      },
+      "en": {
+        "title": "List medicines, herbal remedies, and supplements for your doctor to review",
+        "description": "Write out all prescription, over-the-counter, herbal, and supplement items for review",
+        "tips": "• List each medicine's name, dose, frequency, and prescribing facility, and bring your medication notebook\n• Include over-the-counter cold, pain, and stomach medicines, herbal remedies, supplements, and protein products\n• Stopping prescription medicine on your own can worsen a condition, so decide changes with your doctor\n• Consulting before pregnancy lets you consider switches to medicines easier to continue during pregnancy\n• Add the husband's medicines and supplements to the same list so both can be checked at once\n• The husband gathers his own medication information so his wife does not build the list alone"
+      }
+    },
+    "prenatal_care-23": {
+      "description": "血圧・血糖・甲状腺など、妊娠経過に関わる数値を先に整える",
+      "tips": "・高血圧、糖尿病、甲状腺の病気などは妊娠経過に影響するため、妊娠前の管理が大切です\n・直近の健康診断の結果を夫婦で見直し、再検査や要受診の項目が残っていないか確認します\n・かかりつけ医に妊娠を考えていると伝え、目標値や薬の調整を早めに相談しておきましょう\n・男性も健診を受け、血圧、血糖、体重、睡眠を整えることが精子の質の土台にもなります\n・数値が基準内でも家族歴や症状が気になる場合は、自己判断せず医師に伝えて判断を仰ぎます\n・夫婦で健診結果を共有する日を決め、再検査の予約や食事・運動の見直しを分担します",
+      "zh": {
+        "title": "确认血压·血糖·甲状腺等慢性病与体检结果",
+        "description": "提前调理血压、血糖、甲状腺等影响妊娠过程的数值",
+        "tips": "・高血压、糖尿病、甲状腺疾病等会影响妊娠过程，孕前管理很重要\n・夫妻一起回看最近体检结果，确认是否有未完成的复查或需就诊项目\n・告诉家庭医生正在考虑怀孕，尽早咨询目标值和药物调整\n・男性也应体检，调理血压、血糖、体重和睡眠，这也是精子质量的基础\n・即使数值在标准内，若在意家族史或症状，也不要自行判断，应告诉医生请其判断\n・约定夫妻共享体检结果的日子，分担复查预约和饮食运动调整"
+      },
+      "en": {
+        "title": "Review blood pressure, blood sugar, thyroid, and other health results",
+        "description": "Get values that affect pregnancy, such as blood pressure and blood sugar, in order first",
+        "tips": "• High blood pressure, diabetes, and thyroid disease can affect pregnancy, so management before conception matters\n• Review recent health-check results together and confirm no retest or follow-up items remain\n• Tell your regular doctor you are considering pregnancy and consult early on targets and medicine adjustments\n• Men should also get checkups; blood pressure, blood sugar, weight, and sleep support sperm quality too\n• Even if values are in range, tell a doctor about family history or symptoms instead of judging alone\n• Set a day to share results as a couple and split retest bookings and diet or exercise changes"
+      }
+    },
+    "prenatal_care-24": {
+      "description": "タイミング法が二人の負担にならない約束を先に決める",
+      "tips": "・基礎体温や排卵検査薬は目安であり、毎月完璧に合わせようとすると疲れがたまります\n・排卵期だけに限らず普段の親近感を大切にし、断る日があっても責め合わない約束をします\n・うまくいかなかった月は原因探しを急がず、休む、旅行するなど気持ちを切り替える方法を持ちます\n・検査薬の費用や通院の負担が偏らないよう、購入や予約、記録の分担を具体的に決めます\n・つらさが続く場合は妊活を一時休む選択肢も含め、医師や相談窓口に話すことをためらわないでください\n・夫は排卵日を催促する側にならず、妻の体調と気持ちを確認してから二人の予定を決めます",
+      "zh": {
+        "title": "和伴侣商量不把排卵日变成“义务”的办法",
+        "description": "提前约定让时机法不成为两人负担的规则",
+        "tips": "・基础体温和排卵试纸只是参考，每月都追求完美配合会积累疲惫\n・不要只限于排卵期，珍惜日常亲近感，并约定即使有拒绝的日子也不互相责备\n・没有成功的月份不要急于找原因，准备休息、旅行等转换心情的方法\n・为免试纸费用和就诊负担偏向一方，具体决定购买、预约和记录的分担\n・痛苦持续时，包括暂时休息备孕在内，不要犹豫向医生或咨询窗口倾诉\n・丈夫不要成为催促排卵日的一方，先确认妻子的身体和心情再决定两人安排"
+      },
+      "en": {
+        "title": "Talk about keeping ovulation timing from becoming an obligation",
+        "description": "Agree in advance so timing does not become a burden for either partner",
+        "tips": "• Basal temperature and ovulation tests are guides; trying to match perfectly every month builds fatigue\n• Value everyday closeness beyond the fertile window and agree not to blame each other for saying no\n• In months that do not work, do not rush to find causes; have ways to reset, such as rest or a trip\n• Assign buying tests, booking, and recording concretely so cost and clinic burden do not fall on one side\n• If distress continues, consider pausing trying and do not hesitate to talk to a doctor or consultation desk\n• The husband should not become the one pressing for ovulation day; check his wife's condition and feelings first"
+      }
+    },
+    "prenatal_care-25": {
+      "description": "自己流で長く悩まず、相談に行く時期の目安を先に知る",
+      "tips": "・避妊せず定期的に性生活があっても12か月妊娠しない場合は、夫婦で受診・検査を検討します\n・女性が35歳以上の場合は6か月程度が目安とされ、早めに相談する方が選択肢を保てます\n・月経が極端に不規則、強い月経痛、過去の手術や感染症の既往がある場合は時期を待たず相談します\n・検査は女性だけでなく男性も一緒に受け、精液検査など負担の小さいものから進める方法もあります\n・受診先は産婦人科や不妊クリニックで、費用と保険適用の条件を予約時に確認しておきましょう\n・夫は受診日を自分の予定にも入れ、検査結果を聞く場に同席して次の方針を一緒に決めます",
+      "zh": {
+        "title": "了解备孕的参考时长与就诊时机",
+        "description": "不要独自长期烦恼，提前知道咨询时机的参考",
+        "tips": "・未避孕且有规律性生活仍12个月未怀孕时，应考虑夫妻就诊检查\n・女性35岁以上时以约6个月为参考，尽早咨询更能保留选择\n・月经极不规律、痛经严重、有手术或感染史时，不要等满期限就咨询\n・检查不只女性，男性也一起，可从精液检查等负担较小的项目开始\n・就诊地点为妇产科或不孕诊所，预约时确认费用和保险适用条件\n・丈夫把就诊日记入自己的日程，陪同听检查结果并一起决定下一步"
+      },
+      "en": {
+        "title": "Know how long to try and when to seek care",
+        "description": "Know the guide for seeking advice instead of worrying alone for a long time",
+        "tips": "• If pregnancy does not occur after 12 months of regular unprotected intercourse, consider testing as a couple\n• If the woman is 35 or older, about 6 months is the guide, and earlier advice preserves options\n• Consult without waiting if periods are very irregular, pain is severe, or there is past surgery or infection\n• Test both partners, not only the woman; starting with lower-burden tests such as semen analysis is an option\n• Visit gynecology or a fertility clinic and confirm costs and insurance conditions when booking\n• The husband should put appointments in his own calendar, attend results visits, and decide next steps together"
+      }
+    },
+    "prenatal_care-26": {
+      "description": "トキソプラズマ対策として、妊娠前から役割分担を決める",
+      "tips": "・猫のトイレ掃除は妊娠中はパートナーが担当するのが安心で、妊活中から交代しておきます\n・ガーデニングや土いじりの後は手をよく洗い、手袋を使うと土との直接接触を減らせます\n・生肉を触った後は手、包丁、まな板をしっかり洗い、加熱不足の肉を食べない習慣を整えます\n・猫を手放す必要はなく、室内飼い、トイレの毎日清掃、獣医師への相談で対策を具体化します\n・妊娠中に不安が強い場合や症状がある場合は、自己判断せず産婦人科で相談してください\n・夫はトイレ掃除、土いじり、生肉の下処理を自分の担当として固定し、妻に頼まれてから動きません",
+      "zh": {
+        "title": "分担猫砂·园艺·生肉的处理",
+        "description": "作为弓形虫对策，从怀孕前就决定分工",
+        "tips": "・猫砂清理在孕期由伴侣负责更安心，从备孕期就交接\n・园艺或接触土壤后仔细洗手，使用手套可减少与土壤直接接触\n・摸过生肉后仔细洗手、刀和砧板，养成不吃加热不足肉类的习惯\n・不必送走猫，通过室内饲养、每天清理猫砂、咨询兽医把对策具体化\n・孕期不安强烈或有症状时，不要自行判断，应咨询妇产科\n・丈夫把猫砂清理、园艺、生肉预处理固定为自己的职责，不等妻子开口才行动"
+      },
+      "en": {
+        "title": "Share cat litter, gardening, and raw meat handling",
+        "description": "Decide roles before pregnancy as a toxoplasmosis precaution",
+        "tips": "• It is safer for the partner to handle cat litter during pregnancy, so hand it over while trying to conceive\n• Wash hands well after gardening or soil contact, and use gloves to reduce direct contact\n• After touching raw meat, wash hands, knives, and boards thoroughly and avoid undercooked meat\n• You do not need to give up your cat; indoor keeping, daily litter cleaning, and vet advice make precautions concrete\n• If anxiety is strong or symptoms occur in pregnancy, consult your gynecologist instead of judging alone\n• The husband should fix litter, gardening, and raw-meat prep as his jobs, without waiting to be asked"
+      }
+    },
+    "prenatal_care-27": {
+      "description": "必要な分だけ用意し、判定時期と次の受診を先に知る",
+      "tips": "・妊娠検査薬は少量だけ用意し、判定は生理予定日の約1週間後からが一般的な目安です\n・早く測りすぎると陰性でも妊娠を否定できず、買い直しと不安が増えるため時期を守ります\n・婦人体温計や排卵検査薬は使う場合のみで、必須ではありません。費用は月数千円が目安です\n・ベビー用品やマタニティウェアの買いだめは妊娠が分かってからで十分で、今は葉酸を優先します\n・陽性が出たら産婦人科を予約し、強い腹痛や出血がある場合は判定時期を待たず受診します\n・夫は検査薬の買い置き場所と判定日を共有し、結果を一人で受け止めさせないよう同席します",
+      "zh": {
+        "title": "备好验孕棒（不要买太多）",
+        "description": "只准备需要的量，提前知道判定时间和下一步就诊",
+        "tips": "・验孕棒只准备少量，判定一般以月经预定日约1周后为参考\n・测得太早即使阴性也不能否定怀孕，会增加重买和不安，应遵守时间\n・基础体温计和排卵试纸只在需要时用，并非必需，费用以每月数千日元为参考\n・婴儿用品和孕妇装等确认怀孕后再买完全来得及，现在优先叶酸\n・阳性后预约妇产科；有强烈腹痛或出血时不要等判定时间，应就诊\n・丈夫共享验孕棒存放处和判定日，陪同面对结果，不让妻子独自承受"
+      },
+      "en": {
+        "title": "Have pregnancy tests ready (do not overbuy)",
+        "description": "Keep only what you need and know testing timing and next steps",
+        "tips": "• Keep only a few pregnancy tests; testing from about 1 week after the expected period is the usual guide\n• Testing too early cannot rule out pregnancy even if negative, adding rebuys and anxiety, so keep to timing\n• Basal thermometers and ovulation tests are optional, not required, costing a few thousand yen a month as a guide\n• Baby goods and maternity wear can wait until pregnancy is confirmed; prioritize folic acid now\n• If positive, book a gynecologist; with strong abdominal pain or bleeding, seek care without waiting\n• The husband should share where tests are kept and the test date, and be present for the result"
+      }
+    }
+  },
+  "new_items": [
+    {
+      "id": "prenatal_care-28",
+      "category_id": "health",
+      "target_gender": "both",
+      "title": "夫の風疹抗体・ワクチン接種と2か月の避妊期間を前倒しで済ませる",
+      "days_offset": null,
+      "description": "夫側の抗体確認と接種を妊活の最初に終え、避妊期間で計画を止めない",
+      "tips": "・風疹は妊娠初期に感染すると先天性風疹症候群の原因になるため、夫も感染源にならない備えが必要です\n・夫は内科や自治体の検査事業で抗体検査を受け、無料クーポンや助成の有無は自治体により異なります\n・抗体が低い場合は生ワクチンを接種し、接種後2か月程度は夫婦で避妊期間を確保するのが目安です\n・妻の検査と接種時期をそろえると、2か月の避妊期間を一度で済ませられ、妊活の開始を逆算できます\n・接種歴が分からない場合は母子手帳や記録を探し、麻疹・水痘も含め必要な接種を医師に相談します\n・夫自身が予約、費用確認、接種日の記録を担い、避妊期間の終了日を夫婦の予定表に明記します",
+      "zh": {
+        "title": "提前完成丈夫的风疹抗体·疫苗接种与2个月避孕期",
+        "description": "在备孕最初完成丈夫的抗体确认和接种，不让避孕期打乱计划",
+        "tips": "・风疹若在妊娠初期感染可导致先天性风疹综合征，丈夫也需做好不成为感染源的准备\n・丈夫在内科或自治体检查项目做抗体检查，免费券或补助因自治体而异\n・抗体低时接种活疫苗，接种后约2个月内夫妻共同做好避孕\n・与妻子的检查和接种时间对齐，可一次完成2个月避孕期，并倒推备孕开始时间\n・不清楚接种史时查找母子手册或记录，包括麻疹、水痘在内咨询医生所需接种\n・丈夫自己负责预约、费用确认和接种日记录，并把避孕期结束日写进夫妻日程表"
+      },
+      "en": {
+        "title": "Finish the husband's rubella check, vaccination, and 2-month contraception period early",
+        "description": "Complete the husband's immunity check and vaccination first so contraception does not stall your plans",
+        "tips": "• Rubella infection in early pregnancy can cause congenital rubella syndrome, so the husband must also avoid becoming a source\n• The husband gets antibody testing at internal medicine or a municipal program; free coupons or subsidies vary by municipality\n• If antibodies are low, he receives the live vaccine and you use contraception as a couple for about 2 months afterward\n• Aligning with the wife's testing and vaccination lets one 2-month contraception period cover both and helps back-plan trying\n• If records are unclear, find the maternal handbook or records and ask a doctor about measles and chickenpox too\n• The husband handles booking, cost checks, and recording the vaccination date, and marks the contraception end date on your shared calendar"
+      }
+    },
+    {
+      "id": "prenatal_care-29",
+      "category_id": "other",
+      "target_gender": "both",
+      "title": "妊活中のメンタルケアと相談先を決めておく",
+      "days_offset": null,
+      "description": "つらくなる前に、休む基準と相談できる相手・窓口を二人で決める",
+      "tips": "・妊娠しない月が続くと自己否定や夫婦のすれ違いが起きやすいため、備えは妊活の一部です\n・睡眠、食事、運動、仕事の休みを整え、排卵期以外は妊活の話題を休む日を二人で作ります\n・相談先は産婦人科、自治体の保健センターやこども家庭センター、かかりつけ医などを先に書き出します\n・気分の落ち込みや不眠が2週間以上続く、日常生活に支障が出る場合は、早めに医療機関へ相談します\n・自分を傷つけたい気持ちが強いなど緊急の場合は、待たずに救急や身近な人へ助けを求めてください\n・夫は妻の様子を決めつけずに聞き、通院や相談窓口への連絡を代わりに担う約束を先にします",
+      "zh": {
+        "title": "提前决定备孕期间的心理照顾与咨询渠道",
+        "description": "在变得痛苦之前，两人决定休息标准和可咨询的人与窗口",
+        "tips": "・连续几个月未怀孕容易自我否定或夫妻摩擦，心理准备也是备孕的一部分\n・整理睡眠、饮食、运动和工作休息，两人约定排卵期以外不谈备孕的日子\n・提前写出咨询渠道：妇产科、自治体保健中心或儿童家庭中心、家庭医生等\n・情绪低落或失眠持续2周以上、影响日常生活时，应尽早咨询医疗机构\n・若有强烈的自伤想法等紧急情况，不要等待，应向急救或身边的人求助\n・丈夫先约定不妄下判断地倾听妻子，并可代替联系就诊或咨询窗口"
+      },
+      "en": {
+        "title": "Decide on mental-health care and where to seek support while trying to conceive",
+        "description": "Decide rest rules and who to contact before things become overwhelming",
+        "tips": "• Months without pregnancy can bring self-blame and friction, so mental preparation is part of trying to conceive\n• Protect sleep, meals, exercise, and time off work, and agree days outside the fertile window with no trying talk\n• Write down support options in advance: gynecologist, municipal health center or child and family center, and regular doctor\n• If low mood or insomnia lasts over 2 weeks or disrupts daily life, consult a medical facility early\n• In an emergency, such as strong urges to harm yourself, seek emergency help or someone nearby without waiting\n• The husband agrees in advance to listen without judging and to make clinic or consultation calls on her behalf"
+      }
+    }
+  ]
+}
