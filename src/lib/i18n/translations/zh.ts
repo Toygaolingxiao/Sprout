@@ -474,7 +474,11 @@ export const zh: Record<TranslationKey, string> = {
   'affiliate.disclaimer': '该区域可能包含广告链接，完成购买后平台可能获得一定推广佣金。',
   'affiliate.amazonBaby': 'Amazon 母婴用品',
   'affiliate.rakutenBaby': 'Rakuten 待产准备',
-  'affiliate.insurance': '对比教育保险',
+  'contentFeedback.title': '💬 意见反馈',
+  'contentFeedback.desc': '把发现的问题或希望改进的地方发给我们，不需要邮箱。',
+  'contentFeedback.placeholder': '例：这一条的期限好像过期了、链接打不开',
+  'contentFeedback.submit': '发送',
+  'contentFeedback.thanks': '谢谢你的反馈。',
 
   // Ads
   'ads.consentTitle': '广告展示设置',

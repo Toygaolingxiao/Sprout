@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { useTranslation } from '@/lib/i18n/context';
 import { APP_VERSION } from '@/data/release-notes';
+import { FeedbackForm } from '@/components/content/feedback-form';
 
 /** Medical disclaimer + sources + legal links. Shown on every content page (E-E-A-T). */
 export function SiteFooter() {
@@ -11,6 +12,7 @@ export function SiteFooter() {
     <footer className="mt-10 space-y-3 border-t border-border/60 pt-5 pb-2 text-xs leading-relaxed text-muted-foreground">
       <p>⚠️ {t('content.disclaimer')}</p>
       <p>{t('content.sources')}</p>
+      <FeedbackForm />
       <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
         <Link href={lp('/terms')} className="inline-flex min-h-11 items-center hover:text-foreground">
           {t('lp.terms')}

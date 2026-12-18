@@ -474,7 +474,11 @@ export const en: Record<TranslationKey, string> = {
   'affiliate.disclaimer': 'This area may include affiliate links. We may earn commissions on purchases.',
   'affiliate.amazonBaby': 'Amazon baby products',
   'affiliate.rakutenBaby': 'Rakuten maternity prep',
-  'affiliate.insurance': 'Compare education insurance',
+  'contentFeedback.title': '💬 Feedback',
+  'contentFeedback.desc': 'Tell us what to fix or improve. No email needed.',
+  'contentFeedback.placeholder': 'e.g. This deadline looks outdated, a link is broken',
+  'contentFeedback.submit': 'Send',
+  'contentFeedback.thanks': 'Thanks for your feedback.',
 
   // Ads
   'ads.consentTitle': 'Ad display settings',

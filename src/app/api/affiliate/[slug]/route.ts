@@ -12,11 +12,13 @@ function resolveAffiliateUrl(slug: string) {
   }
 
   if (slug === 'rakuten-baby') {
-    return 'https://search.rakuten.co.jp/search/mall/%E5%87%BA%E7%94%A3%E6%BA%96%E5%82%99/';
-  }
-
-  if (slug === 'insurance') {
-    return 'https://hokench.com/';
+    const target = 'https://search.rakuten.co.jp/search/mall/%E5%87%BA%E7%94%A3%E6%BA%96%E5%82%99/';
+    const affiliateId = process.env.RAKUTEN_AFFILIATE_ID?.trim();
+    if (affiliateId && /^[A-Za-z0-9._-]+$/.test(affiliateId)) {
+      // Same wrap format as KomeSomme: hb.afl.rakuten.co.jp/ichiba/<id>/?pc=<encoded>
+      return `https://hb.afl.rakuten.co.jp/ichiba/${affiliateId}/?pc=${encodeURIComponent(target)}`;
+    }
+    return target;
   }
 
   return null;

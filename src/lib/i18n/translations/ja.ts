@@ -472,7 +472,11 @@ export const ja = {
   'affiliate.disclaimer': '本枠には広告リンクが含まれる場合があります。購入時に運営へ報酬が発生することがあります。',
   'affiliate.amazonBaby': 'Amazon ベビー用品',
   'affiliate.rakutenBaby': '楽天 出産準備',
-  'affiliate.insurance': '学資保険を比較',
+  'contentFeedback.title': '💬 フィードバック',
+  'contentFeedback.desc': '気づいたこと・直してほしいところを送ってください。メールアドレスは不要です。',
+  'contentFeedback.placeholder': '例：この項目の期限が古い気がする、リンクが開けない など',
+  'contentFeedback.submit': '送信',
+  'contentFeedback.thanks': 'ありがとうございました。',
 
   // Ads
   'ads.consentTitle': '広告表示の設定',

@@ -1,6 +1,15 @@
-export const APP_VERSION = '1.14.1';
+export const APP_VERSION = '1.14.2';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.14.2',
+    date: '2026-12-18',
+    items: [
+      '楽天アフィリエイトリンクにIDを付与できるようにし、提携のない保険リンクを撤去',
+      'ページフッターにフィードバック欄を追加（共有フィードバック基盤へ送信、失敗時は静かに無視）',
+      'リポジトリの利用マニュアル三言語を現行仕様に更新',
+    ],
+  },
   {
     version: '1.14.1',
     date: '2026-12-17',

@@ -24,7 +24,7 @@ export function SponsorLinks({ categoryFilter }: SponsorLinksProps) {
       </CardHeader>
       <CardContent className="space-y-3">
         <p className="text-xs text-muted-foreground">{t('affiliate.disclaimer')}</p>
-        <div className="grid gap-2 sm:grid-cols-3">
+        <div className="grid gap-2 sm:grid-cols-2">
           <a
             href="/api/affiliate/amazon-baby"
             target="_blank"
@@ -40,14 +40,6 @@ export function SponsorLinks({ categoryFilter }: SponsorLinksProps) {
             className={cn(buttonVariants({ variant: 'outline', size: 'sm' }), 'h-auto min-h-12 w-full whitespace-normal px-3 py-2 text-center leading-tight')}
           >
             {t('affiliate.rakutenBaby')}
-          </a>
-          <a
-            href="/api/affiliate/insurance"
-            target="_blank"
-            rel="noopener noreferrer sponsored"
-            className={cn(buttonVariants({ variant: 'outline', size: 'sm' }), 'h-auto min-h-12 w-full whitespace-normal px-3 py-2 text-center leading-tight')}
-          >
-            {t('affiliate.insurance')}
           </a>
         </div>
       </CardContent>
