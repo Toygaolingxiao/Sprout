@@ -1,3 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <text y=".9em" font-size="90">🌱</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M50 54 C50 40 41 29 25 27 C25 43 34 54 50 54 Z" fill="#57a639"/><path d="M50 48 C50 32 59 20 76 18 C76 35 66 48 50 48 Z" fill="#2f7d32"/><path d="M50 86 L50 52" stroke="#2f7d32" stroke-width="7" stroke-linecap="round" fill="none"/></svg>

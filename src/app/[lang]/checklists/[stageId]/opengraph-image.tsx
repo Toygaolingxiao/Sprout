@@ -16,8 +16,8 @@ export default async function Image({ params }: { params: Promise<{ lang: string
   const stage = STAGE_MAP[stageId as LifeStage];
   if (!stage) return makeOgImage('チェックリスト', '妊活から育児まで164項目');
   const count = templatesForStage(stage.id).length;
-  if (lang !== 'ja') return makeOgImage(`${stage.emoji} Sprout checklist`, `${count} items - no sign-up`);
-  return makeOgImage(`${stage.emoji} ${stage.label}チェックリスト`, `${count}項目・登録不要でそのままチェック`);
+  if (lang !== 'ja') return makeOgImage('Sprout checklist', `${count} items - no sign-up`);
+  return makeOgImage(`${stage.label}チェックリスト`, `${count}項目・登録不要でそのままチェック`);
 }
 
 export const dynamicParams = false;

@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useTranslation } from '@/lib/i18n/context';
 import { LanguageSwitcher } from '@/components/settings/language-switcher';
+import { SproutLogo } from '@/components/brand/sprout-logo';
 
 export function Header() {
   const pathname = usePathname();
@@ -27,7 +28,7 @@ export function Header() {
     >
       <div className="mx-auto flex h-14 w-full max-w-4xl items-center gap-3 px-4 sm:px-6">
         <Link href={lp('/')} className="flex flex-shrink-0 items-center gap-1.5 text-lg font-bold text-primary">
-          <span className="text-2xl">🌱</span>
+          <SproutLogo size={26} />
           <span>Sprout</span>
         </Link>
         <nav className="hidden min-w-0 flex-1 items-center gap-1 sm:flex" aria-label={t('lp.mainNav')}>

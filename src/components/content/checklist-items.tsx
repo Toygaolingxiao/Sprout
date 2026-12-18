@@ -10,6 +10,7 @@ import { CategoryFilter } from '@/components/checklists/category-filter';
 import { GenderFilter } from '@/components/checklists/gender-filter';
 import { SponsorLinks } from '@/components/checklists/sponsor-links';
 import { ProgressOverview } from '@/components/checklists/progress-overview';
+import { CalendarDays, ChevronDown, ChevronRight, Mars, PartyPopper, TriangleAlert, Venus } from 'lucide-react';
 import { ShareButtons } from '@/components/content/share-buttons';
 import { CATEGORIES, CATEGORY_MAP } from '@/data/seed/categories';
 import { DANGER_SIGN_IDS, monthSlugForOffset } from '@/lib/content-defs';
@@ -129,13 +130,13 @@ export function ChecklistItems({ items, showStage = false, showSponsorLinks = tr
           href={lpDanger}
           className="mt-4 flex items-center gap-2 rounded-xl border border-red-300 bg-red-50 px-4 py-3 text-sm font-medium text-red-800 transition-shadow hover:shadow-md dark:bg-red-950/30 dark:text-red-200"
         >
-          ⚠️ {t('content.dangerCta')} ›
+          <TriangleAlert size={17} className="flex-shrink-0 text-red-600" aria-hidden="true" /> {t('content.dangerCta')} ›
         </Link>
       )}
 
       {items.length > 0 && progressItems.every((i) => i.completed) && (
         <p className="mt-4 rounded-xl border border-primary/30 bg-primary/5 px-4 py-3 text-center text-sm font-medium">
-          🎉 {t('content.completed')} {items.length}/{items.length}
+          <PartyPopper size={16} className="mr-1.5 inline align-[-2px] text-primary" aria-hidden="true" />{t('content.completed')} {items.length}/{items.length}
         </p>
       )}
 
@@ -246,9 +247,8 @@ function ChecklistItemCard({
             )}
             {item.target_gender !== 'both' && (
               <Badge variant="outline" className="px-1.5 py-0 text-[10px]">
-                {item.target_gender === 'female'
-                  ? `♀ ${t('gender.femaleLabel')}`
-                  : `♂ ${t('gender.maleLabel')}`}
+                {item.target_gender === 'female' ? <Venus size={11} aria-hidden="true" /> : <Mars size={11} aria-hidden="true" />}
+                {item.target_gender === 'female' ? t('gender.femaleLabel') : t('gender.maleLabel')}
               </Badge>
             )}
             {showStage && (
@@ -261,8 +261,8 @@ function ChecklistItemCard({
           </div>
           {description && <p className="mt-1.5 text-sm leading-[1.75] text-muted-foreground">{description}</p>}
           {targetDate && (
-            <p className="mt-1 text-xs text-muted-foreground">
-              📅 {t('content.targetDate')}: {targetDate}
+            <p className="mt-1 flex items-center gap-1 text-xs text-muted-foreground">
+              <CalendarDays size={12} aria-hidden="true" /> {t('content.targetDate')}: {targetDate}
             </p>
           )}
           <div className="mt-1 flex flex-wrap items-center gap-1">
@@ -273,7 +273,7 @@ function ChecklistItemCard({
                 aria-expanded={expanded}
                 className="flex min-h-11 items-center gap-1 px-1 text-xs font-medium text-primary transition-colors hover:text-primary/80"
               >
-                <span>{expanded ? '▼' : '▶'}</span>
+                {expanded ? <ChevronDown size={14} aria-hidden="true" /> : <ChevronRight size={14} aria-hidden="true" />}
                 <span>{expanded ? t('checklist.hideTip') : t('checklist.showTip')}</span>
               </button>
             )}
@@ -283,7 +283,7 @@ function ChecklistItemCard({
                 href={lp(`/months/${monthSlug}#${itemAnchorId(item.id)}`)}
                 className="flex min-h-11 items-center px-1 text-xs font-medium text-primary transition-colors hover:text-primary/80"
               >
-                🗓️ {t(`month.${monthSlug}` as TranslationKey)} · {t('content.viewInMonth')} ›
+                <CalendarDays size={13} className="mr-1" aria-hidden="true" /> {t(`month.${monthSlug}` as TranslationKey)} · {t('content.viewInMonth')} ›
               </Link>
             )}
           </div>

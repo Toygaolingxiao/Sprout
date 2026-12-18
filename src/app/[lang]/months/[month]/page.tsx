@@ -8,6 +8,7 @@ import { MonthNav } from '@/components/content/month-nav';
 import { ItemListJsonLd } from '@/components/content/structured-data';
 import { pageMetadata } from '@/lib/seo';
 import { isLocale, LOCALES, t, type Locale, type TranslationKey } from '@/lib/i18n';
+import { CalendarDays } from 'lucide-react';
 
 interface Props {
   params: Promise<{ lang: string; month: string }>;
@@ -24,17 +25,17 @@ const COPY: Record<
   { title: (label: string, weeks: string, n: number) => string; note: string; share: (label: string, n: number) => string }
 > = {
   ja: {
-    title: (label, weeks, n) => `${label}（${weeks}）にやること・買うもの・手続き（${n}項目）| Sprout 🌱`,
+    title: (label, weeks, n) => `${label}（${weeks}）にやること・買うもの・手続き（${n}項目）| Sprout`,
     note: '登録不要でそのままチェックでき、進捗は端末に保存されます。',
     share: (label, n) => `${label}にやること（${n}項目）`,
   },
   zh: {
-    title: (label, weeks, n) => `${label}（${weeks}）要做的事·要买的东西·手续（${n}项）| Sprout 🌱`,
+    title: (label, weeks, n) => `${label}（${weeks}）要做的事·要买的东西·手续（${n}项）| Sprout`,
     note: '无需注册即可勾选，进度保存在本机。',
     share: (label, n) => `${label}要做的事（${n}项）`,
   },
   en: {
-    title: (label, weeks, n) => `${label} (${weeks}): what to do, buy & file (${n} items) | Sprout 🌱`,
+    title: (label, weeks, n) => `${label} (${weeks}): what to do, buy & file (${n} items) | Sprout`,
     note: 'No sign-up: check items off and keep progress on your device.',
     share: (label, n) => `${label}: what to do (${n} items)`,
   },
@@ -84,7 +85,7 @@ export default async function MonthPage({ params }: Props) {
         items={items}
       />
       <ContentPageHeader
-        emoji="🗓️"
+        icon={<CalendarDays size={28} strokeWidth={2} aria-hidden="true" />}
         titleKey={`month.${def.slug}` as TranslationKey}
         intro={{
           ja: `${def.weeksJa}。${def.introJa}`,

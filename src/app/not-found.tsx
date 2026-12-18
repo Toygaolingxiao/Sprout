@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { SproutLogo } from "@/components/brand/sprout-logo";
 
 const COPY = [
   { lang: 'ja', href: '/ja', title: 'ページが見つかりません', body: 'お探しのページは存在しないか、移動した可能性があります。', cta: 'ホームに戻る' },
@@ -13,7 +14,7 @@ export default function NotFound() {
     <div className="flex min-h-screen items-center justify-center px-4">
       <Card className="w-full max-w-md text-center">
         <CardContent className="space-y-6 pt-8 pb-6">
-          <span className="text-5xl">🌱</span>
+          <SproutLogo size={56} className="mx-auto" />
           {COPY.map((c) => (
             <div key={c.lang} lang={c.lang} className="space-y-2">
               <h1 className="text-xl font-bold">{c.title}</h1>

@@ -46,8 +46,13 @@ export async function makeOgImage(titleJa: string, subtitleJa: string) {
           fontFamily: font ? 'Noto Sans JP' : 'sans-serif',
         }}
       >
-        <div style={{ display: 'flex', fontSize: 40, fontWeight: 700, color: '#2f6b2a' }}>
-          🌱 Sprout
+        <div style={{ display: 'flex', alignItems: 'center', gap: 16, fontSize: 40, fontWeight: 700, color: '#2f6b2a' }}>
+          <svg width="52" height="52" viewBox="0 0 100 100">
+            <path d="M50 54 C50 40 41 29 25 27 C25 43 34 54 50 54 Z" fill="#57a639" />
+            <path d="M50 48 C50 32 59 20 76 18 C76 35 66 48 50 48 Z" fill="#2f7d32" />
+            <path d="M50 86 L50 52" stroke="#2f7d32" strokeWidth="7" strokeLinecap="round" fill="none" />
+          </svg>
+          Sprout
         </div>
         <div
           style={{

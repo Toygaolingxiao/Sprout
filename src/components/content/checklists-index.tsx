@@ -9,6 +9,7 @@ import type { ContentIndexProps } from '@/lib/content';
 import { useLocalState } from '@/lib/local-progress';
 import { useTranslation } from '@/lib/i18n/context';
 import type { TranslationKey } from '@/lib/i18n';
+import { StageIcon } from '@/components/brand/sprout-logo';
 
 export function ChecklistsIndex({ stageIds }: Pick<ContentIndexProps, 'stageIds'>) {
   const { t, lp } = useTranslation();
@@ -29,7 +30,7 @@ export function ChecklistsIndex({ stageIds }: Pick<ContentIndexProps, 'stageIds'
             <Link key={stage.id} href={lp(`/checklists/${stage.id}`)}>
               <Card className="transition-shadow hover:shadow-md">
                 <CardContent className="flex items-center gap-3 py-4">
-                  <span className="text-3xl">{stage.emoji}</span>
+                  <StageIcon stage={stage.id} size={30} className="text-primary" />
                   <div className="min-w-0 flex-1">
                     <p className="font-semibold">{t(`stage.${stage.id}` as TranslationKey)}</p>
                     <p className="mt-0.5 text-xs text-muted-foreground">

@@ -3,17 +3,18 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useTranslation } from '@/lib/i18n/context';
+import { CalendarDays, CircleCheck, House, Settings, TriangleAlert } from 'lucide-react';
 
 export function BottomNav() {
   const pathname = usePathname();
   const { t, lp } = useTranslation();
 
   const NAV_ITEMS = [
-    { href: '/', label: t('nav.home'), icon: '🏠' },
-    { href: '/checklists', label: t('nav.list'), icon: '✅' },
-    { href: '/months', label: t('nav.months'), icon: '🗓️' },
-    { href: '/topics/danger-signs', label: t('nav.danger'), icon: '⚠️' },
-    { href: '/settings', label: t('nav.settings'), icon: '⚙️' },
+    { href: '/', label: t('nav.home'), Icon: House },
+    { href: '/checklists', label: t('nav.list'), Icon: CircleCheck },
+    { href: '/months', label: t('nav.months'), Icon: CalendarDays },
+    { href: '/topics/danger-signs', label: t('nav.danger'), Icon: TriangleAlert },
+    { href: '/settings', label: t('nav.settings'), Icon: Settings },
   ];
 
   return (
@@ -30,7 +31,7 @@ export function BottomNav() {
                 isActive ? 'font-medium text-primary' : 'text-muted-foreground hover:text-foreground'
               }`}
             >
-              <span className="text-xl">{item.icon}</span>
+              <item.Icon size={22} strokeWidth={2} aria-hidden="true" />
               <span className="truncate">{item.label}</span>
             </Link>
           );

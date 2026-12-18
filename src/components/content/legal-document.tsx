@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { useTranslation } from '@/lib/i18n/context';
 import type { LegalDocumentCopy, LegalLocale } from '@/lib/legal-copy';
+import { SproutLogo } from '@/components/brand/sprout-logo';
 
 export function LegalDocument({
   copyByLocale,
@@ -16,8 +17,8 @@ export function LegalDocument({
     <div className="min-h-screen bg-background">
       <div className="mx-auto max-w-2xl px-4 py-10 sm:px-6">
         <nav className="mb-6 flex items-center justify-between gap-2 text-sm">
-          <Link href={lp('/')} className="font-bold text-primary">
-            🌱 Sprout
+          <Link href={lp('/')} className="flex items-center gap-1.5 font-bold text-primary">
+            <SproutLogo size={22} /> Sprout
           </Link>
           <Link
             href={lp('/')}

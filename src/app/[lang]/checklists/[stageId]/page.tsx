@@ -11,6 +11,7 @@ import { ItemListJsonLd } from '@/components/content/structured-data';
 import { pageMetadata } from '@/lib/seo';
 import { isLocale, LOCALES, t, type Locale, type TranslationKey } from '@/lib/i18n';
 import type { LifeStage } from '@/types';
+import { StageIcon } from '@/components/brand/sprout-logo';
 
 interface Props {
   params: Promise<{ lang: string; stageId: string }>;
@@ -40,8 +41,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     lang: locale,
     path: `/checklists/${stage.id}`,
     title: locale === 'en'
-      ? `${label} ${s.checklist} (${items.length} ${s.items}) | Sprout 🌱`
-      : `${label}${s.checklist}（${items.length}${s.items}）| Sprout 🌱`,
+      ? `${label} ${s.checklist} (${items.length} ${s.items}) | Sprout`
+      : `${label}${s.checklist}（${items.length}${s.items}）| Sprout`,
     description: `${t(locale, `stage.${stage.id}.period` as TranslationKey)} ${s.note}`,
   });
 }
@@ -65,7 +66,7 @@ export default async function StageChecklistPage({ params }: Props) {
       />
       <StageTabs active={stage.id} />
       <ContentPageHeader
-        emoji={stage.emoji}
+        icon={<StageIcon stage={stage.id} size={28} />}
         titleKey={`stage.${stage.id}` as TranslationKey}
         introKey={`stage.${stage.id}.period` as TranslationKey}
         itemCount={items.length}

@@ -8,15 +8,16 @@ import { MonthGuideCta } from '@/components/content/month-guide-cta';
 import { ItemListJsonLd } from '@/components/content/structured-data';
 import { pageMetadata } from '@/lib/seo';
 import { isLocale, LOCALES, t, type Locale, type TranslationKey } from '@/lib/i18n';
+import { ClipboardList, ShoppingCart, TriangleAlert } from 'lucide-react';
 
 interface Props {
   params: Promise<{ lang: string; topic: string }>;
 }
 
-const EMOJI: Record<TopicSlug, string> = {
-  'danger-signs': '⚠️',
-  'procedures-money': '📋',
-  shopping: '🛒',
+const TOPIC_ICONS: Record<TopicSlug, typeof TriangleAlert> = {
+  'danger-signs': TriangleAlert,
+  'procedures-money': ClipboardList,
+  shopping: ShoppingCart,
 };
 
 export function generateStaticParams() {
@@ -43,7 +44,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return pageMetadata({
     lang: locale,
     path: `/topics/${def.slug}`,
-    title: locale === 'en' ? `${label} (${items.length} ${ITEMS[locale]}) | Sprout 🌱` : `${label}（${items.length}${ITEMS[locale]}）| Sprout 🌱`,
+    title: locale === 'en' ? `${label} (${items.length} ${ITEMS[locale]}) | Sprout` : `${label}（${items.length}${ITEMS[locale]}）| Sprout`,
     description: `${intro} ${NOTE[locale]}`,
     keywords: locale === 'ja' ? def.keywordsJa : undefined,
   });
@@ -61,7 +62,7 @@ export default async function TopicPage({ params }: Props) {
     <div className="contents">
       <ItemListJsonLd lang={locale} name={label} path={`/topics/${def.slug}`} items={items} />
       <ContentPageHeader
-        emoji={EMOJI[def.slug]}
+        icon={(() => { const Icon = TOPIC_ICONS[def.slug]; return <Icon size={28} strokeWidth={2} aria-hidden="true" />; })()}
         titleKey={`topic.${def.slug}` as TranslationKey}
         intro={{ ja: def.introJa, zh: def.introZh, en: def.introEn }}
         itemCount={items.length}

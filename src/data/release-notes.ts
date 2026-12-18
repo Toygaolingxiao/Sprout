@@ -1,6 +1,14 @@
-export const APP_VERSION = '1.17.0';
+export const APP_VERSION = '1.18.0';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.18.0',
+    date: '2026-12-18',
+    items: [
+      '自社ロゴ（芽のSVGマーク）を制定し、favicon・PWAアイコン・OG画像・ヘッダーに適用',
+      '画面内の絵文字をすべて統一線画アイコン（Lucide）に置き換え、タイトル文言からも絵文字を削除',
+    ],
+  },
   {
     version: '1.17.0',
     date: '2026-12-18',

@@ -4,13 +4,14 @@ import Link from 'next/link';
 import { useTranslation } from '@/lib/i18n/context';
 import { APP_VERSION } from '@/data/release-notes';
 import { FeedbackForm } from '@/components/content/feedback-form';
+import { TriangleAlert, Wheat } from 'lucide-react';
 
 /** Medical disclaimer + sources + legal links. Shown on every content page (E-E-A-T). */
 export function SiteFooter() {
   const { t, lp } = useTranslation();
   return (
     <footer className="mt-10 space-y-3 border-t border-border/60 pt-5 pb-2 text-xs leading-relaxed text-muted-foreground">
-      <p>⚠️ {t('content.disclaimer')}</p>
+      <p className="flex gap-1.5"><TriangleAlert size={14} className="mt-0.5 flex-shrink-0" aria-hidden="true" /><span>{t('content.disclaimer')}</span></p>
       <p>{t('content.sources')}</p>
       <FeedbackForm />
       <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
@@ -32,7 +33,7 @@ export function SiteFooter() {
           rel="noopener noreferrer"
           className="inline-flex min-h-11 items-center hover:text-foreground"
         >
-          🌾 {t('content.sisterSite')}
+          <Wheat size={14} className="mr-1" aria-hidden="true" /> {t('content.sisterSite')}
         </a>
         <span className="ml-auto">Sprout v{APP_VERSION}</span>
       </div>

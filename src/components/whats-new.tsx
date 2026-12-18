@@ -6,6 +6,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { useTranslation } from '@/lib/i18n/context';
+import { SproutLogo } from '@/components/brand/sprout-logo';
 
 export function WhatsNew() {
   const [dismissed, setDismissed] = useState(false);
@@ -33,7 +34,7 @@ export function WhatsNew() {
     <div className="fixed inset-0 z-[100] flex items-center justify-center bg-black/40 px-4">
       <Card className="w-full max-w-sm max-h-[85vh] overflow-y-auto animate-in fade-in zoom-in-95 shadow-xl">
         <CardHeader className="pb-3 text-center">
-          <span className="text-3xl mb-1">🌱</span>
+          <SproutLogo size={36} className="mb-1" />
           <CardTitle className="text-lg">{t('whatsNew.title')}</CardTitle>
           <Badge variant="secondary" className="mx-auto mt-1">
             v{latest.version}（{latest.date}）

@@ -3,6 +3,7 @@
 import { useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { Frown } from "lucide-react";
 
 export default function GlobalError({
   error,
@@ -28,7 +29,7 @@ export default function GlobalError({
     <div className="flex min-h-screen items-center justify-center px-4">
       <Card className="w-full max-w-md text-center">
         <CardContent className="pt-8 pb-6 space-y-4">
-          <span className="text-5xl">😢</span>
+          <Frown size={52} className="mx-auto text-muted-foreground" aria-hidden="true" />
           <h1 className="text-xl font-bold">エラーが発生しました</h1>
           <p className="text-sm text-muted-foreground">
             予期しない問題が起きました。もう一度お試しください。

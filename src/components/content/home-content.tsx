@@ -10,6 +10,8 @@ import { MONTHS, TOPICS, currentMonthSlug } from '@/lib/content-defs';
 import type { ContentIndexProps } from '@/lib/content';
 import { useLocalState } from '@/lib/local-progress';
 import { useTranslation } from '@/lib/i18n/context';
+import { SproutLogo, StageIcon } from '@/components/brand/sprout-logo';
+import { CalendarDays, CircleCheck, ClipboardList, MapPin, ShoppingCart, TriangleAlert } from 'lucide-react';
 import type { TranslationKey } from '@/lib/i18n';
 
 export function HomeContent({ total, stageIds, monthIds, topicCounts }: ContentIndexProps) {
@@ -28,8 +30,8 @@ export function HomeContent({ total, stageIds, monthIds, topicCounts }: ContentI
             'linear-gradient(to bottom, var(--theme-gradient-from), var(--theme-gradient-via), var(--theme-gradient-to))',
         }}
       >
-        <Badge variant="secondary" className="mb-3">
-          🌱 {t('content.noLogin')}
+        <Badge variant="secondary" className="mb-3 gap-1.5">
+          <SproutLogo size={14} /> {t('content.noLogin')}
         </Badge>
         <h1 className="text-[28px] font-extrabold leading-snug tracking-tight sm:text-4xl">
           {t('content.homeHeroTitle')}
@@ -42,7 +44,7 @@ export function HomeContent({ total, stageIds, monthIds, topicCounts }: ContentI
             href={lp(`/months/${currentSlug}`)}
             className="mt-6 inline-flex min-h-12 items-center gap-2 rounded-full bg-primary px-6 text-sm font-bold text-primary-foreground shadow-[var(--shadow-raised)] transition-transform hover:scale-[1.02]"
           >
-            📍 {t('content.currentMonth')}：{t(`month.${currentSlug}` as TranslationKey)} ›
+            <MapPin size={16} aria-hidden="true" /> {t('content.currentMonth')}：{t(`month.${currentSlug}` as TranslationKey)} ›
           </Link>
         ) : (
           <div className="mt-6 flex flex-wrap justify-center gap-2">
@@ -50,13 +52,13 @@ export function HomeContent({ total, stageIds, monthIds, topicCounts }: ContentI
               href={lp('/months')}
               className="inline-flex min-h-12 items-center rounded-full bg-primary px-6 text-sm font-bold text-primary-foreground shadow-[var(--shadow-raised)] transition-transform hover:scale-[1.02]"
             >
-              🗓️ {t('content.monthsTitle')}
+              <CalendarDays size={16} aria-hidden="true" /> {t('content.monthsTitle')}
             </Link>
             <Link
               href={lp('/checklists')}
               className="inline-flex min-h-12 items-center rounded-full border border-primary/40 bg-background/70 px-6 text-sm font-bold text-primary transition-colors hover:bg-background"
             >
-              ✅ {t('content.stageListTitle')}
+              <CircleCheck size={16} aria-hidden="true" /> {t('content.stageListTitle')}
             </Link>
           </div>
         )}
@@ -70,8 +72,8 @@ export function HomeContent({ total, stageIds, monthIds, topicCounts }: ContentI
         </div>
         )}
         {!local.dueDate && (
-          <p className="mt-4 text-xs text-muted-foreground">
-            📅{' '}
+          <p className="mt-4 flex items-center justify-center gap-1 text-xs text-muted-foreground">
+            <CalendarDays size={13} aria-hidden="true" />
             <Link href={lp('/settings')} className="font-medium text-primary hover:underline">
               {t('content.setDueDate')}
             </Link>
@@ -85,7 +87,7 @@ export function HomeContent({ total, stageIds, monthIds, topicCounts }: ContentI
       {/* Danger signs strip */}
       <Link href={lp('/topics/danger-signs')} className="block">
         <div className="flex items-center gap-3 rounded-xl border border-red-300 bg-red-50 px-4 py-3 transition-shadow hover:shadow-md dark:bg-red-950/30">
-          <span className="text-2xl">⚠️</span>
+          <TriangleAlert size={26} className="flex-shrink-0 text-red-600" aria-hidden="true" />
           <div className="min-w-0 flex-1">
             <p className="text-sm font-bold text-red-700 dark:text-red-300">
               {t('topic.danger-signs')}
@@ -109,7 +111,7 @@ export function HomeContent({ total, stageIds, monthIds, topicCounts }: ContentI
               <Link key={stage.id} href={lp(`/checklists/${stage.id}`)}>
                 <Card className="h-full transition-shadow hover:shadow-md">
                   <CardContent className="flex h-full flex-col space-y-1.5">
-                    <span className="text-2xl leading-none">{stage.emoji}</span>
+                    <StageIcon stage={stage.id} size={26} className="text-primary" />
                     <p className="font-bold">{t(`stage.${stage.id}` as TranslationKey)}</p>
                     <p className="text-xs leading-relaxed text-muted-foreground">
                       {t(`stage.${stage.id}.desc` as TranslationKey)}
@@ -157,7 +159,7 @@ export function HomeContent({ total, stageIds, monthIds, topicCounts }: ContentI
                     {t(`month.${month.slug}` as TranslationKey)}
                   </p>
                   <p className="text-[11px] whitespace-nowrap text-muted-foreground">
-                    {isCurrent ? `📍 ${t('content.currentMonth')} · ` : ''}
+                    {isCurrent ? `${t('content.currentMonth')} · ` : ''}
                     {t('content.itemsCount', { n: count })}
                   </p>
                 </Link>
@@ -176,8 +178,10 @@ export function HomeContent({ total, stageIds, monthIds, topicCounts }: ContentI
               <Card className="h-full transition-shadow hover:shadow-md">
                 <CardContent className="space-y-1">
                   <p className="text-[15px] font-bold leading-snug">
-                    {topic.slug === 'danger-signs' ? '⚠️ ' : topic.slug === 'shopping' ? '🛒 ' : '📋 '}
-                    {t(`topic.${topic.slug}` as TranslationKey)}
+                    <span className="flex items-center gap-1.5">
+                      {topic.slug === 'danger-signs' ? <TriangleAlert size={17} className="flex-shrink-0 text-red-600" aria-hidden="true" /> : topic.slug === 'shopping' ? <ShoppingCart size={17} className="flex-shrink-0 text-primary" aria-hidden="true" /> : <ClipboardList size={17} className="flex-shrink-0 text-primary" aria-hidden="true" />}
+                      {t(`topic.${topic.slug}` as TranslationKey)}
+                    </span>
                   </p>
                   <p className="text-xs text-muted-foreground">
                     {t('content.itemsCount', { n: topicCounts[topic.slug] ?? 0 })}

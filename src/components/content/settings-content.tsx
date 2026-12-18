@@ -9,6 +9,7 @@ import { ThemeSwitcher } from '@/components/theme/theme-switcher';
 import { FontSizeSwitcher } from '@/components/theme/font-size-switcher';
 import { LanguageSwitcher } from '@/components/settings/language-switcher';
 import { APP_VERSION, RELEASE_NOTES } from '@/data/release-notes';
+import { CalendarDays, Download, Save, Upload } from 'lucide-react';
 import {
   useLocalState,
   setDueDate,
@@ -80,7 +81,7 @@ export function SettingsContent() {
       {/* Due date */}
       <Card>
         <CardHeader className="pb-3">
-          <CardTitle className="text-base">📅 {t('settings.dueDate')}</CardTitle>
+          <CardTitle className="flex items-center gap-1.5 text-base"><CalendarDays size={17} className="text-primary" aria-hidden="true" />{t('settings.dueDate')}</CardTitle>
         </CardHeader>
         <CardContent className="space-y-3">
           <p className="text-xs text-muted-foreground">{t('settings.dueDateHint')}</p>
@@ -138,13 +139,13 @@ export function SettingsContent() {
       {/* Data */}
       <Card>
         <CardHeader className="pb-3">
-          <CardTitle className="text-base">💾 {t('content.dataTitle')}</CardTitle>
+          <CardTitle className="flex items-center gap-1.5 text-base"><Save size={17} className="text-primary" aria-hidden="true" />{t('content.dataTitle')}</CardTitle>
         </CardHeader>
         <CardContent className="space-y-3">
           <p className="text-xs text-muted-foreground">{t('content.localNote')}</p>
           <div className="flex flex-wrap gap-2">
             <Button type="button" variant="outline" size="sm" className="min-h-11" onClick={handleExport}>
-              ⬇️ {t('content.export')}
+              <Download size={14} aria-hidden="true" /> {t('content.export')}
             </Button>
             <Button
               type="button"
@@ -153,7 +154,7 @@ export function SettingsContent() {
               className="min-h-11"
               onClick={() => fileInputRef.current?.click()}
             >
-              ⬆️ {t('content.import')}
+              <Upload size={14} aria-hidden="true" /> {t('content.import')}
             </Button>
             <input
               ref={fileInputRef}

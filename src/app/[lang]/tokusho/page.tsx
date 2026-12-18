@@ -5,9 +5,9 @@ import { pageMetadata } from '@/lib/seo';
 import { isLocale, type Locale } from '@/lib/i18n';
 
 const TITLE: Record<Locale, string> = {
-  ja: '特定商取引法に基づく表記 - Sprout 🌱',
-  zh: '特定商业交易法标识 - Sprout 🌱',
-  en: 'Legal Notice - Sprout 🌱',
+  ja: '特定商取引法に基づく表記 - Sprout ',
+  zh: '特定商业交易法标识 - Sprout ',
+  en: 'Legal Notice - Sprout ',
 };
 
 export async function generateMetadata({

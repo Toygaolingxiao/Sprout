@@ -9,6 +9,7 @@ import type { ContentIndexProps } from '@/lib/content';
 import { useLocalState } from '@/lib/local-progress';
 import { useTranslation } from '@/lib/i18n/context';
 import type { TranslationKey } from '@/lib/i18n';
+import { CalendarDays, MapPin } from 'lucide-react';
 
 export function MonthsIndex({ monthIds }: Pick<ContentIndexProps, 'monthIds'>) {
   const { locale, t, lp } = useTranslation();
@@ -18,11 +19,11 @@ export function MonthsIndex({ monthIds }: Pick<ContentIndexProps, 'monthIds'>) {
   return (
     <div className="space-y-5">
       <div>
-        <h1 className="text-[26px] font-bold leading-snug">🗓️ {t('content.monthsTitle')}</h1>
+        <h1 className="flex items-center gap-2 text-[26px] font-bold leading-snug"><CalendarDays size={26} className="text-primary" aria-hidden="true" />{t('content.monthsTitle')}</h1>
         <p className="mt-1 text-sm text-muted-foreground">{t('content.monthsDesc')}</p>
         {!local.dueDate && (
-          <p className="mt-2 text-xs text-muted-foreground">
-            📅{' '}
+          <p className="mt-2 flex items-center gap-1 text-xs text-muted-foreground">
+            <CalendarDays size={13} aria-hidden="true" />
             <Link href={lp('/settings')} className="font-medium text-primary hover:underline">
               {t('content.setDueDate')}
             </Link>
@@ -48,7 +49,7 @@ export function MonthsIndex({ monthIds }: Pick<ContentIndexProps, 'monthIds'>) {
                         {t(`month.${month.slug}` as TranslationKey)}
                       </p>
                       <span className="text-xs text-muted-foreground">{locale === 'zh' ? month.weeksZh : locale === 'en' ? month.weeksEn : month.weeksJa}</span>
-                      {isCurrent && <Badge className="h-4 px-1.5 text-[10px]">📍 {t('content.currentMonth')}</Badge>}
+                      {isCurrent && <Badge className="h-4 gap-0.5 px-1.5 text-[10px]"><MapPin size={10} aria-hidden="true" />{t('content.currentMonth')}</Badge>}
                     </div>
                     <div className="mt-2 flex items-center gap-2">
                       <Progress

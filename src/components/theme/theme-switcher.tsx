@@ -3,12 +3,13 @@
 import { useTheme } from './theme-provider';
 import { useTranslation } from '@/lib/i18n/context';
 import type { TranslationKey } from '@/lib/i18n';
+import { Droplet, Flower2, Leaf, Sun } from 'lucide-react';
 
 const THEMES = [
-  { id: 'green' as const, emoji: '🌿', colors: 'from-green-400 to-emerald-500' },
-  { id: 'pink' as const, emoji: '🌸', colors: 'from-pink-400 to-rose-500' },
-  { id: 'yellow' as const, emoji: '🌼', colors: 'from-amber-200 to-yellow-400' },
-  { id: 'aqua' as const, emoji: '💧', colors: 'from-sky-300 to-cyan-500' },
+  { id: 'green' as const, Icon: Leaf, colors: 'from-green-400 to-emerald-500' },
+  { id: 'pink' as const, Icon: Flower2, colors: 'from-pink-400 to-rose-500' },
+  { id: 'yellow' as const, Icon: Sun, colors: 'from-amber-200 to-yellow-400' },
+  { id: 'aqua' as const, Icon: Droplet, colors: 'from-sky-300 to-cyan-500' },
 ];
 
 export function ThemeSwitcher() {
@@ -31,7 +32,7 @@ export function ThemeSwitcher() {
             }`}
           >
             <div className={`w-10 h-10 rounded-full bg-gradient-to-br ${th.colors} flex items-center justify-center text-lg`}>
-              {th.emoji}
+              <th.Icon size={20} className="text-white" aria-hidden="true" />
             </div>
             <span className="text-xs font-medium">{t(`theme.${th.id}` as TranslationKey)}</span>
           </button>

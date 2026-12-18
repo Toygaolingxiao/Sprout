@@ -5,6 +5,7 @@ import { STAGES } from '@/data/seed/stages';
 import { useTranslation } from '@/lib/i18n/context';
 import type { TranslationKey } from '@/lib/i18n';
 import type { LifeStage } from '@/types';
+import { StageIcon } from '@/components/brand/sprout-logo';
 
 export function StageTabs({ active }: { active: LifeStage }) {
   const { t, lp } = useTranslation();
@@ -22,7 +23,7 @@ export function StageTabs({ active }: { active: LifeStage }) {
                 : 'bg-muted text-muted-foreground hover:bg-muted/80'
             }`}
           >
-            <span>{stage.emoji}</span>
+            <StageIcon stage={stage.id} size={16} />
             <span>{t(`stage.${stage.id}` as TranslationKey)}</span>
           </Link>
         ))}

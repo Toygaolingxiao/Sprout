@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { useTranslation } from '@/lib/i18n/context';
 import { SITE_URL } from '@/lib/item-utils';
+import { Check, Link2, Share2 } from 'lucide-react';
 
 interface ShareButtonsProps {
   /** Path (+ optional #anchor) on this site, e.g. /months/pregnancy-8 or /checklists/pregnancy#item-pregnancy-34 */
@@ -16,7 +17,7 @@ export function ShareButtons({ path, title, compact = false }: ShareButtonsProps
   const { t, lp } = useTranslation();
   const [copied, setCopied] = useState(false);
   const url = `${SITE_URL}${lp(path)}`;
-  const text = `${title} | Sprout 🌱`;
+  const text = `${title} | Sprout`;
 
   async function handleShare() {
     if (typeof navigator !== 'undefined' && 'share' in navigator) {
@@ -53,7 +54,7 @@ export function ShareButtons({ path, title, compact = false }: ShareButtonsProps
         onClick={handleShare}
         aria-label={t('content.itemShare')}
       >
-        {copied ? `✓ ${t('content.copied')}` : `↗ ${t('content.share')}`}
+        {copied ? <><Check size={13} aria-hidden="true" /> {t('content.copied')}</> : <><Share2 size={13} aria-hidden="true" /> {t('content.share')}</>}
       </Button>
     );
   }
@@ -61,10 +62,10 @@ export function ShareButtons({ path, title, compact = false }: ShareButtonsProps
   return (
     <div className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:items-center">
       <Button type="button" size="sm" className="min-h-11 justify-center" onClick={handleShare}>
-        ↗ {t('content.share')}
+        <Share2 size={14} aria-hidden="true" /> {t('content.share')}
       </Button>
       <Button type="button" size="sm" variant="outline" className="min-h-11 justify-center" onClick={handleCopy}>
-        {copied ? `✓ ${t('content.copied')}` : `🔗 ${t('content.copyLink')}`}
+        {copied ? <><Check size={14} aria-hidden="true" /> {t('content.copied')}</> : <><Link2 size={14} aria-hidden="true" /> {t('content.copyLink')}</>}
       </Button>
       <a
         href={lineUrl}
