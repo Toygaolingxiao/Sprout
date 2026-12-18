@@ -30,6 +30,7 @@ export const metadata: Metadata = {
   description: "妊活から育児まで132項目のチェックリストをステージ別・妊娠月数別に公開。登録不要でそのままチェックでき、進捗は端末に保存。出産予定日から目安日も自動計算。",
   metadataBase: new URL(siteUrl),
   manifest: '/manifest.json',
+  verification: { google: '19RkCHl4OqEm-mPtALsxviEsBnu7NLEwhyZEcVJ4-MU' },
   keywords: ['妊活', '妊娠 チェックリスト', '出産準備', '産後 手続き', '育児', '母子手帳', '出生届', '児童手当', 'マタニティ'],
   other: adsenseClientId ? { 'google-adsense-account': adsenseClientId } : undefined,
   icons: {

@@ -1,6 +1,11 @@
-export const APP_VERSION = '1.14.3';
+export const APP_VERSION = '1.14.4';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.14.4',
+    date: '2026-12-18',
+    items: ['Google Search Console の所有権確認メタタグを追加'],
+  },
   {
     version: '1.14.3',
     date: '2026-12-18',
