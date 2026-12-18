@@ -7,8 +7,9 @@ import { ShareButtons } from '@/components/content/share-buttons';
 import { MonthGuideCta } from '@/components/content/month-guide-cta';
 import { ItemListJsonLd } from '@/components/content/structured-data';
 import { pageMetadata } from '@/lib/seo';
-import { isLocale, LOCALES, t, type Locale, type TranslationKey } from '@/lib/i18n';
-import { ClipboardList, ShoppingCart, TriangleAlert } from 'lucide-react';
+import { isLocale, LOCALES, localePath, t, type Locale, type TranslationKey } from '@/lib/i18n';
+import Link from 'next/link';
+import { ArrowUpRight, Baby, CalendarClock, ClipboardList, HeartPulse, JapaneseYen, Luggage, ShoppingCart, TriangleAlert } from 'lucide-react';
 
 interface Props {
   params: Promise<{ lang: string; topic: string }>;
@@ -18,6 +19,17 @@ const TOPIC_ICONS: Record<TopicSlug, typeof TriangleAlert> = {
   'danger-signs': TriangleAlert,
   'procedures-money': ClipboardList,
   shopping: ShoppingCart,
+  'hospital-bag': Luggage,
+  'painless-delivery': HeartPulse,
+  'parental-leave': CalendarClock,
+  'childbirth-cost': JapaneseYen,
+  'nursery-application': Baby,
+};
+
+const RELATED: Record<Locale, string> = {
+  ja: 'ほかのテーマ別ガイド',
+  zh: '其他专题指南',
+  en: 'More topic guides',
 };
 
 export function generateStaticParams() {
@@ -68,7 +80,30 @@ export default async function TopicPage({ params }: Props) {
         itemCount={items.length}
       />
       <MonthGuideCta />
-      <ChecklistItems items={localizeItems(items, locale)} showStage showSponsorLinks={def.slug === 'shopping'} />
+      <ChecklistItems items={localizeItems(items, locale)} showStage showSponsorLinks={def.slug === 'shopping' || def.slug === 'hospital-bag'} />
+      <nav aria-label={RELATED[locale]} className="mt-10">
+        <h2 className="border-b border-border pb-2 text-[13px] font-bold uppercase tracking-wider text-muted-foreground">
+          {RELATED[locale]}
+        </h2>
+        <ol>
+          {TOPICS.filter((topic) => topic.slug !== def.slug).map((topic, i) => (
+            <li key={topic.slug} className="border-b border-border">
+              <Link
+                href={localePath(locale, `/topics/${topic.slug}`)}
+                className="group flex min-h-11 items-baseline gap-4 py-3"
+              >
+                <span className="num text-xs font-bold text-muted-foreground">
+                  {String(i + 1).padStart(2, '0')}
+                </span>
+                <span className="text-[15px] font-bold tracking-tight group-hover:underline group-hover:underline-offset-4">
+                  {t(locale, `topic.${topic.slug}` as TranslationKey)}
+                </span>
+                <ArrowUpRight size={15} className="ml-auto shrink-0 translate-y-0.5 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
+              </Link>
+            </li>
+          ))}
+        </ol>
+      </nav>
       <div className="mt-5">
         <ShareButtons path={`/topics/${def.slug}`} title={locale === 'en' ? `${label} (${items.length} ${ITEMS[locale]})` : `${label}（${items.length}${ITEMS[locale]}）`} />
       </div>

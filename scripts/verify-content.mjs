@@ -91,6 +91,26 @@ check(
   dangerIds.includes('pregnancy-34'),
 );
 
+// SEO topics: explicit id lists must all exist, no duplicates within a topic
+const topicIdsBlock = contentSrc.match(/TOPIC_ITEM_IDS[^=]*= \{([\s\S]*?)\n\};/);
+check('TOPIC_ITEM_IDS parsed', !!topicIdsBlock);
+if (topicIdsBlock) {
+  const lists = [...topicIdsBlock[1].matchAll(/'([a-z-]+)': \[([\s\S]*?)\]/g)];
+  check('five SEO topics defined', lists.length === 5, `${lists.length} topics`);
+  for (const [, slug, body] of lists) {
+    const ids = [...body.matchAll(/'([a-z_]+-\d+)'/g)].map((m) => m[1]);
+    check(`topic ${slug} non-empty`, ids.length > 0, `${ids.length} items`);
+    check(`topic ${slug} ids unique`, new Set(ids).size === ids.length);
+    for (const id of ids) {
+      check(`topic ${slug} item ${id} exists`, items.some((i) => i.id === id));
+    }
+    check(
+      `topic ${slug} has a TOPICS def`,
+      contentSrc.includes(`slug: '${slug}'`),
+    );
+  }
+}
+
 // Topics vs categories
 const procMoney = items.filter((i) => i.category === 'procedure' || i.category === 'money').length;
 const shopping = items.filter((i) => i.category === 'shopping').length;

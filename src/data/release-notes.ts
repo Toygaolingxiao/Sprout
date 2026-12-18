@@ -1,6 +1,14 @@
-export const APP_VERSION = '1.21.0';
+export const APP_VERSION = '1.22.0';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.22.0',
+    date: '2026-12-18',
+    items: [
+      '検索テーマページを5本追加：入院バッグの中身リスト、無痛分娩の費用と予約時期、産休・育休の手続きと給付金、出産費用、保活の進め方（三言語）',
+      '既存164項目の再構成で、月別ページとの内部リンクを整備。サイトマップは87ページに',
+    ],
+  },
   {
     version: '1.21.0',
     date: '2026-12-18',

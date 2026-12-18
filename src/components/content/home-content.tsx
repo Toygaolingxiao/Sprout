@@ -189,7 +189,7 @@ export function HomeContent({ total, stageIds, monthIds, topicCounts }: ContentI
                 <span className="text-[17px] font-bold tracking-tight group-hover:underline group-hover:underline-offset-4">
                   {t(`topic.${topic.slug}` as TranslationKey)}
                 </span>
-                <span className="num ml-auto text-sm text-muted-foreground">
+                <span className="num ml-auto shrink-0 whitespace-nowrap text-sm text-muted-foreground">
                   {t('content.itemsCount', { n: topicCounts[topic.slug] ?? 0 })}
                 </span>
                 <ArrowUpRight size={15} className="shrink-0 translate-y-0.5 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />

@@ -125,7 +125,15 @@ export const MONTH_MAP = Object.fromEntries(MONTHS.map((m) => [m.slug, m])) as R
   MonthDef
 >;
 
-export type TopicSlug = 'danger-signs' | 'procedures-money' | 'shopping';
+export type TopicSlug =
+  | 'danger-signs'
+  | 'procedures-money'
+  | 'shopping'
+  | 'hospital-bag'
+  | 'painless-delivery'
+  | 'parental-leave'
+  | 'childbirth-cost'
+  | 'nursery-application';
 
 export interface TopicDef {
   slug: TopicSlug;
@@ -188,7 +196,122 @@ export const TOPICS: TopicDef[] = [
     introEn: "What to buy — and what to wait on — by pregnancy month. Scout big items first; aim to finish the hospital bag by month 8.",
     keywordsJa: ['妊娠8ヶ月 買うもの', '出産準備 リスト', '入院バッグ 中身', 'ベビー用品 いつ買う'],
   },
+  {
+    slug: 'hospital-bag',
+    labelJa: '入院バッグの中身リスト',
+    introJa:
+      '入院バッグの中身を、妊娠7ヶ月から臨月の最終確認まで時系列でまとめました。完成の目安は妊娠8ヶ月（34〜36週頃）まで。中身は陣痛バッグ・入院バッグ・退院用の三袋に分け、産院の持ち物リストで要否を確認してから買いましょう。',
+    introZh: '住院包的内容按时间顺序汇总：从怀孕7个月到临产前的最终确认。目标是怀孕8个月（约34〜36周）前备好。分装成阵痛包、住院包、退院包三袋，先对照产院的携带清单确认要否再买。',
+    introEn: "What's in the hospital bag, in timeline order from month 7 to the final check before birth. Aim to finish by month 8 (around weeks 34–36), split into three bags — labor, hospital stay, and going home — and check your hospital's packing list before buying.",
+    keywordsJa: ['入院バッグ 中身', '入院準備 リスト', '陣痛バッグ', '入院バッグ いつまでに', '出産 入院 持ち物'],
+  },
+  {
+    slug: 'painless-delivery',
+    labelJa: '無痛分娩の費用と予約時期',
+    introJa:
+      '無痛分娩の費用は自由診療で通常の分娩費用に加算され、施設公表例では13〜15万円程度です。実施施設は分娩取扱施設の約3割のため、希望する場合は妊娠初期の施設選びの時点で可否と予約枠を確認しましょう。東京都では最大10万円の助成もあります。',
+    introZh: '无痛分娩费用为自费项目，在普通分娩费用之外加算，设施公布的例子约13〜15万日元。开展无痛分娩的设施约占分娩设施的3成，希望的话要在孕早期选医院时就确认能否做、预约名额。东京都还有最高10万日元的补助。',
+    introEn: "Painless delivery is charged on top of regular delivery fees as an elective cost — published facility examples run about ¥130,000–150,000. Only about 3 in 10 delivery facilities offer it, so check availability and booking slots when choosing your hospital early in pregnancy. Tokyo also offers a subsidy of up to ¥100,000.",
+    keywordsJa: ['無痛分娩 費用', '無痛分娩 いくら', '無痛分娩 予約 いつ', '無痛分娩 助成金 東京'],
+  },
+  {
+    slug: 'parental-leave',
+    labelJa: '産休・育休の手続きと給付金',
+    introJa:
+      '産休・育休の手続きを、職場への報告から復職準備までまとめました。産前休業は出産予定日の6週間前から、育児休業の申出は開始予定日の1か月前までが目安。育児休業給付金は休業開始から180日目まで賃金の67％、以降50％が目安です。',
+    introZh: '产假与育儿假的手续汇总：从向职场报告到复职准备。产前休假从预产期6周前起，育儿假申请以开始预定日1个月前为目标。育儿假补助金在休假开始后180天内约为工资的67%，之后为50%。',
+    introEn: "Maternity and parental leave procedures, from telling your workplace to preparing to return. Maternity leave starts 6 weeks before the due date; apply for parental leave at least 1 month before it starts. The parental leave benefit is about 67% of wages for the first 180 days, then 50%.",
+    keywordsJa: ['産休 手続き', '育休 手続き', '育児休業給付金 67%', '出産手当金', '産後パパ育休'],
+  },
+  {
+    slug: 'childbirth-cost',
+    labelJa: '出産費用はいくら？一時金50万円と自己負担',
+    introJa:
+      '出産費用の平均は約52万円、室料差額等を含む合計負担額は約59万円（厚生労働省集計・2024年度）で、出産育児一時金は原則50万円です。妊婦支援給付金（妊娠時・出産後各5万円）や高額療養費制度、医療費控除まで、お金の項目を時系列でまとめました。',
+    introZh: '分娩费用平均约52万日元，加上单间差额等合计负担约59万日元（厚生劳动省2024年度统计），分娩育儿补助金原则上为50万日元。从孕妇支援补助（孕期与产后各5万日元）、高额疗养费制度到医疗费扣除，费用项目按时间顺序汇总。',
+    introEn: "Average childbirth cost is about ¥520,000, and about ¥590,000 including room charges (MHLW FY2024 figures), against a childbirth lump sum of ¥500,000 in principle. Money items in timeline order, from the pregnancy support grants (¥50,000 during pregnancy and ¥50,000 after birth) to the high-cost medical expense system and medical expense deduction.",
+    keywordsJa: ['出産費用 平均', '出産育児一時金 50万円', '出産費用 自己負担', '妊婦支援給付金 5万円'],
+  },
+  {
+    slug: 'nursery-application',
+    labelJa: '保活の進め方（見学・申込時期）',
+    introJa:
+      '保活は妊娠中から始めるのが目安です。認可保育園の4月入園申込は前年秋（10〜12月頃、自治体により異なる）が一般的で、結果は1〜2月頃。見学・申込・慣らし保育から復職準備までをまとめました。',
+    introZh: '保活（找保育园）以孕期开始为目标。认可保育园4月入园的申请一般在前一年秋天（约10〜12月，因自治体而异），结果在1〜2月左右。从参观、申请、适应保育到复职准备一并汇总。',
+    introEn: "Start nursery hunting (hokatsu) during pregnancy. Applications for April entry to licensed nurseries usually open the previous autumn (around October–December, varying by municipality), with results around January–February. Tours, application, settling-in care, and returning to work, in order.",
+    keywordsJa: ['保活 いつから', '保育園 申込 時期', '4月入園 申込', '保育園 見学'],
+  },
 ];
+
+
+/**
+ * 検索专题（SEO topics）: 既存164項目の再編成のみ。新規の医療・制度数字は
+ * 入れず、導読文の数字は各項目本文に既出のものだけを引用する。
+ * カテゴリでは拾えないため明示リストで管理（対帳スクリプトが存在チェック）。
+ * 並び順は読者が進める順（時系列・手続き順）。
+ */
+export const TOPIC_ITEM_IDS: Partial<Record<TopicSlug, readonly string[]>> = {
+  'hospital-bag': [
+    'pregnancy-50', // 妊娠7ヶ月：新生児用品を少量揃える
+    'pregnancy-19', // ベビー用品の準備リストを作る
+    'pregnancy-51', // 妊娠8ヶ月：入院バッグを完成させる
+    'pregnancy-52', // 妊娠9ヶ月：設置練習と備蓄
+    'pregnancy-22', // 出産時の連絡先リストを作る
+    'pregnancy-57', // 陣痛タクシー・送迎手段を登録しておく
+    'pregnancy-20', // 入院準備バッグを用意する（三袋分け）
+    'pregnancy-58', // チャイルドシートを選んで設置練習をする
+    'pregnancy-53', // 妊娠10ヶ月：買い足しは不足分だけ
+    'pregnancy-59', // 出産直前の最終確認（入院バッグ・連絡網・書類）
+  ],
+  'painless-delivery': [
+    'pregnancy-2', // 出産する病院を決める
+    'pregnancy-61', // 無痛分娩を希望するなら施設選びの時点で確認する
+    'pregnancy-60', // バースプランを書いて産院と共有する
+    'pregnancy-14', // 出産育児一時金を確認する
+    'pregnancy-16', // 高額療養費制度を確認する
+    'pregnancy-62', // 計画分娩・分娩誘発の流れを知る
+    'pregnancy-63', // 帝王切開の流れと術後の回復を知る
+    'pregnancy-64', // 陣痛の段階と入院の目安を知る
+    'pregnancy-65', // 破水したときの対応を確認する
+  ],
+  'parental-leave': [
+    'prenatal_care-17', // 育休取得について調べる
+    'prenatal_care-16', // 仕事との両立プランを考える
+    'pregnancy-3', // 職場への妊娠報告・産休手続き
+    'pregnancy-4', // 職場に「父親になる」ことを報告する
+    'pregnancy-70', // 産休・育休の申請期限と会社提出書類を整理する
+    'pregnancy-15', // 出産手当金を確認する
+    'postpartum-6', // 育児休業給付金の申請準備
+    'postpartum-7', // 育児休業給付金の申請（男性）
+    'childcare-32', // 慣らし保育と復職直後の分担を決める
+    'childcare-13', // 復職の準備をする
+  ],
+  'childbirth-cost': [
+    'prenatal_care-14', // 出産〜育児にかかる費用の概算を立てる
+    'prenatal_care-13', // 医療保険の確認・加入検討
+    'pregnancy-32', // 妊婦健診の補助券と自己負担を確認する
+    'pregnancy-31', // 妊婦支援給付金（妊娠時5万円）を申請する
+    'pregnancy-14', // 出産育児一時金を確認する（原則50万円）
+    'pregnancy-15', // 出産手当金を確認する
+    'pregnancy-16', // 高額療養費制度を確認する
+    'pregnancy-17', // 医療費控除の対象をメモする
+    'postpartum-24', // 妊婦支援給付金（出産後・子ども1人5万円）を申請する
+    'postpartum-5', // 出産育児一時金の差額がある場合に申請する
+    'postpartum-3', // 乳幼児医療費助成（マル乳）の申請
+    'postpartum-4', // 児童手当を申請する
+    'postpartum-8', // 確定申告（医療費控除）の準備
+  ],
+  'nursery-application': [
+    'pregnancy-73', // 妊娠中から保育園の見学・申込時期を調べる（保活）
+    'childcare-11', // 保育園・幼稚園・こども園を調べる
+    'childcare-12', // 保育園の申込をする
+    'childcare-29', // 病児保育・ファミリーサポートに事前登録する
+    'childcare-24', // 地域の子育て支援サービスに登録する
+    'childcare-32', // 慣らし保育と復職直後の分担を決める
+    'childcare-13', // 復職の準備をする
+    'childcare-16', // 幼児教育無償化の内容を確認する
+  ],
+};
 
 export const TOPIC_MAP = Object.fromEntries(TOPICS.map((t) => [t.slug, t])) as Record<
   TopicSlug,

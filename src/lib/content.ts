@@ -3,6 +3,7 @@ import {
   MONTHS,
   TOPICS,
   DANGER_SIGN_IDS,
+  TOPIC_ITEM_IDS,
   monthSlugForOffset,
   type TopicSlug,
 } from '@/lib/content-defs';
@@ -13,6 +14,7 @@ export {
   TOPICS,
   TOPIC_MAP,
   DANGER_SIGN_IDS,
+  TOPIC_ITEM_IDS,
   monthSlugForOffset,
   currentMonthSlug,
   type MonthDef,
@@ -61,6 +63,13 @@ export function templatesForTopic(slug: TopicSlug): TemplateItem[] {
     return DANGER_SIGN_IDS.map((id) => byId.get(id)).filter(
       (t): t is TemplateItem => t !== undefined,
     );
+  }
+  const idList = TOPIC_ITEM_IDS[slug];
+  if (idList) {
+    const byId = new Map(CHECKLIST_TEMPLATES.map((t) => [t.id, t]));
+    return idList
+      .map((id) => byId.get(id))
+      .filter((t): t is TemplateItem => t !== undefined);
   }
   if (slug === 'procedures-money') {
     return CHECKLIST_TEMPLATES.filter(
