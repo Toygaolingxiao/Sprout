@@ -5,5 +5,5 @@ export const size = OG_SIZE;
 export const contentType = 'image/png';
 
 export default function Image() {
-  return makeOgImage('妊活・妊娠・産後・育児のチェックリスト', '164項目をステージ別・妊娠月数別に公開');
+  return makeOgImage('妊活・妊娠・産後・育児のチェックリスト', '167項目をステージ別・妊娠月数別に公開');
 }

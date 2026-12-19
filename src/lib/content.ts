@@ -17,6 +17,8 @@ export {
   TOPIC_ITEM_IDS,
   monthSlugForOffset,
   currentMonthSlug,
+  weekWindow,
+  gestationalWeek,
   type MonthDef,
   type TopicDef,
   type TopicSlug,
@@ -120,8 +122,9 @@ export function localizeItems(items: TemplateItem[], lang: Locale): DisplayItem[
   }));
 }
 
-/** Ids/counts for index pages, computed server-side (no template data in client). */
-export function contentIndexProps() {
+/** Ids/counts for index pages, computed server-side (no template data in client).
+ *  `lang` only localizes the home page's this-week item titles. */
+export function contentIndexProps(lang: Locale = 'ja') {
   const stageIds: Record<string, string[]> = {};
   for (const stage of STAGES) {
     stageIds[stage.id] = templatesForStage(stage.id).map((i) => i.id);
@@ -134,7 +137,22 @@ export function contentIndexProps() {
   for (const topic of TOPICS) {
     topicCounts[topic.slug] = templatesForTopic(topic.slug).length;
   }
-  return { total: CHECKLIST_TEMPLATES.length, stageIds, monthIds, topicCounts };
+  // Home 「今週やること」: the due date lives only in localStorage, so the
+  // server ships lightweight (id/stage/title/offset) rows for every dated
+  // item in the plausible window and the client picks this week's cohort.
+  // Titles only — descriptions/tips stay on the month/topic pages.
+  const weekItems = CHECKLIST_TEMPLATES.filter(
+    (t) => t.days_offset != null && t.days_offset >= -280 && t.days_offset <= 365,
+  )
+    .sort(byOffsetThenSort)
+    .map((item) => ({
+      id: item.id,
+      stage_id: item.stage_id,
+      category_id: item.category_id,
+      title: translateTaskField(lang, item.stage_id, item.title, 'title', undefined, item.sort_order),
+      days_offset: item.days_offset as number,
+    }));
+  return { total: CHECKLIST_TEMPLATES.length, stageIds, monthIds, topicCounts, weekItems };
 }
 export type ContentIndexProps = ReturnType<typeof contentIndexProps>;
 
@@ -147,6 +165,7 @@ export function deadlineItemProps(lang: Locale) {
     .map((item) => ({
       id: item.id,
       stage_id: item.stage_id,
+      category_id: item.category_id,
       title: translateTaskField(lang, item.stage_id, item.title, 'title', undefined, item.sort_order),
     }));
 }
@@ -164,6 +183,7 @@ export function snapshotItemProps(lang: Locale) {
     .map((item) => ({
       id: item.id,
       stage_id: item.stage_id,
+      category_id: item.category_id,
       title: translateTaskField(lang, item.stage_id, item.title, 'title', undefined, item.sort_order),
     }));
 }

@@ -2,13 +2,16 @@
 
 import Link from 'next/link';
 import { STAGES } from '@/data/seed/stages';
-import { MONTHS, TOPICS, currentMonthSlug } from '@/lib/content-defs';
+import { MONTHS, TOPICS, currentMonthSlug, gestationalWeek, monthSlugForOffset, weekWindow } from '@/lib/content-defs';
 import type { ContentIndexProps } from '@/lib/content';
-import { useLocalState } from '@/lib/local-progress';
+import { useLocalState, toggleCompleted } from '@/lib/local-progress';
+import { Checkbox } from '@/components/ui/checkbox';
+import { dateForOffset, itemAnchorId, stagePathForItem } from '@/lib/item-utils';
+import { recordAccess } from '@/lib/analytics/access-client';
 import { useTranslation } from '@/lib/i18n/context';
 import { ShareButtons } from '@/components/content/share-buttons';
 import { SproutLogo, StageIcon } from '@/components/brand/sprout-logo';
-import { ArrowRight, ArrowUpRight, TriangleAlert } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, CalendarDays, TriangleAlert } from 'lucide-react';
 import type { TranslationKey } from '@/lib/i18n';
 
 const STAGE_COLOR: Record<string, string> = {
@@ -34,7 +37,7 @@ function SectionHead({ eyebrow, title, href, linkLabel }: { eyebrow: string; tit
   );
 }
 
-export function HomeContent({ total, stageIds, monthIds, topicCounts }: ContentIndexProps) {
+export function HomeContent({ total, stageIds, monthIds, topicCounts, weekItems }: ContentIndexProps) {
   const { locale, t, lp } = useTranslation();
   const local = useLocalState();
   const done = Object.values(stageIds).flat().filter((id) => local.completed[id]).length;
@@ -101,6 +104,12 @@ export function HomeContent({ total, stageIds, monthIds, topicCounts }: ContentI
           </div>
         )}
       </section>
+
+      {/* This week — only when a due date is set; new visitors see the
+          plain hero entrances above, undisturbed. */}
+      {local.dueDate && (
+        <ThisWeek dueDate={local.dueDate} weekItems={weekItems} completed={local.completed} currentSlug={currentSlug} />
+      )}
 
       {/* Danger signs — quote-rule note, not a banner box */}
       <Link href={lp('/topics/danger-signs')} className="group block border-l-2 border-[var(--warm)] py-1 pl-4">
@@ -199,5 +208,131 @@ export function HomeContent({ total, stageIds, monthIds, topicCounts }: ContentI
         </ol>
       </section>
     </div>
+  );
+}
+
+type WeekItem = ContentIndexProps['weekItems'][number];
+const WEEK_VISIBLE = 6;
+
+/**
+ * 「今週やること」: the anchor cohort whose target date is within a week
+ * either way (see weekWindow in content-defs for why the window is ±7d).
+ * Incomplete first (capped, with a view-all path), completed folded into
+ * a details element. Checks write to the same local store as every other
+ * page, keyed by template id, so state is consistent across topics.
+ * Renders nothing for implausible due dates (far future / long past).
+ */
+function ThisWeek({
+  dueDate,
+  weekItems,
+  completed,
+  currentSlug,
+}: {
+  dueDate: string;
+  weekItems: WeekItem[];
+  completed: Record<string, string>;
+  currentSlug: string | null;
+}) {
+  const { t, lp } = useTranslation();
+  const win = weekWindow(dueDate);
+  if (!win) return null;
+  const cohort = weekItems.filter(
+    (i) => i.days_offset > win.startExclusive && i.days_offset <= win.endInclusive,
+  );
+  const incomplete = cohort.filter((i) => !completed[i.id]);
+  const doneItems = cohort.filter((i) => completed[i.id]);
+  const visible = incomplete.slice(0, WEEK_VISIBLE);
+  const hiddenCount = incomplete.length - visible.length;
+  const next = cohort.length === 0
+    ? weekItems.find((i) => i.days_offset > win.endInclusive)
+    : undefined;
+  if (cohort.length === 0 && !next) return null;
+  const week = gestationalWeek(dueDate);
+  const viewAllHref = currentSlug ? lp(`/months/${currentSlug}`) : lp('/checklists');
+
+  function row(item: WeekItem, isDone: boolean) {
+    const monthSlug = monthSlugForOffset(item.days_offset);
+    const href = monthSlug
+      ? lp(`/months/${monthSlug}#${itemAnchorId(item.id)}`)
+      : lp(stagePathForItem(item));
+    return (
+      <li key={item.id} className="flex items-start gap-3 border-b border-border/70 py-3">
+        <Checkbox
+          checked={isDone}
+          onCheckedChange={() => {
+            toggleCompleted(item.id);
+            recordAccess('checklist_toggle', {
+              item: item.id,
+              stage: item.stage_id,
+              month: monthSlug,
+              category: item.category_id,
+              checked: !isDone,
+            });
+          }}
+          className="relative mt-0.5 size-6 shrink-0 rounded-[3px] after:absolute after:-inset-2.5 after:content-['']"
+          aria-label={item.title}
+        />
+        <span className="min-w-0 flex-1">
+          <Link
+            href={href}
+            className={`block py-0.5 text-[15px] font-semibold leading-snug hover:underline hover:underline-offset-4 ${isDone ? 'text-muted-foreground line-through' : ''}`}
+          >
+            {item.title}
+          </Link>
+          <span className="num mt-0.5 flex items-center gap-1 text-xs text-muted-foreground">
+            <CalendarDays size={12} aria-hidden="true" />
+            {t('content.targetDate')}: {dateForOffset(dueDate, item.days_offset)}
+          </span>
+        </span>
+      </li>
+    );
+  }
+
+  return (
+    <section className="mt-10" aria-label={t('content.thisWeek')}>
+      <SectionHead eyebrow="This week" title={t('content.thisWeek')} />
+      <p className="mb-1 text-[13px] leading-relaxed text-muted-foreground">
+        {week !== null && (
+          <span className="mr-2 font-bold text-[#8a3b22] dark:text-orange-200">
+            {t('content.gestationalWeek', { w: week })}
+          </span>
+        )}
+        {t('content.thisWeekNote')}
+      </p>
+      {cohort.length === 0 && next ? (
+        <p className="border-b border-border/70 py-3 text-[15px] font-semibold">
+          <Link href={viewAllHref} className="hover:underline hover:underline-offset-4">
+            {t('content.thisWeekNext', {
+              date: dateForOffset(dueDate, next.days_offset),
+              title: next.title,
+            })}
+          </Link>
+        </p>
+      ) : (
+        <>
+          {incomplete.length === 0 && (
+            <p className="py-3 text-[15px] font-semibold">{t('content.thisWeekAllDone')}</p>
+          )}
+          <ol>{visible.map((item) => row(item, false))}</ol>
+          {hiddenCount > 0 && (
+            <Link
+              href={viewAllHref}
+              className="flex min-h-11 items-center gap-1 text-sm font-bold text-primary hover:underline hover:underline-offset-4"
+            >
+              {t('content.thisWeekMore', { n: hiddenCount })}
+              <ArrowRight size={14} aria-hidden="true" />
+            </Link>
+          )}
+          {doneItems.length > 0 && (
+            <details className="border-b border-border/70">
+              <summary className="flex min-h-11 cursor-pointer items-center text-sm font-medium text-muted-foreground">
+                {t('content.thisWeekDone', { n: doneItems.length })}
+              </summary>
+              <ol>{doneItems.map((item) => row(item, true))}</ol>
+            </details>
+          )}
+        </>
+      )}
+    </section>
   );
 }

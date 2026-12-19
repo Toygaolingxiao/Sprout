@@ -1,0 +1,137 @@
+import { test, expect, type Page } from '@playwright/test';
+
+/**
+ * v1.25.0: four new search topics (early symptoms / morning sickness /
+ * handbook / nursery timing) and the home 「今週やること」 section.
+ */
+
+const NEW_TOPICS: { slug: string; count: number; jaTitle: RegExp }[] = [
+  { slug: 'early-pregnancy-symptoms', count: 9, jaTitle: /妊娠初期の症状/ },
+  { slug: 'morning-sickness', count: 7, jaTitle: /つわり対策/ },
+  { slug: 'maternal-health-handbook', count: 8, jaTitle: /母子手帳のもらい方/ },
+  { slug: 'nursery-application-timing', count: 6, jaTitle: /保育園申込の時期/ },
+];
+
+/** YYYY-MM-DD in Asia/Tokyo, offset by whole days (browser TZ is JST). */
+function jstDatePlus(days: number): string {
+  const now = new Date(
+    new Date().toLocaleString('en-US', { timeZone: 'Asia/Tokyo' }),
+  );
+  now.setDate(now.getDate() + days);
+  const pad = (n: number) => String(n).padStart(2, '0');
+  return `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+}
+
+async function seedLocal(
+  page: Page,
+  state: { completed?: Record<string, string>; dueDate?: string | null },
+) {
+  await page.addInitScript((s) => {
+    if (localStorage.getItem('sprout-local-v1')) return;
+    localStorage.setItem(
+      'sprout-local-v1',
+      JSON.stringify({ version: 1, completed: s.completed ?? {}, dueDate: s.dueDate ?? null }),
+    );
+  }, state);
+}
+
+test.describe('新しい検索テーマページ', () => {
+  for (const topic of NEW_TOPICS) {
+    test(`${topic.slug} は三言語で表示され項目数が一致する`, async ({ page }) => {
+      for (const lang of ['ja', 'zh', 'en']) {
+        await page.goto(`/${lang}/topics/${topic.slug}`);
+        await expect(page.locator('article[id^="item-"]')).toHaveCount(topic.count);
+        const ld = await page
+          .locator('script[type="application/ld+json"]')
+          .first()
+          .evaluate((el) => JSON.parse(el.textContent ?? '{}'));
+        expect(ld.itemListElement).toHaveLength(topic.count);
+      }
+      await page.goto(`/ja/topics/${topic.slug}`);
+      await expect(page.locator('h1')).toContainText(topic.jaTitle);
+    });
+  }
+
+  test('症状ページは危険サイン導線と免責が首屏にある', async ({ page }) => {
+    await page.goto('/ja/topics/early-pregnancy-symptoms');
+    await expect(page.getByText(/診断ではありません/).first()).toBeVisible();
+    await expect(page.getByText('危険サイン・受診の目安を先に確認')).toBeVisible();
+    const ids = await page
+      .locator('article[id^="item-"]')
+      .evaluateAll((els) => els.map((el) => el.id));
+    // 危険サイン項目は2番目（症状の次）
+    expect(ids[1]).toBe('item-pregnancy-34');
+  });
+
+  test('サイトマップに新テーマが三言語分入り99ページ', async ({ request }) => {
+    const res = await request.get('/sitemap.xml');
+    expect(res.status()).toBe(200);
+    const xml = await res.text();
+    expect((xml.match(/<loc>/g) ?? []).length).toBe(99);
+    for (const topic of NEW_TOPICS) {
+      for (const lang of ['ja', 'zh', 'en']) {
+        expect(xml).toContain(`/${lang}/topics/${topic.slug}`);
+      }
+    }
+  });
+});
+
+test.describe('ホーム「今週やること」', () => {
+  test('予定日未設定では表示されず、従来の入口のまま', async ({ page }) => {
+    await page.goto('/ja');
+    await expect(page.getByRole('heading', { name: '今週やること' })).toHaveCount(0);
+    await expect(page.getByRole('link', { name: /月別ガイド/ }).first()).toBeVisible();
+  });
+
+  test('予定日設定時は今週分が未完了優先・上限付きで出て、チェックが共通する', async ({ page }) => {
+    // 妊娠20週ちょうど: 目安日-140日の一群（8件）
+    await seedLocal(page, { dueDate: jstDatePlus(140) });
+    await page.goto('/ja');
+    const section = page.locator('section[aria-label="今週やること"]');
+    await expect(section.getByRole('heading', { name: '今週やること' })).toBeVisible();
+    await expect(section.getByText('妊娠20週')).toBeVisible();
+    // 未完了は6件まで＋「ほか2件」
+    await expect(section.locator('li')).toHaveCount(6);
+    await expect(section.getByRole('link', { name: /ほか2件/ })).toBeVisible();
+
+    // ホームでチェック → テーマページでも同じ状態（id共通）
+    const firstBox = section.locator('[data-slot="checkbox"]').first();
+    const label = await firstBox.getAttribute('aria-label');
+    await firstBox.click();
+    // 完了した項目は折りたたみへ移り、未完了の次が繰り上がる
+    await expect(section.getByText(/完了した項目（1件）/)).toBeVisible();
+    await expect(section.getByRole('link', { name: /ほか1件/ })).toBeVisible();
+    await page.reload();
+    const section2 = page.locator('section[aria-label="今週やること"]');
+    await expect(section2.getByText(/完了した項目（1件）/)).toBeVisible();
+    expect(label).toBeTruthy();
+  });
+
+  test('今週分がすべて完了なら完了表示と折りたたみになる', async ({ page }) => {
+    // 妊娠6週ちょうど: 目安日-238日の一群を全て完了済みに
+    const done = Object.fromEntries(
+      ['pregnancy-6', 'pregnancy-7', 'pregnancy-33', 'pregnancy-34', 'pregnancy-74'].map(
+        (id) => [id, jstDatePlus(0)],
+      ),
+    );
+    await seedLocal(page, { completed: done, dueDate: jstDatePlus(238) });
+    await page.goto('/ja');
+    const section = page.locator('section[aria-label="今週やること"]');
+    await expect(section.getByText('今週分はすべて完了しています')).toBeVisible();
+    await expect(section.getByText(/完了した項目（5件）/)).toBeVisible();
+  });
+
+  test('遠い将来の予定日では表示しない（打ち間違い対策）', async ({ page }) => {
+    await seedLocal(page, { dueDate: jstDatePlus(400) });
+    await page.goto('/ja');
+    await expect(page.getByRole('heading', { name: '今週やること' })).toHaveCount(0);
+  });
+
+  test('予定日を過ぎて間が空く時期は次の目安を示す', async ({ page }) => {
+    // 予定日から40日後: 前後1週間に項目なし → 次（60日目安）を示す
+    await seedLocal(page, { dueDate: jstDatePlus(-40) });
+    await page.goto('/ja');
+    const section = page.locator('section[aria-label="今週やること"]');
+    await expect(section.getByText(/次の目安は/)).toBeVisible();
+  });
+});

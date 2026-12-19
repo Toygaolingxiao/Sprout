@@ -1,6 +1,6 @@
 /**
  * Client-safe content definitions (month/topic metadata + date helpers).
- * Split from lib/content.ts so client components don't bundle the 164-item
+ * Split from lib/content.ts so client components don't bundle the 167-item
  * template dataset or the trilingual task dictionaries.
  */
 
@@ -129,11 +129,15 @@ export type TopicSlug =
   | 'danger-signs'
   | 'procedures-money'
   | 'shopping'
+  | 'early-pregnancy-symptoms'
+  | 'morning-sickness'
+  | 'maternal-health-handbook'
   | 'hospital-bag'
   | 'painless-delivery'
   | 'parental-leave'
   | 'childbirth-cost'
-  | 'nursery-application';
+  | 'nursery-application'
+  | 'nursery-application-timing';
 
 export interface TopicDef {
   slug: TopicSlug;
@@ -200,6 +204,33 @@ export const TOPICS: TopicDef[] = [
     keywordsJa: ['妊娠8ヶ月 買うもの', '出産準備 リスト', '入院バッグ 中身', 'ベビー用品 いつ買う'],
   },
   {
+    slug: 'early-pregnancy-symptoms',
+    labelJa: '妊娠初期の症状と受診の目安',
+    introJa:
+      '眠気・胸の張り・頻尿・便秘・つわりなど妊娠初期によくある変化をまとめました。これらは生理前や体調不良でも起こるため、症状だけで妊娠かどうかは判定できません。強い腹痛・出血・めまいがある場合は、検査薬の結果や健診を待たずに受診してください。本ページは一般的な情報であり、診断ではありません。',
+    introZh: '汇总嗜睡、胸部胀痛、尿频、便秘、孕吐等孕初期常见变化。这些在月经前或身体不适时也会出现，仅凭症状无法判定是否怀孕。有强烈腹痛、出血、头晕时，不要等验孕结果或产检，应就医。本页为一般信息，不是诊断。',
+    introEn: "Common early-pregnancy changes — sleepiness, breast tenderness, frequent urination, constipation, nausea. These also happen before a period or when unwell, so symptoms alone can't confirm pregnancy. With severe abdominal pain, bleeding, or dizziness, seek care without waiting for a test result or checkup. This page is general information, not a diagnosis.",
+    keywordsJa: ['妊娠初期 症状', '妊娠初期 いつから', '妊娠初期 おりもの', '生理前 妊娠初期 違い'],
+  },
+  {
+    slug: 'morning-sickness',
+    labelJa: 'つわり対策（食べ方・水分・受診ライン）',
+    introJa:
+      'つわりは妊娠5〜16週頃に多い症状です。少量頻回の食事とこまめな水分、におい対策、パートナーの分担をまとめました。24時間以上水分が摂れない、尿が少ない、めまい、急な体重減少がある場合は妊娠悪阻の可能性があり、当日受診してください。我慢するものではありません。',
+    introZh: '孕吐多见于怀孕5〜16周左右。汇总少量多餐与勤补水、气味对策、伴侣分工。24小时以上无法摄入水分、尿少、头晕、体重急减时可能是妊娠剧吐，应当天就医。孕吐不是要忍耐的事。',
+    introEn: "Morning sickness is common around weeks 5–16. Small frequent meals, steady fluids, smell countermeasures, and partner roles. If you can't keep fluids down for over 24 hours, urinate little, feel dizzy, or lose weight quickly, it may be hyperemesis — seek care the same day. It is not something to just endure.",
+    keywordsJa: ['つわり対策', 'つわり いつから いつまで', 'つわり 食べ物', '妊娠悪阻 受診'],
+  },
+  {
+    slug: 'maternal-health-handbook',
+    labelJa: '母子手帳のもらい方（妊娠届出・受診票・紛失時）',
+    introJa:
+      '産院で妊娠を確認し心拍が確認できたら、住所地の市区町村へ妊娠届出をして母子健康手帳と妊婦健診の受診票を受け取ります。時期は妊娠6〜10週頃が目安です。窓口・予約・面談の有無、代理申請の可否、受診票の助成額は自治体により異なるため、事前に確認しましょう。',
+    introZh: '在产院确认怀孕并看到胎心后，向住所地市区町村提交妊娠届出，领取母子健康手册和产检受诊票。时间以怀孕6〜10周左右为参考。窗口、预约、面谈有无、能否代办、受诊票补助额因自治体而异，请事先确认。',
+    introEn: "Once a heartbeat is confirmed at your clinic, file a pregnancy notification with your municipality to receive the maternal health handbook and prenatal checkup vouchers, around weeks 6–10. Offices, appointments, interviews, proxy applications, and voucher amounts vary by municipality, so check in advance.",
+    keywordsJa: ['母子手帳 もらい方', '母子手帳 いつもらう', '妊娠届出書', '母子手帳 紛失'],
+  },
+  {
     slug: 'hospital-bag',
     labelJa: '入院バッグの中身リスト',
     introJa:
@@ -244,12 +275,24 @@ export const TOPICS: TopicDef[] = [
     introEn: "Start nursery hunting (hokatsu) during pregnancy. Applications for April entry to licensed nurseries usually open the previous autumn (around October–December, varying by municipality), with results around January–February. Tours, application, settling-in care, and returning to work, in order.",
     keywordsJa: ['保活 いつから', '保育園 申込 時期', '4月入園 申込', '保育園 見学'],
   },
+  {
+    slug: 'nursery-application-timing',
+    labelJa: '保育園申込の時期はいつ？（4月入園・途中入園）',
+    introJa:
+      '認可保育園の4月入園申込は前年秋（10〜12月頃）が一般的で、結果は1〜2月頃。途中入園は空きが出た場合のみで、申込締切は自治体ごとに決まっています。0歳児クラスか1歳児クラスか、出生前申込の可否も含め、正確な時期は自治体により大きく異なるため「入園のしおり」と窓口で確認してください。見学から復職までの全体の進め方は保活ガイドにまとめています。',
+    introZh: '认可保育园4月入园申请一般在前一年秋天（约10〜12月），结果在1〜2月左右。途中入园只有出现空位时才可能，申请截止由各自治体规定。进0岁班还是1岁班、能否出生前申请等，准确时机因自治体差异很大，请看“入园指南”并向窗口确认。从参观到复职的整体流程见保活指南。',
+    introEn: "Applications for April entry to licensed nurseries usually open the previous autumn (around October–December), with results around January–February. Mid-year entry depends on vacancies, and deadlines are set by each municipality. Exact timing — including age-0 vs age-1 class and whether you can apply before birth — varies greatly by municipality, so check the enrollment guide and the childcare desk. The full process from tours to returning to work is in the hokatsu guide.",
+    keywordsJa: ['保育園 申込 いつ', '保育園 途中入園 申込', '0歳 1歳 保育園 どちら', '保育園 出生前申込'],
+  },
 ];
 
 
 /**
- * 検索专题（SEO topics）: 既存164項目の再編成のみ。新規の医療・制度数字は
+ * 検索专题（SEO topics）: 既存項目の再編成が基本。新規の医療・制度数字は
  * 入れず、導読文の数字は各項目本文に既出のものだけを引用する。
+ * 症状系ページは危険サイン項目を上位に置き、診断と誤読されない導読にする。
+ * 保育園申込時期は「時期の決め方」に絞り、全体の進め方（nursery-application）
+ * と検索意図を分ける。
  * カテゴリでは拾えないため明示リストで管理（対帳スクリプトが存在チェック）。
  * 並び順は読者が進める順（時系列・手続き順）。
  */
@@ -314,6 +357,44 @@ export const TOPIC_ITEM_IDS: Partial<Record<TopicSlug, readonly string[]>> = {
     'childcare-13', // 復職の準備をする
     'childcare-16', // 幼児教育無償化の内容を確認する
   ],
+  'early-pregnancy-symptoms': [
+    'pregnancy-74', // 妊娠初期の症状：よくある変化と受診を急ぐサイン
+    'pregnancy-34', // 危険サインを知る：すぐ産院へ連絡、重症は119
+    'pregnancy-30', // 検査薬陽性後、強い腹痛・出血・めまいは待たずに受診
+    'pregnancy-6', // つわり対策を知る（脱水・妊娠悪阻の受診目安）
+    'pregnancy-33', // 妊娠中の薬の飲み方を確認する
+    'pregnancy-8', // 妊娠中に避けるべき食品を確認する
+    'pregnancy-28', // 十分な睡眠を確保する
+    'pregnancy-29', // 妊娠中の栄養管理を意識する
+    'pregnancy-41', // 妊娠中の気持ちの変化と相談先を知る
+  ],
+  'morning-sickness': [
+    'pregnancy-6', // つわり対策を知る（脱水・妊娠悪阻の受診目安）
+    'pregnancy-7', // パートナーのつわりをサポートする
+    'pregnancy-34', // 危険サインを知る：すぐ産院へ連絡、重症は119
+    'pregnancy-33', // 妊娠中の薬の飲み方を確認する
+    'pregnancy-8', // 妊娠中に避けるべき食品を確認する
+    'pregnancy-3', // 職場への妊娠報告・産休手続き（母性健康管理の相談）
+    'pregnancy-41', // 妊娠中の気持ちの変化と相談先を知る
+  ],
+  'maternal-health-handbook': [
+    'pregnancy-30', // 妊娠検査薬が陽性になったら産婦人科を予約する
+    'pregnancy-1', // 妊娠届出書を提出し母子手帳を受け取る
+    'pregnancy-75', // 母子手帳を受け取ったら最初にやること（紛失・引っ越し時も）
+    'pregnancy-31', // 妊婦支援給付金（妊娠時5万円）を申請する
+    'pregnancy-32', // 妊婦健診の補助券と自己負担を確認する
+    'pregnancy-5', // 妊婦健診を定期的に受ける
+    'pregnancy-44', // 健診記録を一か所にまとめる
+    'pregnancy-55', // 里帰り出産の予約と紹介状・受診票の扱いを確認する
+  ],
+  'nursery-application-timing': [
+    'pregnancy-76', // 保育園申込の時期の決め方（4月入園・途中入園・0歳／1歳）
+    'pregnancy-73', // 妊娠中から保育園の見学・申込時期を調べる（保活）
+    'pregnancy-70', // 産休・育休の申請期限と会社提出書類を整理する
+    'childcare-11', // 保育園・幼稚園・こども園を調べる
+    'childcare-12', // 保育園の申込をする
+    'childcare-32', // 慣らし保育と復職直後の分担を決める
+  ],
 };
 
 export const TOPIC_MAP = Object.fromEntries(TOPICS.map((t) => [t.slug, t])) as Record<
@@ -345,4 +426,38 @@ export function monthSlugForOffset(daysOffset: number | null | undefined): strin
   }
   if (daysOffset <= 30) return 'postpartum-1';
   return null;
+}
+
+/**
+ * 「今週やること」window for the home page.
+ *
+ * Item anchors (days_offset) sit on a 14-day grid during pregnancy
+ * (-238, -224, -210, …), so a strict 7-day window would be empty every
+ * other week. The home section therefore shows the anchor cohort whose
+ * target date falls within (today-7, today+7] — exactly one cohort at any
+ * time, preparation-friendly in the week before the anchor and catch-up
+ * in the week after. The UI subtitle states this口径 explicitly.
+ *
+ * Returns null when the due date is implausible for "this week": more
+ * than 280 days out (before pregnancy / typo'd year, same guard as
+ * currentMonthSlug) or more than a year past (stale due date; childcare
+ * cohorts beyond that are on the stage pages).
+ */
+export function weekWindow(
+  dueDate: string,
+  today = new Date(),
+): { todayOffset: number; startExclusive: number; endInclusive: number } | null {
+  const [y, m, d] = dueDate.split('-').map(Number);
+  const due = new Date(y, m - 1, d);
+  const start = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+  const todayOffset = Math.round((start.getTime() - due.getTime()) / 86_400_000);
+  if (todayOffset < -280 || todayOffset > 365) return null;
+  return { todayOffset, startExclusive: todayOffset - 7, endInclusive: todayOffset + 7 };
+}
+
+/** Gestational week number (floor) for a due date, or null outside pregnancy. */
+export function gestationalWeek(dueDate: string, today = new Date()): number | null {
+  const win = weekWindow(dueDate, today);
+  if (!win || win.todayOffset >= 0) return null;
+  return Math.floor((280 + win.todayOffset) / 7);
 }

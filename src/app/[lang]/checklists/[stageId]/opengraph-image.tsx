@@ -14,7 +14,7 @@ export const contentType = 'image/png';
 export default async function Image({ params }: { params: Promise<{ lang: string; stageId: string }> }) {
   const { lang, stageId } = await params;
   const stage = STAGE_MAP[stageId as LifeStage];
-  if (!stage) return makeOgImage('チェックリスト', '妊活から育児まで164項目');
+  if (!stage) return makeOgImage('チェックリスト', '妊活から育児まで167項目');
   const count = templatesForStage(stage.id).length;
   if (lang !== 'ja') return makeOgImage('Sprout checklist', `${count} items - no sign-up`);
   return makeOgImage(`${stage.label}チェックリスト`, `${count}項目・登録不要でそのままチェック`);

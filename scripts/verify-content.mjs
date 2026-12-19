@@ -2,7 +2,7 @@
 /**
  * Content reconciliation for the content-first redesign.
  * Parses src/data/seed/templates.ts and src/lib/content-defs.ts as text and
- * verifies: 164 templates, unique stable ids, month grouping covers the
+ * verifies: 167 templates, unique stable ids, month grouping covers the
  * documented口径 with no empty month page, danger-sign ids all exist,
  * topic counts match category counts.
  */
@@ -31,7 +31,7 @@ function check(name, condition, detail = '') {
   if (!condition) failures += 1;
 }
 
-check('template total is 164', items.length === 164, `got ${items.length}`);
+check('template total is 167', items.length === 167, `got ${items.length}`);
 check('ids are unique', new Set(items.map((i) => i.id)).size === items.length);
 
 const stageCounts = {};
@@ -96,7 +96,7 @@ const topicIdsBlock = contentSrc.match(/TOPIC_ITEM_IDS[^=]*= \{([\s\S]*?)\n\};/)
 check('TOPIC_ITEM_IDS parsed', !!topicIdsBlock);
 if (topicIdsBlock) {
   const lists = [...topicIdsBlock[1].matchAll(/'([a-z-]+)': \[([\s\S]*?)\]/g)];
-  check('five SEO topics defined', lists.length === 5, `${lists.length} topics`);
+  check('nine SEO topics defined', lists.length === 9, `${lists.length} topics`);
   for (const [, slug, body] of lists) {
     const ids = [...body.matchAll(/'([a-z_]+-\d+)'/g)].map((m) => m[1]);
     check(`topic ${slug} non-empty`, ids.length > 0, `${ids.length} items`);
