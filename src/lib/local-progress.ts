@@ -1,6 +1,7 @@
 'use client';
 
 import { useSyncExternalStore } from 'react';
+import { isValidDateString } from '@/lib/item-utils';
 
 /**
  * Local-only progress store (content-first redesign).
@@ -33,23 +34,8 @@ function isValidState(value: unknown): value is LocalState {
   if (typeof v.completed !== 'object' || v.completed === null || Array.isArray(v.completed)) {
     return false;
   }
-  // Pure component check: parsing as local midnight and comparing via
-  // toISOString() (UTC) rejects every valid date in UTC+ timezones (JST),
-  // which silently discarded all saved progress / due dates / imports.
-  const isDateString = (x: unknown): x is string => {
-    if (typeof x !== 'string') return false;
-    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(x);
-    if (!m) return false;
-    const year = Number(m[1]);
-    const month = Number(m[2]);
-    const day = Number(m[3]);
-    if (month < 1 || month > 12 || day < 1) return false;
-    const leap = year % 4 === 0 && (year % 100 !== 0 || year % 400 === 0);
-    const daysInMonth = [31, leap ? 29 : 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
-    return day <= daysInMonth[month - 1];
-  };
-  if (!Object.values(v.completed).every(isDateString)) return false;
-  if (v.dueDate !== null && !isDateString(v.dueDate)) return false;
+  if (!Object.values(v.completed).every(isValidDateString)) return false;
+  if (v.dueDate !== null && !isValidDateString(v.dueDate)) return false;
   return true;
 }
 
@@ -158,4 +144,39 @@ export function importLocalStateJson(text: string): boolean {
   } catch {
     return false;
   }
+}
+
+/**
+ * Merge a shared snapshot into local progress (explicit user confirmation
+ * only — opening a snapshot link never calls this).
+ *
+ * Union semantics: snapshot items are added as done; nothing is ever
+ * unchecked, so a stale or tampered link cannot erase local progress.
+ * The due date is applied only when `applyDueDate` is set and the snapshot
+ * carries one. Returns how many items were newly added.
+ */
+export function mergeSnapshotProgress(input: {
+  completedIds: readonly string[];
+  /** Date recorded for newly added items (the snapshot's creation date). */
+  completedDate: string;
+  dueDate: string | null;
+  applyDueDate: boolean;
+}): number {
+  ensureLoaded();
+  if (!isValidDateString(input.completedDate)) return 0;
+  const completed = { ...cached.completed };
+  let added = 0;
+  for (const id of input.completedIds.slice(0, 1000)) {
+    if (!/^[a-z_]+-\d+$/.test(id)) continue;
+    if (!completed[id]) {
+      completed[id] = input.completedDate;
+      added += 1;
+    }
+  }
+  const dueDate =
+    input.applyDueDate && input.dueDate && isValidDateString(input.dueDate)
+      ? input.dueDate
+      : cached.dueDate;
+  persist({ ...cached, completed, dueDate });
+  return added;
 }

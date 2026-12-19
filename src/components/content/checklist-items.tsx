@@ -9,7 +9,7 @@ import { CategoryFilter } from '@/components/checklists/category-filter';
 import { GenderFilter } from '@/components/checklists/gender-filter';
 import { SponsorLinks } from '@/components/checklists/sponsor-links';
 import { ProgressOverview } from '@/components/checklists/progress-overview';
-import { CalendarDays, ChevronDown, ChevronRight, Mars, PartyPopper, TriangleAlert, Venus } from 'lucide-react';
+import { CalendarDays, ChevronDown, ChevronRight, Download, Mars, PartyPopper, TriangleAlert, Venus } from 'lucide-react';
 import { ShareButtons } from '@/components/content/share-buttons';
 import { CATEGORIES, CATEGORY_MAP } from '@/data/seed/categories';
 import { DANGER_SIGN_IDS, monthSlugForOffset } from '@/lib/content-defs';
@@ -17,7 +17,8 @@ import { useTranslation } from '@/lib/i18n/context';
 import type { TranslationKey } from '@/lib/i18n';
 import { useLocalState, toggleCompleted } from '@/lib/local-progress';
 import { recordAccess } from '@/lib/analytics/access-client';
-import { dateForOffset, itemAnchorId, stagePathForItem } from '@/lib/item-utils';
+import { SITE_URL, dateForOffset, itemAnchorId, stagePathForItem } from '@/lib/item-utils';
+import { DEADLINE_BY_ITEM_ID, buildIcs, downloadIcs } from '@/lib/deadlines';
 import type { DisplayItem } from '@/lib/content';
 import type { CategoryId, TargetGender } from '@/types';
 
@@ -244,7 +245,7 @@ function ChecklistItemCard({
   dueDate: string | null;
   showStage: boolean;
 }) {
-  const { t, lp } = useTranslation();
+  const { locale, t, lp } = useTranslation();
   const [expanded, setExpanded] = useState(false);
 
   // Title/description/tips arrive pre-localized from the server page.
@@ -256,6 +257,25 @@ function ChecklistItemCard({
     dueDate && item.days_offset !== null && item.days_offset !== undefined
       ? dateForOffset(dueDate, item.days_offset)
       : null;
+  // Hard deadline (distinct from the 目安日 above): only for curated items
+  // whose deadline date follows from the due date. See src/lib/deadlines.ts.
+  const deadlineDef = DEADLINE_BY_ITEM_ID.get(item.id);
+  const deadlineDate = dueDate && deadlineDef ? deadlineDef.dateForDueDate(dueDate) : null;
+
+  function handleDeadlineExport() {
+    if (!deadlineDef || !deadlineDate) return;
+    downloadIcs(
+      `sprout-deadline-${item.id}.ics`,
+      buildIcs([
+        {
+          event: { def: deadlineDef, date: deadlineDate },
+          locale,
+          itemUrl: `${SITE_URL}${lp(stagePathForItem(item))}`,
+          caveat: t('deadline.icsCaveat'),
+        },
+      ]),
+    );
+  }
 
   function handleToggle() {
     toggleCompleted(item.id);
@@ -315,6 +335,22 @@ function ChecklistItemCard({
           {targetDate && (
             <p className="mt-1 flex items-center gap-1 text-xs text-muted-foreground">
               <CalendarDays size={12} aria-hidden="true" /> {t('content.targetDate')}: {targetDate}
+            </p>
+          )}
+          {deadlineDate && (
+            <p className="num mt-1 flex flex-wrap items-center gap-x-2 text-xs font-bold text-[#8a3b22] dark:text-orange-200">
+              <span className="inline-flex items-center gap-1">
+                <TriangleAlert size={12} aria-hidden="true" />
+                {t('deadline.chip', { date: deadlineDate })}
+              </span>
+              <button
+                type="button"
+                onClick={handleDeadlineExport}
+                aria-label={`${t('deadline.exportOne')}: ${title}`}
+                className="inline-flex min-h-11 items-center gap-1 font-semibold text-primary hover:underline hover:underline-offset-4"
+              >
+                <Download size={12} aria-hidden="true" /> .ics
+              </button>
             </p>
           )}
           <div className="mt-1 flex flex-wrap items-center gap-1">

@@ -214,6 +214,34 @@ for (const [stage, bySort] of Object.entries(enJson)) {
 }
 check('no orphan en translation keys', enOrphans === 0, `${enOrphans} orphans`);
 
+
+// Snapshot registry: append-only bitmap order for share links. Every current
+// template id must be registered (new items appended), ids unique; registry
+// entries for removed templates are allowed (old links keep decoding).
+const snapshotSrc = readFileSync(resolve(root, 'src/lib/snapshot.ts'), 'utf8');
+const registryBlock = snapshotSrc.match(/SNAPSHOT_ID_REGISTRY[^=]*= \[([\s\S]*?)\];/);
+check('snapshot registry parsed', !!registryBlock);
+if (registryBlock) {
+  const registryIds = [...registryBlock[1].matchAll(/'([a-z_]+-\d+)'/g)].map((m) => m[1]);
+  check('snapshot registry ids unique', new Set(registryIds).size === registryIds.length);
+  const missing = items.filter((i) => !registryIds.includes(i.id)).map((i) => i.id);
+  check(
+    'every template id is in snapshot registry (append new ids)',
+    missing.length === 0,
+    missing.join(', '),
+  );
+  console.log(`  snapshot registry: ${registryIds.length} ids for ${items.length} templates`);
+}
+
+// Hard-deadline definitions must reference real templates.
+const deadlinesSrc = readFileSync(resolve(root, 'src/lib/deadlines.ts'), 'utf8');
+const deadlineIds = [...deadlinesSrc.matchAll(/itemId: '([a-z_]+-\d+)'/g)].map((m) => m[1]);
+check('deadline definitions parsed', deadlineIds.length > 0, `${deadlineIds.length} deadlines`);
+check('deadline item ids unique', new Set(deadlineIds).size === deadlineIds.length);
+for (const id of deadlineIds) {
+  check(`deadline ${id} exists`, items.some((i) => i.id === id));
+}
+
 if (failures > 0) {
   console.error(`\n${failures} check(s) failed`);
   process.exit(1);

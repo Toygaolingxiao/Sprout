@@ -22,6 +22,7 @@ export {
   type TopicSlug,
 } from '@/lib/content-defs';
 import type { LifeStage } from '@/types';
+import { DEADLINES } from '@/lib/deadlines';
 
 /**
  * Content-first grouping logic.
@@ -132,3 +133,33 @@ export function contentIndexProps() {
   return { total: CHECKLIST_TEMPLATES.length, stageIds, monthIds, topicCounts };
 }
 export type ContentIndexProps = ReturnType<typeof contentIndexProps>;
+
+
+/** Localized titles/stages for the hard-deadline items (calendar export UI). */
+export function deadlineItemProps(lang: Locale) {
+  const byId = new Map(CHECKLIST_TEMPLATES.map((t) => [t.id, t]));
+  return DEADLINES.map((def) => byId.get(def.itemId))
+    .filter((t): t is TemplateItem => t !== undefined)
+    .map((item) => ({
+      id: item.id,
+      stage_id: item.stage_id,
+      title: translateTaskField(lang, item.stage_id, item.title, 'title', undefined, item.sort_order),
+    }));
+}
+export type DeadlineItemProp = ReturnType<typeof deadlineItemProps>[number];
+
+/** All items (id/stage/title only) for the read-only snapshot view. */
+export function snapshotItemProps(lang: Locale) {
+  const stageOrder = new Map(STAGES.map((s, i) => [s.id, i]));
+  return [...CHECKLIST_TEMPLATES]
+    .sort(
+      (a, b) =>
+        (stageOrder.get(a.stage_id) ?? 0) - (stageOrder.get(b.stage_id) ?? 0) ||
+        a.sort_order - b.sort_order,
+    )
+    .map((item) => ({
+      id: item.id,
+      stage_id: item.stage_id,
+      title: translateTaskField(lang, item.stage_id, item.title, 'title', undefined, item.sort_order),
+    }));
+}

@@ -243,6 +243,7 @@ export const PRIVACY_COPY: Record<LegalLocale, LegalDocumentCopy> = {
         title: '1. 取得する情報',
         paragraphs: [
           '本サービスはアカウント登録を不要とし、氏名・メールアドレス等の個人情報を取得しません。チェック状態・出産予定日・表示設定はお使いの端末のブラウザ内にのみ保存されます（利用状況の把握のため、どの項目がチェックされたか等の匿名イベントのみを送信する場合があります。次項参照）。',
+          '進捗共有リンクは、チェック状態（と、任意で出産予定日）をURLの末尾（#以降）に埋め込んだものです。この部分はブラウザの仕様上サーバーへ送信されず、運営者が内容を取得することはありません。リンクを知っている人は誰でも内容を見られるため、共有先の管理はユーザー自身の責任となります。',
           'フッターのフィードバックフォームから送信された自由記述（本文・送信元ページのパス・アプリのバージョン）は、内容改善の目的で取得・保存します。フォームでは、氏名・連絡先・健康状態などの個人情報を入力しないよう案内しています。',
         ],
       },
@@ -296,6 +297,7 @@ export const PRIVACY_COPY: Record<LegalLocale, LegalDocumentCopy> = {
         title: '1. Information we collect',
         paragraphs: [
           'The Service requires no account and does not collect personal information such as names or email addresses. Check states, due date and display settings are stored only in your browser (anonymous usage events, such as which item was checked, may be sent to understand usage; see the next section).',
+          'Progress share links embed your checked items (and optionally your due date) in the part of the URL after the # sign. Browsers never send that part to the server, so we cannot receive its contents. Anyone who has the link can view it, so managing who you share it with is your responsibility.',
           'Free-text feedback submitted through the footer form (the message, the page path it was sent from, and the app version) is collected and stored to improve the content. The form asks you not to include personal information such as your name, contact details, or health status.',
         ],
       },
@@ -349,6 +351,7 @@ export const PRIVACY_COPY: Record<LegalLocale, LegalDocumentCopy> = {
         title: '1. 收集的信息',
         paragraphs: [
           '本服务无需注册账号，不收集姓名、邮箱等个人信息。勾选状态、预产期与显示设置仅保存在您的浏览器中（为了解使用情况，可能发送「勾选了哪一条」这类匿名事件，见下一节）。',
+          '进度分享链接把勾选状态（以及可选的预产期）嵌入 URL 中 # 之后的部分。按浏览器规范，这一部分不会发送到服务器，运营方无法获取其内容。任何拿到链接的人都能查看，分享对象的管理由用户自行负责。',
           '通过页脚反馈表单发送的自由文本（正文、发送来源页面路径、应用版本）将为改进内容而收集并保存。表单已提示请勿填写姓名、联系方式、健康状况等个人信息。',
         ],
       },

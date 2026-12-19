@@ -1,0 +1,278 @@
+import { addDaysToDate, addYearsToDate, isValidDateString } from '@/lib/item-utils';
+import type { Locale } from '@/lib/i18n';
+
+/**
+ * Hard deadlines that can be computed from the due date alone.
+ *
+ * `days_offset` on templates is a 目安日 (suggested timing), NOT a deadline
+ * — e.g. 出生届 has offset +3 but the legal limit is 14 days including the
+ * birth day. So deadlines are curated here, each with its basis stated in
+ * the item's own content. Anything whose date depends on the municipality,
+ * the employer, or a chosen start date is deliberately excluded (the UI
+ * lists the exclusions and why).
+ *
+ * All dates are computed from the due date as a stand-in for the birth
+ * date; the UI and the .ics description say plainly that real deadlines
+ * run from the actual birth date and shift if birth differs.
+ */
+export interface DeadlineDef {
+  itemId: string;
+  /** Deadline date from due date (YYYY-MM-DD). */
+  dateForDueDate: (dueDate: string) => string;
+  /** Reminder lead times in days before the deadline (09:00 local). */
+  reminderLeadDays: readonly number[];
+  /** Short event label per locale (more specific than the item title). */
+  label: Record<Locale, string>;
+  /** Why this date — the rule, in one or two sentences. */
+  basis: Record<Locale, string>;
+}
+
+export const DEADLINES: readonly DeadlineDef[] = [
+  {
+    itemId: 'pregnancy-54',
+    // 妊娠36週6日 = 40週0日（予定日）の22日前
+    dateForDueDate: (due) => addDaysToDate(due, -22),
+    reminderLeadDays: [14, 3],
+    label: {
+      ja: 'RSウイルス母子免疫ワクチン接種期限（妊娠36週6日まで）',
+      zh: 'RS病毒母体免疫疫苗接种期限（妊娠36周6天前）',
+      en: 'RSV maternal vaccine deadline (by 36w6d of pregnancy)',
+    },
+    basis: {
+      ja: '定期接種の対象は妊娠28週0日から36週6日まで。36週6日を過ぎると接種できません。',
+      zh: '定期接种对象为妊娠28周0天至36周6天，超过36周6天便不能接种。',
+      en: 'Routine vaccination covers 28w0d to 36w6d of pregnancy; after 36w6d it is no longer available.',
+    },
+  },
+  {
+    itemId: 'postpartum-2',
+    // 被扶養者（異動）届は事実発生から5日以内。国保は14日以内だが、
+    // 早い方に合わせておけばどちらの保険でも遅れない。
+    dateForDueDate: (due) => addDaysToDate(due, 5),
+    reminderLeadDays: [2, 0],
+    label: {
+      ja: '赤ちゃんの健康保険加入（被扶養者届・出生から5日以内）',
+      zh: '宝宝加入健康保险（被扶养者申报·出生后5天内）',
+      en: "Add baby to health insurance (dependent filing, within 5 days of birth)",
+    },
+    basis: {
+      ja: '社会保険の被扶養者（異動）届は原則、出生から5日以内。国民健康保険の加入届は14日以内です。早い方の日付で登録しています。',
+      zh: '社会保险的被扶养者（异动）申报原则上为出生后5天内；国民健康保险的加入申报为14天内。此处按较早的日期登记。',
+      en: 'The employee-insurance dependent filing is due within 5 days of birth; National Health Insurance allows 14 days. This uses the earlier date.',
+    },
+  },
+  {
+    itemId: 'postpartum-1',
+    // 出生日を含めて14日以内 → 出生日+13日
+    dateForDueDate: (due) => addDaysToDate(due, 13),
+    reminderLeadDays: [7, 2],
+    label: {
+      ja: '出生届の提出期限（出生日を含めて14日以内）',
+      zh: '出生申报提交期限（含出生日在内14天内）',
+      en: 'Birth registration deadline (within 14 days including birth day)',
+    },
+    basis: {
+      ja: '出生届は出生日を含めて14日以内が期限で、遅れると過料の対象になる場合があります。',
+      zh: '出生申报的期限为含出生日在内14天内，逾期可能被处以罚款。',
+      en: 'The birth registration must be filed within 14 days including the day of birth; late filing can incur a fine.',
+    },
+  },
+  {
+    itemId: 'postpartum-4',
+    // 出生翌日から15日以内 → 出生日+15日
+    dateForDueDate: (due) => addDaysToDate(due, 15),
+    reminderLeadDays: [7, 2],
+    label: {
+      ja: '児童手当の申請期限（出生翌日から15日以内）',
+      zh: '儿童津贴申请期限（出生次日起15天内）',
+      en: 'Child allowance application deadline (within 15 days from day after birth)',
+    },
+    basis: {
+      ja: '児童手当は出生翌日から15日以内の申請が原則です（月末出生には特例があります）。遅れた月の分は原則受け取れません。',
+      zh: '儿童津贴原则上须在出生次日起15天内申请（月末出生有特例）。逾期月份的津贴原则上无法领取。',
+      en: 'Apply within 15 days from the day after birth (a month-end exception exists). Months claimed late are generally not paid.',
+    },
+  },
+  {
+    itemId: 'childcare-1',
+    // ロタウイルス初回は生後14週6日まで = 出生日+104日
+    dateForDueDate: (due) => addDaysToDate(due, 104),
+    reminderLeadDays: [14, 3],
+    label: {
+      ja: 'ロタウイルスワクチン初回接種期限（生後14週6日まで）',
+      zh: '轮状病毒疫苗首次接种期限（出生后14周6天前）',
+      en: 'Rotavirus first dose deadline (by 14 weeks 6 days old)',
+    },
+    basis: {
+      ja: 'ロタウイルスワクチンの初回は生後14週6日まで。過ぎると接種できないため最優先で予約してください。',
+      zh: '轮状病毒疫苗首次接种须在出生后14周6天前完成，逾期便不能接种，请优先预约。',
+      en: 'The first rotavirus dose must be given by 14 weeks 6 days of age; after that it cannot be given at all.',
+    },
+  },
+  {
+    itemId: 'postpartum-24',
+    // 起算日=出産予定日の8週間前、申請期限は起算日から2年以内
+    dateForDueDate: (due) => addYearsToDate(addDaysToDate(due, -56), 2),
+    reminderLeadDays: [30, 7],
+    label: {
+      ja: '妊婦支援給付金（出産後・子ども1人5万円）の申請期限',
+      zh: '孕妇支援给付金（产后·每孩5万日元）申请期限',
+      en: 'Pregnancy support grant (post-birth, ¥50,000 per child) deadline',
+    },
+    basis: {
+      ja: '2回目は出産予定日の8週間前から申請でき、申請期限はその起算日から2年以内です。',
+      zh: '第二次可在预产期前8周起申请，申请期限为起算日起2年内。',
+      en: 'The second payment can be claimed from 8 weeks before the due date, within 2 years of that start date.',
+    },
+  },
+  {
+    itemId: 'postpartum-5',
+    // 請求期限は出産日の翌日から2年以内（差額がある場合のみ）
+    dateForDueDate: (due) => addYearsToDate(addDaysToDate(due, 1), 2),
+    reminderLeadDays: [30, 7],
+    label: {
+      ja: '出産育児一時金の差額申請期限（該当する場合のみ）',
+      zh: '生育育儿一次性补助差额申请期限（仅限符合条件者）',
+      en: 'Childbirth lump-sum difference claim deadline (only if applicable)',
+    },
+    basis: {
+      ja: '出産費用が一時金より少なかった場合だけ差額を請求できます。期限は出産日の翌日から2年以内です。',
+      zh: '仅当分娩费用低于一次性补助时才可申请差额，期限为分娩次日起2年内。',
+      en: 'Only claimable if birth costs were below the lump sum. The deadline is 2 years from the day after birth.',
+    },
+  },
+];
+
+export const DEADLINE_BY_ITEM_ID = new Map(DEADLINES.map((d) => [d.itemId, d]));
+
+export interface DeadlineEvent {
+  def: DeadlineDef;
+  /** YYYY-MM-DD */
+  date: string;
+}
+
+/** All deadline events for a due date, sorted by date. [] if due date invalid. */
+export function deadlineEvents(dueDate: string | null): DeadlineEvent[] {
+  if (!dueDate || !isValidDateString(dueDate)) return [];
+  return DEADLINES.map((def) => ({ def, date: def.dateForDueDate(dueDate) }))
+    .filter((e) => e.date !== '')
+    .sort((a, b) => a.date.localeCompare(b.date));
+}
+
+/* ------------------------------------------------------------------ */
+/* .ics generation (all-day floating dates, no timezone conversion)   */
+/* ------------------------------------------------------------------ */
+
+function escapeIcsText(text: string): string {
+  return text
+    .replaceAll('\\', '\\\\')
+    .replaceAll(';', '\\;')
+    .replaceAll(',', '\\,')
+    .replaceAll('\r\n', '\\n')
+    .replaceAll('\n', '\\n');
+}
+
+/** Fold a content line to ≤75 octets per RFC 5545, UTF-8 aware. */
+function foldLine(line: string): string {
+  const encoder = new TextEncoder();
+  if (encoder.encode(line).length <= 75) return line;
+  const parts: string[] = [];
+  let current = '';
+  let currentBytes = 0;
+  for (const char of line) {
+    const charBytes = encoder.encode(char).length;
+    // Continuation lines start with one space, so their budget is 74.
+    const budget = parts.length === 0 ? 75 : 74;
+    if (currentBytes + charBytes > budget) {
+      parts.push(current);
+      current = char;
+      currentBytes = charBytes;
+    } else {
+      current += char;
+      currentBytes += charBytes;
+    }
+  }
+  if (current) parts.push(current);
+  return parts.join('\r\n ');
+}
+
+/**
+ * Alarm trigger for "leadDays before, at 09:00 local" on an all-day event.
+ * DTSTART is floating midnight, so 09:00 the day before is -PT15H,
+ * 09:00 on the day itself is +PT9H, etc. Floating (no Z) keeps the
+ * reminder at 09:00 in whatever timezone the calendar is viewed in.
+ */
+function alarmTrigger(leadDays: number): string {
+  const hoursBeforeMidnight = leadDays * 24 - 9;
+  if (hoursBeforeMidnight <= 0) return `PT${-hoursBeforeMidnight}H`;
+  const days = Math.floor(hoursBeforeMidnight / 24);
+  const hours = hoursBeforeMidnight % 24;
+  return days > 0 ? `-P${days}DT${hours}H` : `-PT${hours}H`;
+}
+
+function compactDate(dateStr: string): string {
+  return dateStr.replaceAll('-', '');
+}
+
+export interface IcsEventInput {
+  event: DeadlineEvent;
+  locale: Locale;
+  /** Absolute URL of the checklist item, included in the description. */
+  itemUrl: string;
+  /** Localized caveat: dates assume birth on the due date. */
+  caveat: string;
+}
+
+/** Build a VCALENDAR string (CRLF line endings) for the given events. */
+export function buildIcs(inputs: readonly IcsEventInput[], now: Date = new Date()): string {
+  const pad = (n: number) => String(n).padStart(2, '0');
+  const dtstamp =
+    `${now.getUTCFullYear()}${pad(now.getUTCMonth() + 1)}${pad(now.getUTCDate())}` +
+    `T${pad(now.getUTCHours())}${pad(now.getUTCMinutes())}${pad(now.getUTCSeconds())}Z`;
+
+  const lines: string[] = [
+    'BEGIN:VCALENDAR',
+    'VERSION:2.0',
+    'PRODID:-//Sprout//Deadlines//JA',
+    'CALSCALE:GREGORIAN',
+  ];
+
+  for (const { event, locale, itemUrl, caveat } of inputs) {
+    const { def, date } = event;
+    lines.push(
+      'BEGIN:VEVENT',
+      // Stable per item+date so re-importing an updated file can dedupe.
+      `UID:sprout-deadline-${def.itemId}-${compactDate(date)}@sprout-rose.vercel.app`,
+      `DTSTAMP:${dtstamp}`,
+      `DTSTART;VALUE=DATE:${compactDate(date)}`,
+      `DTEND;VALUE=DATE:${compactDate(addDaysToDate(date, 1))}`,
+      `SUMMARY:${escapeIcsText(def.label[locale])}`,
+      `DESCRIPTION:${escapeIcsText(`${def.basis[locale]}\n${caveat}\n${itemUrl}`)}`,
+      `URL:${itemUrl}`,
+    );
+    for (const lead of def.reminderLeadDays) {
+      lines.push(
+        'BEGIN:VALARM',
+        'ACTION:DISPLAY',
+        `DESCRIPTION:${escapeIcsText(def.label[locale])}`,
+        `TRIGGER:${alarmTrigger(lead)}`,
+        'END:VALARM',
+      );
+    }
+    lines.push('END:VEVENT');
+  }
+
+  lines.push('END:VCALENDAR');
+  return lines.map(foldLine).join('\r\n') + '\r\n';
+}
+
+/** Trigger a browser download of an .ics file. Client-only. */
+export function downloadIcs(filename: string, icsText: string): void {
+  const blob = new Blob([icsText], { type: 'text/calendar;charset=utf-8' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  a.click();
+  URL.revokeObjectURL(url);
+}

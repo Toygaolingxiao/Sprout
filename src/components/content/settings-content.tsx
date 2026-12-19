@@ -9,7 +9,9 @@ import { ThemeSwitcher } from '@/components/theme/theme-switcher';
 import { FontSizeSwitcher } from '@/components/theme/font-size-switcher';
 import { LanguageSwitcher } from '@/components/settings/language-switcher';
 import { APP_VERSION, RELEASE_NOTES } from '@/data/release-notes';
-import { CalendarDays, Download, Save, Upload } from 'lucide-react';
+import { CalendarDays, Download, Save, Share2, Upload } from 'lucide-react';
+import { DeadlineCard } from '@/components/content/deadline-card';
+import type { DeadlineItemProp } from '@/lib/content';
 import {
   useLocalState,
   setDueDate,
@@ -25,7 +27,7 @@ import {
   analyticsOptedOut,
 } from '@/lib/analytics/access-client';
 
-export function SettingsContent() {
+export function SettingsContent({ deadlineItems }: { deadlineItems: readonly DeadlineItemProp[] }) {
   const { t, lp } = useTranslation();
   const local = useLocalState();
   const fileInputRef = useRef<HTMLInputElement>(null);
@@ -141,6 +143,9 @@ export function SettingsContent() {
         </CardContent>
       </Card>
 
+      {/* Hard deadlines / calendar export */}
+      <DeadlineCard items={deadlineItems} />
+
       {/* Display */}
       <Card>
         <CardHeader className="pb-3">
@@ -193,6 +198,14 @@ export function SettingsContent() {
                 event.target.value = '';
               }}
             />
+          </div>
+          <div>
+            <Link
+              href={`${lp('/checklists')}#share-progress`}
+              className="inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-primary hover:underline hover:underline-offset-4"
+            >
+              <Share2 size={14} aria-hidden="true" /> {t('share.title')}
+            </Link>
           </div>
           <Separator />
           <Button type="button" variant="destructive" size="sm" className="min-h-11" onClick={handleReset}>

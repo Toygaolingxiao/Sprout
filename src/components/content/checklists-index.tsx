@@ -5,13 +5,18 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Progress } from '@/components/ui/progress';
 import { STAGES } from '@/data/seed/stages';
 import { MONTHS, TOPICS } from '@/lib/content-defs';
-import type { ContentIndexProps } from '@/lib/content';
+import type { ContentIndexProps, DeadlineItemProp } from '@/lib/content';
+import { ShareSnapshotCard } from '@/components/content/share-snapshot-card';
+import { DeadlineCard } from '@/components/content/deadline-card';
 import { useLocalState } from '@/lib/local-progress';
 import { useTranslation } from '@/lib/i18n/context';
 import type { TranslationKey } from '@/lib/i18n';
 import { StageIcon } from '@/components/brand/sprout-logo';
 
-export function ChecklistsIndex({ stageIds }: Pick<ContentIndexProps, 'stageIds'>) {
+export function ChecklistsIndex({
+  stageIds,
+  deadlineItems,
+}: Pick<ContentIndexProps, 'stageIds'> & { deadlineItems: readonly DeadlineItemProp[] }) {
   const { t, lp } = useTranslation();
   const local = useLocalState();
 
@@ -21,6 +26,10 @@ export function ChecklistsIndex({ stageIds }: Pick<ContentIndexProps, 'stageIds'
         <h1 className="text-xl font-bold">{t('checklist.title')}</h1>
         <p className="mt-1 text-sm text-muted-foreground">{t('content.localNote')}</p>
       </div>
+
+      <ShareSnapshotCard allIds={Object.values(stageIds).flat()} />
+
+      <DeadlineCard items={deadlineItems} />
 
       <section className="grid gap-3">
         {STAGES.map((stage) => {

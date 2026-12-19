@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { ChecklistsIndex } from '@/components/content/checklists-index';
-import { contentIndexProps } from '@/lib/content';
+import { contentIndexProps, deadlineItemProps } from '@/lib/content';
 import { pageMetadata } from '@/lib/seo';
 import { isLocale, type Locale } from '@/lib/i18n';
 
@@ -31,6 +31,17 @@ export async function generateMetadata({
   return pageMetadata({ lang: locale, path: '/checklists', ...COPY[locale] });
 }
 
-export default function ChecklistsIndexPage() {
-  return <ChecklistsIndex stageIds={contentIndexProps().stageIds} />;
+export default async function ChecklistsIndexPage({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}) {
+  const { lang } = await params;
+  const locale: Locale = isLocale(lang) ? lang : 'ja';
+  return (
+    <ChecklistsIndex
+      stageIds={contentIndexProps().stageIds}
+      deadlineItems={deadlineItemProps(locale)}
+    />
+  );
 }

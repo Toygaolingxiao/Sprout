@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { SettingsContent } from '@/components/content/settings-content';
 import { pageMetadata } from '@/lib/seo';
+import { deadlineItemProps } from '@/lib/content';
 import { isLocale, type Locale } from '@/lib/i18n';
 
 const COPY: Record<Locale, { title: string; description: string }> = {
@@ -28,6 +29,12 @@ export async function generateMetadata({
   return pageMetadata({ lang: locale, path: '/settings', ...COPY[locale], noIndex: true });
 }
 
-export default function SettingsPage() {
-  return <SettingsContent />;
+export default async function SettingsPage({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}) {
+  const { lang } = await params;
+  const locale: Locale = isLocale(lang) ? lang : 'ja';
+  return <SettingsContent deadlineItems={deadlineItemProps(locale)} />;
 }
