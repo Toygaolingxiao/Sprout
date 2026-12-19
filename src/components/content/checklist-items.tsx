@@ -300,7 +300,7 @@ function ChecklistItemCard({
         <Checkbox
           checked={completed}
           onCheckedChange={handleToggle}
-          className={`mt-0.5 size-6 rounded-[3px] ${completed ? "check-pop" : ""}`}
+          className={`relative mt-0.5 size-6 rounded-[3px] after:absolute after:-inset-2.5 after:content-[''] ${completed ? "check-pop" : ""}`}
           aria-label={title}
         />
         <div className="min-w-0 flex-1">
@@ -386,6 +386,9 @@ function ChecklistItemCard({
             {t('checklist.tipTitle')}
           </p>
           <TipsList text={tips} />
+          {item.source && (
+            <p className="pt-1 text-xs leading-relaxed opacity-80">{item.source}</p>
+          )}
         </div>
       )}
     </article>

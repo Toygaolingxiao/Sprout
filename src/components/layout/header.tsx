@@ -27,7 +27,7 @@ export function Header() {
       }}
     >
       <div className="mx-auto flex h-14 w-full max-w-4xl items-center gap-3 px-4 sm:px-6">
-        <Link href={lp('/')} className="flex flex-shrink-0 items-center gap-1.5 text-lg font-bold text-primary">
+        <Link href={lp('/')} className="flex min-h-11 flex-shrink-0 items-center gap-1.5 text-lg font-bold text-primary">
           <SproutLogo size={26} />
           <span>Sprout</span>
         </Link>

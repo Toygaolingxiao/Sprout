@@ -281,7 +281,7 @@ export function SettingsContent({ deadlineItems }: { deadlineItems: readonly Dea
           </div>
           <div className="flex items-center justify-between rounded-lg border px-3 py-2">
             <span className="text-muted-foreground">{t('settings.manual')}</span>
-            <Link href={lp('/manual')} className="text-xs font-medium text-primary hover:underline">
+            <Link href={lp('/manual')} className="inline-flex min-h-11 items-center text-xs font-medium text-primary hover:underline">
               {t('settings.openManual')}
             </Link>
           </div>

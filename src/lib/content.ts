@@ -23,6 +23,7 @@ export {
 } from '@/lib/content-defs';
 import type { LifeStage } from '@/types';
 import { DEADLINES } from '@/lib/deadlines';
+import { sourceLineFor } from '@/data/seed/sources';
 
 /**
  * Content-first grouping logic.
@@ -96,6 +97,8 @@ export interface DisplayItem {
   title: string;
   description: string | null;
   tips: string | null;
+  /** Localized source line, when the item has one outside its tips text. */
+  source: string | null;
   days_offset: number | null;
 }
 
@@ -112,6 +115,7 @@ export function localizeItems(items: TemplateItem[], lang: Locale): DisplayItem[
     tips: item.tips
       ? translateTaskField(lang, item.stage_id, item.title, 'tips', item.tips, item.sort_order)
       : null,
+    source: sourceLineFor(item.id, lang),
     days_offset: item.days_offset ?? null,
   }));
 }

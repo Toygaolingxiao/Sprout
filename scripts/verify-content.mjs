@@ -242,6 +242,26 @@ for (const id of deadlineIds) {
   check(`deadline ${id} exists`, items.some((i) => i.id === id));
 }
 
+// Source attribution coverage: items either embed a 出典 line in tips or are
+// listed in src/data/seed/sources.ts (never both — that would double-print).
+// Shopping/lifestyle items intentionally have none; coverage is reported,
+// and stale/duplicate entries fail.
+const sourcesSrc = readFileSync(resolve(root, 'src/data/seed/sources.ts'), 'utf8');
+const sourceIds = [...sourcesSrc.matchAll(/'([a-z_]+-\d+)': \[/g)].map((m) => m[1]);
+check('source ids unique', new Set(sourceIds).size === sourceIds.length);
+const unknownSource = sourceIds.filter((id) => !items.some((i) => i.id === id));
+check('source ids all exist', unknownSource.length === 0, unknownSource.join(', '));
+const embedded = new Set(
+  [...templatesSrc.matchAll(/id: '([^']+)',[\s\S]*?sort_order: \d+,/g)]
+    .filter((m) => m[0].includes('出典'))
+    .map((m) => m[1]),
+);
+const doubled = sourceIds.filter((id) => embedded.has(id));
+check('no item has both embedded and listed source', doubled.length === 0, doubled.join(', '));
+console.log(
+  `  source coverage: ${embedded.size} embedded + ${sourceIds.length} listed = ${embedded.size + sourceIds.length}/${items.length}`,
+);
+
 if (failures > 0) {
   console.error(`\n${failures} check(s) failed`);
   process.exit(1);

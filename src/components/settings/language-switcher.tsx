@@ -1,7 +1,7 @@
 'use client';
 
 import { useTranslation } from '@/lib/i18n/context';
-import { LOCALE_LABELS, type Locale } from '@/lib/i18n';
+import { LOCALE_LABELS, type Locale } from '@/lib/i18n/shared';
 import { cn } from '@/lib/utils';
 
 const LOCALES = Object.entries(LOCALE_LABELS) as [Locale, string][];
@@ -12,7 +12,7 @@ interface LanguageSwitcherProps {
 }
 
 export function LanguageSwitcher({ variant = 'default', className }: LanguageSwitcherProps) {
-  const { locale, setLocale } = useTranslation();
+  const { locale, setLocale, switching } = useTranslation();
 
   function handleChange(key: Locale) {
     setLocale(key);
@@ -33,8 +33,10 @@ export function LanguageSwitcher({ variant = 'default', className }: LanguageSwi
         <button
           key={key}
           type="button"
+          disabled={switching}
+          aria-busy={switching && locale !== key}
           onClick={() => handleChange(key)}
-          className={cn(`whitespace-nowrap font-medium transition-all ${
+          className={cn(`whitespace-nowrap font-medium transition-all disabled:opacity-60 ${
             locale === key
               ? compact
                 ? 'inline-flex min-h-11 items-center justify-center rounded-full bg-primary px-2 text-center text-xs text-primary-foreground shadow-sm'

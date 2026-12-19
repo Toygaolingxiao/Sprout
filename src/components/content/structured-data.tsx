@@ -1,5 +1,5 @@
 import { SITE_URL, stagePathForItem } from '@/lib/content';
-import { localePath, type Locale } from '@/lib/i18n';
+import { localePath, type Locale } from '@/lib/i18n/shared';
 import { translateTaskField } from '@/lib/i18n/task-translations';
 import type { TemplateItem } from '@/data/seed/templates';
 

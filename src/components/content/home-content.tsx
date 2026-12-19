@@ -26,7 +26,7 @@ function SectionHead({ eyebrow, title, href, linkLabel }: { eyebrow: string; tit
         <h2 className="mt-1 text-[22px] font-bold leading-tight tracking-tight">{title}</h2>
       </div>
       {href && linkLabel && (
-        <Link href={href} className="flex shrink-0 items-center gap-1 pb-1 text-xs font-semibold text-primary hover:underline">
+        <Link href={href} className="flex min-h-11 shrink-0 items-center gap-1 text-xs font-semibold text-primary hover:underline">
           {linkLabel} <ArrowRight size={13} aria-hidden="true" />
         </Link>
       )}
@@ -80,7 +80,7 @@ export function HomeContent({ total, stageIds, monthIds, topicCounts }: ContentI
             </>
           )}
           {!local.dueDate && (
-            <Link href={lp('/settings')} className="text-xs font-medium text-muted-foreground underline decoration-border underline-offset-4 hover:text-primary">
+            <Link href={lp('/settings')} className="inline-flex min-h-11 items-center text-xs font-medium text-muted-foreground underline decoration-border underline-offset-4 hover:text-primary">
               {t('content.setDueDate')}
             </Link>
           )}

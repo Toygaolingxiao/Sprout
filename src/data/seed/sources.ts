@@ -1,0 +1,133 @@
+import type { Locale } from '@/lib/i18n/shared';
+
+/**
+ * Source attribution for checklist items whose tips do not already embed a
+ * 出典 line (29 items carry one in their tips text). Only items backed by a
+ * verifiable public source (ministries, agencies, academic societies, or
+ * the reader's own municipality for locally-run schemes) are listed here;
+ * shopping, lifestyle and celebration items intentionally have no source
+ * line rather than an invented one. Coverage is reconciled by
+ * scripts/verify-content.mjs.
+ */
+const ORGS = {
+  mhlw: { ja: '厚生労働省', zh: '厚生劳动省', en: 'Ministry of Health, Labour and Welfare' },
+  cfa: { ja: 'こども家庭庁', zh: '儿童家庭厅', en: 'Children and Families Agency' },
+  jsog: { ja: '日本産科婦人科学会', zh: '日本妇产科学会', en: 'Japan Society of Obstetrics and Gynecology' },
+  jaog: { ja: '日本産婦人科医会', zh: '日本妇产科医会', en: 'Japan Association of Obstetricians and Gynecologists' },
+  jpa: { ja: '日本小児科学会', zh: '日本儿科学会', en: 'Japan Pediatric Society' },
+  jds: { ja: '日本糖尿病学会', zh: '日本糖尿病学会', en: 'Japan Diabetes Society' },
+  dental: { ja: '日本歯科医師会', zh: '日本牙科医师会', en: 'Japan Dental Association' },
+  kyokai: { ja: '協会けんぽ', zh: '全国健康保险协会', en: 'Japan Health Insurance Association' },
+  nta: { ja: '国税庁', zh: '国税厅', en: 'National Tax Agency' },
+  caa: { ja: '消費者庁', zh: '消费者厅', en: 'Consumer Affairs Agency' },
+  mlit: { ja: '国土交通省', zh: '国土交通省', en: 'Ministry of Land, Infrastructure, Transport and Tourism' },
+  npa: { ja: '警察庁', zh: '警察厅', en: 'National Police Agency' },
+  jrm: { ja: '日本生殖医学会', zh: '日本生殖医学会', en: 'Japan Society for Reproductive Medicine' },
+  jua: { ja: '日本泌尿器科学会', zh: '日本泌尿器科学会', en: 'Japanese Urological Association' },
+  jsn: { ja: '日本周産期メンタルヘルス学会', zh: '日本围产期心理健康学会', en: 'Japanese Society of Perinatal Mental Health' },
+  fsc: { ja: '食品安全委員会', zh: '食品安全委员会', en: 'Food Safety Commission of Japan' },
+  maff: { ja: '農林水産省', zh: '农林水产省', en: 'Ministry of Agriculture, Forestry and Fisheries' },
+  municipal: { ja: 'お住まいの市区町村の案内', zh: '居住地市区町村的说明', en: 'your municipality’s guidance' },
+} as const;
+
+type OrgKey = keyof typeof ORGS;
+
+const ITEM_SOURCES: Record<string, OrgKey[]> = {
+  'prenatal_care-1': ['jsog', 'jrm'],
+  'prenatal_care-2': ['mhlw'],
+  'prenatal_care-3': ['cfa', 'municipal'],
+  'prenatal_care-4': ['jua', 'jrm'],
+  'prenatal_care-5': ['mhlw'],
+  'prenatal_care-6': ['dental'],
+  'prenatal_care-7': ['dental'],
+  'prenatal_care-8': ['mhlw'],
+  'prenatal_care-9': ['mhlw', 'jrm'],
+  'prenatal_care-10': ['mhlw'],
+  'prenatal_care-11': ['mhlw'],
+  'prenatal_care-12': ['mhlw', 'municipal'],
+  'prenatal_care-17': ['mhlw'],
+  'prenatal_care-19': ['mhlw'],
+  'prenatal_care-20': ['maff', 'mhlw'],
+  'prenatal_care-22': ['mhlw'],
+  'prenatal_care-23': ['mhlw'],
+  'prenatal_care-25': ['jrm', 'jsog'],
+  'prenatal_care-26': ['fsc', 'mhlw'],
+  'prenatal_care-28': ['mhlw'],
+  'prenatal_care-29': ['mhlw'],
+  'pregnancy-1': ['cfa', 'municipal'],
+  'pregnancy-3': ['mhlw'],
+  'pregnancy-4': ['mhlw'],
+  'pregnancy-5': ['cfa', 'mhlw'],
+  'pregnancy-8': ['fsc', 'mhlw'],
+  'pregnancy-10': ['jsog'],
+  'pregnancy-11': ['cfa', 'municipal'],
+  'pregnancy-12': ['dental', 'municipal'],
+  'pregnancy-13': ['jsog', 'cfa'],
+  'pregnancy-15': ['kyokai'],
+  'pregnancy-16': ['mhlw'],
+  'pregnancy-17': ['nta'],
+  'pregnancy-27': ['mhlw', 'jsog'],
+  'pregnancy-28': ['mhlw'],
+  'pregnancy-29': ['mhlw'],
+  'pregnancy-31': ['cfa'],
+  'pregnancy-32': ['cfa', 'municipal'],
+  'pregnancy-33': ['mhlw', 'jsog'],
+  'pregnancy-35': ['jsog'],
+  'pregnancy-38': ['jsog'],
+  'pregnancy-42': ['jsog'],
+  'pregnancy-43': ['jsog'],
+  'pregnancy-54': ['mhlw'],
+  'pregnancy-55': ['cfa', 'municipal'],
+  'pregnancy-58': ['mlit', 'npa'],
+  'pregnancy-61': ['jsog', 'jaog'],
+  'pregnancy-62': ['jsog'],
+  'pregnancy-63': ['jsog'],
+  'pregnancy-64': ['jaog', 'jsog'],
+  'pregnancy-65': ['jsog'],
+  'pregnancy-66': ['mhlw'],
+  'pregnancy-67': ['jsog'],
+  'pregnancy-68': ['jsog', 'jds'],
+  'pregnancy-69': ['jsog'],
+  'pregnancy-70': ['mhlw'],
+  'pregnancy-72': ['mhlw', 'cfa'],
+  'pregnancy-73': ['cfa', 'municipal'],
+  'postpartum-9': ['jsog', 'cfa'],
+  'postpartum-10': ['jsog'],
+  'postpartum-11': ['mhlw', 'cfa'],
+  'postpartum-20': ['jsn'],
+  'postpartum-21': ['mhlw'],
+  'postpartum-29': ['jsog'],
+  'childcare-1': ['mhlw', 'jpa'],
+  'childcare-2': ['cfa', 'municipal'],
+  'childcare-3': ['cfa', 'municipal'],
+  'childcare-4': ['cfa', 'mhlw'],
+  'childcare-5': ['cfa', 'municipal'],
+  'childcare-6': ['cfa', 'municipal'],
+  'childcare-7': ['jpa'],
+  'childcare-8': ['caa', 'cfa'],
+  'childcare-10': ['dental', 'jpa'],
+  'childcare-11': ['cfa', 'municipal'],
+  'childcare-12': ['municipal', 'cfa'],
+  'childcare-13': ['mhlw'],
+  'childcare-14': ['cfa', 'mhlw'],
+  'childcare-16': ['cfa'],
+  'childcare-24': ['cfa', 'municipal'],
+  'childcare-26': ['cfa'],
+  'childcare-27': ['mhlw'],
+  'childcare-28': ['mhlw', 'cfa'],
+  'childcare-29': ['cfa', 'municipal'],
+  'childcare-30': ['caa', 'cfa'],
+  'childcare-31': ['cfa'],
+  'childcare-33': ['cfa', 'jpa'],
+};
+
+/** Localized source line for an item, or null when it has none here. */
+export function sourceLineFor(itemId: string, lang: Locale): string | null {
+  const orgs = ITEM_SOURCES[itemId];
+  if (!orgs) return null;
+  const names = orgs.map((o) => ORGS[o][lang]);
+  if (lang === 'ja') return `出典：${names.join('・')}（2026年12月確認）`;
+  if (lang === 'zh') return `来源：${names.join('、')}（2026年12月确认）`;
+  return `Source: ${names.join('; ')} (checked Dec 2026)`;
+}
+
