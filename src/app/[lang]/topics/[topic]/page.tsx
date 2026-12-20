@@ -1,15 +1,18 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { TOPICS, TOPIC_MAP, templatesForTopic, localizeItems, type TopicSlug } from '@/lib/content';
+import { TOPICS, TOPIC_MAP, RELATED_TOPICS, templatesForTopic, localizeItems, type TopicSlug } from '@/lib/content';
 import { ChecklistItems } from '@/components/content/checklist-items';
 import { ContentPageHeader } from '@/components/content/content-page-header';
 import { ShareButtons } from '@/components/content/share-buttons';
 import { MonthGuideCta } from '@/components/content/month-guide-cta';
 import { ItemListJsonLd } from '@/components/content/structured-data';
+import { Breadcrumbs } from '@/components/content/breadcrumbs';
+import { RelatedTopics } from '@/components/content/related-topics';
+import { TopicFaq } from '@/components/content/topic-faq';
+import { faqsForTopic } from '@/lib/topic-faqs';
 import { pageMetadata } from '@/lib/seo';
-import { isLocale, LOCALES, localePath, t, type Locale, type TranslationKey } from '@/lib/i18n';
-import Link from 'next/link';
-import { ArrowUpRight, Baby, BookHeart, CalendarClock, CalendarDays, CalendarSearch, Citrus, ClipboardList, Globe, HeartPulse, Home, JapaneseYen, Luggage, ShoppingCart, Sprout, Stethoscope, Syringe, TriangleAlert, UtensilsCrossed } from 'lucide-react';
+import { isLocale, LOCALES, t, type Locale, type TranslationKey } from '@/lib/i18n';
+import { Baby, BookHeart, CalendarClock, CalendarDays, CalendarSearch, Citrus, ClipboardList, Globe, HeartPulse, Home, JapaneseYen, Luggage, ShoppingCart, Sprout, Stethoscope, Syringe, TriangleAlert, UtensilsCrossed } from 'lucide-react';
 
 interface Props {
   params: Promise<{ lang: string; topic: string }>;
@@ -34,12 +37,6 @@ const TOPIC_ICONS: Record<TopicSlug, typeof TriangleAlert> = {
   'vaccination-schedule': Syringe,
   'trying-to-conceive': Sprout,
   'weaning-food': UtensilsCrossed,
-};
-
-const RELATED: Record<Locale, string> = {
-  ja: 'ほかのテーマ別ガイド',
-  zh: '其他专题指南',
-  en: 'More topic guides',
 };
 
 export function generateStaticParams() {
@@ -88,6 +85,14 @@ export default async function TopicPage({ params }: Props) {
   return (
     <div className="contents">
       <ItemListJsonLd lang={locale} name={label} path={`/topics/${def.slug}`} items={items} />
+      <Breadcrumbs
+        lang={locale}
+        trail={[
+          { name: t(locale, 'nav.home'), path: '/' },
+          { name: t(locale, 'content.topicsTitle'), path: '/checklists' },
+          { name: label, path: `/topics/${def.slug}` },
+        ]}
+      />
       <ContentPageHeader
         icon={(() => { const Icon = TOPIC_ICONS[def.slug]; return <Icon size={28} strokeWidth={2} aria-hidden="true" />; })()}
         titleKey={`topic.${def.slug}` as TranslationKey}
@@ -104,29 +109,8 @@ export default async function TopicPage({ params }: Props) {
       />
       <p className="mt-6 text-xs leading-relaxed text-muted-foreground">{UNIFIED_NOTE[locale]}</p>
       <MonthGuideCta />
-      <nav aria-label={RELATED[locale]} className="mt-10">
-        <h2 className="border-b border-border pb-2 text-[13px] font-bold uppercase tracking-wider text-muted-foreground">
-          {RELATED[locale]}
-        </h2>
-        <ol>
-          {TOPICS.filter((topic) => topic.slug !== def.slug).map((topic, i) => (
-            <li key={topic.slug} className="border-b border-border">
-              <Link
-                href={localePath(locale, `/topics/${topic.slug}`)}
-                className="group flex min-h-11 items-baseline gap-4 py-3"
-              >
-                <span className="num text-xs font-bold text-muted-foreground">
-                  {String(i + 1).padStart(2, '0')}
-                </span>
-                <span className="text-[15px] font-bold tracking-tight group-hover:underline group-hover:underline-offset-4">
-                  {t(locale, `topic.${topic.slug}` as TranslationKey)}
-                </span>
-                <ArrowUpRight size={15} className="ml-auto shrink-0 translate-y-0.5 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
-              </Link>
-            </li>
-          ))}
-        </ol>
-      </nav>
+      <TopicFaq lang={locale} entries={faqsForTopic(def.slug, locale)} />
+      <RelatedTopics lang={locale} slugs={RELATED_TOPICS[def.slug]} />
       <div className="mt-5">
         <ShareButtons path={`/topics/${def.slug}`} title={locale === 'en' ? `${label} (${items.length} ${ITEMS[locale]})` : `${label}（${items.length}${ITEMS[locale]}）`} />
       </div>

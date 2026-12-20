@@ -108,7 +108,7 @@
 
 ### 3.3 内链规则（后续所有新页遵守）
 
-- 每专题页底部已有「ほかのテーマ別ガイド」全量内链（18 页互链），新专题自动进入，不需手工维护；但**导读正文里要埋 1–2 条语义内链**到相邻集群枢纽（如里帰り页导读提児童手当→期限页），全量列表不算语义内链。
+- 每专题页底部是**按集群相关性精选 5 件**的「関連するテーマ別ガイド」（v1.27.0 起，映射在 content-defs.ts 的 RELATED_TOPICS；此前为 18 页全量互链，稀释权重故改精选），逐月页底部有相关专题 5 件（MONTH_RELATED_TOPICS）。新专题上线时必须在映射里登记双向关系；**导读正文里再埋 1–2 条语义内链**到相邻集群枢纽（如里帰り页导读提児童手当→期限页）。
 - 逐月页与专题页双向：逐月页已有专题入口（checklists 索引与首页），新专题上线后检查首页/索引的专题列表是否自动包含（TOPICS 数组驱动，已自动）。
 - 锚文本用目标页的搜索词形态（如「出生届14日・児童手当15日の期限まとめ」），不用「こちら」「詳しく」。
 - 一页只打一个主意图：新页立项先查 §2 地图与现有 18 页是否已内包，内包则扩节不建页。
@@ -131,16 +131,16 @@
 
 | 项 | 现状 | 动作 |
 |---|---|---|
-| canonical | 自指，主域 sommeatlas | 保持；Vercel 域只做跳转/canonical 指向，不在该域投放任何外链 |
+| canonical | 自指，主域 sommeatlas；**v1.27.0 起 SITE_URL 回退值改主域**（环境变量丢失也不漂移到 vercel.app） | 保持；Vercel 域只做跳转/canonical 指向，不在该域投放任何外链；scripts/audit-seo.mjs 全量审计 117 URL canonical/hreflang/x-default + settings/snapshot noindex |
 | hreflang | ja/zh-CN/en/x-default 全页 + sitemap | 保持；新页自动带（pageMetadata） |
 | robots | allow all + sitemap | 保持；settings/snapshot 等工具页已 noIndex 口径复查（季度） |
-| sitemap lastmod | **故意不写**（无可靠更新时间，build 时间戳是假新鲜信号） | 维持取舍；若未来条目级 updated_at 落地，再只给真实变更页加 lastmod |
-| Breadcrumb JSON-LD | 未做 | 待办（P2）：专题/逐月页加面包屑结构化数据，与可见导航一致 |
-| FAQPage JSON-LD | 组件已存在未启用 | 待办（P2）：仅在导读本身是问答形态的页启用（如母子手帳中文版、予防接種遅れた場合），问答必须与可见文本逐字对应，不为富结果编造问答 |
+| sitemap lastmod | **故意不写**（无可靠更新时间，build 时间戳是假新鲜信号） | 维持取舍（2026-12-21 第二批复核：release 日期只能映射到整批变更、无法精确到页，硬加仍是假新鲜，故不加）；若未来条目级 updated_at 落地，再只给真实变更页加 lastmod。审计脚本断言无 lastmod |
+| Breadcrumb JSON-LD | **已上线（v1.27.0）**：专题/逐月/阶段页可见面包屑 + BreadcrumbList 同源生成（三语） | 保持；新页型上线时同步加 |
+| FAQPage JSON-LD | **试点已上线（v1.27.0）**：6 专题（産後期限/里帰り/在日外国人/予防接種/母子手帳/妊活）各 4 问三语，可见 FAQ 区与 JSON-LD 同源（src/lib/topic-faqs.ts），答案只引用条目已有事实 | 观察 GSC 富结果/曝光后再决定是否扩到其余专题；扩时遵守同一口径 |
 | ItemList JSON-LD | 已有，e2e 对账顺序 | 保持 |
-| IndexNow | 未接入 | 待办（P3）：Bing/Yandex 收录加速；发版后 ping 新 URL。Google 不支持 IndexNow，不指望它 |
+| IndexNow | **已接入（v1.27.0）**：public/<key>.txt + scripts/indexnow.mjs 提交 sitemap 全量 URL 到 api.indexnow.org | 每批内容发版上线后跑一次（失败如实记录、不重试刷）；Google 不支持 IndexNow，不指望它 |
 | CWV | 首页 JS 已瘦身（286→238KB gzip，v1.25 前） | 每批新页后抽查 LCP/CLS（390px 截图 + Lighthouse 一次）；专题页条目数 ≤11 控制 DOM |
-| OG 图 | 动态生成，三语 | 新专题自动生成；抽查中文标题在 OG 图内不溢出 |
+| OG 图 | 动态生成；**v1.27.0 起专题/逐月/阶段 zh/en 标题本地化**（zh 用 Noto Sans SC 字形子集，失败回退英文通用图） | 新专题自动生成；抽查长标题不溢出 |
 | Search Console | verification meta 已埋 | 待办（P1，人工）：确认主域 property 已验证、提交 sitemap.xml、看收录与曝光回填 §1.3 |
 | 内部搜索/404 | global-not-found 已有 | 季度看 404 日志补重定向 |
 
@@ -242,8 +242,11 @@
 ### 待办（按 §5/§8 排期）
 
 - [ ] Search Console 主域验证确认 + sitemap 提交（人工）
-- [ ] Breadcrumb JSON-LD；FAQPage 试点评估
-- [ ] IndexNow 接入评估
+- [x] Breadcrumb JSON-LD（v1.27.0：专题/逐月/阶段，可见面包屑同步）；FAQPage 试点（v1.27.0：6 专题×4 问三语，可见文本同源）
+- [x] IndexNow 接入（v1.27.0：key 文件 + scripts/indexnow.mjs，发版后提交一次并记录响应）
+- [x] 内链精选（v1.27.0：专题相关推荐全量→精选 5 件，逐月页加相关专题；锚文本用目标页搜索词标题）
+- [x] canonical/hreflang/robots 全量审计（v1.27.0：scripts/audit-seo.mjs，117 URL 自指 canonical + hreflang 互链 + x-default + settings/snapshot noindex；SITE_URL 回退改主域）
+- [x] zh/en 专题 OG 图本地化标题（v1.27.0，含逐月/阶段；字体子集失败回退英文）
 - [ ] 小红书：账号待用户白天再定（待定，不阻塞其余）；企业专业号日本主体可否开通核实；热门笔记形态待账号定后实地看
 - [x] 競合分析详细竞品表：2026-12-21 调研回填 §2.5（定位一句话与页面形态已定）
 - [ ] note / X 备稿（不代发）；掲載依頼模板备稿（不发送）

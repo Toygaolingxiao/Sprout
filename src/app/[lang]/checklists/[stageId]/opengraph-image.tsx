@@ -1,11 +1,12 @@
 import { makeOgImage, OG_SIZE } from '@/lib/og';
 import { STAGE_MAP, STAGES } from '@/data/seed/stages';
+import { templatesForStage } from '@/lib/content';
+import { isLocale, t, type Locale, type TranslationKey } from '@/lib/i18n';
+import type { LifeStage } from '@/types';
 
 export function generateStaticParams() {
   return ['ja', 'zh', 'en'].flatMap((lang) => STAGES.map((s) => ({ lang, stageId: s.id })));
 }
-import { templatesForStage } from '@/lib/content';
-import type { LifeStage } from '@/types';
 
 export const alt = 'Sprout チェックリスト';
 export const size = OG_SIZE;
@@ -13,11 +14,14 @@ export const contentType = 'image/png';
 
 export default async function Image({ params }: { params: Promise<{ lang: string; stageId: string }> }) {
   const { lang, stageId } = await params;
+  const locale: Locale = isLocale(lang) ? lang : 'ja';
   const stage = STAGE_MAP[stageId as LifeStage];
   if (!stage) return makeOgImage('チェックリスト', '妊活から育児まで176項目');
   const count = templatesForStage(stage.id).length;
-  if (lang !== 'ja') return makeOgImage('Sprout checklist', `${count} items - no sign-up`);
-  return makeOgImage(`${stage.label}チェックリスト`, `${count}項目・登録不要でそのままチェック`);
+  const label = t(locale, `stage.${stage.id}` as TranslationKey);
+  if (locale === 'ja') return makeOgImage(`${stage.label}チェックリスト`, `${count}項目・登録不要でそのままチェック`, 'ja');
+  if (locale === 'zh') return makeOgImage(`${label}清单`, `${count}项・无需注册即可勾选`, 'zh');
+  return makeOgImage(`${label} checklist`, `${count} items - no sign-up`, 'en');
 }
 
 export const dynamicParams = false;

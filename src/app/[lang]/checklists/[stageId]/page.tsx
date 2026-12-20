@@ -8,6 +8,7 @@ import { ShareButtons } from '@/components/content/share-buttons';
 import { StageTabs } from '@/components/content/stage-tabs';
 import { MonthGuideCta } from '@/components/content/month-guide-cta';
 import { ItemListJsonLd } from '@/components/content/structured-data';
+import { Breadcrumbs } from '@/components/content/breadcrumbs';
 import { pageMetadata } from '@/lib/seo';
 import { isLocale, LOCALES, t, type Locale, type TranslationKey } from '@/lib/i18n';
 import type { LifeStage } from '@/types';
@@ -63,6 +64,14 @@ export default async function StageChecklistPage({ params }: Props) {
         name={`${label}${s.checklist}`}
         path={`/checklists/${stage.id}`}
         items={items}
+      />
+      <Breadcrumbs
+        lang={locale}
+        trail={[
+          { name: t(locale, 'nav.home'), path: '/' },
+          { name: t(locale, 'nav.checklist'), path: '/checklists' },
+          { name: label, path: `/checklists/${stage.id}` },
+        ]}
       />
       <StageTabs active={stage.id} />
       <ContentPageHeader

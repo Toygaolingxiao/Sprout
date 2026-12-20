@@ -2,14 +2,28 @@ import { ImageResponse } from 'next/og';
 
 export const OG_SIZE = { width: 1200, height: 630 };
 
+export type OgLang = 'ja' | 'zh' | 'en';
+
+const FONT_FAMILY: Record<Exclude<OgLang, 'en'>, string> = {
+  ja: 'Noto Sans JP',
+  zh: 'Noto Sans SC',
+};
+
+const BADGE: Record<OgLang, string> = {
+  ja: '登録不要・無料チェックリスト',
+  zh: '无需注册・免费清单',
+  en: 'Free checklists, no sign-up',
+};
+
 /**
- * Fetch a subset of Noto Sans JP containing only the glyphs we render.
- * Returns null on any failure so the caller can fall back to Latin text
- * (rendering Japanese without a CJK font would produce tofu boxes).
+ * Fetch a subset of the locale's Noto Sans containing only the glyphs we
+ * render. Returns null on any failure so the caller can fall back to Latin
+ * text (rendering CJK without a CJK font would produce tofu boxes).
  */
-async function loadJapaneseFont(text: string): Promise<ArrayBuffer | null> {
+async function loadCjkFont(lang: Exclude<OgLang, 'en'>, text: string): Promise<ArrayBuffer | null> {
   try {
-    const cssUrl = `https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@700&text=${encodeURIComponent(text)}`;
+    const family = FONT_FAMILY[lang].replace(/ /g, '+');
+    const cssUrl = `https://fonts.googleapis.com/css2?family=${family}:wght@700&text=${encodeURIComponent(text)}`;
     const css = await (
       await fetch(cssUrl, {
         // Old UA makes Google Fonts serve TTF, which satori supports.
@@ -26,11 +40,22 @@ async function loadJapaneseFont(text: string): Promise<ArrayBuffer | null> {
   }
 }
 
-export async function makeOgImage(titleJa: string, subtitleJa: string) {
-  const fontText = `${titleJa}${subtitleJa}Sprout登録不要チェックリスト`;
-  const font = await loadJapaneseFont(fontText);
-  const title = font ? titleJa : 'Sprout';
-  const subtitle = font ? subtitleJa : 'Pregnancy & baby checklists - no sign-up';
+/**
+ * Localized OG image. `title`/`subtitle` are already in `lang`; for ja/zh a
+ * glyph-subset font is fetched and any failure falls back to the generic
+ * English card rather than tofu. English needs no webfont.
+ */
+export async function makeOgImage(title: string, subtitle: string, lang: OgLang = 'ja') {
+  const badge = BADGE[lang];
+  const font =
+    lang === 'en' ? null : await loadCjkFont(lang, `${title}${subtitle}${badge}Sprout`);
+  const useFallback = lang !== 'en' && !font;
+  const shownTitle = useFallback ? 'Sprout' : title;
+  const shownSubtitle = useFallback ? 'Pregnancy & baby checklists - no sign-up' : subtitle;
+  const shownBadge = useFallback ? BADGE.en : badge;
+  const fontFamily = font && lang !== 'en' ? FONT_FAMILY[lang] : 'sans-serif';
+  // Long localized titles (en/zh topic labels) shrink to stay inside the card.
+  const titleSize = shownTitle.length > 42 ? 52 : shownTitle.length > 26 ? 62 : 76;
 
   return new ImageResponse(
     (
@@ -43,7 +68,7 @@ export async function makeOgImage(titleJa: string, subtitleJa: string) {
           justifyContent: 'center',
           padding: '72px',
           background: 'linear-gradient(135deg, #eef7ea 0%, #d9edd2 55%, #bfe3b4 100%)',
-          fontFamily: font ? 'Noto Sans JP' : 'sans-serif',
+          fontFamily,
         }}
       >
         <div style={{ display: 'flex', alignItems: 'center', gap: 16, fontSize: 40, fontWeight: 700, color: '#2f6b2a' }}>
@@ -58,16 +83,16 @@ export async function makeOgImage(titleJa: string, subtitleJa: string) {
           style={{
             display: 'flex',
             marginTop: 36,
-            fontSize: 76,
+            fontSize: titleSize,
             fontWeight: 700,
             lineHeight: 1.25,
             color: '#1c3319',
           }}
         >
-          {title}
+          {shownTitle}
         </div>
         <div style={{ display: 'flex', marginTop: 28, fontSize: 38, color: '#46603f' }}>
-          {subtitle}
+          {shownSubtitle}
         </div>
         <div
           style={{
@@ -81,14 +106,14 @@ export async function makeOgImage(titleJa: string, subtitleJa: string) {
             alignSelf: 'flex-start',
           }}
         >
-          {font ? '登録不要・無料チェックリスト' : 'Free checklists, no sign-up'}
+          {shownBadge}
         </div>
       </div>
     ),
     {
       ...OG_SIZE,
       fonts: font
-        ? [{ name: 'Noto Sans JP', data: font, weight: 700 as const, style: 'normal' as const }]
+        ? [{ name: fontFamily, data: font, weight: 700 as const, style: 'normal' as const }]
         : undefined,
     },
   );

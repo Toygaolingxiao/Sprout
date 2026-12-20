@@ -1,11 +1,13 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { MONTHS, MONTH_MAP, templatesForMonth, localizeItems } from '@/lib/content';
+import { MONTHS, MONTH_MAP, MONTH_RELATED_TOPICS, templatesForMonth, localizeItems } from '@/lib/content';
 import { ChecklistItems } from '@/components/content/checklist-items';
 import { ContentPageHeader } from '@/components/content/content-page-header';
 import { ShareButtons } from '@/components/content/share-buttons';
 import { MonthNav } from '@/components/content/month-nav';
 import { ItemListJsonLd } from '@/components/content/structured-data';
+import { Breadcrumbs } from '@/components/content/breadcrumbs';
+import { RelatedTopics } from '@/components/content/related-topics';
 import { pageMetadata } from '@/lib/seo';
 import { isLocale, LOCALES, t, type Locale, type TranslationKey } from '@/lib/i18n';
 import { CalendarDays } from 'lucide-react';
@@ -84,6 +86,14 @@ export default async function MonthPage({ params }: Props) {
         path={`/months/${def.slug}`}
         items={items}
       />
+      <Breadcrumbs
+        lang={locale}
+        trail={[
+          { name: t(locale, 'nav.home'), path: '/' },
+          { name: t(locale, 'content.monthsTitle'), path: '/months' },
+          { name: label, path: `/months/${def.slug}` },
+        ]}
+      />
       <ContentPageHeader
         icon={<CalendarDays size={28} strokeWidth={2} aria-hidden="true" />}
         titleKey={`month.${def.slug}` as TranslationKey}
@@ -99,6 +109,7 @@ export default async function MonthPage({ params }: Props) {
       <div className="mt-5">
         <ShareButtons path={`/months/${def.slug}`} title={COPY[locale].share(label, items.length)} />
       </div>
+      <RelatedTopics lang={locale} slugs={MONTH_RELATED_TOPICS[def.slug] ?? []} />
       <div className="mt-5">
         <MonthNav slug={def.slug} />
       </div>

@@ -1,7 +1,10 @@
 /** Client-safe helpers (no template data import, keeps bundles small). */
 
+/** Canonical origin. Fallback is the production domain (not the Vercel
+ * preview domain) so a lost env var cannot drift canonical/hreflang/sitemap
+ * to the wrong host. Local dev only uses it for absolute SEO URLs. */
 export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL ?? 'https://sprout-rose.vercel.app'
+  process.env.NEXT_PUBLIC_SITE_URL ?? 'https://sprout.sommeatlas.com'
 ).replace(/\/$/, '');
 
 /** Anchor id for a single checklist item, e.g. #item-pregnancy-34 */

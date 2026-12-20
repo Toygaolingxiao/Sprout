@@ -1,0 +1,321 @@
+import type { Locale } from '@/lib/i18n/shared';
+import type { TopicSlug } from '@/lib/content-defs';
+
+/**
+ * FAQ pilot (docs/seo-plan.md §5): six high-intent topics, 4 questions each.
+ * Questions use search-word shapes (いつまで / いくら / どこで / 何が必要).
+ * Answers only restate facts already present in the topic's checklist items
+ * and intro — no new medical numbers. The same strings render visibly on the
+ * page and in FAQPage JSON-LD, so the two can never drift apart.
+ */
+export interface TopicFaq {
+  question: Record<Locale, string>;
+  answer: Record<Locale, string>;
+}
+
+export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
+  'postpartum-deadlines': [
+    {
+      question: {
+        ja: '出生届はいつまでに、どこへ出しますか？',
+        zh: '出生申报（出生届）要在几天内、去哪里办？',
+        en: 'By when, and where, do I file the birth registration?',
+      },
+      answer: {
+        ja: '出生日を含めて14日以内に、本籍地・届出人の所在地・出生地のいずれかの市区町村窓口へ提出します。病院で記入された出生証明書と母子健康手帳を持参してください。遅れると過料の対象になる場合があります。',
+        zh: '含出生日在内14天内，提交到本籍地、申报人所在地或出生地任一市区町村窗口。带上医院填写的出生证明书和母子健康手册。迟交可能被处以过料（罚款）。',
+        en: 'Within 14 days including the birth day, at the municipal office of the registered domicile, the filer\u2019s address, or the place of birth. Bring the birth certificate completed by the hospital and the maternal health handbook. Filing late can result in a fine.',
+      },
+    },
+    {
+      question: {
+        ja: '児童手当はいつまでに申請しますか？いくらもらえますか？',
+        zh: '儿童津贴（児童手当）要在几天内申请？能领多少？',
+        en: 'By when do I apply for child allowance, and how much is it?',
+      },
+      answer: {
+        ja: '出生翌日から15日以内の申請が原則で、遅れた月の分は原則受け取れません。金額は第1子・第2子で3歳未満が月15,000円、3歳から高校生年代までが月10,000円、第3子以降は月30,000円です。公務員は勤務先、それ以外は住民票のある市区町村へ申請します。',
+        zh: '原则上出生次日起15天内申请，迟交的月份原则上不补发。金额：第1、2个孩子3岁前每月15,000日元，3岁到高中生年龄每月10,000日元，第3个起每月30,000日元。公务员向单位申请，其他人向住民票所在市区町村申请。',
+        en: 'In principle within 15 days from the day after birth; months applied for late are generally not paid. For the first and second child it is \u00a515,000/month under age 3 and \u00a510,000/month from age 3 through high-school age; \u00a530,000/month from the third child. Public servants apply at work, others at their municipality of residence.',
+      },
+    },
+    {
+      question: {
+        ja: '赤ちゃんの健康保険はいつまでに加入しますか？',
+        zh: '宝宝的健康保险要在几天内加入？',
+        en: 'By when must the baby join health insurance?',
+      },
+      answer: {
+        ja: '国民健康保険の届出は原則14日以内、社会保険は出生後速やかに勤務先へ被扶養者（異動）届を出します。保険証がないと1か月健診などでいったん全額自己負担になる場合があります。',
+        zh: '国民健康保险原则上14天内申报；社会保险要在出生后尽快向单位提交被扶养者（异动）届。没有保险证的话，1个月健诊等可能先全额自付。',
+        en: 'National Health Insurance notification is in principle within 14 days; for employee insurance, file the dependent change form with your employer promptly after birth. Without coverage, visits such as the 1-month checkup may be charged in full upfront.',
+      },
+    },
+    {
+      question: {
+        ja: '外国籍の赤ちゃんの在留資格はいつまでに申請しますか？',
+        zh: '外国籍宝宝的在留资格要在几天内申请？',
+        en: 'By when do I apply for a foreign-national baby\u2019s status of residence?',
+      },
+      answer: {
+        ja: '出生後60日を超えて日本に住む場合は、出生日から30日以内に、住居地を管轄する地方出入国在留管理官署へ在留資格取得許可申請が必要です。「60日までは在留資格なしで滞在できる」と「申請は60日まででよい」は別です。',
+        zh: '出生后在日本居住超过60天的话，要在出生日起30天内向住所地管辖的入管申请在留资格取得许可。“60天内无在留资格可停留”和“60天内申请即可”是两回事。',
+        en: 'If the baby will stay in Japan beyond 60 days after birth, apply for permission to acquire status of residence within 30 days of birth at the regional immigration office for your address. Being allowed to stay 60 days without status is not the same as having 60 days to apply.',
+      },
+    },
+  ],
+  'satogaeri-delivery': [
+    {
+      question: {
+        ja: '里帰り出産の予約はいつから必要ですか？',
+        zh: '回老家分娩（里帰り）的预约要从什么时候开始？',
+        en: 'When should I book a satogaeri delivery?',
+      },
+      answer: {
+        ja: '分娩予約は妊娠8〜12週頃から問い合わせる施設もあり、里帰り枠の有無を早めに確認します。里帰り先の初診は妊娠32〜34週頃までが目安の施設が多いですが、施設により異なります。',
+        zh: '有些设施怀孕8～12周就开始接受分娩预约，要早确认有没有里帰り名额。里帰り先的初诊多以怀孕32～34周前为参考，但因设施而异。',
+        en: 'Some facilities take delivery bookings from around weeks 8\u201312, so check satogaeri slots early. The first visit at the satogaeri hospital is often by weeks 32\u201334, but this varies by facility.',
+      },
+    },
+    {
+      question: {
+        ja: '里帰り先には何を持っていきますか？',
+        zh: '去里帰り先要带什么？',
+        en: 'What do I bring to the satogaeri hospital?',
+      },
+      answer: {
+        ja: '紹介状（診療情報提供書）と母子健康手帳、検査結果を持参し、重複検査を避けます。健診記録を一か所にまとめておくと、里帰り先でも経過を正確に伝えられます。',
+        zh: '带介绍信（诊疗信息提供书）、母子健康手册和检查结果，避免重复检查。健诊记录汇总在一处，在里帰り先也能准确说明经过。',
+        en: 'Bring the referral letter (clinical information sheet), the maternal health handbook, and test results to avoid duplicate tests. Keeping checkup records in one place helps you explain your course accurately.',
+      },
+    },
+    {
+      question: {
+        ja: '妊婦健診の受診票は里帰り先でも使えますか？',
+        zh: '产检受诊票在里帰り先能用吗？',
+        en: 'Can I use prenatal checkup vouchers at the satogaeri hospital?',
+      },
+      answer: {
+        ja: '受診票は住民票のある自治体のもののため、県外ではいったん自費で払い、後から償還払いを申請する場合があります。上限・期限・必要書類は自治体により異なるため、領収書と明細を必ず保管してください。',
+        zh: '受诊票是住民票所在自治体发的，跨县时可能先自费、之后申请偿还支付。上限、期限与材料因自治体而异，务必保存收据和明细。',
+        en: 'Vouchers are issued by your municipality of residence, so outside the prefecture you may pay upfront and claim reimbursement later. Caps, deadlines, and required documents vary by municipality, so keep receipts and itemized statements.',
+      },
+    },
+    {
+      question: {
+        ja: '里帰りしない場合、産後のサポートはどこで受けられますか？',
+        zh: '不回老家的话，产后支援在哪里能得到？',
+        en: 'If I don\u2019t return home, where can I get postpartum support?',
+      },
+      answer: {
+        ja: '自治体の産後ケア事業（宿泊型・通所型・訪問型）で休息と授乳・育児相談を受けられます。対象時期・回数・自己負担・予約方法は自治体により異なるため、妊娠中に申請方法を確認しておきましょう。',
+        zh: '自治体的产后护理事业（住宿型、通所型、访问型）可提供休息与哺乳、育儿咨询。对象时期、次数、自付额与预约方式因自治体而异，孕期先确认申请方法。',
+        en: 'Municipal postpartum care programs (overnight, day-visit, and home-visit types) offer rest and feeding/childcare consultation. Eligibility periods, session counts, costs, and booking vary by municipality, so check how to apply during pregnancy.',
+      },
+    },
+  ],
+  'foreign-residents-japan': [
+    {
+      question: {
+        ja: '外国語版の母子健康手帳はどこでもらえますか？',
+        zh: '中文版母子健康手册在哪里领？',
+        en: 'Where do I get a foreign-language maternal health handbook?',
+      },
+      answer: {
+        ja: '中国語・英語などの外国語版母子健康手帳は自治体が交付します。妊娠届出のときに希望を伝えてください。対応言語や、通常の手帳と併せて交付されるかどうかは自治体により異なります。',
+        zh: '中文、英文等外国语版母子健康手册由自治体交付，妊娠届出（建档）时提出希望即可。对应语言、是否与普通版一起交付，因自治体而异。',
+        en: 'Municipalities issue foreign-language editions (Chinese, English, and others). Ask when you file the pregnancy notification. Available languages and whether it is issued alongside the standard handbook vary by municipality.',
+      },
+    },
+    {
+      question: {
+        ja: '赤ちゃんの在留資格はいつまでに、どこへ申請しますか？',
+        zh: '宝宝在留资格要在几天内、去哪里申请？',
+        en: 'By when, and where, do I apply for the baby\u2019s status of residence?',
+      },
+      answer: {
+        ja: '外国籍の子が出生後60日を超えて日本に住む場合は、出生日から30日以内に、住居地を管轄する地方出入国在留管理官署へ申請します。先に市区町村へ出生届（出生日を含め14日以内）を出し、必要書類をそろえてください。',
+        zh: '外国籍宝宝出生后在日本居住超过60天的话，要在出生日起30天内向住所地管辖的入管申请。先向市区町村提交出生申报（含出生日14天内），再备齐材料。',
+        en: 'If a foreign-national baby will stay beyond 60 days, apply within 30 days of birth at the regional immigration office for your address. First file the birth registration with your municipality (within 14 days including the birth day) and gather the required documents.',
+      },
+    },
+    {
+      question: {
+        ja: '子どもの国籍とパスポートはどこで確認しますか？',
+        zh: '孩子的国籍和护照在哪里确认？',
+        en: 'Where do I confirm the child\u2019s nationality and passport?',
+      },
+      answer: {
+        ja: '国籍は親の国籍国の法律で決まります。日本で生まれただけでは日本国籍にはなりません（父母のどちらかが日本国籍の場合を除く）。出生登録の期限と必要書類は国籍国の大使館・領事館で出産前に確認してください。',
+        zh: '国籍由父母国籍国的法律决定。仅在日本出生并不取得日本国籍（父母一方为日本国籍时除外）。出生登记的期限与材料请在分娩前向国籍国大使馆、领事馆确认。',
+        en: 'Nationality is determined by the law of the parents\u2019 country; being born in Japan alone does not confer Japanese nationality (unless a parent is Japanese). Check birth-registration deadlines and documents with your embassy or consulate before delivery.',
+      },
+    },
+    {
+      question: {
+        ja: '妊婦支援給付金はいくらですか？',
+        zh: '孕妇支援补助（妊婦支援給付金）是多少？',
+        en: 'How much is the pregnancy support grant?',
+      },
+      answer: {
+        ja: '妊娠時に5万円、出産後に子ども1人につき5万円です。単胎なら合計10万円になります。申請先は住民票のある市区町村で、申請期限は原則として起算日から2年間です。',
+        zh: '孕期5万日元，产后每个孩子5万日元，单胎合计10万日元。向住民票所在市区町村申请，期限原则上为起算日起2年内。',
+        en: '\u00a550,000 during pregnancy and \u00a550,000 per child after birth \u2014 \u00a5100,000 total for a single baby. Apply at your municipality of residence; the deadline is in principle two years from the reference date.',
+      },
+    },
+  ],
+  'vaccination-schedule': [
+    {
+      question: {
+        ja: '予防接種はいつから始まりますか？何を受けますか？',
+        zh: '宝宝疫苗从什么时候开始？打哪些？',
+        en: 'When does vaccination start, and which vaccines?',
+      },
+      answer: {
+        ja: '生後2か月から五種混合・肺炎球菌・B型肝炎・ロタウイルスの定期接種が始まります。自治体から届く接種券と予診票、母子健康手帳を持参してください。費用や予約方法は自治体・医療機関で確認しましょう。',
+        zh: '出生后2个月开始定期疫苗：五联、肺炎球菌、乙肝、轮状病毒。带上自治体寄来的接种券、预诊票和母子健康手册。费用与预约方式向自治体、医疗机构确认。',
+        en: 'Routine vaccination starts at 2 months: 5-in-1, pneumococcal, hepatitis B, and rotavirus. Bring the vouchers and pre-vaccination forms from your municipality and the maternal health handbook. Check costs and booking with your municipality and clinic.',
+      },
+    },
+    {
+      question: {
+        ja: 'ロタウイルスの初回はいつまでですか？',
+        zh: '轮状病毒首剂最晚什么时候打？',
+        en: 'By when must the first rotavirus dose be given?',
+      },
+      answer: {
+        ja: 'ロタウイルス初回は生後14週6日までで、過ぎると接種できません。期限のあるものから最優先で予約してください。',
+        zh: '轮状病毒首剂须在出生后14周6天前，过期无法补种。有期限的疫苗优先预约。',
+        en: 'The first rotavirus dose is due by 14 weeks 6 days of age and cannot be given after that. Book deadline vaccines first.',
+      },
+    },
+    {
+      question: {
+        ja: '接種後に熱が出たらどうしますか？',
+        zh: '打完疫苗发烧了怎么办？',
+        en: 'What if my baby gets a fever after vaccination?',
+      },
+      answer: {
+        ja: '接種部位の赤み・腫れや発熱は副反応として起こり得ます。元気で水分がとれ、接種時に説明された経過の範囲なら様子を見られます。ぐったりする、けいれん、発熱が続く場合は受診し、生後3か月未満で38℃以上の発熱は接種後でも速やかに相談・受診してください。',
+        zh: '接种部位红肿、发烧都可能是副反应。精神好、能喝水、在接种时说明的经过范围内可以观察。萎靡、抽搐、持续发烧要就医；出生后3个月内发烧38℃以上，即使在接种后也要尽快咨询、就医。',
+        en: 'Redness or swelling at the injection site and fever can occur as side effects. If your baby is well, drinking, and within the course explained at vaccination, you can watch and wait. Seek care for lethargy, convulsions, or persistent fever; a fever of 38\u00b0C or higher under 3 months needs prompt consultation even after vaccination.',
+      },
+    },
+    {
+      question: {
+        ja: '予防接種が遅れたら最初からやり直しですか？',
+        zh: '疫苗晚打了要从头重打吗？',
+        en: 'If vaccination is delayed, do we start over?',
+      },
+      answer: {
+        ja: '遅れても、すでに受けた分は有効で続きから再開できます。最初からやり直しにはなりません。ただしワクチンごとに接種できる年齢の上限や公費で受けられる期間があるため、母子健康手帳を持って早めに小児科・自治体へ相談してください。',
+        zh: '晚打也不用重来，已打的剂次有效，从后续继续。但每种疫苗有可接种年龄上限和公费期间，带母子健康手册尽早向儿科、自治体咨询。',
+        en: 'No \u2014 doses already given remain valid and you resume where you left off. But each vaccine has age limits and publicly funded periods, so consult your pediatrician or municipality early with the handbook.',
+      },
+    },
+  ],
+  'maternal-health-handbook': [
+    {
+      question: {
+        ja: '母子手帳はいつ、どこでもらえますか？',
+        zh: '母子手帐（建档）什么时候、在哪里领？',
+        en: 'When and where do I get the maternal health handbook?',
+      },
+      answer: {
+        ja: '産院で妊娠を確認し心拍が確認できたら、住所地の市区町村へ妊娠届出をして母子健康手帳と妊婦健診の受診票を受け取ります。時期は妊娠6〜10週頃が目安です。窓口・予約・面談の有無は自治体により異なるため事前に確認しましょう。',
+        zh: '在产院确认怀孕并看到胎心后，向住所地市区町村提交妊娠届出（建档），领取母子健康手册和产检受诊票，时间以怀孕6～10周左右为参考。窗口、预约、面谈因自治体而异，事先确认。',
+        en: 'Once a heartbeat is confirmed at your clinic, file a pregnancy notification with your municipality to receive the handbook and prenatal checkup vouchers, around weeks 6\u201310. Offices, appointments, and interviews vary by municipality, so check in advance.',
+      },
+    },
+    {
+      question: {
+        ja: '母子手帳の申請には何が必要ですか？',
+        zh: '领母子手帐需要带什么？',
+        en: 'What do I need to apply for the handbook?',
+      },
+      answer: {
+        ja: '産院でもらう妊娠届出書、本人確認書類、マイナンバーが分かるものを持参します。代理申請の可否は自治体により異なります。',
+        zh: '带产院给的妊娠届出书、本人确认证件、能确认个人编号（マイナンバー）的材料。能否代办因自治体而异。',
+        en: 'Bring the pregnancy notification form from your clinic, ID, and something showing your My Number. Whether a proxy can apply varies by municipality.',
+      },
+    },
+    {
+      question: {
+        ja: '外国語版（中国語版）の母子手帳はどう申請しますか？',
+        zh: '母子手帐中文版怎么申请？',
+        en: 'How do I apply for a foreign-language handbook?',
+      },
+      answer: {
+        ja: '外国語版母子健康手帳は自治体が交付します。妊娠届出のときに希望を伝えてください。すでに通常版を受け取った後でも、自治体によっては追加で交付できる場合があります。健診の記録をどちらの手帳に書くかは産院と自治体の両方で確認し、受診時は両方を持参すると確実です。',
+        zh: '外国语版母子健康手册由自治体交付，建档时提出希望即可。已领普通版后，有些自治体也能追加交付。健诊记录写在哪本上，向产院和自治体都确认，就诊时两本都带最稳妥。',
+        en: 'Municipalities issue foreign-language editions; ask when filing the pregnancy notification. Some municipalities can issue one later even after the standard edition. Confirm with both your clinic and municipality which handbook records go in, and bring both to visits.',
+      },
+    },
+    {
+      question: {
+        ja: '母子手帳をなくしたらどうしますか？',
+        zh: '母子手帐丢了怎么办？',
+        en: 'What if I lose the handbook?',
+      },
+      answer: {
+        ja: '交付した市区町村の窓口へ再交付の可否と手続きを相談してください。扱いは自治体により異なります。引っ越しや里帰りのときは、転入先・里帰り先で受診票がそのまま使えるか、交換や償還払いが必要かも事前に確認しましょう。',
+        zh: '向交付的市区町村窗口咨询能否再交付及手续，处理方式因自治体而异。搬家或回老家时，也事先确认受诊票在新住处、里帰り先能否直接使用，是否需要交换或偿还支付。',
+        en: 'Ask the issuing municipality about reissue; handling varies. When moving or returning home for birth, also check in advance whether vouchers work as-is at the new location or need exchange or reimbursement.',
+      },
+    },
+  ],
+  'trying-to-conceive': [
+    {
+      question: {
+        ja: '葉酸はいつから、1日にいくらとりますか？',
+        zh: '叶酸从什么时候开始吃？每天多少？',
+        en: 'When should I start folic acid, and how much per day?',
+      },
+      answer: {
+        ja: '厚生労働省は、妊娠を計画する方などに通常の食事に加えて葉酸1日400μgを勧めています。目安は妊娠1か月以上前から妊娠3か月までです。サプリ・強化食品からの葉酸には上限があり、18〜29歳は900μg/日、30〜64歳は1,000μg/日が目安です。',
+        zh: '厚生劳动省建议计划怀孕的人在日常饮食之外每天摄取叶酸400μg，参考时期为怀孕前1个月以上至怀孕3个月。补充剂与强化食品来源的叶酸有上限：18～29岁900μg/日、30～64岁1,000μg/日为参考。',
+        en: 'The Ministry of Health, Labour and Welfare recommends 400\u00b5g/day of folic acid on top of food for people planning pregnancy, from at least 1 month before to month 3 of pregnancy. Supplements and fortified foods have an upper limit: about 900\u00b5g/day at ages 18\u201329 and 1,000\u00b5g/day at 30\u201364.',
+      },
+    },
+    {
+      question: {
+        ja: '風疹の抗体はいつ確認しますか？接種後はいつから妊活できますか？',
+        zh: '风疹抗体什么时候确认？接种后多久能备孕？',
+        en: 'When do I check rubella antibodies, and when can we try after vaccination?',
+      },
+      answer: {
+        ja: '風疹ワクチンは生ワクチンのため妊娠中は接種できず、抗体確認は妊娠前に済ませる必要があります。抗体が低い場合は妊娠前に接種し、接種後2か月程度は夫婦で避妊期間を確保するのが目安です。夫も同じ時期に検査しましょう。',
+        zh: '风疹疫苗是活疫苗，孕期不能接种，抗体要在怀孕前确认。抗体低的话孕前接种，接种后约2个月避孕期为参考。丈夫也应在同一时期检查。',
+        en: 'The rubella vaccine is live and cannot be given during pregnancy, so check antibodies beforehand. If low, vaccinate before pregnancy and allow about 2 months of contraception afterward. Partners should be tested at the same time.',
+      },
+    },
+    {
+      question: {
+        ja: 'ブライダルチェックはいくらかかりますか？',
+        zh: '婚前检查（ブライダルチェック）要多少钱？',
+        en: 'How much does a preconception (bridal) check cost?',
+      },
+      answer: {
+        ja: '自費が中心で、女性1〜3万円、男性5,000〜1.5万円程度が目安です。施設と項目で大きく変わります。自治体の妊活・ブライダルチェック助成がある場合もあるため、予約前に市区町村の案内を確認しましょう。',
+        zh: '以自费为主，女性约1～3万日元、男性约5,000～1.5万日元为参考，因设施与项目差异很大。有些自治体有备孕、婚前检查补助，预约前确认市区町村的说明。',
+        en: 'Mostly self-paid: roughly \u00a510,000\u201330,000 for women and \u00a55,000\u201315,000 for men, varying greatly by facility and test items. Some municipalities subsidize fertility/preconception checks, so check local guidance before booking.',
+      },
+    },
+    {
+      question: {
+        ja: '妊娠しない場合、いつ受診すればよいですか？',
+        zh: '一直怀不上，什么时候去就诊？',
+        en: 'When should we seek care if pregnancy doesn\u2019t happen?',
+      },
+      answer: {
+        ja: '避妊せず定期的に性生活があっても12か月妊娠しない場合は、夫婦で受診・検査を検討します。女性が35歳以上の場合は6か月程度が目安です。月経が極端に不規則、強い月経痛がある場合は時期を待たず相談してください。本ページは一般的な情報であり、診断ではありません。',
+        zh: '未避孕且有规律性生活12个月未怀孕时，夫妻一起考虑就诊、检查。女性35岁以上以6个月左右为参考。月经极不规律、痛经强烈时不要等，尽早咨询。本页为一般信息，不是诊断。',
+        en: 'If pregnancy does not occur after 12 months of regular unprotected intercourse, consider consultation and testing as a couple; about 6 months is the guide when the woman is 35 or older. With very irregular periods or severe menstrual pain, consult without waiting. This page is general information, not a diagnosis.',
+      },
+    },
+  ],
+};
+
+export function faqsForTopic(slug: TopicSlug, lang: Locale): { question: string; answer: string }[] {
+  return (TOPIC_FAQS[slug] ?? []).map((f) => ({ question: f.question[lang], answer: f.answer[lang] }));
+}

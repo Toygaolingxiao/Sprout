@@ -532,6 +532,48 @@ export const TOPIC_MAP = Object.fromEntries(TOPICS.map((t) => [t.slug, t])) as R
 >;
 
 /**
+ * Curated related-topic links (internal linking by search intent, not the
+ * full 18-topic list). Each topic links to 5 neighbours in its cluster
+ * (docs/seo-plan.md §3.1): deadline cluster, pregnancy-progress cluster,
+ * postpartum/childcare cluster, entry funnel. Anchor text is the target
+ * page's own search-word title (topic.* i18n label), never 「こちら」.
+ */
+export const RELATED_TOPICS: Record<TopicSlug, TopicSlug[]> = {
+  'danger-signs': ['early-pregnancy-symptoms', 'morning-sickness', 'vaccination-schedule', 'hospital-bag', 'painless-delivery'],
+  'procedures-money': ['postpartum-deadlines', 'childbirth-cost', 'maternal-health-handbook', 'foreign-residents-japan', 'parental-leave'],
+  shopping: ['hospital-bag', 'childbirth-cost', 'nursery-application', 'satogaeri-delivery', 'danger-signs'],
+  'early-pregnancy-symptoms': ['morning-sickness', 'maternal-health-handbook', 'danger-signs', 'trying-to-conceive', 'procedures-money'],
+  'morning-sickness': ['early-pregnancy-symptoms', 'maternal-health-handbook', 'danger-signs', 'parental-leave', 'shopping'],
+  'maternal-health-handbook': ['foreign-residents-japan', 'early-pregnancy-symptoms', 'procedures-money', 'satogaeri-delivery', 'childbirth-cost'],
+  'hospital-bag': ['satogaeri-delivery', 'shopping', 'painless-delivery', 'postpartum-deadlines', 'danger-signs'],
+  'painless-delivery': ['childbirth-cost', 'hospital-bag', 'satogaeri-delivery', 'danger-signs', 'parental-leave'],
+  'parental-leave': ['nursery-application', 'nursery-application-timing', 'childbirth-cost', 'procedures-money', 'postpartum-deadlines'],
+  'childbirth-cost': ['procedures-money', 'postpartum-deadlines', 'painless-delivery', 'parental-leave', 'foreign-residents-japan'],
+  'nursery-application': ['nursery-application-timing', 'parental-leave', 'weaning-food', 'vaccination-schedule', 'shopping'],
+  'nursery-application-timing': ['nursery-application', 'parental-leave', 'postpartum-deadlines', 'weaning-food', 'procedures-money'],
+  'postpartum-deadlines': ['foreign-residents-japan', 'procedures-money', 'childbirth-cost', 'satogaeri-delivery', 'vaccination-schedule'],
+  'satogaeri-delivery': ['hospital-bag', 'postpartum-deadlines', 'maternal-health-handbook', 'painless-delivery', 'childbirth-cost'],
+  'foreign-residents-japan': ['postpartum-deadlines', 'maternal-health-handbook', 'procedures-money', 'childbirth-cost', 'vaccination-schedule'],
+  'vaccination-schedule': ['weaning-food', 'danger-signs', 'postpartum-deadlines', 'nursery-application', 'foreign-residents-japan'],
+  'trying-to-conceive': ['early-pregnancy-symptoms', 'maternal-health-handbook', 'danger-signs', 'procedures-money', 'childbirth-cost'],
+  'weaning-food': ['vaccination-schedule', 'nursery-application', 'danger-signs', 'shopping', 'nursery-application-timing'],
+};
+
+/** Related topics shown at the foot of each month page (4–5, intent-matched). */
+export const MONTH_RELATED_TOPICS: Record<string, TopicSlug[]> = {
+  'pregnancy-1': ['early-pregnancy-symptoms', 'morning-sickness', 'maternal-health-handbook', 'danger-signs', 'trying-to-conceive'],
+  'pregnancy-3': ['maternal-health-handbook', 'morning-sickness', 'foreign-residents-japan', 'procedures-money', 'danger-signs'],
+  'pregnancy-4': ['painless-delivery', 'satogaeri-delivery', 'childbirth-cost', 'procedures-money', 'danger-signs'],
+  'pregnancy-5': ['parental-leave', 'shopping', 'nursery-application', 'childbirth-cost', 'satogaeri-delivery'],
+  'pregnancy-6': ['shopping', 'nursery-application-timing', 'parental-leave', 'danger-signs', 'hospital-bag'],
+  'pregnancy-7': ['hospital-bag', 'shopping', 'childbirth-cost', 'danger-signs', 'satogaeri-delivery'],
+  'pregnancy-8': ['hospital-bag', 'satogaeri-delivery', 'painless-delivery', 'danger-signs', 'postpartum-deadlines'],
+  'pregnancy-9': ['hospital-bag', 'postpartum-deadlines', 'shopping', 'danger-signs', 'parental-leave'],
+  'pregnancy-10': ['hospital-bag', 'danger-signs', 'postpartum-deadlines', 'foreign-residents-japan', 'painless-delivery'],
+  'postpartum-1': ['postpartum-deadlines', 'foreign-residents-japan', 'vaccination-schedule', 'procedures-money', 'danger-signs'],
+};
+
+/**
  * Current month slug for a due date relative to today, or null when outside
  * the covered range (before pregnancy / after postpartum month 1).
  */

@@ -55,3 +55,29 @@ export function FaqJsonLd({ entries }: { entries: { question: string; answer: st
     />
   );
 }
+
+/** BreadcrumbList structured data; trail must mirror the visible breadcrumb. */
+export function BreadcrumbJsonLd({
+  lang,
+  trail,
+}: {
+  lang: Locale;
+  trail: { name: string; path: string }[];
+}) {
+  const data = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: trail.map((item, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: item.name,
+      item: `${SITE_URL}${localePath(lang, item.path)}`,
+    })),
+  };
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, '\\u003c') }}
+    />
+  );
+}
