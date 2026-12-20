@@ -1,6 +1,14 @@
-export const APP_VERSION = '1.27.0';
+export const APP_VERSION = '1.28.0';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.28.0',
+    date: '2026-12-21',
+    items: [
+      'テーマ別ページに3:4縦型シェアカード（1080×1440）を追加：/{言語}/topics/{テーマ}/share-card でタイトルとチェック項目の画像を生成します（リンク・QRコードなし）',
+      '推廣用原稿を docs/promotion/ に整備：小紅書（小红书）向け図文6本、note記事2本、X投稿10本、自治体・育児ブログ向け掲載依頼メール雛形。いずれも下書きのみで未公開・未送信です',
+    ],
+  },
   {
     version: '1.27.0',
     date: '2026-12-21',

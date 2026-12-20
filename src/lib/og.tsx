@@ -118,3 +118,98 @@ export async function makeOgImage(title: string, subtitle: string, lang: OgLang 
     },
   );
 }
+
+export const SHARE_CARD_SIZE = { width: 1080, height: 1440 };
+
+const SHARE_FOOTER: Record<OgLang, string> = {
+  ja: 'Sprout チェックリスト・2026年12月確認',
+  zh: 'Sprout 整理清单・2026年12月确认',
+  en: 'Sprout checklist - confirmed Dec 2026',
+};
+
+/**
+ * 3:4 vertical share card (1080x1440) for social posting素材 (e.g. Xiaohongshu
+ * covers). Self-contained: title + checklist lines + source-date footer.
+ * Deliberately no URL, QR code, or contact info (platform anti-引流 rules,
+ * docs/seo-plan.md §6.1). Font-subset failure falls back to English text.
+ */
+export async function makeShareCardImage(title: string, lines: string[], lang: OgLang) {
+  const footer = SHARE_FOOTER[lang];
+  const font =
+    lang === 'en'
+      ? null
+      : await loadCjkFont(lang, `${title}${lines.join('')}${footer}Sprout`);
+  const useFallback = lang !== 'en' && !font;
+  const shownTitle = useFallback ? 'Sprout checklist' : title;
+  const shownLines = useFallback ? ['Pregnancy & baby checklists', 'No sign-up'] : lines;
+  const shownFooter = useFallback ? SHARE_FOOTER.en : footer;
+  const fontFamily = font && lang !== 'en' ? FONT_FAMILY[lang] : 'sans-serif';
+  const titleSize = shownTitle.length > 30 ? 58 : shownTitle.length > 18 ? 68 : 80;
+
+  return new ImageResponse(
+    (
+      <div
+        style={{
+          width: '100%',
+          height: '100%',
+          display: 'flex',
+          flexDirection: 'column',
+          padding: '84px 76px',
+          background: 'linear-gradient(160deg, #eef7ea 0%, #d9edd2 55%, #bfe3b4 100%)',
+          fontFamily,
+        }}
+      >
+        <div style={{ display: 'flex', alignItems: 'center', gap: 16, fontSize: 42, fontWeight: 700, color: '#2f6b2a' }}>
+          <svg width="54" height="54" viewBox="0 0 100 100">
+            <path d="M50 54 C50 40 41 29 25 27 C25 43 34 54 50 54 Z" fill="#57a639" />
+            <path d="M50 48 C50 32 59 20 76 18 C76 35 66 48 50 48 Z" fill="#2f7d32" />
+            <path d="M50 86 L50 52" stroke="#2f7d32" strokeWidth="7" strokeLinecap="round" fill="none" />
+          </svg>
+          Sprout
+        </div>
+        <div
+          style={{
+            display: 'flex',
+            marginTop: 56,
+            fontSize: titleSize,
+            fontWeight: 700,
+            lineHeight: 1.3,
+            color: '#1c3319',
+          }}
+        >
+          {shownTitle}
+        </div>
+        <div style={{ display: 'flex', flexDirection: 'column', marginTop: 64, gap: 34 }}>
+          {shownLines.map((line) => (
+            <div key={line} style={{ display: 'flex', alignItems: 'flex-start', gap: 22 }}>
+              <div
+                style={{
+                  display: 'flex',
+                  width: 34,
+                  height: 34,
+                  marginTop: 10,
+                  border: '4px solid #3d8b37',
+                  borderRadius: 9,
+                  flexShrink: 0,
+                }}
+              />
+              <div style={{ display: 'flex', fontSize: 42, lineHeight: 1.45, color: '#243d20' }}>
+                {line}
+              </div>
+            </div>
+          ))}
+        </div>
+        <div style={{ display: 'flex', marginTop: 'auto', fontSize: 30, color: '#46603f' }}>
+          {shownFooter}
+        </div>
+      </div>
+    ),
+    {
+      ...SHARE_CARD_SIZE,
+      headers: { 'X-Robots-Tag': 'noindex' },
+      fonts: font
+        ? [{ name: fontFamily, data: font, weight: 700 as const, style: 'normal' as const }]
+        : undefined,
+    },
+  );
+}
