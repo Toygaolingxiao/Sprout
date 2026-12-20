@@ -8,8 +8,14 @@ import { test, expect, type Page } from '@playwright/test';
 const NEW_TOPICS: { slug: string; count: number; jaTitle: RegExp }[] = [
   { slug: 'early-pregnancy-symptoms', count: 9, jaTitle: /妊娠初期の症状/ },
   { slug: 'morning-sickness', count: 7, jaTitle: /つわり対策/ },
-  { slug: 'maternal-health-handbook', count: 8, jaTitle: /母子手帳のもらい方/ },
+  { slug: 'maternal-health-handbook', count: 9, jaTitle: /母子手帳のもらい方/ },
   { slug: 'nursery-application-timing', count: 6, jaTitle: /保育園申込の時期/ },
+  { slug: 'postpartum-deadlines', count: 8, jaTitle: /産後手続き期限カレンダー/ },
+  { slug: 'satogaeri-delivery', count: 11, jaTitle: /里帰り出産スケジュール/ },
+  { slug: 'foreign-residents-japan', count: 10, jaTitle: /在日外国人/ },
+  { slug: 'vaccination-schedule', count: 10, jaTitle: /予防接種スケジュール/ },
+  { slug: 'trying-to-conceive', count: 11, jaTitle: /妊活チェックリスト/ },
+  { slug: 'weaning-food', count: 7, jaTitle: /離乳食はいつから/ },
 ];
 
 /** YYYY-MM-DD in Asia/Tokyo, offset by whole days (browser TZ is JST). */
@@ -63,11 +69,11 @@ test.describe('新しい検索テーマページ', () => {
     expect(ids[1]).toBe('item-pregnancy-34');
   });
 
-  test('サイトマップに新テーマが三言語分入り99ページ', async ({ request }) => {
+  test('サイトマップに新テーマが三言語分入り117ページ', async ({ request }) => {
     const res = await request.get('/sitemap.xml');
     expect(res.status()).toBe(200);
     const xml = await res.text();
-    expect((xml.match(/<loc>/g) ?? []).length).toBe(99);
+    expect((xml.match(/<loc>/g) ?? []).length).toBe(117);
     for (const topic of NEW_TOPICS) {
       for (const lang of ['ja', 'zh', 'en']) {
         expect(xml).toContain(`/${lang}/topics/${topic.slug}`);

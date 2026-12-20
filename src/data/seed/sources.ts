@@ -28,6 +28,7 @@ const ORGS = {
   fsc: { ja: '食品安全委員会', zh: '食品安全委员会', en: 'Food Safety Commission of Japan' },
   maff: { ja: '農林水産省', zh: '农林水产省', en: 'Ministry of Agriculture, Forestry and Fisheries' },
   municipal: { ja: 'お住まいの市区町村の案内', zh: '居住地市区町村的说明', en: 'your municipality’s guidance' },
+  isa: { ja: '出入国在留管理庁', zh: '出入国在留管理厅', en: 'Immigration Services Agency of Japan' },
 } as const;
 
 type OrgKey = keyof typeof ORGS;
@@ -122,6 +123,15 @@ const ITEM_SOURCES: Record<string, OrgKey[]> = {
   'childcare-30': ['caa', 'cfa'],
   'childcare-31': ['cfa'],
   'childcare-33': ['cfa', 'jpa'],
+  'prenatal_care-30': ['mhlw', 'cfa'],
+  'pregnancy-77': ['cfa', 'municipal'],
+  'pregnancy-78': ['cfa', 'municipal'],
+  'postpartum-31': ['isa', 'municipal'],
+  'postpartum-32': ['isa', 'municipal'],
+  'childcare-34': ['mhlw', 'jpa'],
+  'childcare-35': ['mhlw', 'jpa', 'municipal'],
+  'childcare-36': ['cfa', 'mhlw'],
+  'childcare-37': ['cfa', 'municipal'],
 };
 
 /** Localized source line for an item, or null when it has none here. */

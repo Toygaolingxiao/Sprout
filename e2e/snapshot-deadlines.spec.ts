@@ -136,19 +136,20 @@ test.describe('期限カレンダー書き出し', () => {
 
     const [download] = await Promise.all([
       page.waitForEvent('download'),
-      page.getByRole('button', { name: /選択した7件をまとめて書き出す/ }).click(),
+      page.getByRole('button', { name: /選択した8件をまとめて書き出す/ }).click(),
     ]);
     expect(download.suggestedFilename()).toBe('sprout-deadlines.ics');
     const path = await download.path();
     const ics = readFileSync(path ?? '', 'utf8');
     expect(ics).toContain('BEGIN:VCALENDAR');
-    expect(ics.match(/BEGIN:VEVENT/g)).toHaveLength(7);
+    expect(ics.match(/BEGIN:VEVENT/g)).toHaveLength(8);
     // All-day floating dates, no timezone suffix.
     expect(ics).toContain('DTSTART;VALUE=DATE:20270314');
     expect(ics).toContain('DTEND;VALUE=DATE:20270315');
     expect(ics).toContain('DTSTART;VALUE=DATE:20270316');
     expect(ics).toContain('DTSTART;VALUE=DATE:20270207');
     expect(ics).toContain('DTSTART;VALUE=DATE:20270613');
+    expect(ics).toContain('DTSTART;VALUE=DATE:20270331'); // 在留資格取得 due+30
     expect(ics).toContain('DTSTART;VALUE=DATE:20290104');
     expect(ics).toContain('DTSTART;VALUE=DATE:20290302');
     // Reminders: 7 days before at 09:00 local = -P6DT15H from midnight.

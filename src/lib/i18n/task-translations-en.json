@@ -144,6 +144,11 @@
       "title": "Decide on mental-health care and where to seek support while trying to conceive",
       "description": "Decide rest rules and who to contact before things become overwhelming",
       "tips": "• Months without pregnancy can bring self-blame and friction, so mental preparation is part of trying to conceive\n• Protect sleep, meals, exercise, and time off work, and agree days outside the fertile window with no trying talk\n• Write down support options in advance: gynecologist, municipal health center or child and family center, and regular doctor\n• If low mood or insomnia lasts over 2 weeks or disrupts daily life, consult a medical facility early\n• In an emergency, such as strong urges to harm yourself, seek emergency help or someone nearby without waiting\n• The husband agrees in advance to listen without judging and to make clinic or consultation calls on her behalf"
+    },
+    "30": {
+      "title": "Get folate from food and check the supplement upper limit",
+      "description": "Add folate-rich foods to daily meals and keep supplements plus fortified foods under the upper limit.",
+      "tips": "- Work folate-rich foods into daily meals: spinach, broccoli, edamame, asparagus, natto, strawberries\n- People planning pregnancy are advised to take 400µg/day of folic acid from supplements on top of food (from at least 1 month before to month 3 of pregnancy)\n- Folic acid from supplements and fortified foods has an upper limit: 900µg/day at ages 18-29 and 1,000µg/day at 30-64. Add up labels before stacking products\n- Folate naturally in food has no set upper limit; you do not need to cover the 400µg from food alone\n- Liver is rich in folate but also very high in vitamin A, so watch frequency and amount when pregnancy is possible\n- With a chronic condition, medication, or a previous neural tube defect pregnancy, ask a doctor about the amount instead of deciding alone"
     }
   },
   "pregnancy": {
@@ -526,6 +531,16 @@
       "title": "Deciding when to apply for nursery (April entry, mid-year entry, age 0 vs 1)",
       "description": "April entry applications open the previous autumn; mid-year entry depends on vacancies. Work back from the birth month and return-to-work date, and confirm deadlines with your municipality.",
       "tips": "• Licensed nursery applications for April entry usually open around October–December of the previous year, with results around January–February. Exact periods vary by municipality — check the enrollment guide\n• Classes are set by age on April 1 of the entry year. Depending on the birth month, you choose between the 0-year-old class and waiting for the 1-year-old class the next year\n• The 1-year-old class tends to draw concentrated applications, while age-0 entry means cutting parental leave shorter. Ease of entry differs greatly by municipality and nursery — ask the desk about recent years\n• Mid-year entry (May onward) is only possible when a vacancy opens, and application deadlines are set by each municipality. Vacancies change monthly, so consult early, working back from your hoped-for month\n• If your due date falls near the application period, whether you can apply before birth also varies by municipality — ask during pregnancy\n• Since April 2025, parental-leave extension benefits are checked more strictly; applications aimed at being rejected no longer qualify. Always keep copies of your application\n• Decide timing together, alongside the return-to-work date, settling-in period, and your employer's leave application deadline"
+    },
+    "77": {
+      "title": "Arrange postpartum support during pregnancy if not returning to family",
+      "description": "Set up postpartum care, housework help, and backup people during pregnancy when family help is not available.",
+      "tips": "- Municipal postpartum care (stay, day, or home-visit types) varies by municipality in timing, sessions, cost, and booking; check how to apply during pregnancy\n- Try and register housekeeping help, meal delivery, or online groceries during pregnancy so the first two weeks are covered\n- Fix the partner's leave dates and night-duty split with concrete dates before the birth\n- Family support and temporary childcare often need advance registration; register early, especially with an older child\n- List who to call right after discharge (hospital, municipal public health nurse, midwife visits) and post it somewhere visible\n- Do not endure physical or emotional warning signs; contact the hospital or municipality without waiting for the 2-week checkup"
+    },
+    "78": {
+      "title": "Ask for a foreign-language maternal health handbook at registration",
+      "description": "Foreign-language editions (Chinese, English, etc.) are issued by municipalities; ask when filing the pregnancy notification.",
+      "tips": "- Many municipalities issue a foreign-language maternal health handbook (Chinese, English, etc., often with Japanese alongside) on request at pregnancy registration\n- Available languages and whether it supplements or replaces the standard handbook vary by municipality, so ask at the desk\n- Even after receiving the standard edition, some municipalities can issue a foreign-language edition additionally; ask the maternal health desk\n- Confirm with both the clinic and the municipality which handbook records go in, and bring both to visits to be safe\n- Prenatal checkup vouchers are issued separately even with a foreign-language handbook; voucher use and subsidy amounts vary by municipality\n- If lost, ask the issuing municipality about reissue; handling varies by municipality"
     }
   },
   "postpartum": {
@@ -678,6 +693,16 @@
       "title": "Apply for your baby's My Number card",
       "description": "Check how to apply, including expedited issuance with birth registration.",
       "tips": "- A My Number card may be requested through expedited issuance at the same time as birth registration.\n- Under age one there is no photo, first issuance is free, and mailing takes about one week as a guide.\n- If you did not apply at the same time, apply later using the form enclosed with the personal number notice.\n- Later expedited issuance may require the baby and a legal representative to visit in person.\n- When the card arrives, check My Number insurance registration after health insurance enrollment.\n- Parents keep the PIN safely and record the card expiry and renewal timing.\n- If the father files the birth registration, he asks the counter about simultaneous application and completes it.\n- Source: Ministry of Internal Affairs and Communications and municipal guidance, checked December 2026. Procedures vary by municipality."
+    },
+    "31": {
+      "title": "Apply for the baby's status of residence (foreign nationals, within 30 days)",
+      "description": "If a foreign-national baby will stay in Japan beyond 60 days, apply to immigration within 30 days of birth.",
+      "tips": "- A foreign-national child born in Japan who will stay beyond 60 days after birth needs an application for permission to acquire status of residence within 30 days of birth\n- Being allowed to stay up to 60 days without status is not the same as having 60 days to apply; the application deadline is 30 days\n- File the birth registration with the municipality first (within 14 days including the birth day) and prepare documents such as the birth registration certificate and residence record\n- Apply in principle at the regional immigration office for your address; confirm required documents and procedures with immigration in advance\n- The status granted depends on the parents' status and support situation; even with a permanent-resident parent, the child's status is not automatic\n- If circumstances may miss the deadline, consult immigration before it passes; do not just leave it"
+    },
+    "32": {
+      "title": "Confirm the child's nationality and passport with the embassy or consulate",
+      "description": "Nationality, birth registration, and passport issuance follow the parents' home-country rules; check deadlines and documents early.",
+      "tips": "- A child's nationality is determined by the parents' home-country law; being born in Japan alone does not grant Japanese nationality (unless a parent is Japanese)\n- Some countries set a deadline for birth registration at the embassy or consulate; check the deadline and documents before the birth\n- Passport issuance needs documents such as a birth certificate and parents' ID, and processing time varies by country\n- Japan's status-of-residence application (within 30 days) and home-country birth registration/passport are separate procedures; run both in parallel\n- For international couples where dual nationality is possible, confirm future nationality-choice rules with the embassy/consulate and municipality\n- Documents may need translation or authentication, so allow days for translation in the plan"
     }
   },
   "childcare": {
@@ -840,6 +865,26 @@
       "title": "Decide settling-in care and roles right after returning to work",
       "description": "Plan the nursery settling-in period and concrete morning and pickup roles at home.",
       "tips": "- Settling-in length varies by nursery and child; allow about 1-2 weeks and start before your return date\n- Assign drop-off and pickup by weekday, and fix the routine with night-before preparation\n- Share the pickup order and workplace contact wording for fever calls in advance\n- Confirm sick-child care, family support, and grandparent options before returning\n- Keep housework to a minimum at first, and consider delivery or housekeeping help within budget\n- Both parents should be able to leave early or take leave in turns; brief workplaces and keep reviewing the rota"
+    },
+    "33": {
+      "title": "Know vaccine side effects and when to seek care",
+      "description": "Swelling at the injection site and fever can occur; learn the signs that need prompt care first.",
+      "tips": "- Redness, swelling, lumps at the injection site, and fever can occur as side effects; timing and duration vary by vaccine\n- If the baby is alert, drinking, and within the course explained at vaccination, watching at home is reasonable; use fever medicine per age and prescription instructions\n- Seek care for lethargy, convulsions, persistent fever, severe rash, or spreading swelling\n- A fever of 38°C or higher under 3 months of age needs prompt consultation even after vaccination; it is not necessarily vaccine-related\n- Call 119 for difficulty breathing, poor color, or altered consciousness\n- Stay near the clinic for the explained period after vaccination in case of a severe allergic reaction"
+    },
+    "34": {
+      "title": "If vaccination is delayed, combined, or vouchers are lost",
+      "description": "Delays do not mean starting over; consult the pediatrician or municipality with the handbook.",
+      "tips": "- Even if delayed, doses already given remain valid and the series resumes from there; there is no restart\n- Each vaccine has age limits and public-funding periods; consult early with the maternal health handbook\n- The first rotavirus dose is due by 14 weeks 6 days of age and cannot be given after; prioritize deadline vaccines\n- Combined (same-day) vaccination helps keep timing and reduces visits; the doctor decides combinations based on history and condition\n- If vouchers or screening forms are lost, ask the issuing municipality about reissue; handling varies by municipality\n- When moving, check whether the new municipality requires exchanging vouchers; records carry over via the handbook"
+    },
+    "35": {
+      "title": "Weaning food by month and foods to avoid",
+      "description": "Texture and frequency progress step by step with age and eating skills; learn foods to avoid first.",
+      "tips": "- At 5-6 months, smooth puree once a day; at 7-8 months, tongue-mashable texture twice a day as a guide\n- At 9-11 months, gum-mashable texture three times a day; at 12-18 months, toward gum-chewable texture, watching eating skills\n- Age is a guide and pace varies; do not force the next stage against eating skills and condition\n- No honey under 12 months; cut round foods such as cherry tomatoes and grapes to prevent choking\n- Avoid salty, sugary, and strongly spiced seasoning; take the baby's portion before seasoning adult food\n- Try new foods in small amounts on a weekday morning when well and record reactions; call 119 for severe symptoms"
+    },
+    "36": {
+      "title": "When weaning food is refused or stalls",
+      "description": "Refusal phases are common; adjust texture, amount, and setting, and consult about worrying signs.",
+      "tips": "- Appetite varies day to day; a day below the age guide amount is not immediately a problem\n- Try changing one condition at a time: texture mismatch, too much volume, or a sleepy/not-hungry time of day\n- The milk-to-food balance shifts with age; check weight gain at health checkups\n- Forcing food or scolding at meals reduces appetite, so keep meals short and end them calmly\n- Consult a pediatrician or municipal desk if weight is not increasing, swallowing is hard, choking is frequent, or development worries you\n- Municipal weaning classes and nutrition consultations let you see real textures; schedules and sign-up vary by municipality"
     }
   }
 }

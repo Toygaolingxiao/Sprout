@@ -94,6 +94,22 @@ export const DEADLINES: readonly DeadlineDef[] = [
     },
   },
   {
+    itemId: 'postpartum-31',
+    // 外国籍の子が60日を超えて滞在する場合、出生日から30日以内
+    dateForDueDate: (due) => addDaysToDate(due, 30),
+    reminderLeadDays: [14, 3],
+    label: {
+      ja: '赤ちゃんの在留資格取得申請期限（外国籍・出生から30日以内）',
+      zh: '宝宝在留资格取得申请期限（外国籍·出生后30天内）',
+      en: "Baby's status of residence application deadline (foreign nationals, within 30 days of birth)",
+    },
+    basis: {
+      ja: '外国籍の子が出生後60日を超えて日本に滞在する場合は、出生日から30日以内に在留資格取得許可申請が必要です。該当しない家庭は対象外です。',
+      zh: '外国籍宝宝出生后在日本停留超过60天时，须在出生日起30天内申请在留资格取得许可。不适用的家庭无需此项。',
+      en: 'A foreign-national child staying in Japan beyond 60 days after birth needs the status-of-residence application within 30 days of birth. Not applicable to other families.',
+    },
+  },
+  {
     itemId: 'childcare-1',
     // ロタウイルス初回は生後14週6日まで = 出生日+104日
     dateForDueDate: (due) => addDaysToDate(due, 104),

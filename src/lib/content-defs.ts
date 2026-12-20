@@ -1,6 +1,6 @@
 /**
  * Client-safe content definitions (month/topic metadata + date helpers).
- * Split from lib/content.ts so client components don't bundle the 167-item
+ * Split from lib/content.ts so client components don't bundle the 176-item
  * template dataset or the trilingual task dictionaries.
  */
 
@@ -137,7 +137,13 @@ export type TopicSlug =
   | 'parental-leave'
   | 'childbirth-cost'
   | 'nursery-application'
-  | 'nursery-application-timing';
+  | 'nursery-application-timing'
+  | 'postpartum-deadlines'
+  | 'satogaeri-delivery'
+  | 'foreign-residents-japan'
+  | 'vaccination-schedule'
+  | 'trying-to-conceive'
+  | 'weaning-food';
 
 export interface TopicDef {
   slug: TopicSlug;
@@ -223,12 +229,12 @@ export const TOPICS: TopicDef[] = [
   },
   {
     slug: 'maternal-health-handbook',
-    labelJa: '母子手帳のもらい方（妊娠届出・受診票・紛失時）',
+    labelJa: '母子手帳のもらい方（妊娠届出・受診票・外国語版・紛失時）',
     introJa:
       '産院で妊娠を確認し心拍が確認できたら、住所地の市区町村へ妊娠届出をして母子健康手帳と妊婦健診の受診票を受け取ります。時期は妊娠6〜10週頃が目安です。窓口・予約・面談の有無、代理申請の可否、受診票の助成額は自治体により異なるため、事前に確認しましょう。',
-    introZh: '在产院确认怀孕并看到胎心后，向住所地市区町村提交妊娠届出，领取母子健康手册和产检受诊票。时间以怀孕6〜10周左右为参考。窗口、预约、面谈有无、能否代办、受诊票补助额因自治体而异，请事先确认。',
+    introZh: '在日本“建档”对应的手续是妊娠届出：在产院确认怀孕并看到胎心后，向住所地市区町村提交，领取母子健康手册和产检受诊票，时间以怀孕6～10周左右为参考。中文版母子健康手册由自治体交付，建档时提出希望即可，对应语言与交付方式因自治体而异。国内说的“唐筛、大排畸、四维”在日本没有同名项目，接近的是NT测量、出生前检查（NIPT等）和中期超声，具体项目与时期请向产院确认，本页不做诊断。窗口、预约、面谈、能否代办、受诊票补助额也因自治体而异。',
     introEn: "Once a heartbeat is confirmed at your clinic, file a pregnancy notification with your municipality to receive the maternal health handbook and prenatal checkup vouchers, around weeks 6–10. Offices, appointments, interviews, proxy applications, and voucher amounts vary by municipality, so check in advance.",
-    keywordsJa: ['母子手帳 もらい方', '母子手帳 いつもらう', '妊娠届出書', '母子手帳 紛失'],
+    keywordsJa: ['母子手帳 もらい方', '母子手帳 いつもらう', '妊娠届出書', '母子手帳 紛失', '外国語版 母子健康手帳'],
   },
   {
     slug: 'hospital-bag',
@@ -283,6 +289,59 @@ export const TOPICS: TopicDef[] = [
     introZh: '认可保育园4月入园申请一般在前一年秋天（约10〜12月），结果在1〜2月左右。途中入园只有出现空位时才可能，申请截止由各自治体规定。进0岁班还是1岁班、能否出生前申请等，准确时机因自治体差异很大，请看“入园指南”并向窗口确认。从参观到复职的整体流程见保活指南。',
     introEn: "Applications for April entry to licensed nurseries usually open the previous autumn (around October–December), with results around January–February. Mid-year entry depends on vacancies, and deadlines are set by each municipality. Exact timing — including age-0 vs age-1 class and whether you can apply before birth — varies greatly by municipality, so check the enrollment guide and the childcare desk. The full process from tours to returning to work is in the hokatsu guide.",
     keywordsJa: ['保育園 申込 いつ', '保育園 途中入園 申込', '0歳 1歳 保育園 どちら', '保育園 出生前申込'],
+  },  {
+    slug: 'postpartum-deadlines',
+    labelJa: '産後手続き期限カレンダー（出生届14日・児童手当15日）',
+    introJa:
+      '出産後の手続きは期限の短い順に進めます。健康保険の扶養届は出生から5日以内（社会保険）、出生届は出生日を含めて14日以内、児童手当は出生翌日から15日以内が原則です。外国籍の子は在留資格取得の30日以内も加わります。金額・必要書類は自治体・加入保険により異なるため、退院前に担当と窓口を決めておきましょう。',
+    introZh: '生娃后的手续按期限短的顺序办：健康保险扶养申报出生后5天内（社会保险）、出生申报含出生日在内14天内、儿童津贴出生次日起15天内为原则。外国籍宝宝还要加在留资格取得的30天内。金额与材料因自治体、保险而异，退院前先定好谁去哪个窗口。',
+    introEn: "Postpartum paperwork in deadline order: health-insurance dependent filing within 5 days of birth (employee insurance), birth registration within 14 days including the birth day, and child allowance within 15 days from the day after birth. Foreign-national babies add the 30-day status-of-residence application. Amounts and documents vary by municipality and insurer, so assign owners and offices before discharge.",
+    keywordsJa: ['産後 手続き 期限', '出生届 14日以内', '児童手当 15日以内', '赤ちゃん 健康保険 5日'],
+  },
+  {
+    slug: 'satogaeri-delivery',
+    labelJa: '里帰り出産スケジュール（予約・紹介状・受診票）',
+    introJa:
+      '里帰り出産は分娩予約が妊娠8〜12週頃から始まる施設もあり、里帰り先の初診は妊娠32〜34週頃までが目安の施設が多いです。紹介状と母子健康手帳、妊婦健診受診票の償還払いの扱い、児童手当など住民地での申請、里帰りしない場合の産後サポートまでを時系列でまとめました。施設・自治体により異なるため事前確認が前提です。',
+    introZh: '回老家分娩（里帰り）的分娩预约有些设施怀孕8～12周就开始，里帰り先的初诊多以怀孕32～34周前为参考。汇总介绍信、母子健康手册、产检受诊票的偿还支付、儿童津贴等在住民地的申请，以及不回老家时的产后支援。设施与自治体各异，务必事先确认。',
+    introEn: "Satogaeri (returning to family for birth): some facilities take delivery bookings from weeks 8-12, and the first visit at the satogaeri hospital is often by weeks 32-34. Referral letters, the handbook, voucher reimbursement, applying for child allowance at your registered address, and support if you do not return home — in timeline order. Rules vary by facility and municipality, so confirm in advance.",
+    keywordsJa: ['里帰り出産 いつから', '里帰り出産 予約', '里帰り 紹介状', '妊婦健診 受診票 償還払い'],
+  },
+  {
+    slug: 'foreign-residents-japan',
+    labelJa: '在日外国人・国際カップルの妊娠・出産手続き',
+    introJa:
+      '在日外国人・国際カップルの妊娠から出産後の手続きをまとめました。妊娠届出と外国語版母子健康手帳、妊婦支援給付金（妊娠時・出産後各5万円）、出生届14日以内、外国籍の子の在留資格取得30日以内、国籍・パスポートの確認まで。金額・期限・必要書類は自治体と入管、大使館・領事館の最新案内で確認してください。',
+    introZh: '在日华人、国际夫妻从怀孕到产后的手续汇总：妊娠届出（建档）与中文版母子健康手册、孕妇支援补助（孕期与产后各5万日元）、出生申报14天内、外国籍宝宝在留资格取得30天内、国籍与护照确认。金额、期限与材料请以自治体、入管、大使馆领事馆的最新说明为准。',
+    introEn: "Pregnancy and birth procedures for foreign residents and international couples in Japan: pregnancy registration and foreign-language handbook, pregnancy support grants (¥50,000 during pregnancy and ¥50,000 after birth), birth registration within 14 days, the baby's status of residence within 30 days, and nationality/passport checks. Confirm amounts, deadlines and documents with your municipality, immigration, and embassy or consulate.",
+    keywordsJa: ['外国人 出産 手続き 日本', '赤ちゃん 在留資格 30日', '外国語版 母子健康手帳', '国際結婚 出生届'],
+  },
+  {
+    slug: 'vaccination-schedule',
+    labelJa: '予防接種スケジュール（生後2か月から・副反応・遅れた場合）',
+    introJa:
+      '定期接種は生後2か月から五種混合・肺炎球菌・B型肝炎・ロタウイルスが始まります。ロタウイルス初回は生後14週6日までで、過ぎると接種できません。副反応と受診の目安、遅れた場合・同時接種・接種券をなくした場合、健診の時期までまとめました。接種券・費用・予約方法は自治体により異なります。',
+    introZh: '定期疫苗从出生后2个月开始：五联、肺炎球菌、乙肝、轮状病毒。轮状病毒首剂须在出生后14周6天前，过期无法补种。汇总副反应与就医时机、晚打怎么办、同时接种、接种券丢失，以及健诊时期。接种券、费用与预约方式因自治体而异。',
+    introEn: "Routine vaccination starts at 2 months: 5-in-1, pneumococcal, hepatitis B, and rotavirus. The first rotavirus dose is due by 14 weeks 6 days and cannot be given after. Side effects and when to seek care, delays, combined vaccination, lost vouchers, and health-check timing. Vouchers, costs, and booking vary by municipality.",
+    keywordsJa: ['予防接種 スケジュール 生後2か月', 'ロタウイルス 14週6日', '予防接種 副反応 発熱', '予防接種 遅れた'],
+  },
+  {
+    slug: 'trying-to-conceive',
+    labelJa: '妊活チェックリスト（葉酸・風疹抗体・検査の目安）',
+    introJa:
+      '妊活の土台をまとめました。葉酸は食事に加えて400μg/日（妊娠1か月以上前〜妊娠3か月が目安）で、サプリ・強化食品には上限があります。風疹抗体は妊娠前に確認し、接種後は2か月程度の避妊期間が目安です。ブライダルチェック、受診の目安期間、妊娠検査薬の判定時期まで。本ページは一般的な情報であり、診断ではありません。',
+    introZh: '备孕的基础清单：叶酸在饮食之外每天400μg（怀孕前1个月以上至怀孕3个月为参考），补充剂与强化食品有上限。风疹抗体要在怀孕前确认，接种后约2个月避孕期为参考。还有婚前检查、就诊参考时期、验孕棒判定时期。本页为一般信息，不是诊断。',
+    introEn: "Trying-to-conceive basics: folic acid 400µg/day on top of food (from at least 1 month before to month 3 of pregnancy), with an upper limit for supplements and fortified foods. Check rubella antibodies before pregnancy, with about 2 months of contraception after vaccination. Preconception checks, when to seek care, and pregnancy-test timing. This page is general information, not a diagnosis.",
+    keywordsJa: ['妊活 チェックリスト', '葉酸 いつから 400μg', '風疹抗体 妊活', 'ブライダルチェック'],
+  },
+  {
+    slug: 'weaning-food',
+    labelJa: '離乳食はいつから？開始サインと月齢別の進め方',
+    introJa:
+      '離乳食は生後5〜6か月頃、首がすわり支えると座れる、食べ物に興味を示す、スプーンを押し出さない頃が開始の目安です。最初はなめらかな10倍がゆを小さじ1から。月齢別の固さと回数、アレルギー対策と卵の進め方、食べない時期の見直し、はちみつなど避ける食材までまとめました。',
+    introZh: '辅食从出生后5～6个月左右开始：脖子稳、扶着能坐、对食物感兴趣、勺子放进嘴里不往外推，是开始的信号。最初从顺滑的10倍粥小勺1勺开始。汇总按月龄的硬度与次数、过敏对策与鸡蛋推进、不吃时期的调整，以及蜂蜜等要避开的食材。',
+    introEn: "Weaning food starts around 5-6 months: head steady, sits with support, shows interest in food, and does not push the spoon out. Start with a teaspoon of smooth 10x porridge. Texture and frequency by month, allergy care and egg progression, refusal phases, and foods to avoid such as honey.",
+    keywordsJa: ['離乳食 いつから', '離乳食 開始 サイン', '離乳食 月齢別 進め方', '離乳食 食べない'],
   },
 ];
 
@@ -386,6 +445,7 @@ export const TOPIC_ITEM_IDS: Partial<Record<TopicSlug, readonly string[]>> = {
     'pregnancy-5', // 妊婦健診を定期的に受ける
     'pregnancy-44', // 健診記録を一か所にまとめる
     'pregnancy-55', // 里帰り出産の予約と紹介状・受診票の扱いを確認する
+    'pregnancy-78', // 外国語版母子健康手帳を妊娠届出の窓口で確認する
   ],
   'nursery-application-timing': [
     'pregnancy-76', // 保育園申込の時期の決め方（4月入園・途中入園・0歳／1歳）
@@ -394,6 +454,75 @@ export const TOPIC_ITEM_IDS: Partial<Record<TopicSlug, readonly string[]>> = {
     'childcare-11', // 保育園・幼稚園・こども園を調べる
     'childcare-12', // 保育園の申込をする
     'childcare-32', // 慣らし保育と復職直後の分担を決める
+  ],
+  'postpartum-deadlines': [
+    'postpartum-2',
+    'postpartum-1',
+    'postpartum-4',
+    'postpartum-3',
+    'postpartum-18',
+    'postpartum-30',
+    'postpartum-24',
+    'postpartum-5',
+  ],
+  'satogaeri-delivery': [
+    'pregnancy-55',
+    'pregnancy-2',
+    'pregnancy-32',
+    'pregnancy-1',
+    'pregnancy-75',
+    'pregnancy-44',
+    'pregnancy-71',
+    'pregnancy-77',
+    'postpartum-4',
+    'postpartum-14',
+    'postpartum-26',
+  ],
+  'foreign-residents-japan': [
+    'pregnancy-78',
+    'pregnancy-1',
+    'pregnancy-31',
+    'postpartum-1',
+    'postpartum-31',
+    'postpartum-32',
+    'postpartum-2',
+    'postpartum-3',
+    'postpartum-4',
+    'postpartum-24',
+  ],
+  'vaccination-schedule': [
+    'childcare-1',
+    'childcare-34',
+    'childcare-35',
+    'childcare-7',
+    'childcare-2',
+    'childcare-3',
+    'childcare-5',
+    'childcare-6',
+    'postpartum-28',
+    'pregnancy-54',
+  ],
+  'trying-to-conceive': [
+    'prenatal_care-2',
+    'prenatal_care-30',
+    'prenatal_care-5',
+    'prenatal_care-28',
+    'prenatal_care-3',
+    'prenatal_care-4',
+    'prenatal_care-8',
+    'prenatal_care-1',
+    'prenatal_care-25',
+    'prenatal_care-27',
+    'prenatal_care-29',
+  ],
+  'weaning-food': [
+    'childcare-4',
+    'childcare-33',
+    'childcare-36',
+    'childcare-37',
+    'childcare-3',
+    'childcare-10',
+    'childcare-14',
   ],
 };
 

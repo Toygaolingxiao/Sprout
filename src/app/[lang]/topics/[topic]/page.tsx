@@ -9,7 +9,7 @@ import { ItemListJsonLd } from '@/components/content/structured-data';
 import { pageMetadata } from '@/lib/seo';
 import { isLocale, LOCALES, localePath, t, type Locale, type TranslationKey } from '@/lib/i18n';
 import Link from 'next/link';
-import { ArrowUpRight, Baby, BookHeart, CalendarClock, CalendarSearch, Citrus, ClipboardList, HeartPulse, JapaneseYen, Luggage, ShoppingCart, Stethoscope, TriangleAlert } from 'lucide-react';
+import { ArrowUpRight, Baby, BookHeart, CalendarClock, CalendarDays, CalendarSearch, Citrus, ClipboardList, Globe, HeartPulse, Home, JapaneseYen, Luggage, ShoppingCart, Sprout, Stethoscope, Syringe, TriangleAlert, UtensilsCrossed } from 'lucide-react';
 
 interface Props {
   params: Promise<{ lang: string; topic: string }>;
@@ -28,6 +28,12 @@ const TOPIC_ICONS: Record<TopicSlug, typeof TriangleAlert> = {
   'morning-sickness': Citrus,
   'maternal-health-handbook': BookHeart,
   'nursery-application-timing': CalendarSearch,
+  'postpartum-deadlines': CalendarDays,
+  'satogaeri-delivery': Home,
+  'foreign-residents-japan': Globe,
+  'vaccination-schedule': Syringe,
+  'trying-to-conceive': Sprout,
+  'weaning-food': UtensilsCrossed,
 };
 
 const RELATED: Record<Locale, string> = {

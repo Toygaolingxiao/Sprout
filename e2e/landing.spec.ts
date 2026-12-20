@@ -5,7 +5,7 @@ test.describe('内容ホーム（content-first）', () => {
     await page.goto('/');
     await expect(page).toHaveURL(/\/ja$/);
     await expect(page.locator('h1')).toContainText('今やることが分かる');
-    await expect(page.getByText(/167項目/).first()).toBeVisible();
+    await expect(page.getByText(/176項目/).first()).toBeVisible();
     await expect(page.locator('header a[href="/login"]')).toHaveCount(0);
   });
 
