@@ -1,6 +1,15 @@
-export const APP_VERSION = '1.28.0';
+export const APP_VERSION = '1.28.1';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.28.1',
+    date: '2026-12-21',
+    items: [
+      'xiaohongshu drafts calibrated to logged-in field research (titles/tags/comment prompts)',
+      'childbirth-cost FAQ + handbook NIPT/sex-disclosure FAQ from comment questions',
+      'seo-plan xiaohongshu chapter updated with measured data',
+    ],
+  },
   {
     version: '1.28.0',
     date: '2026-12-21',

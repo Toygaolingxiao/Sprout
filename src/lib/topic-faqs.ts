@@ -2,7 +2,7 @@ import type { Locale } from '@/lib/i18n/shared';
 import type { TopicSlug } from '@/lib/content-defs';
 
 /**
- * FAQ pilot (docs/seo-plan.md §5): six high-intent topics, 4 questions each.
+ * FAQ (docs/seo-plan.md §5): high-intent topics, 4+ questions each. 2026-12-21: childbirth-cost added and maternal-health-handbook extended from Xiaohongshu comment-section questions (overseas birth grant verified against MHLW/Kyokai Kenpo; NIPT/sex-disclosure answers state facility variance, no invented amounts).
  * Questions use search-word shapes (いつまで / いくら / どこで / 何が必要).
  * Answers only restate facts already present in the topic's checklist items
  * and intro — no new medical numbers. The same strings render visibly on the
@@ -263,6 +263,30 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
         en: 'Ask the issuing municipality about reissue; handling varies. When moving or returning home for birth, also check in advance whether vouchers work as-is at the new location or need exchange or reimbursement.',
       },
     },
+    {
+      question: {
+        ja: 'NIPT（出生前検査）は保険がききますか？いくらかかりますか？',
+        zh: 'NIPT（无创产前检测）能用保险吗？自费多少？',
+        en: 'Does insurance cover NIPT? How much does it cost?',
+      },
+      answer: {
+        ja: '出生前検査は多くが自己負担で、費用は医療機関により異なります。NIPTには認証施設と非認証施設があり、陽性の場合は確定検査が必要になることがあります。対象週数や分かる範囲も検査ごとに異なるため、受けるかどうかも含め、事前に産院で費用と内容を確認してください。本ページは一般的な情報であり、診断ではありません。',
+        zh: '出生前检查多为自付，费用因医疗机构而异。NIPT有认证设施和非认证设施，阳性时可能需要确诊检查。对象周数与能了解的范围也因检查而异，是否接受也包括在内，事先向产院确认费用与内容。本页为一般信息，不是诊断。',
+        en: 'Prenatal testing is mostly self-paid, and fees vary by facility. NIPT is offered at certified and non-certified facilities, and a positive result may require a confirmatory test. Eligible weeks and what each test can show also differ, so confirm cost and content with your clinic beforehand, including whether to test at all. This page is general information, not a diagnosis.',
+      },
+    },
+    {
+      question: {
+        ja: '赤ちゃんの性別はいつ教えてもらえますか？',
+        zh: '宝宝性别什么时候会告知？',
+        en: 'When will I be told the baby\u2019s sex?',
+      },
+      answer: {
+        ja: '性別を伝えるかどうか・時期は施設の方針により異なります。超音波で確認できる時期でも、見え方によっては分からないことがあります。知りたい・知りたくないの希望は、健診のときに産院へ伝えておきましょう。',
+        zh: '是否告知性别、何时告知，因设施方针而异。即使到了超声可能确认的时期，也可能因角度看不清。想知道或不想知道，健诊时先向产院说明。',
+        en: 'Whether and when sex is disclosed depends on facility policy. Even at stages where ultrasound may show it, the view is not always clear. Tell your clinic at a checkup whether you want to know or not.',
+      },
+    },
   ],
   'trying-to-conceive': [
     {
@@ -311,6 +335,56 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
         ja: '避妊せず定期的に性生活があっても12か月妊娠しない場合は、夫婦で受診・検査を検討します。女性が35歳以上の場合は6か月程度が目安です。月経が極端に不規則、強い月経痛がある場合は時期を待たず相談してください。本ページは一般的な情報であり、診断ではありません。',
         zh: '未避孕且有规律性生活12个月未怀孕时，夫妻一起考虑就诊、检查。女性35岁以上以6个月左右为参考。月经极不规律、痛经强烈时不要等，尽早咨询。本页为一般信息，不是诊断。',
         en: 'If pregnancy does not occur after 12 months of regular unprotected intercourse, consider consultation and testing as a couple; about 6 months is the guide when the woman is 35 or older. With very irregular periods or severe menstrual pain, consult without waiting. This page is general information, not a diagnosis.',
+      },
+    },
+  ],
+  'childbirth-cost': [
+    {
+      question: {
+        ja: '出産育児一時金50万円で出産費用は足りますか？',
+        zh: '50万分娩补助够付分娩费用吗？',
+        en: 'Does the \u00a5500,000 childbirth lump sum cover the cost?',
+      },
+      answer: {
+        ja: '平均では足りないことが多いです。厚生労働省2024年度集計では平均出産費用は約52万円、室料差額等を含む合計負担額は約59万円で、一時金は原則50万円です。地域・施設差が大きいため、産院の概算を早めに確認してください。',
+        zh: '平均来看多半不够。厚生劳动省2024年度统计：平均分娩费用约52万日元，加上单间差额等合计负担约59万日元，补助原则上50万日元。地区与设施差异大，尽早向产院问概算。',
+        en: 'On average, often not. MHLW FY2024 figures put average childbirth cost at about \u00a5520,000 and about \u00a5590,000 including room charges, against a lump sum of \u00a5500,000 in principle. Regional and facility differences are large, so ask your hospital for an estimate early.',
+      },
+    },
+    {
+      question: {
+        ja: '海外（里帰り先の国）で出産しても一時金はもらえますか？',
+        zh: '回国生娃还能领日本的分娩补助吗？',
+        en: 'Can I claim the lump sum if I give birth overseas?',
+      },
+      answer: {
+        ja: '出産時点で日本の公的医療保険の加入資格があれば、海外出産でも加入する保険者へ申請できます。海外施設は産科医療補償制度の対象外のため金額は48.8万円で、直接支払制度は使えず全額支払い後の申請になります。期限は出産日の翌日から2年以内で、海外医療機関の証明書・渡航が確認できる書類・外国語書類の日本語訳（翻訳者の署名等）が必要です。詳細は加入する保険者へ確認してください（厚生労働省・協会けんぽ、2026年12月確認）。',
+        zh: '分娩时保留日本公的医疗保险资格的话，在海外分娩也能向所加入的保险者申请。海外设施不在产科医疗补偿制度对象内，金额为48.8万日元；不能用直接支付制度，要先全额支付再申请。期限为分娩次日起2年内，材料包括海外医疗机构证明、能确认出境的书类、外国语书类的日文翻译（需译者签名等）。详情向所加入的保险者确认（厚生劳动省、协会けんぽ，2026年12月确认）。',
+        en: 'Yes, if you hold Japanese public health insurance eligibility at the time of birth, you can claim from your insurer even for an overseas birth. Overseas facilities are outside the obstetric compensation scheme, so the amount is \u00a5488,000, and direct payment is unavailable \u2014 you pay in full and claim afterward. The deadline is two years from the day after birth; you need the overseas facility\u2019s certificate, proof of travel, and Japanese translations of foreign-language documents (with translator signature). Confirm details with your insurer (MHLW / Kyokai Kenpo, checked Dec 2026).',
+      },
+    },
+    {
+      question: {
+        ja: '一時金はどう支払われますか？費用が安かったら差額は？',
+        zh: '补助怎么支付？费用低于补助时差额怎么办？',
+        en: 'How is the lump sum paid, and what if costs are lower?',
+      },
+      answer: {
+        ja: '直接支払制度では一時金が産院へ直接払われ、退院時は差額のみの支払いが中心です。支払い方式は施設で決まり、本人が自由に選べるわけではありません。費用が一時金より少なければ差額を保険者へ申請できます（期限は出産日の翌日から2年以内）。領収書と明細を保管してください。',
+        zh: '直接支付制度下补助直接付给产院，退院时主要只付差额。支付方式由设施决定，不是本人自由选择。费用低于补助时，差额可向保险者申请（期限为分娩次日起2年内），收据和明细要留好。',
+        en: 'Under direct payment, the lump sum goes straight to the hospital and you mainly pay the difference at discharge. The payment method is set by the facility, not freely chosen. If costs are below the lump sum, you can claim the difference from your insurer within two years from the day after birth; keep receipts and itemized statements.',
+      },
+    },
+    {
+      question: {
+        ja: '無痛分娩は保険がききますか？いくらかかりますか？',
+        zh: '无痛分娩能用健康保险吗？要多少钱？',
+        en: 'Does insurance cover painless delivery? How much is it?',
+      },
+      answer: {
+        ja: '無痛分娩の麻酔費用は原則自己負担の加算で、施設の公表例では約10〜15万円が目安です。東京都など自治体の助成がある場合もあります。対応の有無・時間帯・料金は施設により大きく異なるため、予約前に確認してください。',
+        zh: '无痛分娩的麻醉费用原则上是自费加算，设施公布的例子约10～15万日元为参考。东京都等自治体可能有补助。是否提供、时段与收费因设施差异大，预约前确认。',
+        en: 'Anesthesia for painless delivery is in principle a self-paid add-on, around \u00a5100,000\u2013150,000 in published facility examples. Some municipalities, such as Tokyo, offer subsidies. Availability, hours, and fees vary greatly by facility, so confirm before booking.',
       },
     },
   ],
