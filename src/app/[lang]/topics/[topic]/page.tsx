@@ -8,6 +8,9 @@ import { MonthGuideCta } from '@/components/content/month-guide-cta';
 import { ItemListJsonLd } from '@/components/content/structured-data';
 import { Breadcrumbs } from '@/components/content/breadcrumbs';
 import { RelatedTopics } from '@/components/content/related-topics';
+import { RelatedArticles } from '@/components/content/related-articles';
+import { sortedArticleSummaries } from '@/components/content/article-list';
+import { articlesForTopic } from '@/lib/articles';
 import { TopicFaq } from '@/components/content/topic-faq';
 import { faqsForTopic } from '@/lib/topic-faqs';
 import { pageMetadata } from '@/lib/seo';
@@ -111,6 +114,7 @@ export default async function TopicPage({ params }: Props) {
       <MonthGuideCta />
       <TopicFaq lang={locale} entries={faqsForTopic(def.slug, locale)} />
       <RelatedTopics lang={locale} slugs={RELATED_TOPICS[def.slug]} />
+      <RelatedArticles lang={locale} articles={sortedArticleSummaries(articlesForTopic(def.slug), locale)} />
       <div className="mt-5">
         <ShareButtons path={`/topics/${def.slug}`} title={locale === 'en' ? `${label} (${items.length} ${ITEMS[locale]})` : `${label}（${items.length}${ITEMS[locale]}）`} />
       </div>

@@ -1,6 +1,15 @@
-export const APP_VERSION = '1.28.1';
+export const APP_VERSION = '1.29.0';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.29.0',
+    date: '2026-12-21',
+    items: [
+      '記事セクション新設：三言語の記事一覧・詳細ページ',
+      '初回6本（産後期限・建档と中文版手帳・50万円・出生前検査・入院バッグ・在日外国人手続き）',
+      '記事とテーマガイドの双方向リンク、サイトマップ138ページ',
+    ],
+  },
   {
     version: '1.28.1',
     date: '2026-12-21',

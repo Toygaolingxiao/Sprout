@@ -26,6 +26,7 @@ const CONTENT_PREFIXES = [
   '/checklists',
   '/months',
   '/topics',
+  '/articles',
   '/manual',
   '/settings',
   '/privacy',

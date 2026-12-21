@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { STAGES } from '@/data/seed/stages';
 import { MONTHS, TOPICS, SITE_URL } from '@/lib/content';
+import { ARTICLES } from '@/lib/articles';
 import { LOCALES, localePath } from '@/lib/i18n';
 
 /**
@@ -17,6 +18,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/months', priority: 0.9, freq: 'weekly' },
     ...MONTHS.map((month) => ({ path: `/months/${month.slug}`, priority: 0.85, freq: 'weekly' as const })),
     ...TOPICS.map((topic) => ({ path: `/topics/${topic.slug}`, priority: 0.85, freq: 'weekly' as const })),
+    { path: '/articles', priority: 0.8, freq: 'weekly' },
+    ...ARTICLES.map((article) => ({ path: `/articles/${article.slug}`, priority: 0.85, freq: 'weekly' as const })),
     { path: '/manual', priority: 0.5, freq: 'monthly' },
     { path: '/terms', priority: 0.3, freq: 'yearly' },
     { path: '/privacy', priority: 0.3, freq: 'yearly' },

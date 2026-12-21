@@ -1,6 +1,6 @@
 # Sprout
 
-**Version:** 1.28.1
+**Version:** 1.29.0
 
 妊活から育児までの132項目チェックリスト。登録不要で公開し、チェック進捗と出産予定日は端末のブラウザにのみ保存されます。
 
@@ -49,8 +49,13 @@ Sprout is a no-sign-up checklist site for trying to conceive, pregnancy, postpar
 
 旧路径 `/login` `/signup` `/dashboard` `/family` `/invite/*` 等由 proxy 重定向到内容页。
 
+## 文章（Articles）
+
+三语长文在 `/articles`（列表）与 `/articles/<slug>`（详情），数据在 `src/lib/articles.ts`，与专题页双向内链。新增文章只需往 `ARTICLES` 加一条三语记录，流程见 [docs/articles.md](docs/articles.md)。
+
 ## 文档
 
+- [文章新增流程](docs/articles.md)
 - [改造计划](docs/content-first-plan.md)
 - [利用手册](docs/user-manual.md)
 - [日中文对照](docs/i18n-reference.md)

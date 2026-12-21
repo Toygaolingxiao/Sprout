@@ -10,6 +10,7 @@ import { dateForOffset, itemAnchorId, stagePathForItem } from '@/lib/item-utils'
 import { recordAccess } from '@/lib/analytics/access-client';
 import { useTranslation } from '@/lib/i18n/context';
 import { ShareButtons } from '@/components/content/share-buttons';
+import { ArticleRows, type ArticleSummary } from '@/components/content/article-list';
 import { SproutLogo, StageIcon } from '@/components/brand/sprout-logo';
 import { ArrowRight, ArrowUpRight, CalendarDays, TriangleAlert } from 'lucide-react';
 import type { TranslationKey } from '@/lib/i18n';
@@ -37,7 +38,7 @@ function SectionHead({ eyebrow, title, href, linkLabel }: { eyebrow: string; tit
   );
 }
 
-export function HomeContent({ total, stageIds, monthIds, topicCounts, weekItems }: ContentIndexProps) {
+export function HomeContent({ total, stageIds, monthIds, topicCounts, weekItems, articles }: ContentIndexProps & { articles: ArticleSummary[] }) {
   const { locale, t, lp } = useTranslation();
   const local = useLocalState();
   const done = Object.values(stageIds).flat().filter((id) => local.completed[id]).length;
@@ -207,6 +208,15 @@ export function HomeContent({ total, stageIds, monthIds, topicCounts, weekItems 
           ))}
         </ol>
       </section>
+
+      {/* Articles — latest summaries assembled server-side (see [lang]/page) */}
+      {articles.length > 0 && (
+        <section className="mt-12">
+          <SectionHead eyebrow="Articles" title={t('content.articlesTitle')} href={lp('/articles')} linkLabel={t('content.viewAllArticles')} />
+          <p className="mb-2 text-[13px] text-muted-foreground">{t('content.articlesDesc')}</p>
+          <ArticleRows lang={locale} articles={articles} />
+        </section>
+      )}
     </div>
   );
 }

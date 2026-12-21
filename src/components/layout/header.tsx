@@ -14,6 +14,7 @@ export function Header() {
     { href: '/', label: t('nav.home') },
     { href: '/checklists', label: t('nav.checklist') },
     { href: '/months', label: t('nav.months') },
+    { href: '/articles', label: t('nav.articles') },
     { href: '/topics/danger-signs', label: t('nav.danger') },
     { href: '/settings', label: t('nav.settings') },
   ];

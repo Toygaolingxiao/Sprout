@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import { HomeContent } from '@/components/content/home-content';
 import { contentIndexProps } from '@/lib/content';
+import { ARTICLES } from '@/lib/articles';
+import { sortedArticleSummaries } from '@/components/content/article-list';
 import { pageMetadata } from '@/lib/seo';
 import { isLocale, type Locale } from '@/lib/i18n';
 
@@ -39,5 +41,6 @@ export default async function HomePage({
 }) {
   const { lang } = await params;
   const locale: Locale = isLocale(lang) ? lang : 'ja';
-  return <HomeContent {...contentIndexProps(locale)} />;
+  const articles = sortedArticleSummaries(ARTICLES, locale).slice(0, 6);
+  return <HomeContent {...contentIndexProps(locale)} articles={articles} />;
 }

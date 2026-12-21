@@ -81,3 +81,41 @@ export function BreadcrumbJsonLd({
     />
   );
 }
+
+/** Article structured data for /articles/[slug]; fields mirror visible text. */
+export function ArticleJsonLd({
+  lang,
+  path,
+  headline,
+  description,
+  datePublished,
+  dateModified,
+}: {
+  lang: Locale;
+  path: string;
+  headline: string;
+  description: string;
+  datePublished: string;
+  dateModified: string;
+}) {
+  const url = `${SITE_URL}${localePath(lang, path)}`;
+  const data = {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline,
+    description,
+    datePublished,
+    dateModified,
+    inLanguage: lang === 'zh' ? 'zh-CN' : lang,
+    author: { '@type': 'Organization', name: 'Sprout', url: SITE_URL },
+    publisher: { '@type': 'Organization', name: 'Sprout', url: SITE_URL },
+    mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+    url,
+  };
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, '\\u003c') }}
+    />
+  );
+}

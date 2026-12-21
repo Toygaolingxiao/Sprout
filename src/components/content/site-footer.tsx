@@ -27,6 +27,9 @@ export function SiteFooter() {
         <Link href={lp('/manual')} className="inline-flex min-h-11 items-center hover:text-foreground">
           {t('settings.manual')}
         </Link>
+        <Link href={lp('/settings')} className="inline-flex min-h-11 items-center hover:text-foreground">
+          {t('nav.settings')}
+        </Link>
         <span className="ml-auto">Sprout v{APP_VERSION}</span>
       </div>
     </footer>
