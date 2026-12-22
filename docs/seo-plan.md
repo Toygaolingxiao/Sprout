@@ -17,7 +17,7 @@
 | 专题页 | 18 个 × 3 语 | v1.25.0 时 12 个，本批 +6（见 §3.2） |
 | 逐月页 | 10 页 × 3 语 | 妊娠 1〜2 ヶ月〜10 ヶ月 + 産後 1 ヶ月 |
 | 阶段页 | 4 页 × 3 语 | 备孕 / 怀孕 / 产后 / 育儿 |
-| sitemap | 117 URL | 39 路径 × 3 语（本批前 99） |
+| sitemap | 138 URL | 46 路径 × 3 语（v1.29.0 文章区 +21：列表+6 篇 ×3 语） |
 | 出处覆盖 | 127/176 项 | 29 项内嵌出典 + 98 项 sources.ts 登记；购物/生活类故意不挂出处 |
 
 专题清单（18）：危険サイン、手続きとお金、買い物タイムライン、妊娠初期の症状、つわり対策、母子手帳のもらい方、入院バッグ、無痛分娩、産休・育休、出産費用、保活、保育園申込の時期、**産後手続き期限カレンダー、里帰り出産、在日外国人・国際カップル、予防接種スケジュール、妊活チェックリスト、離乳食**（粗体为本批新增）。
@@ -131,14 +131,14 @@
 
 | 项 | 现状 | 动作 |
 |---|---|---|
-| canonical | 自指，主域 sommeatlas；**v1.27.0 起 SITE_URL 回退值改主域**（环境变量丢失也不漂移到 vercel.app） | 保持；Vercel 域只做跳转/canonical 指向，不在该域投放任何外链；scripts/audit-seo.mjs 全量审计 117 URL canonical/hreflang/x-default + settings/snapshot noindex |
+| canonical | 自指，主域 sommeatlas；**v1.27.0 起 SITE_URL 回退值改主域**（环境变量丢失也不漂移到 vercel.app） | 保持；Vercel 域只做跳转/canonical 指向，不在该域投放任何外链；scripts/audit-seo.mjs 全量审计 138 URL canonical/hreflang/x-default + settings/snapshot noindex + 文章区 Article/Breadcrumb 抽查（2026-12-22 修：脚本此前硬编码 117、FAQ 上限 5，文章上线后审计实际已红） |
 | hreflang | ja/zh-CN/en/x-default 全页 + sitemap | 保持；新页自动带（pageMetadata） |
 | robots | allow all + sitemap | 保持；settings/snapshot 等工具页已 noIndex 口径复查（季度） |
 | sitemap lastmod | **故意不写**（无可靠更新时间，build 时间戳是假新鲜信号） | 维持取舍（2026-12-21 第二批复核：release 日期只能映射到整批变更、无法精确到页，硬加仍是假新鲜，故不加）；若未来条目级 updated_at 落地，再只给真实变更页加 lastmod。审计脚本断言无 lastmod |
 | Breadcrumb JSON-LD | **已上线（v1.27.0）**：专题/逐月/阶段页可见面包屑 + BreadcrumbList 同源生成（三语） | 保持；新页型上线时同步加 |
-| FAQPage JSON-LD | **试点已上线（v1.27.0）**：6 专题（産後期限/里帰り/在日外国人/予防接種/母子手帳/妊活）各 4 问三语，可见 FAQ 区与 JSON-LD 同源（src/lib/topic-faqs.ts），答案只引用条目已有事实 | 观察 GSC 富结果/曝光后再决定是否扩到其余专题；扩时遵守同一口径 |
+| FAQPage JSON-LD | **试点已上线（v1.27.0）**：7 专题（産後期限/里帰り/在日外国人/予防接種/母子手帳/妊活/出産費用）各 4 问三语（母子手帳 6 问，2026-12-21 补 NIPT/性别告知），可见 FAQ 区与 JSON-LD 同源（src/lib/topic-faqs.ts），答案只引用条目已有事实 | 观察 GSC 富结果/曝光后再决定是否扩到其余专题；扩时遵守同一口径 |
 | ItemList JSON-LD | 已有，e2e 对账顺序 | 保持 |
-| IndexNow | **已接入（v1.27.0）**：public/<key>.txt + scripts/indexnow.mjs 提交 sitemap 全量 URL 到 api.indexnow.org | 每批内容发版上线后跑一次（失败如实记录、不重试刷）；Google 不支持 IndexNow，不指望它 |
+| IndexNow | **已接入（v1.27.0）**：public/<key>.txt + scripts/indexnow.mjs 提交 sitemap 全量 URL 到 api.indexnow.org | 每批内容发版上线后跑一次（失败如实记录、不重试刷）；脚本读线上 sitemap 全量，文章 URL 自动包含（2026-12-22 dry-run 实测 138 条）；Google 不支持 IndexNow，不指望它 |
 | CWV | 首页 JS 已瘦身（286→238KB gzip，v1.25 前） | 每批新页后抽查 LCP/CLS（390px 截图 + Lighthouse 一次）；专题页条目数 ≤11 控制 DOM |
 | OG 图 | 动态生成；**v1.27.0 起专题/逐月/阶段 zh/en 标题本地化**（zh 用 Noto Sans SC 字形子集，失败回退英文通用图） | 新专题自动生成；抽查长标题不溢出 |
 | Search Console | verification meta 已埋 | 待办（P1，人工）：确认主域 property 已验证、提交 sitemap.xml、看收录与曝光回填 §1.3 |
@@ -225,7 +225,7 @@
 
 | 指标 | 90 天目标 | 依据 |
 |---|---|---|
-| sitemap 收录 URL | 117 中 ≥90 被收录 | 新页收录靠内链+sitemap，专题页有全量互链 |
+| sitemap 收录 URL | 138 中 ≥105 被收录 | 新页收录靠内链+sitemap，专题页有全量互链 |
 | GSC 曝光（28 日） | 从近零到 ≥500 | 18 专题 × 三语长尾，期限词竞争弱 |
 | GSC 点击（28 日） | ≥30 | 曝光×保守 CTR，不假设排名靠前 |
 | 自然搜索会话（周） | 20 → 60 | 与点击目标同量级，不夸大 |

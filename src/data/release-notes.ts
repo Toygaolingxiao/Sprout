@@ -1,6 +1,14 @@
-export const APP_VERSION = '1.29.0';
+export const APP_VERSION = '1.29.1';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.29.1',
+    date: '2026-12-22',
+    items: [
+      'SEO監査スクリプトを記事セクション対応（sitemap 138件・Article構造化データ抽査）',
+      'IndexNow 138件を正式送信',
+    ],
+  },
   {
     version: '1.29.0',
     date: '2026-12-21',

@@ -39,7 +39,8 @@ const sitemap = await get('/sitemap.xml');
 check('sitemap 200', sitemap.status === 200, `HTTP ${sitemap.status}`);
 const locs = [...sitemap.text.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim());
 console.log(`sitemap URLs: ${locs.length}`);
-check('sitemap has 117 URLs', locs.length === 117, `got ${locs.length}`);
+// 117 pre-article URLs + 21 article URLs (list + 6 articles, x3 locales, v1.29.0).
+check('sitemap has 138 URLs', locs.length === 138, `got ${locs.length}`);
 check('sitemap has no lastmod (deliberate, see docs/seo-plan.md §5)', !sitemap.text.includes('<lastmod>'));
 const canonicalHosts = new Set(locs.map((u) => new URL(u).host));
 console.log(`sitemap host(s): ${[...canonicalHosts].join(', ')}`);
@@ -163,7 +164,8 @@ for (const { path, faq } of samples) {
   check(`${path} FAQPage ${faq ? 'present' : 'absent'}`, faq ? !!faqBlock : !faqBlock);
   if (faq && faqBlock) {
     const entities = faqBlock.mainEntity ?? [];
-    check(`${path} FAQ 3-5 entries`, entities.length >= 3 && entities.length <= 5, `got ${entities.length}`);
+    // Cap is 6 since maternal-health-handbook grew to 6 (NIPT/sex-disclosure, 2026-12-21).
+    check(`${path} FAQ 3-6 entries`, entities.length >= 3 && entities.length <= 6, `got ${entities.length}`);
     const visible = decode(text.replace(/<script[\s\S]*?<\/script>/g, ''));
     for (const e of entities) {
       check(`${path} FAQ question visible`, visible.includes(e.name), e.name);
@@ -173,6 +175,52 @@ for (const { path, faq } of samples) {
         (e.acceptedAnswer?.text ?? '').slice(0, 60),
       );
     }
+  }
+}
+
+// --- article section (v1.29.0): list links + Article structured data ---
+for (const lang of ['ja', 'zh', 'en']) {
+  const { status, text } = await get(`/${lang}/articles`);
+  check(`/${lang}/articles 200`, status === 200);
+  const detailLinks = new Set(
+    [...text.matchAll(new RegExp(`href="/${lang}/articles/([a-z0-9-]+)"`, 'g'))].map((m) => m[1]),
+  );
+  check(`/${lang}/articles links 6 articles`, detailLinks.size === 6, `got ${detailLinks.size}`);
+  check(
+    `/${lang}/articles all in sitemap`,
+    [...detailLinks].every((slug) => locs.some((u) => pathOf(u) === `/${lang}/articles/${slug}`)),
+  );
+}
+for (const path of [
+  '/zh/articles/postpartum-three-deadlines',
+  '/ja/articles/handbook-chinese-edition-jiandang',
+  '/en/articles/childbirth-500k-enough',
+]) {
+  const { status, text } = await get(path);
+  check(`${path} 200 (article sample)`, status === 200);
+  const blocks = jsonLdBlocks(text);
+  check(`${path} all JSON-LD parses`, blocks.every((b) => b !== null), `${blocks.length} blocks`);
+  const byType = Object.fromEntries(blocks.filter(Boolean).map((b) => [b['@type'], b]));
+  const article = byType.Article;
+  check(`${path} Article present`, !!article);
+  if (article) {
+    const visible = decode(text.replace(/<script[\s\S]*?<\/script>/g, ''));
+    check(`${path} Article headline visible`, !!article.headline && visible.includes(article.headline));
+    check(
+      `${path} Article url = self`,
+      !!article.url && pathOf(article.url) === path,
+      `url=${article.url}`,
+    );
+  }
+  const crumbs = byType.BreadcrumbList;
+  check(`${path} BreadcrumbList present`, !!crumbs);
+  if (crumbs) {
+    const items = crumbs.itemListElement ?? [];
+    check(`${path} breadcrumb 3 levels`, items.length === 3, `got ${items.length}`);
+    check(
+      `${path} breadcrumb last = self`,
+      items.length > 0 && pathOf(items[items.length - 1].item) === path,
+    );
   }
 }
 
