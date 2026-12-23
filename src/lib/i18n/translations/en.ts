@@ -207,6 +207,7 @@ export const en: Record<TranslationKey, string> = {
   'topic.vaccination-schedule': 'Baby vaccination schedule in Japan: from 2 months, deadlines & side effects',
   'topic.trying-to-conceive': 'Trying to conceive in Japan: folic acid, rubella antibodies & checkups',
   'topic.weaning-food': 'Weaning food in Japan: when to start, signs & month-by-month texture',
+  'topic.omutsu-teikibin-tokyo': 'Tokyo diaper delivery & Akachan First gift: Itabashi eligibility, deadlines',
   'content.thisWeek': 'This week',
   'content.thisWeekNote': 'Items whose target date is within a week either way. Checks are shared with the month and topic pages.',
   'content.thisWeekDone': 'Done ({n})',

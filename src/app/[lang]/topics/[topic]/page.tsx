@@ -15,7 +15,7 @@ import { TopicFaq } from '@/components/content/topic-faq';
 import { faqsForTopic } from '@/lib/topic-faqs';
 import { pageMetadata } from '@/lib/seo';
 import { isLocale, LOCALES, t, type Locale, type TranslationKey } from '@/lib/i18n';
-import { Baby, BookHeart, CalendarClock, CalendarDays, CalendarSearch, Citrus, ClipboardList, Globe, HeartPulse, Home, JapaneseYen, Luggage, ShoppingCart, Sprout, Stethoscope, Syringe, TriangleAlert, UtensilsCrossed } from 'lucide-react';
+import { Baby, BookHeart, CalendarClock, CalendarDays, CalendarSearch, Citrus, ClipboardList, Globe, HeartPulse, Home, JapaneseYen, Luggage, ShoppingCart, Sprout, Stethoscope, Syringe, TriangleAlert, UtensilsCrossed, Gift } from 'lucide-react';
 
 interface Props {
   params: Promise<{ lang: string; topic: string }>;
@@ -40,6 +40,7 @@ const TOPIC_ICONS: Record<TopicSlug, typeof TriangleAlert> = {
   'vaccination-schedule': Syringe,
   'trying-to-conceive': Sprout,
   'weaning-food': UtensilsCrossed,
+  'omutsu-teikibin-tokyo': Gift,
 };
 
 export function generateStaticParams() {

@@ -207,6 +207,7 @@ export const zh: Record<TranslationKey, string> = {
   'topic.vaccination-schedule': '日本宝宝疫苗时间表：2个月开始·副反应·晚打怎么办',
   'topic.trying-to-conceive': '日本备孕清单：叶酸400μg·风疹抗体·验孕时机',
   'topic.weaning-food': '日本辅食什么时候开始：5-6个月信号·月龄推进·不吃怎么办',
+  'topic.omutsu-teikibin-tokyo': '东京尿布定期便与赤ちゃんファースト：板桥区能领吗·申请期限',
   'content.thisWeek': '本周要做的事',
   'content.thisWeekNote': '参考日期在前后一周内的条目。勾选与按月·专题页面共通。',
   'content.thisWeekDone': '已完成的条目（{n}项）',

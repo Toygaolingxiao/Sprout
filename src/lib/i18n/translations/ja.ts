@@ -205,6 +205,7 @@ export const ja = {
   'topic.vaccination-schedule': '予防接種スケジュール（生後2か月から・期限と副反応）',
   'topic.trying-to-conceive': '妊活チェックリスト（葉酸・風疹抗体・受診の目安）',
   'topic.weaning-food': '離乳食はいつから？開始サイン・月齢別の進め方',
+  'topic.omutsu-teikibin-tokyo': 'おむつ定期便と赤ちゃんファースト（東京都・板橋区の申請・期限）',
   'content.thisWeek': '今週やること',
   'content.thisWeekNote': '目安日が前後1週間以内の項目です。チェックは月別・テーマ別ページと共通です。',
   'content.thisWeekDone': '完了した項目（{n}件）',

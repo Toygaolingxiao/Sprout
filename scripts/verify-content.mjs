@@ -96,7 +96,7 @@ const topicIdsBlock = contentSrc.match(/TOPIC_ITEM_IDS[^=]*= \{([\s\S]*?)\n\};/)
 check('TOPIC_ITEM_IDS parsed', !!topicIdsBlock);
 if (topicIdsBlock) {
   const lists = [...topicIdsBlock[1].matchAll(/'([a-z-]+)': \[([\s\S]*?)\]/g)];
-  check('fifteen SEO topics defined', lists.length === 15, `${lists.length} topics`);
+  check('sixteen SEO topics defined', lists.length === 16, `${lists.length} topics`);
   for (const [, slug, body] of lists) {
     const ids = [...body.matchAll(/'([a-z_]+-\d+)'/g)].map((m) => m[1]);
     check(`topic ${slug} non-empty`, ids.length > 0, `${ids.length} items`);

@@ -143,7 +143,8 @@ export type TopicSlug =
   | 'foreign-residents-japan'
   | 'vaccination-schedule'
   | 'trying-to-conceive'
-  | 'weaning-food';
+  | 'weaning-food'
+  | 'omutsu-teikibin-tokyo';
 
 export interface TopicDef {
   slug: TopicSlug;
@@ -343,8 +344,18 @@ export const TOPICS: TopicDef[] = [
     introEn: "Weaning food starts around 5-6 months: head steady, sits with support, shows interest in food, and does not push the spoon out. Start with a teaspoon of smooth 10x porridge. Texture and frequency by month, allergy care and egg progression, refusal phases, and foods to avoid such as honey.",
     keywordsJa: ['離乳食 いつから', '離乳食 開始 サイン', '離乳食 月齢別 進め方', '離乳食 食べない'],
   },
+  {
+    slug: 'omutsu-teikibin-tokyo',
+    labelJa: 'おむつ定期便と赤ちゃんファースト（東京都・板橋区）',
+    introJa:
+      '「おむつ定期便」と東京都の「赤ちゃんファースト」は別の制度です。赤ちゃんファースト（東京都出産・子育て応援事業）は、出生日時点で都内に住所がある子どもを養育する家庭へ、育児用品や子育てサービスを選べる10万円相当のギフトカードを届ける東京都の事業で、専用サイトの商品にはおむつ・ミルクなど700点以上が掲載されています。2026年1月1日から2027年3月31日までに生まれた子どもは「赤ちゃんファースト＋」3万円相当が上乗せされ、合計13万円相当です。申請は018サポート（月額5,000円）と同時申請が基本で、重複申請は審査が遅れる原因になります。2026年度（2026年4月1日〜2027年3月31日生まれ）は2027年9月15日までに申請し、カード到着後は初回登録期限（2028年1月31日）までに登録、商品申込は登録から6か月以内かつ2028年2月28日までが最終期限です。申請からカード送付まではおおむね4か月程度かかります。一方「おむつ定期便」は江戸川区・品川区など一部の区が実施する見守り事業で、0歳の家庭へ月1回程度訪問しておむつ等を渡すもので、実施の有無・金額・回数・申請方法は区ごとに大きく異なります。板橋区では家庭向けのおむつ定期便は区公式ページで確認できておらず（保育園のおむつサブスクとは別です）、板橋区在住でも東京都の赤ちゃんファーストは対象になります。板橋区の方はまず018サポートと赤ちゃんファーストの同時申請を済ませ、区独自の支援は板橋区公式ページと窓口で最新情報を確認してください。出典：東京都福祉局「東京都出産・子育て応援事業～赤ちゃんファースト～」、江戸川区・品川区公式ページ。金額・期限は年度により変わるため、申請前に公式案内で確認してください。',
+    introZh:
+      '“尿布定期便（おむつ定期便）”和东京都的“赤ちゃんファースト”是两个不同的制度。赤ちゃんファースト（东京都出产·育儿支援事业）是东京都的事业：孩子出生时住所地在东京都内的家庭，可领取价值10万日元的礼品卡，在专用网站选购育儿用品和育儿服务，商品包括尿布、奶粉等700件以上。2026年1月1日至2027年3月31日出生的孩子再加“赤ちゃんファースト＋”3万日元，合计13万日元。申请原则上与018サポート（每月5,000日元）同时办理，重复申请会拖慢审查。2026年度（2026年4月1日～2027年3月31日出生）须在2027年9月15日前申请；卡到后在初回登录期限（2028年1月31日）前登录，商品订购为登录后6个月内、最终期限2028年2月28日。从申请到寄卡约需4个月。而“おむつ定期便”是江户川区、品川区等部分区实施的见守り（探访关怀）事业，每月约1次上门并送尿布等，是否实施、金额、次数、申请方法各区差异很大。板桥区家庭版尿布定期便在区官方页面未确认到（与保育园尿布订阅是两回事），但住在板桥区同样是东京都赤ちゃんファースト的对象。板桥区的家庭先办018サポート与赤ちゃんファースト的同时申请，区独自支援请看板桥区官方页面与窗口的最新信息。出典：东京都福祉局、江户川区·品川区官方页面。金额与期限随年度变化，申请前请确认官方说明。',
+    introEn:
+      "The diaper delivery service (omutsu teikibin) and Tokyo's Akachan First are different programs. Akachan First is a Tokyo Metropolitan Government program: families whose child had a Tokyo address at birth receive a gift card worth ¥100,000 to choose childcare goods and services on a dedicated site with 700+ items including diapers and formula. Children born between January 1, 2026 and March 31, 2027 get an extra ¥30,000 (Akachan First Plus), ¥130,000 in total. Apply together with 018 Support (¥5,000/month); duplicate applications delay screening. For FY2026 births (April 1, 2026–March 31, 2027), apply by September 15, 2027, register the card by January 31, 2028, and order within 6 months of registration and by February 28, 2028 at the latest. The card takes about 4 months to arrive. Omutsu teikibin, by contrast, is a home-visit watch-over service run by some wards such as Edogawa and Shinagawa, delivering diapers roughly monthly to families with a baby under 1; availability, amounts, frequency, and application differ greatly by ward. No home diaper-delivery program for Itabashi Ward could be confirmed on the ward's official pages (separate from nursery diaper subscriptions), but Itabashi residents are still eligible for Tokyo's Akachan First. Sources: Tokyo Metropolitan Bureau of Social Welfare and official Edogawa/Shinagawa ward pages. Amounts and deadlines change by fiscal year, so check official guidance before applying.",
+    keywordsJa: ['おむつ定期便 赤ちゃんファースト', '東京都 おむつ定期便', '板橋区 おむつ定期便', '赤ちゃんファースト 申請', '赤ちゃんファースト いくら'],
+  },
 ];
-
 
 /**
  * 検索专题（SEO topics）: 既存項目の再編成が基本。新規の医療・制度数字は
@@ -515,6 +526,14 @@ export const TOPIC_ITEM_IDS: Partial<Record<TopicSlug, readonly string[]>> = {
     'prenatal_care-27',
     'prenatal_care-29',
   ],
+  'omutsu-teikibin-tokyo': [
+    'pregnancy-31', // 妊婦支援給付金（妊娠時5万円）
+    'postpartum-24', // 妊婦支援給付金（出産後5万円）
+    'postpartum-4', // 児童手当（15日以内）
+    'postpartum-3', // 乳幼児医療費助成
+    'childcare-24', // 地域の子育て支援サービス登録
+    'childcare-29', // 病児保育・ファミリーサポート事前登録
+  ],
   'weaning-food': [
     'childcare-4',
     'childcare-33',
@@ -540,7 +559,7 @@ export const TOPIC_MAP = Object.fromEntries(TOPICS.map((t) => [t.slug, t])) as R
  */
 export const RELATED_TOPICS: Record<TopicSlug, TopicSlug[]> = {
   'danger-signs': ['early-pregnancy-symptoms', 'morning-sickness', 'vaccination-schedule', 'hospital-bag', 'painless-delivery'],
-  'procedures-money': ['postpartum-deadlines', 'childbirth-cost', 'maternal-health-handbook', 'foreign-residents-japan', 'parental-leave'],
+  'procedures-money': ['postpartum-deadlines', 'childbirth-cost', 'omutsu-teikibin-tokyo', 'maternal-health-handbook', 'foreign-residents-japan'],
   shopping: ['hospital-bag', 'childbirth-cost', 'nursery-application', 'satogaeri-delivery', 'danger-signs'],
   'early-pregnancy-symptoms': ['morning-sickness', 'maternal-health-handbook', 'danger-signs', 'trying-to-conceive', 'procedures-money'],
   'morning-sickness': ['early-pregnancy-symptoms', 'maternal-health-handbook', 'danger-signs', 'parental-leave', 'shopping'],
@@ -557,6 +576,7 @@ export const RELATED_TOPICS: Record<TopicSlug, TopicSlug[]> = {
   'vaccination-schedule': ['weaning-food', 'danger-signs', 'postpartum-deadlines', 'nursery-application', 'foreign-residents-japan'],
   'trying-to-conceive': ['early-pregnancy-symptoms', 'maternal-health-handbook', 'danger-signs', 'procedures-money', 'childbirth-cost'],
   'weaning-food': ['vaccination-schedule', 'nursery-application', 'danger-signs', 'shopping', 'nursery-application-timing'],
+  'omutsu-teikibin-tokyo': ['procedures-money', 'childbirth-cost', 'postpartum-deadlines', 'shopping', 'foreign-residents-japan'],
 };
 
 /** Related topics shown at the foot of each month page (4–5, intent-matched). */

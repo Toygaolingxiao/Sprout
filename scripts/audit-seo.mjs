@@ -40,7 +40,7 @@ check('sitemap 200', sitemap.status === 200, `HTTP ${sitemap.status}`);
 const locs = [...sitemap.text.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim());
 console.log(`sitemap URLs: ${locs.length}`);
 // 117 pre-article URLs + 21 article URLs (list + 6 articles, x3 locales, v1.29.0).
-check('sitemap has 138 URLs', locs.length === 138, `got ${locs.length}`);
+check('sitemap has 141 URLs', locs.length === 141, `got ${locs.length}`);
 check('sitemap has no lastmod (deliberate, see docs/seo-plan.md §5)', !sitemap.text.includes('<lastmod>'));
 const canonicalHosts = new Set(locs.map((u) => new URL(u).host));
 console.log(`sitemap host(s): ${[...canonicalHosts].join(', ')}`);

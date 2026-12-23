@@ -388,6 +388,56 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       },
     },
   ],
+  'omutsu-teikibin-tokyo': [
+    {
+      question: {
+        ja: 'おむつ定期便と赤ちゃんファーストは同じ制度ですか？',
+        zh: '尿布定期便和赤ちゃんファースト是同一个制度吗？',
+        en: 'Are omutsu teikibin and Akachan First the same program?',
+      },
+      answer: {
+        ja: '別の制度です。赤ちゃんファーストは東京都の事業で、育児用品や子育てサービスを選べる10万円相当（対象期間の出生は＋3万円で13万円相当）のギフトカードが届き、専用サイトでおむつ等を選べます。おむつ定期便は江戸川区・品川区など一部の区の見守り事業で、月1回程度の訪問でおむつ等を渡すもので、実施の有無は区ごとに異なります。',
+        zh: '不是。赤ちゃんファースト是东京都的事业，寄送可换育儿用品与育儿服务的10万日元礼品卡（对象期间出生再加3万、合计13万日元），在专用网站可选尿布等。尿布定期便（おむつ定期便）是江户川区、品川区等部分区的探访关怀事业，每月约1次上门送尿布等，是否实施因区而异。',
+        en: 'No. Akachan First is a Tokyo program: a gift card worth ¥100,000 (¥130,000 for births in the eligible period) to choose childcare goods and services, including diapers, on a dedicated site. Omutsu teikibin is a home-visit service run by some wards such as Edogawa and Shinagawa, delivering diapers about monthly; availability differs by ward.',
+      },
+    },
+    {
+      question: {
+        ja: '板橋区におむつ定期便はありますか？',
+        zh: '板桥区有尿布定期便吗？',
+        en: 'Does Itabashi Ward have a diaper delivery service?',
+      },
+      answer: {
+        ja: '板橋区公式ページでは、家庭向けのおむつ定期便は確認できませんでした（保育園のおむつサブスクとは別です）。ただし板橋区在住でも、出生日時点で都内に住所があれば東京都の赤ちゃんファーストの対象です。区独自の支援は板橋区公式ページと窓口で最新情報を確認してください。',
+        zh: '板桥区官方页面未确认到家庭版尿布定期便（与保育园尿布订阅是两回事）。但住在板桥区、孩子出生时住所地在东京都内的话，仍是东京都赤ちゃんファースト的对象。区独自支援请看板桥区官方页面与窗口的最新信息。',
+        en: "No home diaper-delivery program could be confirmed on Itabashi Ward's official pages (separate from nursery diaper subscriptions). Itabashi residents are still eligible for Tokyo's Akachan First if the child had a Tokyo address at birth. Check the ward's official pages and desk for ward-specific support.",
+      },
+    },
+    {
+      question: {
+        ja: '赤ちゃんファーストはいくらもらえますか？申請期限はいつですか？',
+        zh: '赤ちゃんファースト能领多少？申请期限是什么时候？',
+        en: 'How much is Akachan First, and what is the application deadline?',
+      },
+      answer: {
+        ja: '10万円相当のギフトカードで、2026年1月1日〜2027年3月31日生まれは3万円相当が上乗せされ合計13万円相当です。2026年度生まれ（2026年4月1日〜2027年3月31日）の申請期限は2027年9月15日、カードの初回登録期限は2028年1月31日、商品申込は登録から6か月以内かつ2028年2月28日までです。年度により変わるため公式案内で確認してください。',
+        zh: '价值10万日元的礼品卡；2026年1月1日～2027年3月31日出生的再加3万日元，合计13万日元。2026年度出生（2026年4月1日～2027年3月31日）的申请期限为2027年9月15日，卡的初回登录期限2028年1月31日，商品订购为登录后6个月内且不晚于2028年2月28日。随年度变化，请确认官方说明。',
+        en: 'A gift card worth ¥100,000, plus ¥30,000 for births from January 1, 2026 to March 31, 2027 (¥130,000 total). For FY2026 births (April 1, 2026–March 31, 2027): apply by September 15, 2027, register the card by January 31, 2028, and order within 6 months of registration and by February 28, 2028. This changes by fiscal year, so check official guidance.',
+      },
+    },
+    {
+      question: {
+        ja: '赤ちゃんファーストはどう申請しますか？',
+        zh: '赤ちゃんファースト怎么申请？',
+        en: 'How do I apply for Akachan First?',
+      },
+      answer: {
+        ja: '018サポート（月額5,000円）の申請時に同時申請するのが基本で、同時申請が済んでいれば赤ちゃんファースト側のフォームは不要です。重複申請は審査が遅れる原因になります。審査後おおむね4か月程度でギフトカードが届き、専用サイトで初回登録とアンケートをしてポイントで商品・サービスを申し込みます。里親等や転出入など同時申請の対象外の場合は、それぞれの公式ページから申請してください。',
+        zh: '原则上在申请018サポート（每月5,000日元）时同时申请，同时申请办完就不用再填赤ちゃんファースト的表单。重复申请会拖慢审查。审查后约4个月寄到礼品卡，在专用网站初回登录并填问卷，用积分订购商品与服务。里亲、转出入等不属于同时申请对象的，分别从各自官方页面申请。',
+        en: 'Apply together with 018 Support (¥5,000/month); once the joint application is done, no separate Akachan First form is needed. Duplicate applications delay screening. The gift card arrives about 4 months after screening; register on the dedicated site, answer the survey, and order goods and services with points. Cases excluded from joint application, such as foster parents or moving in/out, apply via each official page.',
+      },
+    },
+  ],
 };
 
 export function faqsForTopic(slug: TopicSlug, lang: Locale): { question: string; answer: string }[] {

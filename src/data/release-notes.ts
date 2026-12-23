@@ -1,6 +1,15 @@
-export const APP_VERSION = '1.29.1';
+export const APP_VERSION = '1.29.2';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.29.2',
+    date: '2026-12-23',
+    items: [
+      'おむつ定期便と赤ちゃんファースト专题页恢复（omutsu-teikibin-tokyo）',
+      '三语FAQ与内链',
+      'sitemap 141',
+    ],
+  },
   {
     version: '1.29.1',
     date: '2026-12-22',
