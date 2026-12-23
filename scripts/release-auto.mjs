@@ -166,6 +166,12 @@ function main() {
   if (!options.skipDeploy) {
     console.log('🚀 Triggering deploy...');
     run('node scripts/deploy.mjs');
+    console.log('📣 Submitting IndexNow...');
+    try {
+      run('node scripts/indexnow.mjs');
+    } catch (error) {
+      console.error('IndexNow submission failed after deploy:', error);
+    }
   }
 
   console.log(`✅ Release flow completed: v${nextVersion}`);

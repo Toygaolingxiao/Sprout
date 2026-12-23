@@ -258,7 +258,7 @@ export function buildIcs(inputs: readonly IcsEventInput[], now: Date = new Date(
     lines.push(
       'BEGIN:VEVENT',
       // Stable per item+date so re-importing an updated file can dedupe.
-      `UID:sprout-deadline-${def.itemId}-${compactDate(date)}@sprout-rose.vercel.app`,
+      `UID:sprout-deadline-${def.itemId}-${compactDate(date)}@sprout.sommeatlas.com`,
       `DTSTAMP:${dtstamp}`,
       `DTSTART;VALUE=DATE:${compactDate(date)}`,
       `DTEND;VALUE=DATE:${compactDate(addDaysToDate(date, 1))}`,

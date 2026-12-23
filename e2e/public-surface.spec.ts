@@ -15,14 +15,14 @@ test.describe('公開前の公開面', () => {
     await expect(page.locator('h1')).toContainText('特定商取引法');
   });
 
-  test('旧APIは410、healthは静的OK', async ({ request }) => {
+  test('旧APIは削除済み、healthは静的OK', async ({ request }) => {
     const seed = await request.post('/api/seed');
-    expect(seed.status()).toBe(410);
+    expect(seed.status()).toBe(404);
     const health = await request.get('/api/health');
     expect(health.status()).toBe(200);
     const body = await health.json();
     expect(body.mode).toBe('content-first');
-    expect(body.templates).toBe(176);
+    expect(body.templates).toBe(181);
     expect(body.version).toMatch(/^\d+\.\d+\.\d+$/);
   });
 

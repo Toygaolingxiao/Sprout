@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { STAGES } from '@/data/seed/stages';
 import { MONTHS, TOPICS, currentMonthSlug, gestationalWeek, monthSlugForOffset, weekWindow } from '@/lib/content-defs';
-import type { ContentIndexProps } from '@/lib/content';
+import type { ContentIndexProps, DeadlineItemProp } from '@/lib/content';
 import { useLocalState, toggleCompleted } from '@/lib/local-progress';
 import { Checkbox } from '@/components/ui/checkbox';
 import { dateForOffset, itemAnchorId, stagePathForItem } from '@/lib/item-utils';
@@ -12,6 +12,8 @@ import { useTranslation } from '@/lib/i18n/context';
 import { ShareButtons } from '@/components/content/share-buttons';
 import { ArticleRows, type ArticleSummary } from '@/components/content/article-list';
 import { SproutLogo, StageIcon } from '@/components/brand/sprout-logo';
+import { DueDateInline } from '@/components/content/due-date-inline';
+import { deadlineEvents } from '@/lib/deadlines';
 import { ArrowRight, ArrowUpRight, CalendarDays, TriangleAlert } from 'lucide-react';
 import type { TranslationKey } from '@/lib/i18n';
 
@@ -38,15 +40,34 @@ function SectionHead({ eyebrow, title, href, linkLabel }: { eyebrow: string; tit
   );
 }
 
-export function HomeContent({ total, stageIds, monthIds, topicCounts, weekItems, articles }: ContentIndexProps & { articles: ArticleSummary[] }) {
+function todayLocal(): string {
+  const now = new Date();
+  const pad = (n: number) => String(n).padStart(2, '0');
+  return `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+}
+
+export function HomeContent({
+  total,
+  stageIds,
+  monthIds,
+  topicCounts,
+  weekItems,
+  articles,
+  deadlineItems,
+}: ContentIndexProps & { articles: ArticleSummary[]; deadlineItems: DeadlineItemProp[] }) {
   const { locale, t, lp } = useTranslation();
   const local = useLocalState();
   const done = Object.values(stageIds).flat().filter((id) => local.completed[id]).length;
   const currentSlug = local.dueDate ? currentMonthSlug(local.dueDate) : null;
+  const events = deadlineEvents(local.dueDate);
+  const today = todayLocal();
+  const nextDeadline = events.find((event) => event.date >= today) ?? events[events.length - 1];
+  const nextItem = nextDeadline
+    ? deadlineItems.find((item) => item.id === nextDeadline.def.itemId)
+    : undefined;
 
   return (
     <div>
-      {/* Hero — editorial masthead, left aligned, hairlines instead of a box */}
       <section className="relative pb-8 pt-4 sm:pt-8">
         <div className="flex items-center justify-between gap-4">
           <p className="eyebrow flex items-center gap-2">
@@ -68,26 +89,21 @@ export function HomeContent({ total, stageIds, monthIds, topicCounts, weekItems,
         </div>
 
         <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 border-y border-border py-4">
-          {currentSlug ? (
+          {!local.dueDate ? (
+            <DueDateInline />
+          ) : currentSlug ? (
             <Link href={lp(`/months/${currentSlug}`)} className="inline-flex min-h-11 items-center gap-2 bg-primary px-5 text-sm font-bold text-primary-foreground transition-colors hover:bg-primary/90">
               {t('content.currentMonth')}：{t(`month.${currentSlug}` as TranslationKey)}
               <ArrowRight size={15} aria-hidden="true" />
             </Link>
           ) : (
-            <>
-              <Link href={lp('/months')} className="inline-flex min-h-11 items-center gap-2 bg-primary px-5 text-sm font-bold text-primary-foreground transition-colors hover:bg-primary/90">
-                {t('content.monthsTitle')} <ArrowRight size={15} aria-hidden="true" />
-              </Link>
-              <Link href={lp('/checklists')} className="inline-flex min-h-11 items-center gap-1.5 text-sm font-bold text-primary underline decoration-primary/40 underline-offset-4 hover:decoration-primary">
-                {t('content.stageListTitle')}
-              </Link>
-            </>
-          )}
-          {!local.dueDate && (
-            <Link href={lp('/settings')} className="inline-flex min-h-11 items-center text-xs font-medium text-muted-foreground underline decoration-border underline-offset-4 hover:text-primary">
-              {t('content.setDueDate')}
+            <Link href={lp('/months')} className="inline-flex min-h-11 items-center gap-2 bg-primary px-5 text-sm font-bold text-primary-foreground transition-colors hover:bg-primary/90">
+              {t('content.monthsTitle')} <ArrowRight size={15} aria-hidden="true" />
             </Link>
           )}
+          <Link href={lp('/checklists')} className="inline-flex min-h-11 items-center gap-1.5 text-sm font-bold text-primary underline decoration-primary/40 underline-offset-4 hover:decoration-primary">
+            {t('content.stageListTitle')}
+          </Link>
           <div className="ml-auto">
             <ShareButtons path="/" title={t('content.homeHeroTitle')} />
           </div>
@@ -106,14 +122,40 @@ export function HomeContent({ total, stageIds, monthIds, topicCounts, weekItems,
         )}
       </section>
 
-      {/* This week — only when a due date is set; new visitors see the
-          plain hero entrances above, undisturbed. */}
+      {local.dueDate && nextDeadline && (
+        <section className="mt-8 border-l-2 border-primary py-1 pl-4" aria-label={t('content.nextHardDeadline')}>
+          <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-muted-foreground">
+            {t('content.nextHardDeadline')}
+          </p>
+          <p className="mt-1 text-[17px] font-bold leading-snug">
+            {nextItem ? (
+              <Link
+                href={`${lp(`/checklists/${nextItem.stage_id}`)}#${itemAnchorId(nextItem.id)}`}
+                className="hover:underline hover:underline-offset-4"
+              >
+                {nextDeadline.def.label[locale]}
+              </Link>
+            ) : (
+              nextDeadline.def.label[locale]
+            )}
+          </p>
+          <p className="num mt-1 text-sm font-bold">{nextDeadline.date}</p>
+          <p className="mt-1 text-xs leading-relaxed text-muted-foreground">{nextDeadline.def.basis[locale]}</p>
+          <Link
+            href={lp('/topics/postpartum-deadlines')}
+            className="mt-2 inline-flex min-h-11 items-center gap-1 text-sm font-bold text-primary hover:underline"
+          >
+            {t('content.viewDeadlines')}
+            <ArrowRight size={14} aria-hidden="true" />
+          </Link>
+        </section>
+      )}
+
       {local.dueDate && (
         <ThisWeek dueDate={local.dueDate} weekItems={weekItems} completed={local.completed} currentSlug={currentSlug} />
       )}
 
-      {/* Danger signs — quote-rule note, not a banner box */}
-      <Link href={lp('/topics/danger-signs')} className="group block border-l-2 border-[var(--warm)] py-1 pl-4">
+      <Link href={lp('/topics/danger-signs')} className="group mt-8 block border-l-2 border-[var(--warm)] py-1 pl-4">
         <p className="flex items-center gap-2 text-[15px] font-bold text-[#8a3b22] dark:text-orange-200">
           <TriangleAlert size={16} className="shrink-0 text-[#b34a2e]" aria-hidden="true" />
           {t('topic.danger-signs')}
@@ -124,9 +166,18 @@ export function HomeContent({ total, stageIds, monthIds, topicCounts, weekItems,
         </p>
       </Link>
 
-      {/* Stages — numbered index rows on a hairline timeline */}
+      <Link href={lp('/topics/foreign-residents-japan')} className="group mt-4 block border-l-2 border-primary/50 py-1 pl-4">
+        <p className="flex items-center gap-2 text-[15px] font-bold">
+          {t('content.foreignPath')}
+          <ArrowUpRight size={15} className="text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
+        </p>
+        <p className="mt-0.5 text-[13px] leading-relaxed text-muted-foreground">
+          {t('content.foreignPathDesc')}
+        </p>
+      </Link>
+
       <section className="mt-12">
-        <SectionHead eyebrow="Stages" title={t('content.stageListTitle')} />
+        <SectionHead eyebrow={t('content.eyebrow.stages')} title={t('content.stageListTitle')} />
         <ol>
           {STAGES.map((stage, i) => {
             const items = stageIds[stage.id] ?? [];
@@ -161,9 +212,8 @@ export function HomeContent({ total, stageIds, monthIds, topicCounts, weekItems,
         </ol>
       </section>
 
-      {/* Months — magazine contents rows with week ranges */}
       <section className="mt-12">
-        <SectionHead eyebrow="Month by month" title={t('content.monthsTitle')} href={lp('/months')} linkLabel={t('content.viewGuide')} />
+        <SectionHead eyebrow={t('content.eyebrow.months')} title={t('content.monthsTitle')} href={lp('/months')} linkLabel={t('content.viewGuide')} />
         <p className="mb-2 text-[13px] text-muted-foreground">{t('content.monthsDesc')}</p>
         <ol className="sm:columns-2 sm:gap-10">
           {MONTHS.map((month) => {
@@ -188,9 +238,8 @@ export function HomeContent({ total, stageIds, monthIds, topicCounts, weekItems,
         </ol>
       </section>
 
-      {/* Topics — index rows */}
       <section className="mt-12">
-        <SectionHead eyebrow="Topics" title={t('content.topicsTitle')} />
+        <SectionHead eyebrow={t('content.eyebrow.topics')} title={t('content.topicsTitle')} />
         <ol>
           {TOPICS.map((topic, i) => (
             <li key={topic.slug} className="border-b border-border">
@@ -209,10 +258,9 @@ export function HomeContent({ total, stageIds, monthIds, topicCounts, weekItems,
         </ol>
       </section>
 
-      {/* Articles — latest summaries assembled server-side (see [lang]/page) */}
       {articles.length > 0 && (
         <section className="mt-12">
-          <SectionHead eyebrow="Articles" title={t('content.articlesTitle')} href={lp('/articles')} linkLabel={t('content.viewAllArticles')} />
+          <SectionHead eyebrow={t('content.eyebrow.articles')} title={t('content.articlesTitle')} href={lp('/articles')} linkLabel={t('content.viewAllArticles')} />
           <p className="mb-2 text-[13px] text-muted-foreground">{t('content.articlesDesc')}</p>
           <ArticleRows lang={locale} articles={articles} />
         </section>
@@ -224,14 +272,6 @@ export function HomeContent({ total, stageIds, monthIds, topicCounts, weekItems,
 type WeekItem = ContentIndexProps['weekItems'][number];
 const WEEK_VISIBLE = 6;
 
-/**
- * 「今週やること」: the anchor cohort whose target date is within a week
- * either way (see weekWindow in content-defs for why the window is ±7d).
- * Incomplete first (capped, with a view-all path), completed folded into
- * a details element. Checks write to the same local store as every other
- * page, keyed by template id, so state is consistent across topics.
- * Renders nothing for implausible due dates (far future / long past).
- */
 function ThisWeek({
   dueDate,
   weekItems,
@@ -300,7 +340,7 @@ function ThisWeek({
 
   return (
     <section className="mt-10" aria-label={t('content.thisWeek')}>
-      <SectionHead eyebrow="This week" title={t('content.thisWeek')} />
+      <SectionHead eyebrow={t('content.eyebrow.thisWeek')} title={t('content.thisWeek')} />
       <p className="mb-1 text-[13px] leading-relaxed text-muted-foreground">
         {week !== null && (
           <span className="mr-2 font-bold text-[#8a3b22] dark:text-orange-200">

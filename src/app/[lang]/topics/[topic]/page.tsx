@@ -13,6 +13,8 @@ import { sortedArticleSummaries } from '@/components/content/article-list';
 import { articlesForTopic } from '@/lib/articles';
 import { TopicFaq } from '@/components/content/topic-faq';
 import { faqsForTopic } from '@/lib/topic-faqs';
+import { DeadlineCard } from '@/components/content/deadline-card';
+import { deadlineItemProps } from '@/lib/content';
 import { pageMetadata } from '@/lib/seo';
 import { isLocale, LOCALES, t, type Locale, type TranslationKey } from '@/lib/i18n';
 import { Baby, BookHeart, CalendarClock, CalendarDays, CalendarSearch, Citrus, ClipboardList, Globe, HeartPulse, Home, JapaneseYen, Luggage, ShoppingCart, Sprout, Stethoscope, Syringe, TriangleAlert, UtensilsCrossed, Gift } from 'lucide-react';
@@ -41,6 +43,8 @@ const TOPIC_ICONS: Record<TopicSlug, typeof TriangleAlert> = {
   'trying-to-conceive': Sprout,
   'weaning-food': UtensilsCrossed,
   'omutsu-teikibin-tokyo': Gift,
+  'preterm-follow-up': Baby,
+  'pediatric-chronic-disease': Stethoscope,
 };
 
 export function generateStaticParams() {
@@ -103,6 +107,14 @@ export default async function TopicPage({ params }: Props) {
         intro={{ ja: def.introJa, zh: def.introZh, en: def.introEn }}
         itemCount={items.length}
       />
+      {def.slug === 'postpartum-deadlines' && (
+        <div className="mb-6">
+          <DeadlineCard items={deadlineItemProps(locale)} />
+        </div>
+      )}
+      {def.slug === 'omutsu-teikibin-tokyo' && (
+        <TokyoProgramCompare locale={locale} />
+      )}
       <ChecklistItems
         items={localizeItems(items, locale)}
         showStage
@@ -120,5 +132,72 @@ export default async function TopicPage({ params }: Props) {
         <ShareButtons path={`/topics/${def.slug}`} title={locale === 'en' ? `${label} (${items.length} ${ITEMS[locale]})` : `${label}（${items.length}${ITEMS[locale]}）`} />
       </div>
     </div>
+  );
+}
+
+function TokyoProgramCompare({ locale }: { locale: Locale }) {
+  const copy = {
+    ja: {
+      title: '制度の対照',
+      rows: [
+        ['赤ちゃんファースト', '東京都の事業。出生日時点で都内住所の子どもを養育する家庭が対象。ギフトカードで育児用品等を選ぶ。'],
+        ['おむつ定期便', '江戸川区・品川区など一部の区の見守り事業。実施の有無は区ごとに異なる。'],
+        ['板橋区', '家庭向けおむつ定期便は区公式で確認できず。都の赤ちゃんファーストは対象になり得る。'],
+      ],
+      checks: [
+        '018サポートと赤ちゃんファーストを同時申請する（重複申請は審査が遅れる）',
+        '2026年度生まれの申請・カード登録・商品申込の期限を公式案内で確認する',
+        '区独自の支援は居住区の公式ページと窓口で確認する',
+      ],
+    },
+    zh: {
+      title: '制度对照',
+      rows: [
+        ['赤ちゃんファースト', '东京都事业。孩子出生时住所在都内的家庭为对象，用礼品卡选育儿用品等。'],
+        ['尿布定期便', '江户川区、品川区等部分区的探访事业，是否实施因区而异。'],
+        ['板桥区', '区官方未确认家庭版尿布定期便；都的赤ちゃんファースト仍可能适用。'],
+      ],
+      checks: [
+        '与018サポート同时申请赤ちゃんファースト（重复申请会拖慢审查）',
+        '2026年度出生的申请、卡登录、商品订购期限以官方说明为准',
+        '区独自支援请看居住区官方页面与窗口',
+      ],
+    },
+    en: {
+      title: 'Program comparison',
+      rows: [
+        ['Akachan First', 'Tokyo program for families whose child had a Tokyo address at birth; choose childcare goods with a gift card.'],
+        ['Diaper home visits', 'Watch-over programs run by some wards such as Edogawa and Shinagawa; availability differs by ward.'],
+        ['Itabashi', 'No home diaper program was confirmed on ward pages; Tokyo Akachan First may still apply.'],
+      ],
+      checks: [
+        'Apply for Akachan First together with 018 Support (duplicate applications delay screening)',
+        'Check official deadlines for FY2026 births: application, card registration, and orders',
+        'Confirm ward-specific support on the ward’s official pages and desk',
+      ],
+    },
+  }[locale];
+
+  return (
+    <section className="mb-6 space-y-4">
+      <h2 className="text-lg font-bold">{copy.title}</h2>
+      <div className="overflow-x-auto">
+        <table className="w-full border-y border-border text-left text-sm">
+          <tbody>
+            {copy.rows.map(([name, detail]) => (
+              <tr key={name} className="border-b border-border/70">
+                <th className="w-36 py-2 pr-3 align-top font-semibold">{name}</th>
+                <td className="py-2 text-muted-foreground">{detail}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <ol className="list-decimal space-y-1 pl-5 text-sm">
+        {copy.checks.map((item) => (
+          <li key={item}>{item}</li>
+        ))}
+      </ol>
+    </section>
   );
 }

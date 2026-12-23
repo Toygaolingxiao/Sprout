@@ -2,7 +2,7 @@
 /**
  * Content reconciliation for the content-first redesign.
  * Parses src/data/seed/templates.ts and src/lib/content-defs.ts as text and
- * verifies: 176 templates, unique stable ids, month grouping covers the
+ * verifies: 181 templates, unique stable ids, month grouping covers the
  * documented口径 with no empty month page, danger-sign ids all exist,
  * topic counts match category counts.
  */
@@ -31,7 +31,7 @@ function check(name, condition, detail = '') {
   if (!condition) failures += 1;
 }
 
-check('template total is 176', items.length === 176, `got ${items.length}`);
+check('template total is 181', items.length === 181, `got ${items.length}`);
 check('ids are unique', new Set(items.map((i) => i.id)).size === items.length);
 
 const stageCounts = {};
@@ -96,7 +96,7 @@ const topicIdsBlock = contentSrc.match(/TOPIC_ITEM_IDS[^=]*= \{([\s\S]*?)\n\};/)
 check('TOPIC_ITEM_IDS parsed', !!topicIdsBlock);
 if (topicIdsBlock) {
   const lists = [...topicIdsBlock[1].matchAll(/'([a-z-]+)': \[([\s\S]*?)\]/g)];
-  check('sixteen SEO topics defined', lists.length === 16, `${lists.length} topics`);
+  check('eighteen SEO topic id-lists defined', lists.length === 18, `${lists.length} topics`);
   for (const [, slug, body] of lists) {
     const ids = [...body.matchAll(/'([a-z_]+-\d+)'/g)].map((m) => m[1]);
     check(`topic ${slug} non-empty`, ids.length > 0, `${ids.length} items`);
@@ -214,6 +214,22 @@ for (const [stage, bySort] of Object.entries(enJson)) {
 }
 check('no orphan en translation keys', enOrphans === 0, `${enOrphans} orphans`);
 
+// TipsList splits on real newlines. A doubled backslash-n in source becomes
+// the two characters "\n" in the rendered string and collapses the bullets.
+const zhTipsSrc = readFileSync(resolve(root, 'src/lib/i18n/task-translations.ts'), 'utf8');
+const enTipsSrc = readFileSync(resolve(root, 'src/lib/i18n/task-translations-en.json'), 'utf8');
+check(
+  'JA tips use real newlines, not literal \\\\n',
+  !templatesSrc.includes('\\\\n'),
+);
+check(
+  'ZH tips use real newlines, not literal \\\\n',
+  !zhTipsSrc.includes('\\\\n'),
+);
+check(
+  'EN tips use real newlines, not literal \\\\n',
+  !enTipsSrc.includes('\\\\n'),
+);
 
 // Snapshot registry: append-only bitmap order for share links. Every current
 // template id must be registered (new items appended), ids unique; registry

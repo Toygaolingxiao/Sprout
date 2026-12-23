@@ -132,6 +132,7 @@ const ITEM_SOURCES: Record<string, OrgKey[]> = {
   'childcare-35': ['mhlw', 'jpa', 'municipal'],
   'childcare-36': ['cfa', 'mhlw'],
   'childcare-37': ['cfa', 'municipal'],
+  'pregnancy-71': ['municipal'],
 };
 
 /** Localized source line for an item, or null when it has none here. */

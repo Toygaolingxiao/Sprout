@@ -105,7 +105,11 @@ export default async function MonthPage({ params }: Props) {
         itemCount={items.length}
         badge={{ ja: def.weeksJa, zh: def.weeksZh, en: def.weeksEn }}
       />
-      <ChecklistItems items={localizeItems(items, locale)} showStage />
+      <ChecklistItems
+        items={localizeItems(items, locale)}
+        showStage
+        groupPostpartum={def.slug === 'postpartum-1'}
+      />
       <div className="mt-5">
         <ShareButtons path={`/months/${def.slug}`} title={COPY[locale].share(label, items.length)} />
       </div>

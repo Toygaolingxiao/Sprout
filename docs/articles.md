@@ -45,7 +45,7 @@
 
 `relatedTopics` には `src/lib/content-defs.ts` の `TopicSlug`
 （例: `danger-signs` / `procedures-money` / `maternal-health-handbook` /
-`postpartum-deadlines` / `foreign-residents-japan` など全 18 種）から
+`postpartum-deadlines` / `foreign-residents-japan` など）から
 関係の深いものを 2〜3 件入れます。
 
 - 記事詳細ページの下部に「関連するテーマ別ガイド」として出ます。
@@ -62,8 +62,7 @@ npm run test:e2e -- e2e/articles.spec.ts
 ```
 
 サイトマップの件数が増えるので、`e2e/topics-this-week.spec.ts` の
-サイトマップ総数（現在 138 = 記事 21 ページ込み）を
-`+ 3`（1 本 × 3 言語）して更新してください。
+サイトマップ総数を `+ 3`（1 本 × 3 言語）して更新してください。
 
 発版は通常フローで:
 

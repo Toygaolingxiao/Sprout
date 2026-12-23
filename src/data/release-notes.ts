@@ -1,6 +1,15 @@
-export const APP_VERSION = '1.29.2';
+export const APP_VERSION = '1.29.3';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.29.3',
+    date: '2026-12-23',
+    items: [
+      'ホームで出産予定日と次の硬い期限を設定でき、期限カレンダーの.icsを書き出せる',
+      '181項目・21テーマ・記事8本に更新し、早産フォローと小児慢性のテーマを追加',
+      '出典133件、広告は買い物意図のページだけ、発版後にIndexNow',
+    ],
+  },
   {
     version: '1.29.2',
     date: '2026-12-23',

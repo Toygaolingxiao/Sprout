@@ -3,24 +3,34 @@
 import { useState } from 'react';
 import { useTranslation } from '@/lib/i18n/context';
 
-/** Low-key feedback box in the footer. Submission failures stay silent. */
+/** Footer feedback. Thanks is shown only after an HTTP success. */
 export function FeedbackForm() {
   const { t } = useTranslation();
   const [body, setBody] = useState('');
   const [sent, setSent] = useState(false);
+  const [failed, setFailed] = useState(false);
+  const [pending, setPending] = useState(false);
 
   async function submit() {
     const text = body.trim();
-    if (!text) return;
-    setSent(true);
+    if (!text || pending) return;
+    setPending(true);
+    setFailed(false);
     try {
-      await fetch('/api/public-feedback', {
+      const res = await fetch('/api/public-feedback', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ body: text, page: window.location.pathname }),
       });
+      if (!res.ok) {
+        setFailed(true);
+        return;
+      }
+      setSent(true);
     } catch {
-      // silent by design
+      setFailed(true);
+    } finally {
+      setPending(false);
     }
   }
 
@@ -33,6 +43,7 @@ export function FeedbackForm() {
       <p className="font-medium text-foreground">{t('contentFeedback.title')}</p>
       <p>{t('contentFeedback.desc')}</p>
       <p className="text-xs">{t('contentFeedback.privacyNote')}</p>
+      {failed && <p className="text-xs text-destructive">{t('contentFeedback.fail')}</p>}
       <div className="flex flex-col gap-2 sm:flex-row">
         <textarea
           value={body}
@@ -45,7 +56,7 @@ export function FeedbackForm() {
         <button
           type="button"
           onClick={submit}
-          disabled={!body.trim()}
+          disabled={!body.trim() || pending}
           className="min-h-11 rounded-md border border-border px-4 py-2 text-sm font-medium text-foreground disabled:opacity-40"
         >
           {t('contentFeedback.submit')}

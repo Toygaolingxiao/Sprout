@@ -14,19 +14,28 @@ const ADSENSE_FALLBACK_SLOT_BOTTOM = '6169127600';
 
 type AdsConsentState = 'granted' | 'denied' | null;
 
+function isShoppingIntent(pathname: string): boolean {
+  return pathname.includes('/topics/shopping') || pathname.includes('/topics/hospital-bag');
+}
+
 /**
- * Conservative consent default (phase 2 review): the AdSense SDK is NOT
- * loaded until the visitor explicitly accepts. Previously the root layout
- * loaded adsbygoogle.js unconditionally (beforeInteractive) and consent
- * defaulted to 'granted', so the consent gate never actually gated.
- * Undecided -> compact prompt; denied -> nothing (re-enable in Settings).
+ * Conservative consent default: AdSense is not loaded until the visitor
+ * explicitly accepts. The long consent card is shown once, on first visit.
+ * After a choice, ads stay as a placeholder only on shopping-intent pages.
  */
 export function HeaderAdBanner() {
   const { t } = useTranslation();
   const pathname = usePathname();
   const [consentOverride, setConsentOverride] = useState<AdsConsentState>(null);
   const storedConsent = useSyncExternalStore(
-    () => () => {},
+    (onStoreChange) => {
+      window.addEventListener(CONSENT_CHANGE_EVENT, onStoreChange);
+      window.addEventListener('storage', onStoreChange);
+      return () => {
+        window.removeEventListener(CONSENT_CHANGE_EVENT, onStoreChange);
+        window.removeEventListener('storage', onStoreChange);
+      };
+    },
     () => {
       const saved = localStorage.getItem(ADS_CONSENT_KEY);
       return saved === 'granted' || saved === 'denied' ? saved : null;
@@ -61,6 +70,25 @@ export function HeaderAdBanner() {
 
   if (adsConsent === 'denied') return null;
 
+  if (adsConsent !== 'granted') {
+    return (
+      <div className="rounded-md border border-border/70 bg-muted/30 px-3 py-2">
+        <p className="text-xs font-medium text-foreground">{t('ads.consentTitle')}</p>
+        <p className="mt-1 text-xs text-muted-foreground">{t('ads.consentDescription')}</p>
+        <div className="mt-2 flex gap-2">
+          <Button size="sm" className="min-h-11" onClick={() => updateAdsConsent('granted')}>
+            {t('ads.consentAccept')}
+          </Button>
+          <Button size="sm" variant="outline" className="min-h-11" onClick={() => updateAdsConsent('denied')}>
+            {t('ads.consentDecline')}
+          </Button>
+        </div>
+      </div>
+    );
+  }
+
+  if (!isShoppingIntent(pathname)) return null;
+
   const topSlotId = process.env.NEXT_PUBLIC_ADSENSE_SLOT_CHECKLIST_TOP ?? ADSENSE_FALLBACK_SLOT_TOP;
   const bottomSlotId =
     process.env.NEXT_PUBLIC_ADSENSE_SLOT_CHECKLIST_BOTTOM ?? ADSENSE_FALLBACK_SLOT_BOTTOM;
@@ -68,24 +96,8 @@ export function HeaderAdBanner() {
 
   return (
     <div className="w-full">
-      {adsConsent === 'granted' ? (
-        <>
-          <AdsenseScript enabled onLoaded={() => setAdsReady(true)} />
-          <AdsenseSlot ready={adsReady} slotId={activeSlotId} compact className="!h-[108px] sm:!h-[120px]" />
-        </>
-      ) : (
-        <div className="rounded-md border border-border/70 bg-muted/30 px-3 py-2">
-          <p className="text-xs text-muted-foreground">{t('ads.consentDescription')}</p>
-          <div className="mt-2 flex gap-2">
-            <Button size="sm" className="min-h-11" onClick={() => updateAdsConsent('granted')}>
-              {t('ads.consentAccept')}
-            </Button>
-            <Button size="sm" variant="outline" className="min-h-11" onClick={() => updateAdsConsent('denied')}>
-              {t('ads.consentDecline')}
-            </Button>
-          </div>
-        </div>
-      )}
+      <AdsenseScript enabled onLoaded={() => setAdsReady(true)} />
+      <AdsenseSlot ready={adsReady} slotId={activeSlotId} compact className="!h-[108px] sm:!h-[120px]" />
     </div>
   );
 }

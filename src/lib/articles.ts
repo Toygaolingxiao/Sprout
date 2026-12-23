@@ -79,12 +79,12 @@ export const ARTICLES: Article[] = [
             heading: '别漏：宝宝健康保险的5日与14日',
             paragraphs: [
               '健康保险有两条线：社会保险（公司保险）一侧，扶养申报以出生后5天内为原则，尽快向单位提交被扶养者届；国民健康保险一侧，原则上14天内向市区町村申报。父母分属不同保险时，先确认宝宝加入哪一侧，再按那一侧的期限走。',
-              '没有保险证时，1个月健诊等就诊可能先全额自付、事后再处理报销。把保险申报与出生申报排在同一周完成，退院后的第一次健诊就不会被证件问题卡住。',
+              '没有个人编号保险证或资格确认书时，1个月健诊等就诊可能先全额自付、事后再处理报销。把保险申报与出生申报排在同一周完成，退院后的第一次健诊就不会被证件问题卡住。',
             ],
             bullets: [
               '社会保险：扶养申报出生后5天内为原则，向单位提交',
               '国民健康保险：原则14天内向市区町村申报',
-              '无保险证就诊：可能先全额自付',
+              '无个人编号保险证或资格确认书就诊：可能先全额自付',
             ],
           },
           {
@@ -142,9 +142,9 @@ export const ARTICLES: Article[] = [
             heading: '忘れやすい健康保険：社会保険5日・国民健康保険14日',
             paragraphs: [
               '社会保険では扶養届を出生から5日以内に出すのが原則で、勤務先へ被扶養者届を提出します。国民健康保険では原則14日以内に市区町村へ届け出ます。両親の保険が異なる場合は、子がどちらの保険に入るかを先に決め、その期限に合わせてください。',
-              '保険証がないと、1か月健診などでいったん全額自己負担になる場合があります。出生届と同じ週に保険の届出まで済ませておくと、退院後の受診がスムーズです。',
+              '資格確認ができるものが手元にないと、1か月健診などでいったん全額自己負担になる場合があります。出生届と同じ週に保険の届出まで済ませておくと、退院後の受診がスムーズです。',
             ],
-            bullets: ['社会保険：扶養届は出生から5日以内が原則', '国民健康保険：原則14日以内に市区町村へ', '保険証がない受診は全額自己負担になる場合あり'],
+            bullets: ['社会保険：扶養届は出生から5日以内が原則', '国民健康保険：原則14日以内に市区町村へ', '資格確認ができるものがない受診は全額自己負担になる場合あり'],
           },
           {
             heading: '退院前の確認リスト',
@@ -196,7 +196,7 @@ export const ARTICLES: Article[] = [
             heading: 'Do not miss health insurance: 5 days or 14 days',
             paragraphs: [
               'With employee health insurance, the dependent filing is in principle within 5 days of birth, submitted to the employer. With National Health Insurance, enrollment is in principle within 14 days at the municipality. If the parents are on different schemes, first decide which one the baby joins and follow that deadline.',
-              'Without an insurance card, the one-month checkup and other visits may have to be paid in full upfront. Finishing insurance enrollment in the same week as birth registration keeps the first checkups simple.',
+              'Without a My Number insurance card or eligibility certificate, the one-month checkup and other visits may have to be paid in full upfront. Finishing insurance enrollment in the same week as birth registration keeps the first checkups simple.',
             ],
             bullets: ['Employee insurance: dependent filing within 5 days in principle', 'National Health Insurance: within 14 days in principle', 'No card can mean paying in full upfront'],
           },
@@ -755,7 +755,7 @@ export const ARTICLES: Article[] = [
               '阵痛包放的是到院后立刻要用的东西：书类一式、喝水与补充能量的小物、汗巾等。书类单独用文件袋装好，阵痛中找证件是最容易手忙脚乱的环节。',
             ],
             bullets: [
-              '书类一式：母子健康手册、保险证或资格确认书、诊察券、入院书类',
+              '书类一式：母子健康手册、个人编号保险证或资格确认书、诊察券、入院书类',
               '吸管杯盖、饮料或果冻饮料',
               '汗巾、发圈、润唇膏',
               '产褥内裤1条加夜用卫生巾',
@@ -820,7 +820,7 @@ export const ARTICLES: Article[] = [
               '陣痛バッグには、書類一式と、飲み物や汗対策など到着後すぐに使うものを入れます。書類はファイルなどにまとめておくと、陣痛中に探さずに済みます。',
             ],
             bullets: [
-              '書類一式：母子健康手帳、保険証または資格確認書、診察券、入院書類',
+              '書類一式：母子健康手帳、マイナ保険証または資格確認書、診察券、入院書類',
               'ストローキャップ、飲み物やゼリー飲料',
               '汗拭きタオル、ヘアゴム、リップクリーム',
               '産褥ショーツ1枚と夜用ナプキン',
@@ -885,7 +885,7 @@ export const ARTICLES: Article[] = [
               'The labor bag holds documents and small comforts for arrival: drinks, a sweat towel, and similar items. Keep documents together in one folder so nothing needs hunting for during contractions.',
             ],
             bullets: [
-              'Documents: health handbook, insurance card or eligibility certificate, patient card, admission forms',
+              'Documents: health handbook, My Number insurance card or eligibility certificate, patient card, admission forms',
               'Straw cap, drinks or jelly drinks',
               'Sweat towel, hair tie, lip balm',
               'One pair of postpartum underwear plus a night pad',
@@ -1103,6 +1103,166 @@ export const ARTICLES: Article[] = [
           },
         ],
         sources: ['Children and Families Agency', 'Ministry of Justice', 'Immigration Services Agency', 'Ministry of Health, Labour and Welfare'],
+      },
+    },
+  },
+  {
+    slug: 'weaning-when-to-start',
+    publishedAt: '2026-12-24',
+    updatedAt: '2026-12-24',
+    relatedTopics: ['weaning-food', 'vaccination-schedule'],
+    locales: {
+      ja: {
+        title: '離乳食はいつから？開始サインと月齢別の進め方',
+        description:
+          '離乳食は生後5〜6か月頃の開始サインを見て始めます。固さと回数、避ける食材、食べないときの見直しを、既存のチェック項目に沿って整理します。',
+        keywords: ['離乳食 いつから', '離乳食 開始 サイン', '離乳食 月齢別'],
+        sections: [
+          {
+            heading: '開始の目安は月齢だけでなく、食べる準備',
+            paragraphs: [
+              '離乳食は生後5〜6か月頃、首がすわり支えると座れる、食べ物に興味を示す、スプーンを押し出さない頃が開始の目安です。最初はなめらかな10倍がゆを小さじ1から始めます。',
+              '食物アレルギーを心配して開始を遅らせても、予防効果の科学的根拠はありません。湿疹がある場合は始める前に小児科へ相談します。',
+            ],
+            bullets: ['5〜6か月頃の開始サインを確認する', '最初はなめらかなペーストを少量から', '湿疹がある子は開始前に相談する'],
+          },
+          {
+            heading: '月齢別の固さと、避ける食材',
+            paragraphs: [
+              '5〜6か月はなめらかなペースト状を1日1回、7〜8か月は舌でつぶせる固さを1日2回が目安です。9〜11か月は歯ぐきでつぶせる固さを1日3回、12〜18か月は歯ぐきでかめる固さへ進めます。月齢は目安で、進み方は個人差があります。',
+              'はちみつは1歳未満に与えません。丸い食材は切って、のどに詰まらせない形にします。食べない時期は固さ・量・環境を一つずつ見直します。',
+            ],
+          },
+        ],
+        sources: ['こども家庭庁', '厚生労働省'],
+      },
+      zh: {
+        title: '日本辅食什么时候开始：5-6个月信号与按月龄推进',
+        description:
+          '辅食从出生后5～6个月左右的开始信号看起。按已有清单整理硬度与次数、要避开的食材，以及不吃时的调整。',
+        keywords: ['辅食什么时候开始', '辅食开始信号', '辅食按月龄'],
+        sections: [
+          {
+            heading: '开始参考不只看月龄，也看进食准备',
+            paragraphs: [
+              '辅食从出生后5～6个月左右开始：脖子稳、扶着能坐、对食物感兴趣、勺子放进嘴里不往外推，是开始的信号。最初从顺滑的10倍粥小勺1勺开始。',
+              '因担心食物过敏而推迟开始，并没有预防效果的科学依据。有湿疹时，开始前先咨询儿科。',
+            ],
+            bullets: ['确认5～6个月左右的开始信号', '最初从顺滑糊状少量开始', '有湿疹的孩子开始前先咨询'],
+          },
+          {
+            heading: '按月龄的硬度，以及要避开的食材',
+            paragraphs: [
+              '5～6个月为顺滑糊状、每天1次；7～8个月为舌头能压碎的硬度、每天2次为参考。9～11个月为牙龈能压碎的硬度、每天3次；12～18个月向牙龈能咀嚼的硬度推进。月龄只是参考，进度有个体差异。',
+              '1岁前不要给蜂蜜。圆形食材要切开，避免噎住。不吃的时期，逐个调整硬度、量与环境。',
+            ],
+          },
+        ],
+        sources: ['儿童家庭厅', '厚生劳动省'],
+      },
+      en: {
+        title: 'When to start weaning food in Japan: signs at 5-6 months and texture by age',
+        description:
+          'Start weaning around 5-6 months when readiness signs appear. This article restates checklist facts on texture, foods to avoid, and refusal phases.',
+        keywords: ['weaning food Japan', 'when to start weaning', 'baby food texture by month'],
+        sections: [
+          {
+            heading: 'Readiness signs matter as much as age',
+            paragraphs: [
+              'Weaning food starts around 5-6 months: head steady, sits with support, shows interest in food, and does not push the spoon out. Start with a teaspoon of smooth 10x porridge.',
+              'Delaying weaning to prevent food allergy is not supported by evidence. If the baby has eczema, consult a pediatrician before starting.',
+            ],
+            bullets: ['Check readiness signs around 5-6 months', 'Start with a small amount of smooth puree', 'Consult first if the baby has eczema'],
+          },
+          {
+            heading: 'Texture by month, and foods to avoid',
+            paragraphs: [
+              'At 5-6 months, smooth puree once a day; at 7-8 months, tongue-mashable texture twice a day as a guide. At 9-11 months, gum-mashable texture three times a day; at 12-18 months, toward gum-chewable texture. Age is a guide and pace varies.',
+              'No honey under 12 months. Cut round foods to prevent choking. During refusal phases, change texture, amount, or setting one at a time.',
+            ],
+          },
+        ],
+        sources: ['Children and Families Agency', 'Ministry of Health, Labour and Welfare'],
+      },
+    },
+  },
+  {
+    slug: 'vaccines-from-two-months',
+    publishedAt: '2026-12-24',
+    updatedAt: '2026-12-24',
+    relatedTopics: ['vaccination-schedule', 'danger-signs'],
+    locales: {
+      ja: {
+        title: '予防接種は生後2か月から：期限のあるワクチンと遅れたとき',
+        description:
+          '定期接種は生後2か月から始まります。ロタウイルス初回の期限、副反応の受診目安、遅れた場合の再開を、既存のチェック項目に沿って整理します。',
+        keywords: ['予防接種 スケジュール', 'ロタウイルス 期限', '予防接種 遅れた'],
+        sections: [
+          {
+            heading: '期限のある接種から予約する',
+            paragraphs: [
+              '出生後2か月から五種混合、肺炎球菌、B型肝炎、ロタウイルスなどの定期接種が始まります。ロタウイルスワクチンの初回は生後14週6日までで、過ぎると接種できません。期限のあるものから優先して予約します。',
+              '接種券、予診票、母子健康手帳を持参します。費用と予約方法は自治体と医療機関で確認します。',
+            ],
+            bullets: ['生後2か月から定期接種が始まる', 'ロタウイルス初回は生後14週6日まで', '接種券と母子手帳を持参する'],
+          },
+          {
+            heading: '副反応と、遅れたときの扱い',
+            paragraphs: [
+              '接種部位の赤み・腫れや発熱は副反応として起こり得ます。ぐったりする、けいれん、発熱が続く場合は受診します。生後3か月未満で38℃以上の発熱は、接種後でも速やかに相談・受診します。',
+              '接種が遅れても、すでに受けた分は有効で続きから再開できます。最初からやり直しにはなりません。接種券をなくしたら、交付した自治体へ再交付を相談します。',
+            ],
+          },
+        ],
+        sources: ['厚生労働省', '日本小児科学会'],
+      },
+      zh: {
+        title: '日本疫苗从出生后2个月开始：有期限的接种与延误后怎么办',
+        description:
+          '定期接种从出生后2个月开始。按已有清单整理轮状病毒首剂期限、副反应就医参考，以及延误后如何续种。',
+        keywords: ['日本疫苗时间表', '轮状病毒期限', '疫苗延误'],
+        sections: [
+          {
+            heading: '先预约有期限的接种',
+            paragraphs: [
+              '出生后2个月起开始五联、肺炎球菌、乙肝、轮状病毒等定期接种。轮状病毒疫苗首剂须在出生后14周6天前接种，过期无法补种，应最优先预约。',
+              '携带接种券、预诊表和母子健康手册。费用与预约方式请向自治体和医疗机构确认。',
+            ],
+            bullets: ['定期接种从出生后2个月开始', '轮状病毒首剂须在出生后14周6天前', '携带接种券与母子手册'],
+          },
+          {
+            heading: '副反应，以及延误后的处理',
+            paragraphs: [
+              '接种部位发红、肿胀或发热可能作为副反应出现。萎靡、抽搐、发热持续时应就诊。未满3个月发热达38℃以上时，即使在接种后也应迅速咨询或就诊。',
+              '接种延误时，已经接种的剂次仍然有效，从后续继续即可，不必从头再来。接种券遗失时，向发放的自治体咨询补发。',
+            ],
+          },
+        ],
+        sources: ['厚生劳动省', '日本小儿科学会'],
+      },
+      en: {
+        title: 'Vaccines in Japan from 2 months: deadline shots and what to do if delayed',
+        description:
+          'Routine shots start at 2 months. This article restates checklist facts on the first rotavirus deadline, side-effect care, and restarting after a delay.',
+        keywords: ['Japan vaccine schedule', 'rotavirus deadline', 'missed vaccination Japan'],
+        sections: [
+          {
+            heading: 'Book deadline vaccines first',
+            paragraphs: [
+              'Routine shots from 2 months include the five-in-one vaccine, pneumococcal vaccine, hepatitis B, and rotavirus. Give the first rotavirus dose by 14 weeks 6 days; after that it cannot be given, so book it first.',
+              'Bring municipal vouchers, the screening form, and the handbook. Check fees and booking with the municipality and clinic.',
+            ],
+            bullets: ['Routine shots start at 2 months', 'First rotavirus dose by 14 weeks 6 days', 'Bring vouchers and the handbook'],
+          },
+          {
+            heading: 'Side effects, and what a delay means',
+            paragraphs: [
+              'Redness, swelling, and fever can occur after vaccination. Seek care for lethargy, convulsions, or persistent fever. A fever of 38°C or higher under 3 months needs prompt consultation even after vaccination.',
+              'If delayed, doses already given remain valid and the series resumes from there. If vouchers are lost, ask the issuing municipality about reissue.',
+            ],
+          },
+        ],
+        sources: ['Ministry of Health, Labour and Welfare', 'Japan Pediatric Society'],
       },
     },
   },

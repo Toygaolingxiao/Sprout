@@ -60,7 +60,7 @@ test.describe('進捗スナップショット共有', () => {
     await partner.goto(url);
     await expect(partner.getByRole('heading', { name: '共有された進捗' })).toBeVisible();
     await expect(partner.getByText('読み取り専用')).toBeVisible();
-    await expect(partner.getByText('残り 165')).toBeVisible();
+    await expect(partner.getByText('残り 179')).toBeVisible();
     // No due date in the snapshot (not opted in).
     await expect(partner.getByText(/出産予定日：/)).toHaveCount(0);
     // Opening must not write local progress.

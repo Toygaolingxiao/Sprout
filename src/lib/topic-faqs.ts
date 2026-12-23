@@ -46,8 +46,8 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
         en: 'By when must the baby join health insurance?',
       },
       answer: {
-        ja: '国民健康保険の届出は原則14日以内、社会保険は出生後速やかに勤務先へ被扶養者（異動）届を出します。保険証がないと1か月健診などでいったん全額自己負担になる場合があります。',
-        zh: '国民健康保险原则上14天内申报；社会保险要在出生后尽快向单位提交被扶养者（异动）届。没有保险证的话，1个月健诊等可能先全额自付。',
+        ja: '国民健康保険の届出は原則14日以内、社会保険は出生後速やかに勤務先へ被扶養者（異動）届を出します。資格確認ができるものが手元にないと1か月健診などでいったん全額自己負担になる場合があります。',
+        zh: '国民健康保险原则上14天内申报；社会保险要在出生后尽快向单位提交被扶养者（异动）届。没有个人编号保险证或资格确认书的话，1个月健诊等可能先全额自付。',
         en: 'National Health Insurance notification is in principle within 14 days; for employee insurance, file the dependent change form with your employer promptly after birth. Without coverage, visits such as the 1-month checkup may be charged in full upfront.',
       },
     },

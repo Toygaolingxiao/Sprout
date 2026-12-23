@@ -39,8 +39,8 @@ const sitemap = await get('/sitemap.xml');
 check('sitemap 200', sitemap.status === 200, `HTTP ${sitemap.status}`);
 const locs = [...sitemap.text.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim());
 console.log(`sitemap URLs: ${locs.length}`);
-// 117 pre-article URLs + 21 article URLs (list + 6 articles, x3 locales, v1.29.0).
-check('sitemap has 141 URLs', locs.length === 141, `got ${locs.length}`);
+// 51 paths × 3 locales: 21 topics + article list + 8 articles, plus core pages.
+check('sitemap has 153 URLs', locs.length === 153, `got ${locs.length}`);
 check('sitemap has no lastmod (deliberate, see docs/seo-plan.md §5)', !sitemap.text.includes('<lastmod>'));
 const canonicalHosts = new Set(locs.map((u) => new URL(u).host));
 console.log(`sitemap host(s): ${[...canonicalHosts].join(', ')}`);
@@ -185,7 +185,7 @@ for (const lang of ['ja', 'zh', 'en']) {
   const detailLinks = new Set(
     [...text.matchAll(new RegExp(`href="/${lang}/articles/([a-z0-9-]+)"`, 'g'))].map((m) => m[1]),
   );
-  check(`/${lang}/articles links 6 articles`, detailLinks.size === 6, `got ${detailLinks.size}`);
+  check(`/${lang}/articles links 8 articles`, detailLinks.size === 8, `got ${detailLinks.size}`);
   check(
     `/${lang}/articles all in sitemap`,
     [...detailLinks].every((slug) => locs.some((u) => pathOf(u) === `/${lang}/articles/${slug}`)),

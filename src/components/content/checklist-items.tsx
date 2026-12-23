@@ -35,15 +35,18 @@ interface ChecklistItemsProps {
   hideFilters?: boolean;
   /** Topic/stage pages: collapse search/filters so items start above the fold. */
   collapsibleFilters?: boolean;
+  /** Postpartum month 1: group by hard deadlines / recovery / other paperwork. */
+  groupPostpartum?: boolean;
 }
 
 export function ChecklistItems({
   items,
   showStage = false,
-  showSponsorLinks = true,
+  showSponsorLinks = false,
   preserveOrder = false,
   hideFilters = false,
   collapsibleFilters = false,
+  groupPostpartum = false,
 }: ChecklistItemsProps) {
   const { t, lp } = useTranslation();
   const lpDanger = lp('/topics/danger-signs');
@@ -202,6 +205,26 @@ export function ChecklistItems({
             />
           ))}
         </div>
+      ) : groupPostpartum ? (
+        postpartumGroups(filtered, t).map(({ key, title, groupItems }) => (
+          <section key={key} className="mt-10">
+            <h2 className="flex items-baseline gap-3 border-t border-foreground/70 pt-3 text-[17px] font-extrabold tracking-tight">
+              {title}
+              <span className="num ml-auto text-sm font-bold text-muted-foreground">{groupItems.length}</span>
+            </h2>
+            <div>
+              {groupItems.map((item) => (
+                <ChecklistItemCard
+                  key={item.id}
+                  item={item}
+                  completed={Boolean(local.completed[item.id])}
+                  dueDate={local.dueDate}
+                  showStage={showStage}
+                />
+              ))}
+            </div>
+          </section>
+        ))
       ) : (
         grouped.map(({ cat, groupItems }) => (
           <section key={cat.id} className="mt-10">
@@ -225,9 +248,9 @@ export function ChecklistItems({
         ))
       )}
 
-      {showSponsorLinks && (
+      {(showSponsorLinks || categoryFilter === 'shopping') && (
         <div className="mt-5">
-          <SponsorLinks categoryFilter={categoryFilter} />
+          <SponsorLinks categoryFilter={showSponsorLinks ? 'shopping' : categoryFilter} />
         </div>
       )}
     </div>
@@ -430,6 +453,35 @@ function TipsList({ text }: { text: string }) {
       </ul>
     </div>
   );
+}
+
+function postpartumGroups(
+  items: DisplayItem[],
+  t: (key: TranslationKey) => string,
+): { key: string; title: string; groupItems: DisplayItem[] }[] {
+  const deadlineIds = new Set(DEADLINE_BY_ITEM_ID.keys());
+  const deadlines = items.filter((item) => deadlineIds.has(item.id));
+  const recovery = items.filter(
+    (item) => !deadlineIds.has(item.id) && item.category_id === 'health',
+  );
+  const paperwork = items.filter(
+    (item) =>
+      !deadlineIds.has(item.id) &&
+      (item.category_id === 'procedure' || item.category_id === 'money'),
+  );
+  const other = items.filter(
+    (item) =>
+      !deadlineIds.has(item.id) &&
+      item.category_id !== 'health' &&
+      item.category_id !== 'procedure' &&
+      item.category_id !== 'money',
+  );
+  return [
+    { key: 'deadlines', title: t('content.monthGroupDeadlines'), groupItems: deadlines },
+    { key: 'recovery', title: t('content.monthGroupRecovery'), groupItems: recovery },
+    { key: 'paperwork', title: t('content.monthGroupPaperwork'), groupItems: paperwork },
+    { key: 'other', title: t('content.monthGroupOther'), groupItems: other },
+  ].filter((group) => group.groupItems.length > 0);
 }
 
 const URL_SPLIT_REGEX = /(https?:\/\/[^\s]+)/g;

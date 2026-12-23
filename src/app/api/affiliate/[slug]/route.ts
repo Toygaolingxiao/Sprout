@@ -1,4 +1,4 @@
-const FALLBACK_URL = 'https://sprout-rose.vercel.app';
+const FALLBACK_URL = 'https://sprout.sommeatlas.com';
 
 function resolveAffiliateUrl(slug: string) {
   if (slug === 'amazon-baby') {

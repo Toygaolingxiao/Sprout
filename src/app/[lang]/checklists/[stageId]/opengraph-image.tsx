@@ -16,7 +16,7 @@ export default async function Image({ params }: { params: Promise<{ lang: string
   const { lang, stageId } = await params;
   const locale: Locale = isLocale(lang) ? lang : 'ja';
   const stage = STAGE_MAP[stageId as LifeStage];
-  if (!stage) return makeOgImage('チェックリスト', '妊活から育児まで176項目');
+  if (!stage) return makeOgImage('チェックリスト', '妊活から育児まで181項目');
   const count = templatesForStage(stage.id).length;
   const label = t(locale, `stage.${stage.id}` as TranslationKey);
   if (locale === 'ja') return makeOgImage(`${stage.label}チェックリスト`, `${count}項目・登録不要でそのままチェック`, 'ja');

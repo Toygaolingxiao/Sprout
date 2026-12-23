@@ -44,7 +44,7 @@ export const TERMS_COPY: Record<LegalLocale, LegalDocumentCopy> = {
       {
         title: '第2条（端末内データ）',
         orderedItems: [
-          'チェック状態・出産予定日・表示設定は、ユーザーの端末のブラウザ内（localStorage）にのみ保存され、運営者のサーバーには送信・保存されません。',
+          'チェック状態・出産予定日・表示設定は、ユーザーの端末のブラウザ内（localStorage）に保存されます。進捗そのものは端末内に残ります。利用状況の把握のため、どの項目がチェックされたか等の匿名イベントを送る場合があり、設定のアクセス解析停止で止められます。',
           'ブラウザのデータ削除、端末の変更等により端末内データが失われる場合があります。運営者はその復旧を保証しません。設定画面のエクスポート機能によるバックアップを推奨します。',
         ],
       },
@@ -114,7 +114,7 @@ export const TERMS_COPY: Record<LegalLocale, LegalDocumentCopy> = {
       {
         title: 'Article 2 (On-device data)',
         orderedItems: [
-          'Check states, due date and display settings are stored only in your browser (localStorage) and are never sent to or stored on our servers.',
+          'Check states, due date and display settings are stored in your browser (localStorage). Progress itself stays on the device. Anonymous events such as which item was checked may be sent to understand usage, and can be stopped from Analytics settings.',
           'On-device data may be lost when browser data is cleared or you change devices. We do not guarantee recovery; use the export feature in Settings to keep a backup.',
         ],
       },
@@ -184,7 +184,7 @@ export const TERMS_COPY: Record<LegalLocale, LegalDocumentCopy> = {
       {
         title: '第2条（本机数据）',
         orderedItems: [
-          '勾选状态、预产期与显示设置仅保存在用户本机浏览器（localStorage）中，不会发送或保存在运营方服务器。',
+          '勾选状态、预产期与显示设置保存在用户本机浏览器（localStorage）中。进度本身留在本机。为了解使用情况，可能发送“勾选了哪一条”等匿名事件，可在设置的访问分析中停止。',
           '清除浏览器数据或更换设备可能导致本机数据丢失，运营方不保证恢复。建议使用设置中的导出功能备份。',
         ],
       },
@@ -254,7 +254,7 @@ export const PRIVACY_COPY: Record<LegalLocale, LegalDocumentCopy> = {
           'あわせて、改善のための匿名アクセスログを、委託先である Supabase（共有基盤 somme-commons）のデータベースに記録します。記録する項目は、閲覧ページのパスとその種別（ステージ・月別・テーマ別等の区分）、チェックした項目のIDとカテゴリ・チェック状態、検索キーワード（40文字まで。メールアドレス様・長い数字列は送信しません）、共有・アフィリエイトクリックの種別とリンク先の区分、参照元ドメイン、表示言語、URLにクエリ文字列があったかどうか、再訪の目安（初回訪問日は端末内にのみ保存し、粗い区分のみ送信）、セッションIDです。セッションIDは同一セッション内の行動を結び付ける仮名識別子であり、個人を特定する目的では使用しません。IPアドレスはアクセスログのテーブルには保存しません。ただし、配信基盤（Vercel等）や委託先プラットフォームのサーバーログには、運用上IPアドレス等が記録される場合があります。',
           'フィードバックフォームの送信内容も、同じく委託先 Supabase（somme-commons）のデータベースに保存します。',
           'Google Analytics は、広告表示に同意いただいた場合にのみ読み込まれます。同意時は、イベント名とページ種別などのページ情報のみを Google Analytics へ送信し、検索キーワードやチェック項目の明細は送信しません。',
-          '匿名アクセスログと Google Analytics への送信は、設定画面の「アクセス解析の設定」からいつでも停止できます（オプトアウト）。ブラウザの Do Not Track / Global Privacy Control 信号が有効な場合も、送信を停止します。',
+          '匿名アクセスログ、Vercel Analytics、Google Analytics への送信は、設定画面の「アクセス解析の設定」からいつでも停止できます（オプトアウト）。ブラウザの Do Not Track / Global Privacy Control 信号が有効な場合も、送信を停止します。',
           'アフィリエイトリンクを経由して外部サイトへ移動した場合、そのサイトのプライバシーポリシーが適用されます。',
         ],
       },
@@ -308,7 +308,7 @@ export const PRIVACY_COPY: Record<LegalLocale, LegalDocumentCopy> = {
           'We also keep an anonymous access log in a database operated by our processor Supabase (the shared somme-commons project). Recorded fields are: page path and its type (stage, month, topic and similar categories), toggled checklist item IDs with category and checked state, search keywords (up to 40 characters; email-like or long digit strings are never sent), share/affiliate click types and link categories, referrer domain, display language, whether the URL had a query string, a coarse returning-visitor bucket (the first-visit date stays on your device; only the bucket is sent), and a session ID. The session ID is a pseudonymous identifier linking actions within one session; it is not used to identify individuals. IP addresses are not stored in the access-log table, although the hosting platform (such as Vercel) and our processor may record IP addresses in their operational server logs.',
           'Feedback form submissions are likewise stored in the Supabase (somme-commons) database.',
           'Google Analytics loads only if you consent to ad display. When consented, only event names and page dimensions (such as page type) are sent to Google Analytics; search keywords and checklist-item details are not sent.',
-          'You can stop the anonymous access log and Google Analytics at any time from "Analytics settings" on the Settings page (opt-out). Sending also stops when your browser sends a Do Not Track / Global Privacy Control signal.',
+          'You can stop the anonymous access log, Vercel Analytics, and Google Analytics at any time from "Analytics settings" on the Settings page (opt-out). Sending also stops when your browser sends a Do Not Track / Global Privacy Control signal.',
           'When you follow an affiliate link to an external site, that site\'s privacy policy applies.',
         ],
       },
@@ -362,7 +362,7 @@ export const PRIVACY_COPY: Record<LegalLocale, LegalDocumentCopy> = {
           '此外，为改进服务，本服务会在受托方 Supabase（共享基盘 somme-commons）的数据库中记录匿名访问日志。记录字段包括：浏览页面路径及其类型（阶段、月份、专题等分类）、勾选条目的 ID 与分类和勾选状态、搜索关键词（最多40字；疑似邮箱或长数字串不发送）、分享/联盟点击类型与链接分类、来源域名、显示语言、URL 是否带查询字符串、回访档位（首次访问日期仅保存在本机，只发送粗略档位）、会话 ID。会话 ID 是把同一会话内行为关联起来的假名标识，不用于识别个人。IP 地址不保存在访问日志表中；但托管平台（如 Vercel）与受托方平台的服务器日志在运营上可能记录 IP 地址等信息。',
           '反馈表单的发送内容同样保存在 Supabase（somme-commons）的数据库中。',
           'Google Analytics 仅在您同意展示广告时加载。同意时只向 Google Analytics 发送事件名与页面类型等页面维度，不发送搜索关键词或勾选条目明细。',
-          '匿名访问日志与向 Google Analytics 的发送，可随时在设置页「访问分析设置」中停止（opt-out）。浏览器开启 Do Not Track / Global Privacy Control 信号时也会停止发送。',
+          '匿名访问日志、Vercel Analytics 与向 Google Analytics 的发送，可随时在设置页「访问分析设置」中停止（opt-out）。浏览器开启 Do Not Track / Global Privacy Control 信号时也会停止发送。',
           '通过联盟链接前往外部网站时，适用该网站的隐私政策。',
         ],
       },

@@ -26,6 +26,7 @@ import {
   CONSENT_CHANGE_EVENT,
   analyticsOptedOut,
 } from '@/lib/analytics/access-client';
+import { notifyAnalyticsOptOutChange } from '@/components/analytics/gated-analytics';
 
 export function SettingsContent({ deadlineItems }: { deadlineItems: readonly DeadlineItemProp[] }) {
   const { t, lp } = useTranslation();
@@ -59,6 +60,7 @@ export function SettingsContent({ deadlineItems }: { deadlineItems: readonly Dea
     if (stop) localStorage.setItem(ANALYTICS_OPT_OUT_KEY, '1');
     else localStorage.removeItem(ANALYTICS_OPT_OUT_KEY);
     window.dispatchEvent(new Event(CONSENT_CHANGE_EVENT));
+    notifyAnalyticsOptOutChange();
   }
 
   function setAdsConsent(value: 'granted' | 'denied') {
@@ -144,7 +146,7 @@ export function SettingsContent({ deadlineItems }: { deadlineItems: readonly Dea
       </Card>
 
       {/* Hard deadlines / calendar export */}
-      <DeadlineCard items={deadlineItems} />
+      <DeadlineCard items={deadlineItems} inlineDueDate={false} />
 
       {/* Display */}
       <Card>

@@ -16,6 +16,8 @@ const NEW_TOPICS: { slug: string; count: number; jaTitle: RegExp }[] = [
   { slug: 'vaccination-schedule', count: 10, jaTitle: /予防接種スケジュール/ },
   { slug: 'trying-to-conceive', count: 11, jaTitle: /妊活チェックリスト/ },
   { slug: 'weaning-food', count: 7, jaTitle: /離乳食はいつから/ },
+  { slug: 'preterm-follow-up', count: 4, jaTitle: /早産・低出生体重児/ },
+  { slug: 'pediatric-chronic-disease', count: 3, jaTitle: /小児慢性特定疾病/ },
 ];
 
 /** YYYY-MM-DD in Asia/Tokyo, offset by whole days (browser TZ is JST). */
@@ -69,11 +71,11 @@ test.describe('新しい検索テーマページ', () => {
     expect(ids[1]).toBe('item-pregnancy-34');
   });
 
-  test('サイトマップに新テーマが三言語分入り141ページ（記事21ページ込み）', async ({ request }) => {
+  test('サイトマップに新テーマが三言語分入り153ページ（記事27ページ込み）', async ({ request }) => {
     const res = await request.get('/sitemap.xml');
     expect(res.status()).toBe(200);
     const xml = await res.text();
-    expect((xml.match(/<loc>/g) ?? []).length).toBe(141);
+    expect((xml.match(/<loc>/g) ?? []).length).toBe(153);
     for (const topic of NEW_TOPICS) {
       for (const lang of ['ja', 'zh', 'en']) {
         expect(xml).toContain(`/${lang}/topics/${topic.slug}`);
@@ -83,10 +85,26 @@ test.describe('新しい検索テーマページ', () => {
 });
 
 test.describe('ホーム「今週やること」', () => {
-  test('予定日未設定では表示されず、従来の入口のまま', async ({ page }) => {
+  test('予定日未設定では表示されず、ホームで予定日を入れられる', async ({ page }) => {
     await page.goto('/ja');
     await expect(page.getByRole('heading', { name: '今週やること' })).toHaveCount(0);
+    await expect(page.getByLabel('出産予定日')).toBeVisible();
     await expect(page.getByRole('link', { name: /月別ガイド/ }).first()).toBeVisible();
+  });
+
+  test('ホームで予定日を入れると次の硬い期限が出る', async ({ page }) => {
+    await page.goto('/ja');
+    const due = jstDatePlus(140);
+    const dueInput = page.getByLabel('出産予定日');
+    const saveDue = page.getByRole('button', { name: '出産予定日を設定する' });
+    await expect(async () => {
+      await dueInput.fill(due);
+      await expect(dueInput).toHaveValue(due);
+      await expect(saveDue).toBeEnabled();
+    }).toPass({ timeout: 15_000 });
+    await saveDue.click();
+    await expect(page.getByText('次の硬い期限')).toBeVisible();
+    await expect(page.getByRole('link', { name: '期限カレンダーを見る' })).toBeVisible();
   });
 
   test('予定日設定時は今週分が未完了優先・上限付きで出て、チェックが共通する', async ({ page }) => {
@@ -134,8 +152,8 @@ test.describe('ホーム「今週やること」', () => {
   });
 
   test('予定日を過ぎて間が空く時期は次の目安を示す', async ({ page }) => {
-    // 予定日から40日後: 前後1週間に項目なし → 次（60日目安）を示す
-    await seedLocal(page, { dueDate: jstDatePlus(-40) });
+    // 予定日から50日後: 40日の発熱目安と60日の予防接種のあいだは前後1週間に項目なし → 次（60日目安）を示す
+    await seedLocal(page, { dueDate: jstDatePlus(-50) });
     await page.goto('/ja');
     const section = page.locator('section[aria-label="今週やること"]');
     await expect(section.getByText(/次の目安は/)).toBeVisible();

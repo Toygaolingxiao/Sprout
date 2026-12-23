@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useTranslation } from '@/lib/i18n/context';
-import { CalendarDays, CircleCheck, House, Newspaper, TriangleAlert } from 'lucide-react';
+import { CalendarClock, CalendarDays, CircleCheck, House, TriangleAlert } from 'lucide-react';
 
 export function BottomNav() {
   const pathname = usePathname();
@@ -14,7 +14,7 @@ export function BottomNav() {
     { href: '/checklists', label: t('nav.list'), Icon: CircleCheck },
     { href: '/months', label: t('nav.months'), Icon: CalendarDays },
     { href: '/topics/danger-signs', label: t('nav.danger'), Icon: TriangleAlert },
-    { href: '/articles', label: t('nav.articles'), Icon: Newspaper },
+    { href: '/topics/postpartum-deadlines', label: t('nav.deadlines'), Icon: CalendarClock },
   ];
 
   return (

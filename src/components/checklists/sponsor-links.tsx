@@ -13,7 +13,7 @@ interface SponsorLinksProps {
 export function SponsorLinks({ categoryFilter }: SponsorLinksProps) {
   const { t } = useTranslation();
 
-  if (categoryFilter !== 'all' && categoryFilter !== 'shopping' && categoryFilter !== 'money') {
+  if (categoryFilter !== 'shopping') {
     return null;
   }
 

@@ -15,11 +15,11 @@ const FIRST_TITLES: Record<string, RegExp> = {
 
 test.describe('記事一覧・詳細', () => {
   for (const lang of ['ja', 'zh', 'en']) {
-    test(`${lang} 記事一覧に6本並び、詳細へ遷移できる`, async ({ page }) => {
+    test(`${lang} 記事一覧に8本並び、詳細へ遷移できる`, async ({ page }) => {
       await page.goto(`/${lang}/articles`);
       await expect(page.getByRole('heading', { level: 1, name: LIST_TITLES[lang] })).toBeVisible();
       const detailLinks = page.locator(`a[href^="/${lang}/articles/"]`);
-      await expect(detailLinks).toHaveCount(6);
+      await expect(detailLinks).toHaveCount(8);
       await page.goto(`/${lang}/articles/${FIRST_SLUG}`);
       await expect(page.locator('h1')).toContainText(FIRST_TITLES[lang]);
     });
@@ -64,7 +64,7 @@ test.describe('記事一覧・詳細', () => {
     await page.goto('/ja');
     await expect(page.getByRole('heading', { level: 2, name: '記事' })).toBeVisible();
     await expect(page.getByRole('link', { name: /記事一覧を見る/ })).toBeVisible();
-    await expect(page.locator(`a[href="/ja/articles/${FIRST_SLUG}"]`).first()).toBeVisible();
+    await expect(page.locator('a[href^="/ja/articles/"]').first()).toBeVisible();
     // Nav entry (header on desktop / bottom nav on mobile)
     await expect(page.locator('a[href="/ja/articles"]:visible').first()).toBeVisible();
     // Settings left the bottom nav; footer keeps it reachable

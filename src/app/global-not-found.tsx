@@ -24,6 +24,7 @@ const COPY = [
  * there is no single layout to compose a 404 from; this file returns a full
  * document (experimental.globalNotFound). Language is unknown here, so all
  * three languages are shown, each tagged with its own lang attribute.
+ * Locale pages that call notFound() still have app/[lang]/not-found.tsx.
  */
 export default function GlobalNotFound() {
   return (

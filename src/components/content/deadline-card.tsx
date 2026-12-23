@@ -10,6 +10,7 @@ import { buildIcs, deadlineEvents, downloadIcs, type DeadlineEvent } from '@/lib
 import { SITE_URL, itemAnchorId } from '@/lib/item-utils';
 import { useTranslation } from '@/lib/i18n/context';
 import type { DeadlineItemProp } from '@/lib/content';
+import { DueDateInline } from '@/components/content/due-date-inline';
 
 /** Weekday label for a YYYY-MM-DD date, computed in UTC so it never shifts. */
 function weekdayLabel(dateStr: string, locale: string): string {
@@ -23,7 +24,13 @@ function weekdayLabel(dateStr: string, locale: string): string {
  * Hard-deadline calendar export. Dates derive from the locally stored due
  * date only; the .ics is generated on-device (all-day floating dates).
  */
-export function DeadlineCard({ items }: { items: readonly DeadlineItemProp[] }) {
+export function DeadlineCard({
+  items,
+  inlineDueDate = true,
+}: {
+  items: readonly DeadlineItemProp[];
+  inlineDueDate?: boolean;
+}) {
   const { locale, t, lp } = useTranslation();
   const local = useLocalState();
   const events = useMemo(() => deadlineEvents(local.dueDate), [local.dueDate]);
@@ -66,14 +73,9 @@ export function DeadlineCard({ items }: { items: readonly DeadlineItemProp[] }) 
       <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">{t('deadline.desc')}</p>
 
       {!local.dueDate ? (
-        <div className="mt-4 flex flex-wrap items-center gap-3">
+        <div className="mt-4 space-y-3">
           <p className="text-sm text-muted-foreground">{t('deadline.noDue')}</p>
-          <Link
-            href={lp('/settings')}
-            className="inline-flex min-h-11 items-center bg-primary px-4 text-sm font-bold text-primary-foreground transition-colors hover:bg-primary/90"
-          >
-            {t('deadline.setDue')}
-          </Link>
+          {inlineDueDate ? <DueDateInline compact /> : null}
         </div>
       ) : (
         <>

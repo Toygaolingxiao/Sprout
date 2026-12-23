@@ -63,6 +63,7 @@ export const SNAPSHOT_ID_REGISTRY: readonly string[] = [
   'pregnancy-76',
   'prenatal_care-30', 'pregnancy-77', 'pregnancy-78', 'postpartum-31', 'postpartum-32',
   'childcare-34', 'childcare-35', 'childcare-36', 'childcare-37',
+  'postpartum-33', 'childcare-38', 'childcare-39', 'childcare-40', 'childcare-41',
 ];
 
 const REGISTRY_INDEX = new Map(SNAPSHOT_ID_REGISTRY.map((id, i) => [id, i]));
