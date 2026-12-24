@@ -1,6 +1,15 @@
-export const APP_VERSION = '1.31.3';
+export const APP_VERSION = '1.31.4';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.31.4',
+    date: '2026-12-25',
+    items: [
+      '全站文案逐字审计修正:事实错误与三语不一致',
+      '中文机翻腔与术语统一',
+      '出处补登与来源更正',
+    ],
+  },
   {
     version: '1.31.3',
     date: '2026-12-24',

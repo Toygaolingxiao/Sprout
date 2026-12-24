@@ -38,65 +38,65 @@ export const ARTICLES: Article[] = [
       zh: {
         title: '日本生娃后14/15/30三期限：出生申报、儿童津贴与宝宝在留别漏办',
         description:
-          '在日本生娃后手续有硬期限：出生申报14天内、儿童津贴15天内、外国籍宝宝在留30天内，另加健康保险5日与14日。按顺序整理窗口、材料与迟交后果。',
+          '在日本生娃后手续有硬期限：出生申报14天内、儿童津贴15天内、外国籍宝宝在留30天内，另加健康保险5天与14天。按顺序整理窗口、材料与迟交后果。',
         keywords: ['日本生娃手续', '出生申报14天', '儿童津贴15天', '宝宝在留30天', '児童手当'],
         sections: [
           {
             heading: '先说结论：不是满月再办，而是按期限短的顺序办',
             paragraphs: [
-              '在日本生完宝宝，产后手续有三个常被并称为「14 / 15 / 30」的硬期限：出生申报（含出生日在内14天内）、儿童津贴（出生次日起15天内）、外国籍宝宝的在留资格取得（出生日起30天内）。再加上宝宝健康保险的申报，退院前就应把「谁去哪个窗口、带什么」定好，而不是等身体恢复了再慢慢办。',
+              '在日本生完宝宝，产后手续有三个常被并称为「14 / 15 / 30」的硬期限：出生申报（含出生日在内14天内）、儿童津贴（出生次日起15天内申请最稳妥）、外国籍宝宝的在留资格取得（出生日起30天内）。再加上宝宝健康保险的申报，退院前就应把「谁去哪个窗口、带什么」定好，而不是等身体恢复了再慢慢办。',
               '三个期限的起算方式并不相同，这是最容易算错的地方：14天含出生日当天，15天从出生次日起算，30天从出生日起算。把三个截止日分别写进日历，并预留窗口休息日与材料补齐的时间，比只记一个「一个月内」稳妥得多。金额与材料因自治体、保险而异，以窗口最新说明为准。',
             ],
           },
           {
             heading: '14天内：出生申报（出生届）',
             paragraphs: [
-              '出生申报须在含出生日在内14天内，交到本籍地、申报人所在地或出生地任一市区町村窗口，三选一即可。申报时带医院填好的出生证明书和母子健康手册；宝宝名字的读音（フリガナ）也要一起申报，事先把汉字与读音定下来，能少跑一趟。',
+              '出生申报须在含出生日在内14天内办理：父母一方为日本籍时可交本籍地、申报人所在地或出生地的市区町村；父母均为外国籍时交住所地或出生地的市区町村。申报时带医院填好的出生证明书和母子健康手册；宝宝名字的读音（フリガナ）也要一起申报，事先把汉字与读音定下来，能少跑一趟。',
               '迟交可能被处以过料（罚款性质的金钱处罚），所以这一项不要拖到最后一天。外国籍家庭同样要办出生申报，它也是后续向入管申请宝宝在留资格的前提，先办完这一步再准备入管材料。',
             ],
             bullets: [
               '期限：含出生日在内14天内',
-              '窗口：本籍地、申报人所在地或出生地的市区町村',
+              '窗口：一方日本籍可交本籍地；均为外国籍交住所地或出生地',
               '携带：出生证明书（医院填写）、母子健康手册',
               '一并申报：名字读音（フリガナ）',
             ],
           },
           {
-            heading: '15天内：儿童津贴（児童手当），迟交月份不补发',
+            heading: '15天内申请最稳妥：儿童津贴（児童手当）',
             paragraphs: [
-              '儿童津贴须在出生次日起15天内申请，迟交的月份原则上不补发——这是三期限里「拖延直接变成金钱损失」的一项。金额为：第1、2个孩子3岁前每月15,000日元，3岁到高中生年龄每月10,000日元，第3个起每月30,000日元。公务员向单位申请，其他人向住民票所在市区町村申请。',
-              '回老家坐月子（里帰り）也要在住民票所在地申请，不要等回住所地后再办，以免错过15天。申请窗口与所需材料因自治体而异，孕期就可以先确认自己属于哪一类申请渠道。',
+              '儿童津贴在出生次日起15天内申请最稳妥。尤其是月末出生、申请滑到次月时，15天内申请才能从申请月起支给；超过15天可能少领一个月且原则上不补发。三项里只有这一项拖了就直接少领钱。金额为：第1、2个孩子3岁前每月15,000日元，3岁到高中生年龄每月10,000日元，第3个起每月30,000日元。公务员向单位申请，其他人向住民票所在市区町村申请。',
+              '回父母家分娩（里帰り出産）时，申请先仍是住民票所在地。出发前先确认能否邮寄、配偶代办或在线申请，不要等回到住所地再办，以免错过15天。申请窗口与所需材料因自治体而异，孕期就可以先确认自己属于哪一类申请渠道。',
             ],
           },
           {
             heading: '30天内：外国籍宝宝的在留资格，别把60天理解错',
             paragraphs: [
               '外国籍宝宝若在日本居住超过60天，须在出生日起30天内向住所地管辖的出入国在留管理厅（入管）申请在留资格取得许可。最常见的误解是把「60天内无在留资格可停留」读成「60天内申请即可」——可停留的宽限与申请期限是两回事，申请期限是30天。',
-              '顺序上先办出生申报，再备齐材料去入管。国际夫妻、父母在留资格不同等情形下，宝宝可取得的资格与材料可能不同，孕期就向入管或专业人士确认，比出生后再逐项核对从容。',
+              '顺序上先办出生申报，再备齐材料去入管。父母一方为日本籍时，宝宝通常出生即取得日本国籍，无需在留申请；父母均为外国籍时，宝宝可取得的资格与材料因父母在留资格而异，孕期就向入管或专业人士确认，比出生后再逐项核对从容。',
             ],
           },
           {
-            heading: '别漏：宝宝健康保险的5日与14日',
+            heading: '别漏：宝宝健康保险的5天与14天',
             paragraphs: [
-              '健康保险有两条线：社会保险（公司保险）一侧，扶养申报以出生后5天内为原则，尽快向单位提交被扶养者届；国民健康保险一侧，原则上14天内向市区町村申报。父母分属不同保险时，先确认宝宝加入哪一侧，再按那一侧的期限走。',
-              '没有个人编号保险证或资格确认书时，1个月健诊等就诊可能先全额自付、事后再处理报销。把保险申报与出生申报排在同一周完成，退院后的第一次健诊就不会被证件问题卡住。',
+              '健康保险有两条线：社会保险（公司保险）一侧，被扶养者申报（被扶養者届）以出生后5天内为原则，尽快向单位提交；国民健康保险一侧，原则上14天内向市区町村申报。父母分属不同保险时，先确认宝宝加入哪一侧，再按那一侧的期限走。',
+              '1个月健诊本身多为自费或自治体公费，不因证件未到而变成先全额自付后报销；但若健诊同时有保险诊疗（如开药）而マイナ保険証（个人编号卡医保）或资格确认书未到，可能先全额垫付、事后凭新证件退款。保险申报和出生申报尽量同一周办完，退院后的第一次健诊就不会被证件问题卡住。',
             ],
             bullets: [
-              '社会保险：扶养申报出生后5天内为原则，向单位提交',
+              '社会保险：被扶养者申报出生后5天内为原则，向单位提交',
               '国民健康保险：原则14天内向市区町村申报',
-              '无个人编号保险证或资格确认书就诊：可能先全额自付',
+              '保险诊疗时无マイナ保険証（个人编号卡医保）或资格确认书：可能先全额垫付',
             ],
           },
           {
             heading: '退院前自查：把人、窗口、材料一次定好',
             paragraphs: [
-              '产后第一周的体力与睡眠都不适合临时查制度。建议孕期或住院期间就完成分工：谁去市区町村办出生申报与儿童津贴、谁向单位交扶养申报、谁去入管（外国籍宝宝），材料装成一袋，三个截止日写进双方日历。',
-              '各自治体的窗口、预约与材料口径不同，本文为一般信息整理；出发前以住所地自治体、加入保险与入管的最新说明为准。',
+              '产后第一周的体力与睡眠都不适合临时查制度。建议孕期或住院期间就完成分工：谁去市区町村办出生申报与儿童津贴、谁向单位交被扶养者申报、谁去入管（外国籍宝宝），材料装成一袋，三个截止日写进双方日历。',
+              '各自治体的窗口、预约与材料要求不同，本文为一般信息整理；出发前以住所地自治体、加入保险与入管的最新说明为准。',
             ],
             bullets: [
               '三个截止日分别计算并写入日历',
               '出生证明书、母子健康手册等材料装一袋',
-              '里帰り也要在住民地申请儿童津贴',
+              '里帰り出産时儿童津贴仍向住民票所在地申请',
               '外国籍宝宝：先出生申报，再30天内入管',
             ],
           },
@@ -112,22 +112,22 @@ export const ARTICLES: Article[] = [
           {
             heading: '結論：1か月後ではなく、期限の短い順に進める',
             paragraphs: [
-              '出産後の手続きには「14日・15日・30日」という3つの期限があります。出生届は出生日を含めて14日以内、児童手当は出生翌日から15日以内、外国籍の子の在留資格取得は出生日から30日以内です。赤ちゃんの健康保険の届出も加わるため、退院前に「誰が・どの窓口へ・何を持って」行くかを決めておくのが安全です。',
+              '出産後の手続きには「14日・15日・30日」という3つの期限があります。出生届は出生日を含めて14日以内、児童手当は出生翌日から15日以内の申請が安心、外国籍の子の在留資格取得は出生日から30日以内です。赤ちゃんの健康保険の届出も加わるため、退院前に「誰が・どの窓口へ・何を持って」行くかを決めておくのが安全です。',
               '起算日がそれぞれ違う点に注意してください。14日は出生日を含み、15日は出生翌日から、30日は出生日から数えます。締切日を別々にカレンダーへ入れておくと、数え間違いを防げます。金額や必要書類は自治体・加入保険により異なります。',
             ],
           },
           {
             heading: '14日以内：出生届',
             paragraphs: [
-              '出生届は、出生日を含めて14日以内に、本籍地・届出人の所在地・出生地のいずれかの市区町村窓口へ提出します。病院が記入した出生証明書と母子健康手帳を持参し、名前のフリガナもあわせて届け出ます。',
+              '出生届は、出生日を含めて14日以内に提出します。両親のいずれかが日本国籍の場合は本籍地・届出人の所在地・出生地のいずれかの市区町村へ、両親とも外国籍の場合は住所地または出生地の市区町村へ提出してください。病院が記入した出生証明書と母子健康手帳を持参し、名前のフリガナもあわせて届け出ます。',
               '期限を過ぎると過料の対象になる場合があります。外国籍の家庭でも出生届は必要で、在留資格の申請の前提にもなるため、まずこの手続きを済ませましょう。',
             ],
-            bullets: ['期限：出生日を含めて14日以内', '窓口：本籍地・所在地・出生地の市区町村', '持ち物：出生証明書、母子健康手帳'],
+            bullets: ['期限：出生日を含めて14日以内', '窓口：一方日本国籍は本籍地も可、両親とも外国籍は住所地・出生地', '持ち物：出生証明書、母子健康手帳'],
           },
           {
-            heading: '15日以内：児童手当は遅れた月分が原則もらえない',
+            heading: '15日以内の申請が安心：児童手当',
             paragraphs: [
-              '児童手当は出生翌日から15日以内に申請します。遅れた月分は原則として支給されません。金額は第1子・第2子が3歳未満で月15,000円、3歳から高校生年代で月10,000円、第3子以降は月30,000円です。公務員は勤務先、それ以外は住民票のある市区町村へ申請します。',
+              '児童手当は出生翌日から15日以内に申請するのが安心です。特に月末の出生で申請が翌月になる場合、15日以内に申請すれば申請月分から支給されますが、過ぎると1か月分少なくなり、原則として後から請求できません。金額は第1子・第2子が3歳未満で月15,000円、3歳から高校生年代で月10,000円、第3子以降は月30,000円です。公務員は勤務先、それ以外は住民票のある市区町村へ申請します。',
               '里帰り出産の場合も、申請先は住民票のある市区町村です。戻ってから申請すると15日を過ぎてしまうことがあるため、里帰り先からでも手続きできるよう事前に確認しておきましょう。',
             ],
           },
@@ -142,9 +142,9 @@ export const ARTICLES: Article[] = [
             heading: '忘れやすい健康保険：社会保険5日・国民健康保険14日',
             paragraphs: [
               '社会保険では扶養届を出生から5日以内に出すのが原則で、勤務先へ被扶養者届を提出します。国民健康保険では原則14日以内に市区町村へ届け出ます。両親の保険が異なる場合は、子がどちらの保険に入るかを先に決め、その期限に合わせてください。',
-              '資格確認ができるものが手元にないと、1か月健診などでいったん全額自己負担になる場合があります。出生届と同じ週に保険の届出まで済ませておくと、退院後の受診がスムーズです。',
+              '1か月健診自体は自己負担または自治体の公費負担が中心で、資格確認書類がないために全額自己負担後に払い戻し、という扱いにはなりません。ただし健診とあわせて保険診療（処方など）を受ける場合、資格確認ができるものが手元にないといったん全額自己負担し、後日新しい資格確認書類で払い戻しを受けることがあります。出生届と同じ週に保険の届出まで済ませておくと、退院後の受診がスムーズです。',
             ],
-            bullets: ['社会保険：扶養届は出生から5日以内が原則', '国民健康保険：原則14日以内に市区町村へ', '資格確認ができるものがない受診は全額自己負担になる場合あり'],
+            bullets: ['社会保険：扶養届は出生から5日以内が原則', '国民健康保険：原則14日以内に市区町村へ', '保険診療で資格確認ができない場合は全額自己負担になる場合あり'],
           },
           {
             heading: '退院前の確認リスト',
@@ -166,23 +166,23 @@ export const ARTICLES: Article[] = [
           {
             heading: 'The short version: work in deadline order, not after one month',
             paragraphs: [
-              'Postpartum paperwork in Japan runs on three deadlines often grouped as 14, 15, and 30: birth registration within 14 days including the birth day, child allowance within 15 days from the day after birth, and, for a foreign-national baby, an application for status of residence within 30 days of birth. Health-insurance enrollment for the baby comes on top of these, so decide who goes to which office with what before discharge.',
+              'Postpartum paperwork in Japan runs on three deadlines often grouped as 14, 15, and 30: birth registration within 14 days including the birth day, child allowance best applied for within 15 days from the day after birth, and, for a foreign-national baby, an application for status of residence within 30 days of birth. Health-insurance enrollment for the baby comes on top of these, so decide who goes to which office with what before discharge.',
               'Each deadline counts from a different starting point, which is where mistakes happen: the 14 days include the birth day, the 15 days start the day after, and the 30 days run from the birth day. Put each cutoff in your calendar separately rather than remembering a single one-month window. Amounts and documents vary by municipality and insurer.',
             ],
           },
           {
             heading: 'Within 14 days: birth registration (shussei todoke)',
             paragraphs: [
-              'File the birth registration within 14 days including the birth day, at the municipal office of the registered domicile, the filer’s location, or the place of birth — any one of the three. Bring the birth certificate completed by the hospital and the maternal and child health handbook, and register the reading (furigana) of the baby’s name at the same time.',
+              'File the birth registration within 14 days including the birth day. If one parent is a Japanese national, the municipal office of the registered domicile, the filer’s location, or the place of birth can be used; if both parents are foreign nationals, use the municipality of your address or of the place of birth. Bring the birth certificate completed by the hospital and the maternal and child health handbook, and register the reading (furigana) of the baby’s name at the same time.',
               'Late filing can lead to a monetary penalty (karyo). Foreign-national families file this too, and it is the prerequisite for the baby’s residence-status application, so complete it first.',
             ],
-            bullets: ['Deadline: 14 days including the birth day', 'Office: domicile, filer’s location, or birthplace municipality', 'Bring: hospital birth certificate, health handbook'],
+            bullets: ['Deadline: 14 days including the birth day', 'Office: domicile only if a parent is Japanese; otherwise address or birthplace municipality', 'Bring: hospital birth certificate, health handbook'],
           },
           {
-            heading: 'Within 15 days: child allowance, with no back-payment for late months',
+            heading: 'Apply within 15 days to be safe: child allowance',
             paragraphs: [
-              'Apply for the child allowance within 15 days from the day after birth; months lost to late filing are, in principle, not paid retroactively. Amounts are ¥15,000 per month for the first and second child under age 3, ¥10,000 from age 3 through high-school age, and ¥30,000 for the third child onward. Public servants apply through their employer; others apply to the municipality of their registered address.',
-              'Even if you return to family for the postpartum period (satogaeri), the application goes to your registered-address municipality. Waiting until you are back can push you past the 15 days.',
+              'Applying for the child allowance within 15 days from the day after birth is the safe course. In particular, for a birth near month-end where filing slips into the next month, filing within 15 days keeps payment starting from the filing month; filing later can mean one month less, with no retroactive payment in principle. Amounts are ¥15,000 per month for the first and second child under age 3, ¥10,000 from age 3 through high-school age, and ¥30,000 for the third child onward. Public servants apply through their employer; others apply to the municipality of their registered address.',
+              'Even if you give birth near your family home (satogaeri shussan), the application goes to your registered-address municipality. Before you leave, confirm whether you can file by post, through your spouse, or online, so waiting until you return does not push you past the 15 days.',
             ],
           },
           {
@@ -196,9 +196,9 @@ export const ARTICLES: Article[] = [
             heading: 'Do not miss health insurance: 5 days or 14 days',
             paragraphs: [
               'With employee health insurance, the dependent filing is in principle within 5 days of birth, submitted to the employer. With National Health Insurance, enrollment is in principle within 14 days at the municipality. If the parents are on different schemes, first decide which one the baby joins and follow that deadline.',
-              'Without a My Number insurance card or eligibility certificate, the one-month checkup and other visits may have to be paid in full upfront. Finishing insurance enrollment in the same week as birth registration keeps the first checkups simple.',
+              'The one-month checkup itself is usually self-paid or covered by the municipality, so a missing card does not turn it into a pay-in-full-and-claim-later visit. But if insured treatment (such as a prescription) is provided at the same visit and no My Number insurance card or eligibility certificate is available yet, you may have to pay in full upfront and be refunded later with the new documents. Finishing insurance enrollment in the same week as birth registration keeps the first checkups simple.',
             ],
-            bullets: ['Employee insurance: dependent filing within 5 days in principle', 'National Health Insurance: within 14 days in principle', 'No card can mean paying in full upfront'],
+            bullets: ['Employee insurance: dependent filing within 5 days in principle', 'National Health Insurance: within 14 days in principle', 'Insured treatment without a card can mean paying in full upfront'],
           },
           {
             heading: 'Before discharge: assign people, offices, and documents',
@@ -220,46 +220,46 @@ export const ARTICLES: Article[] = [
     relatedTopics: ['maternal-health-handbook', 'procedures-money'],
     locales: {
       zh: {
-        title: '日本建档全流程：母子手帐中文版怎么申请、带什么、几周去',
+        title: '日本建档全流程：母子健康手册中文版怎么申请、带什么、几周去',
         description:
-          '日本建档即向市区町村提交妊娠届出：确认胎心后6至10周左右办理，领取母子健康手册与产检受诊票，母子手帐中文版在建档时向窗口提出希望即可。',
+          '日本建档即向市区町村提交妊娠届出：确认胎心后6至10周左右办理，领取母子健康手册与产检受诊票，母子健康手册中文版并非每个自治体都备有，建档前先向窗口确认本地有没有。',
         keywords: ['日本建档', '母子手帐中文版怎么申请', '妊娠届出', '日本产检受诊票', '母子健康手册'],
         sections: [
           {
             heading: '先分清：日本的「建档」不在医院，而在市区町村',
             paragraphs: [
               '国内说的「建档」，在日本对应的是妊娠届出：不是在医院建一本档案，而是向住所地市区町村申报怀孕，领取母子健康手册（母子手帳）和产检受诊票。医院负责确认怀孕与后续产检，市区町村负责交付手册、受诊票与相关补助说明，两条线不要混淆。',
-              '母子健康手册有外国语版，包括中文版，由自治体交付，不用自己找翻译。申请方法一句话：建档时向窗口提出希望。对应语言、是否与普通版一起交付，因自治体而异，先问窗口最稳妥。',
+              '部分自治体备有中文版等外国语版母子健康手册，由自治体交付，不用自己找翻译；但备置语言因自治体而异，不少自治体没有中文版库存。建档前先向窗口确认本地有没有中文版，再提出希望。',
             ],
           },
           {
             heading: '第1步：验孕阳性后预约妇产科，先确认胎心',
             paragraphs: [
               '月经规律、无腹痛出血的话，以预计月经日期1～2周后就诊为参考；有强烈腹痛、出血、头晕、肩痛，或月经不规律，不要等参考时期，尽早就诊。初诊确认是否宫内孕、有无胎心、孕周，费用多为自费。',
-              '确认胎心是去建档的前提。产院会给出妊娠届出书，建档时要带去市区町村，所以初诊时就把届出书与下次产检安排问清楚。',
+              '多数自治体建议确认胎心后再去建档，孕妇支援补助的认定也以胎心确认为准。有些自治体需要产院的妊娠届出书、有些在窗口填写即可，初诊时确认本地要带什么，并把下次产检安排问清楚。',
             ],
           },
           {
             heading: '第2步：怀孕6～10周左右去市区町村建档',
             paragraphs: [
-              '怀孕6～10周左右，带产院的妊娠届出书、本人确认证件、能确认个人编号（マイナンバー）的材料，向住所地市区町村提交妊娠届出。窗口交付母子健康手册和产检受诊票（约14次份的补助券）。',
+              '怀孕6～10周左右，带妊娠届出书（如本地要求）、身份证件和能确认个人编号（マイナンバー）的材料，向住所地市区町村提交妊娠届出。窗口交付母子健康手册和产检受诊票（约14次的补助券）。',
               '注意受诊票不是免费全包：超出补助的部分自付，补助额因自治体而异。能否代办、要不要预约和面谈，也因自治体而异，出发前先在自治体页面或电话确认，避免白跑。',
             ],
             bullets: [
               '时期：确认胎心后，怀孕6～10周左右',
-              '携带：妊娠届出书、本人确认证件、个人编号材料',
-              '领取：母子健康手册、产检受诊票（约14次份）',
+              '携带：妊娠届出书（如需）、身份证件、个人编号材料',
+              '领取：母子健康手册、产检受诊票（约14次）',
               '先确认：预约、面谈、能否代办（因自治体而异）',
             ],
           },
           {
-            heading: '母子手帐中文版怎么申请：建档时提出希望',
+            heading: '母子健康手册中文版：先确认本地是否备有',
             paragraphs: [
-              '在建档窗口说明想要中文版（外国語版母子健康手帳）即可，交付主体是自治体。已经领了普通版也不用慌：有些自治体可以追加交付中文版，去母子保健窗口咨询。',
+              '先向建档窗口确认本地是否备有中文版（外国語版母子健康手帳），有库存时再提出希望，交付主体是自治体。已经领了普通版也不用慌：有些自治体可以追加交付中文版，去母子保健窗口咨询。',
               '两个细节要确认：一是健诊记录写在哪一本上，向产院和自治体都确认，就诊时两本都带最稳妥；二是产检受诊票是另外交付的，中文版手册不影响受诊票使用。手册丢了，向交付的市区町村窗口咨询再交付，处理方式各自治体不同。',
             ],
             bullets: [
-              '建档时向窗口提出中文版希望',
+              '先确认本地是否备有中文版，再提出希望',
               '已领普通版：咨询能否追加交付',
               '记录写哪本：产院与自治体双确认，就诊两本都带',
               '丢失：向交付窗口咨询再交付',
@@ -268,7 +268,7 @@ export const ARTICLES: Article[] = [
           {
             heading: '同期别漏：孕妇支援补助5万加5万',
             paragraphs: [
-              '建档同期常会说明孕妇支援补助（妊婦支援給付金）：孕期5万日元、产后每个孩子5万日元，单胎合计10万日元。向住民票所在市区町村申请，期限原则为起算日起2年内，建档面谈时常会一并说明申请方法。',
+              '建档同期常会说明孕妇支援补助（妊婦支援給付金）：第一次5万日元在建档时申请认定，期限为胎心确认日起2年内；第二次按胎儿数每人5万日元，预产期前8周起可届出胎儿数，期限为预产期前8周之日（提前分娩等情形起算不同，向自治体确认）起2年内，单胎合计10万日元。向住民票所在市区町村申请，建档面谈时常会一并说明申请方法。',
               '这笔钱与分娩时的50万补助是两笔，不要混为一谈。把申请期限与所需材料在建档当天记下来，产后就不必再回头查。',
             ],
           },
@@ -292,23 +292,23 @@ export const ARTICLES: Article[] = [
             heading: '妊娠届出は病院ではなく市区町村へ',
             paragraphs: [
               '妊娠届出は、住所地の市区町村へ妊娠を届け出て、母子健康手帳と妊婦健診の受診票を受け取る手続きです。妊娠の確認と健診は産院、手帳や受診票の交付と支援の案内は市区町村、と役割が分かれています。',
-              '母子健康手帳には外国語版があり、自治体が交付します。希望する場合は妊娠届出のときに窓口へ伝えてください。対応言語や通常版とあわせて交付されるかどうかは自治体により異なります。',
+              '母子健康手帳の外国語版を備えている自治体もありますが、対応言語は自治体により異なり、希望する言語の在庫がない場合もあります。妊娠届出の前に、窓口で希望する言語版があるか確認してください。',
             ],
           },
           {
             heading: 'まず産院で心拍を確認する',
             paragraphs: [
               '月経が順調で腹痛や出血がなければ、月経予定日の1〜2週間後が受診の目安です。強い腹痛、出血、めまい、肩の痛みがある場合や月経が不順な場合は、目安を待たず早めに受診してください。初診では子宮内妊娠かどうか、心拍、妊娠週数を確認し、費用は自己負担が中心です。',
-              '心拍の確認が妊娠届出の前提になります。産院でもらう妊娠届出書は市区町村へ持参するため、初診のときに受け取り方を確認しておきましょう。',
+              '多くの自治体では心拍確認後の妊娠届出が案内されており、妊婦支援給付金の認定も心拍確認が基準です。妊娠届出書の要否は自治体により異なり、産院の届出書が必要な場合と窓口で記入する場合があるため、初診のときに地元で何が必要か確認しておきましょう。',
             ],
           },
           {
             heading: '妊娠6〜10週頃に市区町村で手続きする',
             paragraphs: [
-              '妊娠6〜10週頃、産院の妊娠届出書、本人確認書類、マイナンバーが分かるものを持って住所地の市区町村へ行きます。窓口で母子健康手帳と妊婦健診の受診票（約14回分）を受け取ります。',
+              '妊娠6〜10週頃、妊娠届出書（自治体が求める場合）、本人確認書類、マイナンバーが分かるものを持って住所地の市区町村へ行きます。窓口で母子健康手帳と妊婦健診の受診票（約14回分）を受け取ります。',
               '受診票は全額無料になるものではなく、補助を超えた分は自己負担です。補助額、代理申請の可否、予約や面談の有無は自治体により異なるため、事前に確認してください。',
             ],
-            bullets: ['時期：心拍確認後、妊娠6〜10週頃', '持ち物：妊娠届出書、本人確認書類、マイナンバーの分かるもの', '受け取るもの：母子健康手帳、受診票（約14回分）'],
+            bullets: ['時期：心拍確認後、妊娠6〜10週頃', '持ち物：妊娠届出書（求められる場合）、本人確認書類、マイナンバーの分かるもの', '受け取るもの：母子健康手帳、受診票（約14回分）'],
           },
           {
             heading: '外国語版手帳の申請と、すでに通常版がある場合',
@@ -318,9 +318,9 @@ export const ARTICLES: Article[] = [
             ],
           },
           {
-            heading: 'あわせて確認：妊婦支援給付金は妊娠時・出産後各5万円',
+            heading: 'あわせて確認：妊婦支援給付金は1回目5万円・2回目胎児1人につき5万円',
             paragraphs: [
-              '妊婦支援給付金は、妊娠時に5万円、出産後に子ども1人につき5万円で、単胎では合計10万円です。住民票のある市区町村へ申請し、期限は原則として起算日から2年以内です。妊娠届出の面談で案内されることが多いため、その場で申請方法を確認しておきましょう。',
+              '妊婦支援給付金は、1回目が妊娠届出時の認定で5万円（期限は心拍確認日から2年以内）、2回目が胎児1人につき5万円で、出産予定日の8週間前から胎児の数を届け出られます（期限は出産予定日の8週間前の日から2年以内。予定日より前の出産等では起算が異なるため自治体へ確認）。単胎では合計10万円で、住民票のある市区町村へ申請します。妊娠届出の面談で案内されることが多いため、その場で申請方法を確認しておきましょう。',
               '出産育児一時金50万円とは別の給付です。申請期限と必要書類を届出の日にメモしておくと、産後に慌てずに済みます。',
             ],
           },
@@ -337,30 +337,30 @@ export const ARTICLES: Article[] = [
       en: {
         title: 'Pregnancy Registration in Japan and How to Get a Foreign-Language Handbook',
         description:
-          'Register pregnancy at city hall around weeks 6-10, get handbook and vouchers, and ask for a foreign-language edition.',
+          'Register pregnancy at your municipal office around weeks 6-10, get handbook and vouchers, and check whether a foreign-language edition is stocked.',
         keywords: ['pregnancy registration Japan', 'maternal health handbook Japan', 'foreign language handbook Japan', 'prenatal checkup vouchers Japan'],
         sections: [
           {
-            heading: 'Registration happens at city hall, not at the hospital',
+            heading: 'Registration happens at the municipal office, not at the hospital',
             paragraphs: [
               'Pregnancy registration (ninshin todokede) means notifying your municipality of residence and receiving the maternal and child health handbook plus prenatal checkup vouchers. The clinic confirms the pregnancy and provides checkups; the municipality issues the handbook, vouchers, and information about support. Keeping those two roles separate avoids most confusion.',
-              'The handbook has foreign-language editions issued by municipalities, so there is no need to arrange your own translation. Simply state your wish at the registration desk. Available languages and whether it is issued together with the standard edition vary by municipality.',
+              'Some municipalities stock foreign-language editions of the handbook, so there is no need to arrange your own translation, but available languages vary and your language may not be in stock. Ask the municipal office whether your language edition is available before you register.',
             ],
           },
           {
             heading: 'Step 1: confirm a heartbeat at an obstetrics clinic',
             paragraphs: [
               'With regular periods and no pain or bleeding, a first visit one to two weeks after the expected period is a common guide. With severe abdominal pain, bleeding, dizziness, or shoulder pain, or irregular periods, seek care promptly instead of waiting. The first visit confirms an intrauterine pregnancy, heartbeat, and gestational age, and is mostly self-paid.',
-              'A confirmed heartbeat is the prerequisite for registration. The clinic provides the pregnancy notification form you take to city hall, so confirm how to receive it at the first visit.',
+              'Most municipalities advise registering after a heartbeat is confirmed, and the pregnancy support grant certification is also based on heartbeat confirmation. Some municipalities require a notification form from the clinic while others have you fill one in at the office, so confirm at the first visit what your municipality requires.',
             ],
           },
           {
             heading: 'Step 2: register at your municipality around weeks 6–10',
             paragraphs: [
-              'Around weeks 6–10, take the notification form from your clinic, ID, and something showing your My Number to your municipality. You receive the handbook and prenatal checkup vouchers covering about 14 visits.',
+              'Around weeks 6–10, take the notification form if your municipality requires one, ID, and something showing your My Number to your municipality. You receive the handbook and prenatal checkup vouchers covering about 14 visits.',
               'The vouchers do not make checkups fully free: amounts above the subsidy are self-paid, and subsidy levels vary by municipality. Whether a proxy may apply, and whether an appointment or interview is required, also varies, so check before you go.',
             ],
-            bullets: ['Timing: after heartbeat confirmation, around weeks 6–10', 'Bring: notification form, ID, My Number document', 'Receive: handbook and vouchers for about 14 checkups'],
+            bullets: ['Timing: after heartbeat confirmation, around weeks 6–10', 'Bring: notification form if required, ID, My Number document', 'Receive: handbook and vouchers for about 14 checkups'],
           },
           {
             heading: 'Asking for a foreign-language edition, even after the standard one',
@@ -372,7 +372,7 @@ export const ARTICLES: Article[] = [
           {
             heading: 'At the same time: pregnancy support grants of ¥50,000 plus ¥50,000',
             paragraphs: [
-              'The pregnancy support grant pays ¥50,000 during pregnancy and ¥50,000 per child after birth, ¥100,000 in total for a single baby. Apply to the municipality of your registered address, in principle within two years of the starting date; the registration interview often explains the process.',
+              'The pregnancy support grant pays ¥50,000 first, certified at pregnancy registration with a deadline of two years from the day the heartbeat was confirmed, and then ¥50,000 per fetus, with the fetal count reported from eight weeks before the due date and a deadline of two years from that date (the starting point differs for an early birth, so confirm with your municipality), ¥100,000 in total for a single baby. Apply to the municipality of your registered address; the registration interview often explains the process.',
               'This is separate money from the ¥500,000 childbirth lump sum. Note the deadline and required documents on registration day so nothing needs re-checking after birth.',
             ],
           },
@@ -397,26 +397,26 @@ export const ARTICLES: Article[] = [
       zh: {
         title: '日本生孩子费用：50万分娩补助够不够？回国生娃与无痛加算',
         description:
-          '分娩育儿补助金原则50万日元，平均分娩费用约52万、含单间约59万，平均自付约9万。回国生娃48.8万、孕妇支援补助与无痛分娩加算一并算清。',
+          '出産育児一時金原则50万日元，平均分娩费用约52万、含单间约59万，平均自付约9万。回国生娃48.8万、孕妇支援补助与无痛分娩加算一并算清。',
         keywords: ['日本生孩子费用', '出産育児一時金50万', '回国生娃补助', '无痛分娩费用日本', '孕妇支援补助'],
         sections: [
           {
             heading: '结论：平均不够，先预留约9万日元差额',
             paragraphs: [
-              '分娩育儿补助金（出産育児一時金）原则上为50万日元。厚生劳动省2024年度统计显示，平均分娩费用约52万日元，加上单间差额等，合计负担约59万日元。也就是说平均下来，补助之外还要自付约9万日元上下，而且地区与设施差异很大。',
+              '出産育児一時金（分娩育儿一次性补助）原则上为50万日元。厚生劳动省2024年度统计显示，平均分娩费用约52万日元，含单间差额等合计约59万日元。也就是说平均下来，补助之外还要自付约9万日元上下，而且地区与设施差异很大。',
               '这组数字是全国平均统计，不是你的报价。选医院时先问概算与单间费，把「平均约9万」当作预算下限参考，再用产院自己的概算替换，才不会退院时被差额打个措手不及。',
             ],
           },
           {
             heading: '50万的口径：85天以上、双胎按胎儿数、48.8万的情形',
             paragraphs: [
-              '补助对象是怀孕4个月（85天）以上的分娩，双胞胎按胎儿数给付。在产科医疗补偿制度未加入设施等情况下，补助为48.8万日元，而不是50万——选设施时确认它是否加入该制度，金额口径就清楚了。',
-              '支付方式以直接支付制度为中心：补助直接付给产院，退院时主要只付差额。支付方式由设施决定，不是自己随便选；预约金、预付金的安排也一并问清。',
+              '补助对象是怀孕4个月（85天）以上的分娩，双胞胎按胎儿数给付。在未加入产科医疗补偿制度（産科医療補償制度）的设施等情况下，补助为48.8万日元，而不是50万——选设施时确认它是否加入该制度，金额口径就清楚了。',
+              '支付方式以直接支付制度为中心：补助直接付给产院，退院时主要只付差额。设施是否采用直接支付由设施定；不用直接支付时，也可以先全额付清再向保险者申请（另有受取代理制度）。预约金、预付金的安排也一并问清。',
             ],
             bullets: [
               '对象：怀孕85天以上的分娩，双胎按胎儿数',
-              '原则50万日元；未加入产科医疗补偿制度等为48.8万日元',
-              '直接支付：补助付产院，退院付差额；方式由设施决定',
+              '原则50万日元；未加入产科医疗补偿制度（産科医療補償制度）等为48.8万日元',
+              '直接支付：补助付产院，退院付差额；不用直接支付可先付清再申请',
             ],
           },
           {
@@ -429,11 +429,11 @@ export const ARTICLES: Article[] = [
           {
             heading: '回国生娃也能领：海外48.8万，先付后申',
             paragraphs: [
-              '分娩时保留日本公共医疗保险资格的话，在海外分娩也能向所加入的保险者申请。海外设施不在产科医疗补偿制度对象内，金额为48.8万日元；不能用直接支付制度，要先全额支付再申请。',
+              '分娩时有日本公共医疗保险资格（含被扶养者；退职后6个月内分娩另有资格丧失后给付，须满足在职满1年等条件）的话，在海外分娩也能向所加入的保险者申请。海外设施不在产科医疗补偿制度（産科医療補償制度）对象内，金额为48.8万日元；不能用直接支付制度，要先全额支付再申请。',
               '期限为分娩次日起2年内，材料包括海外医疗机构证明、能确认出境的书类、外国语书类的日文翻译（需译者签名等）。计划回国生娃的，出发前先向保险者确认材料清单，免得回日本后补材料来回折腾。',
             ],
             bullets: [
-              '前提：分娩时保留日本医保资格',
+              '前提：分娩时有日本医保资格（含被扶养者；退职后6个月内另有给付）',
               '金额48.8万日元；无直接支付，先全额支付后申请',
               '期限：分娩次日起2年内；材料含日文翻译',
             ],
@@ -441,8 +441,8 @@ export const ARTICLES: Article[] = [
           {
             heading: '另外两笔：孕妇支援补助与无痛分娩加算',
             paragraphs: [
-              '孕妇支援补助（妊婦支援給付金）是另一笔钱：孕期5万日元、产后每个孩子5万日元，单胎合计10万日元，与50万分开计算。做总预算时把这10万算进来，但不要拿它去抵分娩差额后再重复计算。',
-              '无痛分娩的麻醉费用原则上是自费加算，设施公布的例子约10～15万日元为参考；东京都另有最高10万日元补助。是否提供、时段与收费因设施差异大，预约前确认，并把加算写进预算。',
+              '孕妇支援补助（妊婦支援給付金）是另一笔钱：第一次5万日元、第二次按胎儿数每人5万日元（预产期前8周起可届出），单胎合计10万日元，与50万分开计算。做总预算时把这10万算进来，预算里只算一次，别和分娩差额重复抵扣。',
+              '无痛分娩的硬膜外麻醉费用原则上是自费加算，设施公布的例子约10～15万日元为参考。东京都另有最高10万日元补助，但条件较严：须在东京都公布的対象医療機関分娩、在都内自治体做妊娠届出并持续住民登録至申请日、2025年10月1日以后分娩，且申请期限为分娩次日起1年内，预算前先确认自己是否符合。是否提供、时段与收费因设施差异大，预约前确认，并把加算写进预算。',
             ],
           },
           {
@@ -472,7 +472,7 @@ export const ARTICLES: Article[] = [
             heading: '50万円の条件：85日以上、双胎は胎児数分、48.8万円の場合',
             paragraphs: [
               '対象は妊娠4か月（85日）以上の出産で、双胎の場合は胎児数分が支給されます。産科医療補償制度に未加入の施設などでは48.8万円になります。施設が制度に加入しているかどうかで金額が変わるため、予約時に確認しましょう。',
-              '支払いは直接支払制度が中心で、一時金が産院へ直接払われ、退院時は差額の支払いが主になります。支払い方式は施設で決まり、本人が自由に選べるわけではありません。予約金や前払金の扱いもあわせて確認してください。',
+              '支払いは直接支払制度が中心で、一時金が産院へ直接払われ、退院時は差額の支払いが主になります。直接支払制度を採用するかどうかは施設で決まりますが、直接支払を使わず全額支払ってから保険者へ申請することもできます（受取代理制度もあります）。予約金や前払金の扱いもあわせて確認してください。',
             ],
             bullets: ['対象：妊娠85日以上の出産、双胎は胎児数分', '原則50万円、未加入施設などは48.8万円', '直接支払では退院時に差額を支払う'],
           },
@@ -486,15 +486,15 @@ export const ARTICLES: Article[] = [
           {
             heading: '海外出産でも申請可能：48.8万円、支払い後の申請',
             paragraphs: [
-              '出産時点で日本の公的医療保険の加入資格があれば、海外出産でも加入する保険者へ申請できます。海外施設は産科医療補償制度の対象外のため金額は48.8万円で、直接支払制度は使えず、全額支払い後の申請になります。',
+              '出産時点で日本の公的医療保険の資格があれば（被扶養者も含みます。退職後6か月以内の出産には、被保険者期間1年以上などの条件で資格喪失後の給付もあります）、海外出産でも加入する保険者へ申請できます。海外施設は産科医療補償制度の対象外のため金額は48.8万円で、直接支払制度は使えず、全額支払い後の申請になります。',
               '期限は出産日の翌日から2年以内で、海外医療機関の証明書、渡航が確認できる書類、外国語書類の日本語訳（翻訳者の署名等）が必要です。海外出産を予定する場合は、出発前に保険者へ必要書類を確認しておきましょう。',
             ],
           },
           {
             heading: '別の2つ：妊婦支援給付金と無痛分娩の加算',
             paragraphs: [
-              '妊婦支援給付金は妊娠時5万円、出産後子ども1人につき5万円で、単胎では合計10万円です。一時金50万円とは別の給付として、総予算に入れてください。',
-              '無痛分娩の麻酔費用は原則自己負担の加算で、施設の公表例では約10〜15万円が目安です。東京都など自治体の助成がある場合もあります。対応の有無、時間帯、料金は施設により大きく異なるため、予約前に確認して予算に加えてください。',
+              '妊婦支援給付金は1回目5万円、2回目は胎児1人につき5万円（出産予定日の8週間前から届出可能）で、単胎では合計10万円です。一時金50万円とは別の給付として、総予算に入れてください。',
+              '無痛分娩の麻酔費用は原則自己負担の加算で、施設の公表例では約10〜15万円が目安です。東京都には最大10万円の助成がありますが、都が公表する対象医療機関での出産、都内自治体での妊娠届出と申請日まで継続した都内住民登録、2025年10月1日以降の出産が条件で、申請期限は出産日の翌日から1年以内です。その他の自治体の助成がある場合もあります。対応の有無、時間帯、料金は施設により大きく異なるため、予約前に確認して予算に加えてください。',
             ],
           },
           {
@@ -510,7 +510,7 @@ export const ARTICLES: Article[] = [
       en: {
         title: 'Is Japan’s ¥500,000 Childbirth Grant Enough? Average Costs and Extras',
         description:
-          'The 500,000 yen lump sum versus average costs of 520,000-590,000 yen, plus overseas birth and painless delivery extras.',
+          'The 500,000 yen lump sum versus average costs of 520,000-590,000 yen, plus overseas birth and epidural anesthesia extras.',
         keywords: ['childbirth cost Japan average', 'childbirth lump sum 500000 yen', 'overseas birth grant Japan', 'painless delivery cost Japan'],
         sections: [
           {
@@ -524,7 +524,7 @@ export const ARTICLES: Article[] = [
             heading: 'The ¥500,000 rules: 85 days, per baby for twins, and the ¥488,000 case',
             paragraphs: [
               'The grant covers births at four months (85 days) of pregnancy or later, and twins are paid per baby. At facilities not enrolled in the obstetric compensation scheme and similar cases, the amount is ¥488,000 instead of ¥500,000, so confirm your facility’s enrollment when booking.',
-              'Payment is mainly by direct payment: the grant goes straight to the hospital and you mainly pay the difference at discharge. The payment method is set by the facility, not freely chosen, so also confirm booking deposits and prepayments.',
+              'Payment is mainly by direct payment: the grant goes straight to the hospital and you mainly pay the difference at discharge. Whether a facility offers direct payment is up to the facility, but you can also pay in full yourself and claim from your insurer afterward (a proxy-receipt arrangement also exists), so also confirm booking deposits and prepayments.',
             ],
             bullets: ['Covers births at 85 days or later; twins paid per baby', '¥500,000 in principle; ¥488,000 in non-enrolled and similar cases', 'Direct payment: you pay the difference at discharge'],
           },
@@ -538,15 +538,15 @@ export const ARTICLES: Article[] = [
           {
             heading: 'Giving birth overseas: ¥488,000, claimed after paying in full',
             paragraphs: [
-              'If you hold Japanese public health insurance eligibility at the time of birth, you can claim from your insurer even for an overseas birth. Overseas facilities are outside the obstetric compensation scheme, so the amount is ¥488,000, and direct payment is unavailable — you pay in full and claim afterward.',
+              'If you hold Japanese public health insurance eligibility at the time of birth (including as a dependent; a separate post-eligibility benefit can apply to a birth within six months of leaving a job, subject to conditions such as at least one year insured), you can claim from your insurer even for an overseas birth. Overseas facilities are outside the obstetric compensation scheme, so the amount is ¥488,000, and direct payment is unavailable — you pay in full and claim afterward.',
               'The deadline is two years from the day after birth. Documents include the overseas facility’s certificate, proof of travel, and Japanese translations of foreign-language documents with translator signature. If you plan to give birth in your home country, confirm the document list with your insurer before departure.',
             ],
           },
           {
-            heading: 'Two more amounts: support grants and painless delivery',
+            heading: 'Two more amounts: support grants and epidural anesthesia',
             paragraphs: [
-              'The pregnancy support grant is separate money: ¥50,000 during pregnancy and ¥50,000 per child after birth, ¥100,000 total for a single baby. Include it in your overall budget without double-counting it against the delivery difference.',
-              'Anesthesia for painless delivery is in principle a self-paid add-on, around ¥100,000–150,000 in published facility examples; Tokyo offers a subsidy of up to ¥100,000. Availability, hours, and fees vary greatly by facility, so confirm before booking and add it to your budget.',
+              'The pregnancy support grant is separate money: ¥50,000 first and then ¥50,000 per fetus (reportable from eight weeks before the due date), ¥100,000 total for a single baby. Include it in your overall budget without double-counting it against the delivery difference.',
+              'Epidural anesthesia for labor is in principle a self-paid add-on, around ¥100,000–150,000 in published facility examples. Tokyo offers a subsidy of up to ¥100,000, but conditions are strict: delivery at a Tokyo-designated facility, pregnancy registration with a Tokyo municipality and continuous Tokyo residence registration through the application date, birth on or after 1 October 2025, and application within one year from the day after birth, so check eligibility before budgeting. Availability, hours, and fees vary greatly by facility, so confirm before booking and add it to your budget.',
             ],
           },
           {
@@ -561,6 +561,7 @@ export const ARTICLES: Article[] = [
       },
     },
   },
+  // 注意:本篇中文版为本地化改写(以国内词对应关系开篇、结尾为日文词清单),与日英版结构不同,非逐句翻译;改数字/期限/孕周时三语同步核对。
   {
     slug: 'tangshai-dapaiji-japan-checks',
     publishedAt: '2026-12-21',
@@ -570,40 +571,40 @@ export const ARTICLES: Article[] = [
       zh: {
         title: '唐筛、大排畸、四维在日本对应什么检查？NIPT与性别告知说明',
         description:
-          '日本没有唐筛、大排畸、四维的同名项目。接近的是NT测量、NIPT等出生前检查与中期超声，但内容、时期与费用口径不同，不能等价替换，先向产院确认。',
+          '唐筛、大排畸在日本没有同名项目；日本有4D超声，但多为自费观赏项目。接近的是NT测量（约11～13周）、NIPT（约10周起）等出生前检查与中期超声（约18～22周），但内容、时期与费用口径不同，不能等价替换，先向产院确认。',
         keywords: ['唐筛日本', '大排畸日本', '日本产检', 'NIPT日本自费', '四维日本对应检查'],
         sections: [
           {
-            heading: '先说结论：没有同名项目，别拿国内词问窗口',
+            heading: '先说结论：没有同名项目，别拿国内词去产院问',
             paragraphs: [
-              '日本没有「唐筛、大排畸、四维」这几个同名项目，拿着国内词去窗口问，对方多半听不懂。接近的检查有三类：孕早期超声的NT测量、NIPT等出生前检查、孕中期超声。但项目内容、时期、费用口径都和国内不同，不能当作等价替换，具体向产院确认。',
-              '实用的做法是第一次产检就把想问的检查列出来，用日文词确认：出生前検査（しゅっせいぜんけんさ）、NT、NIPT、超音波検査。时期错过就做不了的项目有不少，别等国内时间表对齐了再问。',
+              '唐筛、大排畸在日本没有同名项目，拿着国内词去产院问，对方多半听不懂。日本有4D超声（4Dエコー），但多为自费的观赏项目，不等于国内的大排畸。接近的检查有三类：孕早期超声的NT测量、NIPT等出生前检查、孕中期超声。但项目内容、时期、费用口径都和国内不同，不能当作等价替换，具体向产院确认。',
+              '实用的做法是第一次产检就把想问的检查列出来，用日文词确认：出生前検査（しゅっせいぜんけんさ）、NT、NIPT、超音波検査。时期错过就做不了的项目有不少（参考孕周见各节），别等国内时间表对齐了再问。',
             ],
           },
           {
             heading: 'NT测量：孕早期超声的一部分',
             paragraphs: [
-              'NT测量是在孕早期超声中看胎儿颈后透明层厚度，是出生前检查评估的一部分。它不是国内唐筛的同名项目，是否实施、如何解读、后续是否需要其他检查，都由产院结合整体情况说明。',
+              'NT测量是在孕早期超声中看胎儿颈项透明层厚度，参考孕周约11～13周，是出生前检查评估的一部分。它不是国内唐筛的同名项目，是否实施、如何解读、后续是否需要其他检查，都由产院结合整体情况说明。',
               '想了解这一项时，直接向产院问NT与出生前検査的安排与时期；本篇为一般信息整理，不是医疗诊断，也不承诺与国内项目等价。',
             ],
           },
           {
             heading: 'NIPT等出生前检查：多为自费，先问费用与对象条件',
             paragraphs: [
-              '出生前检查多为自付，费用因医疗机构而异，本文不列具体金额，因为设施之间差异大、写死反而误导。NIPT有认证设施与非认证设施之分，阳性时可能需要确诊检查；适用孕周与能了解的范围也因检查而异。',
+              '出生前检查多为自付，费用因医疗机构而异，本文不列具体金额，因为设施之间差异大、写一个固定数字反而误导。NIPT参考孕周约10周起（因设施而异），有认证设施与非认证设施之分，阳性时可能需要羊水检查等确定诊断；能了解的范围也因检查而异。',
               '是否接受检查、接受哪一种，包括费用与后续流程在内，事先和产院商量。把「做不做」也当作一个正当选项来讨论，而不是默认必做。',
             ],
             bullets: [
               '费用：多为自付，因设施而异，事先确认',
               'NIPT：有认证设施与非认证设施',
-              '阳性时：可能需要确诊检查',
-              '适用孕周与可知范围：因检查而异',
+              '阳性时：可能需要羊水检查等确定诊断',
+              '参考孕周：NT约11～13周、NIPT约10周起、中期超声约18～22周（因设施而异）',
             ],
           },
           {
             heading: '中期超声：接近「大排畸」时段，但叫法与范围因设施而异',
             paragraphs: [
-              '孕中期用超声确认胎儿发育与形态，时段上接近国内说的「大排畸」，但检查范围与叫法因设施而异，日本也没有「四维」这个同名套餐概念。想确认能看到什么、是否另有自费项目，产检时直接问超音波検査的内容。',
+              '孕中期（参考孕周约18～22周）用超声确认胎儿发育与形态，时段上接近国内说的「大排畸」，但检查范围与叫法因设施而异。日本有4D超声（4Dエコー），但多为自费观赏项目，不等于大排畸。想确认能看到什么、是否另有自费项目，产检时直接问超音波検査的内容。',
               '性别告知同理：是否告知、何时告知，因设施方针而异；即使到了超声可能确认的时期，也可能因角度看不清。想知道或不想知道，健诊时先向产院说明，免得被默认告知或默认不告知。',
             ],
           },
@@ -640,22 +641,22 @@ export const ARTICLES: Article[] = [
           {
             heading: 'NT測定：妊娠初期の超音波で見る項目',
             paragraphs: [
-              'NT測定は、妊娠初期の超音波で胎児の首の後ろの透明層の厚さを見るもので、出生前検査の評価の一部です。実施の有無や結果の受け止め方、追加検査の必要性は、産院が全体の状況とあわせて説明します。',
+              'NT測定は、妊娠初期の超音波で胎児の首の後ろの透明層の厚さを見るもので、目安は妊娠11〜13週頃、出生前検査の評価の一部です。実施の有無や結果の受け止め方、追加検査の必要性は、産院が全体の状況とあわせて説明します。',
               '気になる場合は、出生前検査全体の案内とあわせて、NTの時期と進め方を産院へ確認してください。本記事は一般的な情報であり、診断ではありません。',
             ],
           },
           {
             heading: 'NIPTなどの出生前検査：多くが自己負担、費用は施設次第',
             paragraphs: [
-              '出生前検査は多くが自己負担で、費用は医療機関により異なります。NIPTには認証施設と非認証施設があり、陽性の場合は確定検査が必要になることがあります。対象週数や分かる範囲も検査ごとに異なります。',
+              '出生前検査は多くが自己負担で、費用は医療機関により異なります。NIPTの目安は妊娠10週頃から（施設により異なります）で、認証施設と非認証施設があり、陽性の場合は確定検査が必要になることがあります。対象週数や分かる範囲も検査ごとに異なります。',
               '受けるかどうかも含め、費用と内容、結果が出た後の流れまで事前に産院で確認してください。受けないという選択も含めて相談できる項目です。',
             ],
-            bullets: ['費用は多くが自己負担で施設により異なる', 'NIPTは認証施設と非認証施設がある', '陽性の場合は確定検査が必要になることがある', '対象週数と分かる範囲は検査ごとに異なる'],
+            bullets: ['費用は多くが自己負担で施設により異なる', 'NIPTは認証施設と非認証施設がある', '陽性の場合は確定検査が必要になることがある', '目安：NT 11〜13週頃、NIPT 10週頃から、中期超音波18〜22週頃（施設により異なる）'],
           },
           {
             heading: '中期の超音波検査と性別告知',
             paragraphs: [
-              '妊娠中期の超音波検査では、胎児の発育や形態を確認します。検査の範囲や呼び方は施設により異なるため、何を確認する検査なのか、自己負担の追加項目があるのかを健診時に確認しましょう。',
+              '妊娠中期（目安は18〜22週頃）の超音波検査では、胎児の発育や形態を確認します。4Dエコーを提供する施設も多いですが、多くは自己負担の記念・観賞用で、形態確認の検査とは別です。検査の範囲や呼び方は施設により異なるため、何を確認する検査なのか、自己負担の追加項目があるのかを健診時に確認しましょう。',
               '性別を伝えるかどうか・時期は施設の方針により異なります。超音波で確認できる時期でも、見え方によっては分からないことがあります。知りたい・知りたくないの希望は、健診のときに産院へ伝えておきましょう。',
             ],
           },
@@ -692,22 +693,22 @@ export const ARTICLES: Article[] = [
           {
             heading: 'NT measurement: part of early-pregnancy ultrasound',
             paragraphs: [
-              'NT measurement looks at the thickness of the fluid-filled space at the back of the fetal neck during early ultrasound, as part of prenatal assessment. Whether it is offered, how results are interpreted, and whether further testing follows are explained by your clinic in context.',
+              'NT measurement looks at the thickness of the fluid-filled space at the back of the fetal neck during early ultrasound, typically around weeks 11–13, as part of prenatal assessment. Whether it is offered, how results are interpreted, and whether further testing follows are explained by your clinic in context.',
               'If this matters to you, ask about NT timing together with the clinic’s overall prenatal-testing guidance. This article is general information, not a diagnosis.',
             ],
           },
           {
             heading: 'NIPT and other prenatal testing: mostly self-paid, fees vary',
             paragraphs: [
-              'Prenatal testing is mostly self-paid, and fees vary by facility, so no single amount is listed here. NIPT is offered at certified and non-certified facilities, and a positive result may require a confirmatory test. Eligible weeks and what each test can show also differ.',
+              'Prenatal testing is mostly self-paid, and fees vary by facility, so no single amount is listed here. NIPT is typically available from around week 10 (varying by facility) at certified and non-certified facilities, and a positive result may require a confirmatory test. Eligible weeks and what each test can show also differ.',
               'Confirm cost, content, and what happens after results with your clinic beforehand — including the option of not testing, which is a legitimate choice to discuss.',
             ],
-            bullets: ['Mostly self-paid; fees vary by facility', 'NIPT at certified and non-certified facilities', 'A positive result may need a confirmatory test', 'Eligible weeks and scope differ by test'],
+            bullets: ['Mostly self-paid; fees vary by facility', 'NIPT at certified and non-certified facilities', 'A positive result may need a confirmatory test', 'Typical timing: NT weeks 11–13, NIPT from around week 10, mid-pregnancy ultrasound weeks 18–22 (varies by facility)'],
           },
           {
             heading: 'Mid-pregnancy ultrasound and sex disclosure',
             paragraphs: [
-              'Mid-pregnancy ultrasound checks fetal growth and anatomy. The scope and naming of the examination vary by facility, so ask at a checkup what will be examined and whether any part is an extra self-paid item.',
+              'Mid-pregnancy ultrasound, typically around weeks 18–22, checks fetal growth and anatomy. Many facilities also offer 4D ultrasound, but it is usually a self-paid keepsake viewing service, separate from the anatomy examination. The scope and naming of the examination vary by facility, so ask at a checkup what will be examined and whether any part is an extra self-paid item.',
               'Whether and when the baby’s sex is disclosed depends on facility policy, and even at stages where ultrasound may show it, the view is not always clear. Tell your clinic whether you want to know or not, so the default does not decide for you.',
             ],
           },
@@ -739,25 +740,25 @@ export const ARTICLES: Article[] = [
       zh: {
         title: '日本入院包三袋分装：阵痛包、住院包、退院包清单与别急着买的',
         description:
-          '日本产院习惯把入院包分三袋：阵痛时马上用的、住院期间用的、退院用的。怀孕8个月前备好，先对照产院携带清单再买，避免产褥用品买重复。',
+          '日本产院习惯把入院包分三袋：阵痛时马上用的、住院期间用的、退院用的。怀孕8个月（28～31周）左右备好，先对照产院携带清单再买，避免产褥用品买重复。',
         keywords: ['日本入院包', '待产包清单', '阵痛包', '入院バッグ', '日本生娃准备'],
         sections: [
           {
             heading: '为什么分三袋：阵痛时不用翻箱子',
             paragraphs: [
               '国内待产包常是一大箱，日本产院更习惯分三袋：阵痛时马上用的、住院期间用的、退院用的。分开装的好处是阵痛时不用翻箱子，家人也能按袋拿；退院袋甚至可以之后再送来，不必一开始就全带去。',
-              '目标是怀孕8个月（28～31周）前备好。先对照产院的携带清单再买——很多产褥用品产院会提供，买重复最浪费。清单因产院而异，产院清单优先于任何通用清单，包括本文。',
+              '目标是怀孕8个月（28～31周）左右备好。先对照产院的携带清单再买——很多产褥用品产院会提供，买重复最浪费。以产院清单为准，通用清单只用来查漏。',
             ],
           },
           {
             heading: '① 阵痛包：马上要用的放一袋',
             paragraphs: [
-              '阵痛包放的是到院后立刻要用的东西：全套文件、喝水与补充能量的小物、汗巾等。书类单独用文件袋装好，阵痛中找证件是最容易手忙脚乱的环节。',
+              '阵痛包放的是到院后立刻要用的东西：证件一袋、喝水与补充能量的小物、擦汗毛巾等。证件单独用文件袋装好，阵痛中找证件是最容易手忙脚乱的环节。',
             ],
             bullets: [
-              '全套文件：母子健康手册、个人编号保险证或资格确认书、诊察券、入院书类',
-              '吸管杯盖、饮料或果冻饮料',
-              '汗巾、发圈、润唇膏',
+              '证件一袋：母子健康手册、マイナ保険証（个人编号卡医保）或资格确认书、就诊卡、入院材料',
+              '吸管盖、饮料或果冻饮料',
+              '擦汗毛巾、发圈、润唇膏',
               '产褥内裤1条加夜用卫生巾',
               '零钱、充电器',
             ],
@@ -765,7 +766,7 @@ export const ARTICLES: Article[] = [
           {
             heading: '② 住院包：住院期间的日常用品',
             paragraphs: [
-              '住院包以换洗衣物与洗漱为主。前开睡衣方便哺乳与检查，数量按住院天数与洗衣条件准备；拖鞋有些产院禁止、指定带后跟的鞋，先确认规定再买，别买完才发现不能穿。',
+              '住院包以换洗衣物与洗漱为主。前开睡衣方便哺乳与检查，数量按住院天数与洗衣条件准备；拖鞋有些产院禁止、指定穿包脚跟的鞋，先确认规定再买，别买完才发现不能穿。',
               '延长线、S型挂钩这类小物不是必需，但有更方便。耳机、洗衣袋、杯子等按个人习惯增减，原则是住院期间每天用得上的才进这一袋。',
             ],
             bullets: [
@@ -779,24 +780,24 @@ export const ARTICLES: Article[] = [
           {
             heading: '③ 退院包：宝宝与自己的回家行头',
             paragraphs: [
-              '退院包放宝宝肌着、婴儿服、包被、回家用尿布和湿巾，以及自己的退院衣服。这一袋可以让家人之后送来，所以不用和阵痛包一起拎去医院。',
+              '退院包放宝宝贴身衣、婴儿服、包被、回家用尿布和湿巾，以及自己的退院衣服。这一袋可以让家人之后送来，所以不用和阵痛包一起拎去医院。',
               '宝宝衣服的季节感按预产期选，包被的厚薄同理。自己的退院衣服选宽松、方便穿脱的，产后身材与伤口情况都和孕前不同。',
             ],
           },
           {
             heading: '别急着买：先问产院提供什么、给多少',
             paragraphs: [
-              '三样东西建议缓买：大量新生儿尿布（产院供给多）、吸奶器（看母乳情况再说）、中空坐垫（多可借）。产褥垫等产院套装里常有，问清数量再买，缺多少补多少。',
+              '三样东西建议缓买：大量新生儿尿布（产院供给多）、吸奶器（看母乳情况再说）、环形坐垫（多可借）。产褥垫等产院套装里常有，问清数量再买，缺多少补多少。',
               '购物顺序因此是：先拿产院携带清单，划掉产院提供的，再按三袋补齐。通用待产包清单只用来查漏，不用来照单全买。',
             ],
-            bullets: ['大量新生儿尿布：产院供给多，先缓', '吸奶器：看母乳情况再决定', '中空坐垫：多可向产院借', '产褥用品：问清套装数量再补'],
+            bullets: ['大量新生儿尿布：产院供给多，先缓', '吸奶器：看母乳情况再决定', '环形坐垫：多可向产院借', '产褥用品：问清套装数量再补'],
           },
           {
             heading: '最后一步：让伴侣知道三袋在哪',
             paragraphs: [
-              '备好之后，让伴侣知道三袋放在哪、里面有什么，阵痛时不用你指挥也能拿走。怀孕8个月前完成对照、自查与告知，之后只需按产检时的新说明微调。',
+              '备好之后，让伴侣知道三袋放在哪、里面有什么，阵痛时不用你指挥也能拿走。怀孕8个月（28～31周）左右完成对照、自查与告知，之后只需按产检时的新说明微调。',
             ],
-            bullets: ['三袋分好并贴上用途', '书类齐全放阵痛包', '产院清单对照完毕', '伴侣知道位置与内容'],
+            bullets: ['三袋分好并贴上用途', '证件齐全放阵痛包', '产院清单对照完毕', '伴侣知道位置与内容'],
           },
         ],
         sources: ['こども家庭庁', '日本産科婦人科学会'],
@@ -869,14 +870,14 @@ export const ARTICLES: Article[] = [
       en: {
         title: 'The Three-Bag Hospital Packing System for Birth in Japan',
         description:
-          'Labor, hospital-stay, and discharge bags for birth in Japan: pack by month 8 and check your hospital list first.',
+          'Labor, hospital-stay, and discharge bags for birth in Japan: pack around month 8 (weeks 28–31) and check your hospital list first.',
         keywords: ['hospital bag Japan birth', 'labor bag checklist Japan', 'what to pack hospital birth Japan', 'discharge bag baby Japan'],
         sections: [
           {
             heading: 'Why three bags: no digging through luggage during labor',
             paragraphs: [
               'Hospitals in Japan commonly suggest three bags: one for labor, one for the hospital stay, and one for discharge. You never dig through a single large suitcase during contractions, family members can carry bags by purpose, and the discharge bag can even be brought later.',
-              'Aim to be packed by month 8 of pregnancy (weeks 28–31). Check your hospital’s packing list before buying: many postpartum supplies are provided, and duplicates are the most common waste. Lists vary by facility, and your hospital’s list outranks any general one, including this article.',
+              'Aim to be packed around month 8 of pregnancy (weeks 28–31). Check your hospital’s packing list before buying: many postpartum supplies are provided, and duplicates are the most common waste. Your hospital’s list is the one to follow; general lists are only for spotting gaps.',
             ],
           },
           {
@@ -942,54 +943,54 @@ export const ARTICLES: Article[] = [
       zh: {
         title: '在日外国人、国际夫妻怀孕生娃手续全程：建档到宝宝在留与护照',
         description:
-          '在日华人与国际夫妻从怀孕到产后的手续全程：建档与母子手帐中文版、孕妇支援补助、出生申报14天、宝宝在留30天、国籍护照确认与自治体差异。',
+          '在日外国人与国际夫妻从怀孕到产后的手续全程：建档与母子健康手册中文版、孕妇支援补助、出生申报14天、宝宝在留30天、国籍护照确认与自治体差异。',
         keywords: ['在日外国人生娃手续', '国际夫妻日本生娃', '宝宝在留资格30天', '母子手帐中文版', '日本建档'],
         sections: [
           {
             heading: '全程一条线：孕期建档，产后按期限办',
             paragraphs: [
               '在日外国人、国际夫妻的怀孕生娃手续，可以分成孕期与产后两段：孕期在住所地市区町村建档（妊娠届出），领取母子健康手册与产检受诊票，并确认孕妇支援补助；产后按出生申报14天、儿童津贴15天、外国籍宝宝在留30天的期限推进。',
-              '与日本籍家庭相比，额外要确认的是三件事：外国语版手册、宝宝的在留资格、宝宝的国籍与护照。金额、期限与材料因自治体、入管与大使馆领事馆口径而异，孕期逐项确认，产后只执行。',
+              '与日本籍家庭相比，额外要确认的是三件事：外国语版手册、宝宝的在留资格、宝宝的国籍与护照。各自治体、入管和使领馆的要求不同，孕期逐项确认好，产后照着办即可。',
             ],
           },
           {
             heading: '孕期：建档时提出中文版手册希望',
             paragraphs: [
-              '产院确认胎心后，怀孕6～10周左右向住所地市区町村提交妊娠届出，带妊娠届出书、本人确认证件与个人编号材料。母子健康手册的中文版由自治体交付，建档时向窗口提出希望；已领普通版的，有些自治体可追加交付，记录写哪本向产院与自治体双确认，就诊两本都带。',
-              '产检受诊票另外交付，约14次份，超出补助部分自付，补助额因自治体而异。能否代办、预约与面谈也因自治体而异，出发前确认。',
+              '产院确认胎心后，怀孕6～10周左右向住所地市区町村提交妊娠届出，带妊娠届出书（如本地要求）、身份证件与个人编号材料。部分自治体备有母子健康手册中文版，先确认本地有没有，再向窗口提出希望；已领普通版的，有些自治体可追加交付，记录写哪本向产院与自治体双确认，就诊两本都带。',
+              '产检受诊票另外交付，约14次，超出补助部分自付，补助额因自治体而异。能否代办、预约与面谈也因自治体而异，出发前确认。',
             ],
             bullets: [
               '建档：确认胎心后6～10周左右，市区町村办理',
-              '中文版手册：建档时提出希望，自治体交付',
-              '受诊票约14次份，超出补助自付',
+              '中文版手册：先确认本地是否备有，再提出希望',
+              '受诊票约14次，超出补助自付',
             ],
           },
           {
-            heading: '孕期与产后：孕妇支援补助5万加5万',
+            heading: '孕妇支援补助5万加5万：第二次预产期前8周起',
             paragraphs: [
-              '孕妇支援补助（妊婦支援給付金）为孕期5万日元、产后每个孩子5万日元，单胎合计10万日元，向住民票所在市区町村申请，期限原则为起算日起2年内，建档面谈时常会一并说明。',
-              '分娩育儿补助金原则50万日元是另一笔；若计划回国生娃且分娩时保留日本医保资格，海外分娩为48.8万日元、先全额支付后申请、期限分娩次日起2年内且材料需日文翻译，出发前向保险者确认。',
+              '孕妇支援补助（妊婦支援給付金）第一次5万日元在建档时申请认定，期限为胎心确认日起2年内；第二次按胎儿数每人5万日元，预产期前8周起可届出胎儿数，期限为预产期前8周之日（提前分娩等情形起算不同，向自治体确认）起2年内，单胎合计10万日元。向住民票所在市区町村申请，建档面谈时常会一并说明。',
+              '出産育児一時金（分娩育儿一次性补助）原则50万日元是另一笔；若计划回国生娃且分娩时有日本医保资格（含被扶养者；退职后6个月内分娩另有资格丧失后给付），海外分娩为48.8万日元、先全额支付后申请、期限分娩次日起2年内且材料需日文翻译，出发前向保险者确认。',
             ],
           },
           {
             heading: '产后14天与15天：出生申报与儿童津贴',
             paragraphs: [
-              '出生申报含出生日在内14天内，交到本籍地、申报人所在地或出生地任一市区町村窗口，带医院的出生证明书与母子健康手册，名字读音一并申报，迟交可能被处以过料。',
-              '儿童津贴出生次日起15天内申请，迟交月份原则上不补发；金额为第1、2个孩子3岁前每月15,000日元，3岁到高中生年龄每月10,000日元，第3个起每月30,000日元。公务员向单位、其他人向住民票所在市区町村申请。宝宝健康保险也别漏：社会保险扶养申报出生后5天内为原则，国民健康保险原则14天内申报。',
+              '出生申报含出生日在内14天内办理：父母一方为日本籍时可交本籍地、申报人所在地或出生地的市区町村，父母均为外国籍时交住所地或出生地的市区町村。带医院的出生证明书与母子健康手册，名字读音一并申报，迟交可能被处以过料。',
+              '儿童津贴在出生次日起15天内申请最稳妥，尤其是月末出生时超过15天可能少领一个月且原则上不补发；金额为第1、2个孩子3岁前每月15,000日元，3岁到高中生年龄每月10,000日元，第3个起每月30,000日元。公务员向单位、其他人向住民票所在市区町村申请。宝宝健康保险也别漏：社会保险被扶养者申报出生后5天内为原则，国民健康保险原则14天内申报。',
             ],
           },
           {
             heading: '产后30天：宝宝在留资格，别误读60天',
             paragraphs: [
               '外国籍宝宝在日本居住超过60天，须在出生日起30天内向住所地管辖的入管申请在留资格取得许可。「60天内无在留资格可停留」不等于60天内申请即可，申请期限是30天。顺序是先出生申报，再备材料去入管。',
-              '国际夫妻、父母在留资格不同等情形下，宝宝可取得的资格与材料可能不同。孕期就向入管确认所需材料与窗口，出生后按清单执行即可。',
+              '父母一方为日本籍时，宝宝通常出生即取得日本国籍，无需在留申请；父母均为外国籍时，宝宝可取得的资格与材料因父母在留资格而异。孕期就向入管确认所需材料与窗口，出生后照着办即可。',
             ],
           },
           {
             heading: '国籍与护照、自治体差异：以官方最新说明为准',
             paragraphs: [
-              '宝宝的国籍与护照办理，因父母国籍与出生地等组合而异，向大使馆、领事馆与自治体确认各自的申报与材料，不要套用其他家庭的经验。出生申报、在留申请与护照办理是三条不同的线，分别有各自的窗口与期限。',
-              '最后提醒自治体差异：手册语言、补助额、窗口预约、材料口径都可能不同。本文为一般信息整理，金额、期限与材料以住所地自治体、入管、大使馆领事馆的最新说明为准。',
+              '宝宝的国籍与护照办理，因父母国籍与出生地等组合而异。常见情形是：父母一方为日本籍时宝宝通常出生即取得日本国籍、无需在留申请；父母均为中国籍时宝宝通常为中国国籍，向使领馆办护照或旅行证（具体证件因父母在留状态而异）、不办在留资格。其余组合向大使馆、领事馆与自治体确认各自的申报与材料，不要套用其他家庭的经验。出生申报、在留申请与护照办理是三条不同的线，分别有各自的窗口与期限。',
+              '最后提醒自治体差异：手册语言、补助额、窗口预约、材料要求都可能不同。本文为一般信息整理，金额、期限与材料以住所地自治体、入管、大使馆领事馆的最新说明为准。',
             ],
             bullets: [
               '国籍护照：向大使馆、领事馆与自治体分别确认',
@@ -1016,22 +1017,22 @@ export const ARTICLES: Article[] = [
           {
             heading: '妊娠中：妊娠届出のときに外国語版手帳を希望する',
             paragraphs: [
-              '産院で心拍を確認したら、妊娠6〜10週頃に住所地の市区町村へ妊娠届出をします。妊娠届出書、本人確認書類、マイナンバーの分かるものを持参してください。外国語版母子健康手帳は自治体が交付し、届出のときに希望を伝えます。すでに通常版がある場合も、自治体によっては追加交付できるため相談してください。記録をどちらの手帳に書くかは産院と自治体の両方で確認し、受診時は両方を持参すると確実です。',
+              '産院で心拍を確認したら、妊娠6〜10週頃に住所地の市区町村へ妊娠届出をします。妊娠届出書（自治体が求める場合）、本人確認書類、マイナンバーの分かるものを持参してください。外国語版母子健康手帳は備えている自治体と言語が限られるため、まず窓口で希望する言語版があるか確認し、あれば希望を伝えます。すでに通常版がある場合も、自治体によっては追加交付できるため相談してください。記録をどちらの手帳に書くかは産院と自治体の両方で確認し、受診時は両方を持参すると確実です。',
               '受診票は別に交付され、約14回分です。補助を超えた分は自己負担で、補助額は自治体により異なります。代理申請、予約、面談の扱いも自治体次第です。',
             ],
           },
           {
             heading: '妊婦支援給付金と出産育児一時金は別の給付',
             paragraphs: [
-              '妊婦支援給付金は妊娠時5万円、出産後子ども1人につき5万円で、単胎では合計10万円です。住民票のある市区町村へ申請し、期限は原則として起算日から2年以内です。',
-              '出産育児一時金は原則50万円で、別の給付です。海外出産でも、出産時点で日本の公的医療保険の資格があれば申請でき、金額は48.8万円、直接支払は使えず支払い後の申請、期限は出産日の翌日から2年以内で、外国語書類の日本語訳などが必要です。出発前に保険者へ確認してください。',
+              '妊婦支援給付金は1回目が妊娠届出時の認定で5万円（期限は心拍確認日から2年以内）、2回目が胎児1人につき5万円で、出産予定日の8週間前から胎児の数を届け出られます（期限は出産予定日の8週間前の日から2年以内。予定日より前の出産等では起算が異なるため自治体へ確認）。単胎では合計10万円で、住民票のある市区町村へ申請します。',
+              '出産育児一時金は原則50万円で、別の給付です。海外出産でも、出産時点で日本の公的医療保険の資格があれば（被扶養者も含みます。退職後6か月以内の出産には資格喪失後の給付もあります）申請でき、金額は48.8万円、直接支払は使えず支払い後の申請、期限は出産日の翌日から2年以内で、外国語書類の日本語訳などが必要です。出発前に保険者へ確認してください。',
             ],
           },
           {
             heading: '出産後14日と15日：出生届と児童手当',
             paragraphs: [
-              '出生届は出生日を含めて14日以内に、本籍地・届出人の所在地・出生地のいずれかの市区町村へ提出します。出生証明書と母子健康手帳を持参し、名前のフリガナも届け出ます。遅れると過料の対象になる場合があります。',
-              '児童手当は出生翌日から15日以内に申請し、遅れた月分は原則支給されません。金額は第1子・第2子が3歳未満で月15,000円、3歳から高校生年代で月10,000円、第3子以降は月30,000円です。赤ちゃんの健康保険も忘れずに、社会保険の扶養届は出生から5日以内が原則、国民健康保険は原則14日以内の届出です。',
+              '出生届は出生日を含めて14日以内に提出します。両親のいずれかが日本国籍の場合は本籍地・届出人の所在地・出生地のいずれかの市区町村へ、両親とも外国籍の場合は住所地または出生地の市区町村へ提出してください。出生証明書と母子健康手帳を持参し、名前のフリガナも届け出ます。遅れると過料の対象になる場合があります。',
+              '児童手当は出生翌日から15日以内に申請するのが安心です。特に月末の出生では、15日を過ぎると1か月分少なくなり原則として後から請求できません。金額は第1子・第2子が3歳未満で月15,000円、3歳から高校生年代で月10,000円、第3子以降は月30,000円です。公務員は勤務先、それ以外は住民票のある市区町村へ申請します。赤ちゃんの健康保険も忘れずに、社会保険の扶養届は出生から5日以内が原則、国民健康保険は原則14日以内の届出です。',
             ],
           },
           {
@@ -1044,7 +1045,7 @@ export const ARTICLES: Article[] = [
           {
             heading: '国籍・パスポートと自治体差は公式案内で確認',
             paragraphs: [
-              '子の国籍とパスポートの手続きは、両親の国籍や出生地などの組み合わせにより異なります。大使館・領事館と自治体へそれぞれ確認し、他の家庭の事例をそのまま当てはめないでください。出生届、在留資格、パスポートは窓口も期限も別の手続きです。',
+              '子の国籍とパスポートの手続きは、両親の国籍や出生地などの組み合わせにより異なります。よくあるケースとして、両親のいずれかが日本国籍の場合は子は通常出生により日本国籍を取得し、在留資格の申請は不要です。両親とも外国籍の場合は通常両親の国籍となり、大使館・領事館でパスポート等を申請します。その他の組み合わせは大使館・領事館と自治体へそれぞれ確認し、他の家庭の事例をそのまま当てはめないでください。出生届、在留資格、パスポートは窓口も期限も別の手続きです。',
               '手帳の対応言語、補助額、予約、必要書類は自治体により異なります。本記事は一般的な情報であり、金額・期限・書類はお住まいの自治体、入管、大使館・領事館の最新案内で確認してください。',
             ],
             bullets: ['国籍・パスポートは大使館・領事館と自治体へ確認', '出生届・在留資格・パスポートは別の手続き', '自治体差は言語・補助・予約・書類ごとに確認'],
@@ -1053,7 +1054,7 @@ export const ARTICLES: Article[] = [
         sources: ['こども家庭庁', '法務省', '出入国在留管理庁', '厚生労働省'],
       },
       en: {
-        title: 'Pregnancy and Birth Procedures in Japan for Foreign Residents',
+        title: 'Pregnancy and Birth Procedures in Japan for Foreign Residents and International Couples',
         description:
           'Pregnancy registration, support grants, 14-day birth registration, and 30-day baby residence status in Japan.',
         keywords: ['foreign residents pregnancy Japan procedures', 'baby residence status Japan 30 days', 'foreign language handbook Japan', 'international couple birth Japan'],
@@ -1062,28 +1063,28 @@ export const ARTICLES: Article[] = [
             heading: 'The whole path: registration during pregnancy, deadlines after birth',
             paragraphs: [
               'Procedures split into two phases. During pregnancy, register with your municipality, receive the health handbook and checkup vouchers, and confirm the pregnancy support grants. After birth, work through birth registration within 14 days, child allowance within 15 days, and, for a foreign-national baby, status of residence within 30 days.',
-              'Three items need extra confirmation compared with Japanese-national families: the foreign-language handbook, the baby’s residence status, and the baby’s nationality and passport. Amounts, deadlines, and documents vary by municipality, immigration, and embassy or consulate, so confirm during pregnancy and simply execute after birth.',
+              'Three items need extra confirmation compared with Japanese-national families: the foreign-language handbook, the baby’s residence status, and the baby’s nationality and passport. Amounts, deadlines, and documents vary by municipality, immigration, and embassy or consulate, so confirm each item during pregnancy and the postpartum steps will already be decided.',
             ],
           },
           {
             heading: 'During pregnancy: ask for a foreign-language handbook at registration',
             paragraphs: [
-              'After a heartbeat is confirmed, register around weeks 6–10 with the notification form from your clinic, ID, and a My Number document. Foreign-language handbook editions are issued by municipalities; state your wish at registration. If you already hold the standard edition, some municipalities can issue one additionally. Confirm with both clinic and municipality which handbook records go in, and bring both to visits.',
+              'After a heartbeat is confirmed, register around weeks 6–10 with the notification form if your municipality requires one, ID, and a My Number document. Only some municipalities stock foreign-language handbook editions, so first ask whether your language edition is available, then state your wish at registration. If you already hold the standard edition, some municipalities can issue one additionally. Confirm with both clinic and municipality which handbook records go in, and bring both to visits.',
               'Vouchers are issued separately for about 14 checkups; amounts above the subsidy are self-paid and subsidy levels vary by municipality, as do proxy applications, appointments, and interviews.',
             ],
           },
           {
             heading: 'Support grants and the childbirth lump sum are separate money',
             paragraphs: [
-              'The pregnancy support grant pays ¥50,000 during pregnancy and ¥50,000 per child after birth, ¥100,000 total for a single baby, applied for at your registered-address municipality in principle within two years of the starting date.',
-              'The childbirth lump sum of ¥500,000 in principle is separate. Even for an overseas birth, you can claim if you hold Japanese public health insurance eligibility at birth: the amount is ¥488,000, direct payment is unavailable, the deadline is two years from the day after birth, and Japanese translations of foreign-language documents are required. Confirm with your insurer before departure.',
+              'The pregnancy support grant pays ¥50,000 first, certified at pregnancy registration with a deadline of two years from the day the heartbeat was confirmed, and then ¥50,000 per fetus, with the fetal count reported from eight weeks before the due date and a deadline of two years from that date (the starting point differs for an early birth, so confirm with your municipality), ¥100,000 total for a single baby, applied for at your registered-address municipality.',
+              'The childbirth lump sum of ¥500,000 in principle is separate. Even for an overseas birth, you can claim if you hold Japanese public health insurance eligibility at birth (including as a dependent; a post-eligibility benefit can also apply within six months of leaving a job): the amount is ¥488,000, direct payment is unavailable, the deadline is two years from the day after birth, and Japanese translations of foreign-language documents are required. Confirm with your insurer before departure.',
             ],
           },
           {
             heading: 'After birth, 14 and 15 days: registration and child allowance',
             paragraphs: [
-              'File birth registration within 14 days including the birth day at the municipality of domicile, filer’s location, or birthplace, with the hospital birth certificate and handbook, registering the name reading as well. Late filing can lead to a monetary penalty.',
-              'Apply for child allowance within 15 days from the day after birth; late months are in principle not back-paid. Amounts are ¥15,000 monthly for the first and second child under 3, ¥10,000 from age 3 through high-school age, and ¥30,000 for the third child onward. Do not miss baby health insurance either: dependent filing within 5 days in principle for employee insurance, enrollment within 14 days in principle for National Health Insurance.',
+              'File birth registration within 14 days including the birth day: at the municipality of domicile, filer’s location, or birthplace if one parent is a Japanese national, or at the municipality of your address or of the birthplace if both parents are foreign nationals. Bring the hospital birth certificate and handbook, registering the name reading as well. Late filing can lead to a monetary penalty.',
+              'Applying for child allowance within 15 days from the day after birth is the safe course; for a birth near month-end, filing later can mean one month less with no back-payment in principle. Amounts are ¥15,000 monthly for the first and second child under 3, ¥10,000 from age 3 through high-school age, and ¥30,000 for the third child onward. Public servants apply through their employer; others apply to the municipality of their registered address. Do not miss baby health insurance either: dependent filing within 5 days in principle for employee insurance, enrollment within 14 days in principle for National Health Insurance.',
             ],
           },
           {
@@ -1096,7 +1097,7 @@ export const ARTICLES: Article[] = [
           {
             heading: 'Nationality, passport, and municipal differences: check official guidance',
             paragraphs: [
-              'The baby’s nationality and passport procedures depend on the parents’ nationalities, place of birth, and similar factors. Confirm with your embassy or consulate and municipality separately rather than copying another family’s case. Birth registration, residence status, and passport are three separate tracks with different offices and deadlines.',
+              'The baby’s nationality and passport procedures depend on the parents’ nationalities, place of birth, and similar factors. In the common cases: if one parent is a Japanese national, the baby usually acquires Japanese nationality at birth and needs no residence-status application; if both parents are foreign nationals, the baby usually takes the parents’ nationality and you apply for a passport or travel document at your embassy or consulate. For other combinations, confirm with your embassy or consulate and municipality separately rather than copying another family’s case. Birth registration, residence status, and passport are three separate tracks with different offices and deadlines.',
               'Handbook languages, subsidy amounts, appointments, and document requirements vary by municipality. This article is general information; confirm amounts, deadlines, and documents against the latest guidance from your municipality, immigration, and embassy or consulate.',
             ],
             bullets: ['Confirm nationality and passport with embassy/consulate and municipality', 'Registration, residence status, and passport are separate tracks', 'Check municipal differences item by item'],
@@ -1145,7 +1146,7 @@ export const ARTICLES: Article[] = [
           {
             heading: '开始参考不只看月龄，也看进食准备',
             paragraphs: [
-              '辅食从出生后5～6个月左右开始：脖子稳、扶着能坐、对食物感兴趣、勺子放进嘴里不往外推，是开始的信号。最初从十倍粥（米与水约1∶10）小勺1勺开始。',
+              '辅食从出生后5～6个月左右开始：脖子稳、扶着能坐、对食物感兴趣、勺子放进嘴里不往外推，是开始的信号。最初从十倍粥（米与水约1∶10）茶匙1勺（约5ml）开始。',
               '因担心食物过敏而推迟开始，并没有预防效果的科学依据。有湿疹时，开始前先咨询儿科。',
             ],
             bullets: ['确认5～6个月左右的开始信号', '最初从顺滑糊状少量开始', '有湿疹的孩子开始前先咨询'],
@@ -1161,23 +1162,23 @@ export const ARTICLES: Article[] = [
         sources: ['儿童家庭厅', '厚生劳动省'],
       },
       en: {
-        title: 'When to start weaning food in Japan: signs at 5-6 months and texture by age',
+        title: 'When to start complementary foods in Japan: signs at 5-6 months and texture by age',
         description:
-          'Start weaning around 5–6 months when readiness signs appear: texture by age, foods to avoid, and what to do during refusal phases.',
+          'Start complementary foods around 5–6 months when readiness signs appear: texture by age, foods to avoid, and what to do during refusal phases.',
         keywords: ['weaning food Japan', 'when to start weaning', 'baby food texture by month'],
         sections: [
           {
             heading: 'Readiness signs matter as much as age',
             paragraphs: [
-              'Weaning food starts around 5-6 months: head steady, sits with support, shows interest in food, and does not push the spoon out. Start with a teaspoon of rice porridge made with about ten parts water to one part rice.',
-              'Delaying weaning to prevent food allergy is not supported by evidence. If the baby has eczema, consult a pediatrician before starting.',
+              'Complementary foods (solids) start around 5-6 months: head steady, sits with support, shows interest in food, and does not push the spoon out. Start with a teaspoon of rice porridge made with about ten parts water to one part rice.',
+              'Delaying complementary foods to prevent food allergy is not supported by evidence. If the baby has eczema, consult a pediatrician before starting.',
             ],
             bullets: ['Check readiness signs around 5-6 months', 'Start with a small amount of smooth puree', 'Consult first if the baby has eczema'],
           },
           {
             heading: 'Texture by month, and foods to avoid',
             paragraphs: [
-              'At 5-6 months, smooth puree once a day; at 7-8 months, soft enough to mash with the tongue texture twice a day as a guide. At 9-11 months, soft enough to mash with the gums texture three times a day; at 12-18 months, toward soft enough to chew with the gums texture. Age is a guide and pace varies.',
+              'At 5-6 months, smooth puree once a day as a guide; at 7–8 months, a texture soft enough to mash with the tongue, twice a day. At 9–11 months, a texture soft enough to mash with the gums, three times a day; at 12–18 months, toward a texture soft enough to chew with the gums. Age is a guide and pace varies.',
               'No honey under 12 months. Cut round foods to prevent choking. During refusal phases, change texture, amount, or setting one at a time.',
             ],
           },
@@ -1204,7 +1205,7 @@ export const ARTICLES: Article[] = [
               '生後2か月から五種混合、肺炎球菌、B型肝炎、ロタウイルスなどの定期接種が始まります。ロタウイルスワクチンの初回は生後14週6日までで、過ぎると接種できません。期限のあるものから優先して予約します。',
               '接種券、予診票、母子健康手帳を持参します。費用と予約方法は自治体と医療機関で確認します。',
             ],
-            bullets: ['生後2か月から定期接種が始まる', 'ロタウイルス初回は生後14週6日まで', '接種券と母子手帳を持参する'],
+            bullets: ['生後2か月から定期接種が始まる', 'ロタウイルス初回は生後14週6日まで', '接種券・予診票・母子手帳を持参する'],
           },
           {
             heading: '副反応と、遅れたときの扱い',
@@ -1228,7 +1229,7 @@ export const ARTICLES: Article[] = [
               '出生后2个月起开始五联、肺炎球菌、乙肝、轮状病毒等定期接种。轮状病毒疫苗首剂须不晚于出生后14周6天（含当日）接种，过期无法补种，应最优先预约。',
               '携带接种券、预诊票（予診票）和母子健康手册。费用与预约方式请向自治体和医疗机构确认。',
             ],
-            bullets: ['定期接种从出生后2个月开始', '轮状病毒首剂须不晚于出生后14周6天（含当日）', '携带接种券与母子健康手册'],
+            bullets: ['定期接种从出生后2个月开始', '轮状病毒首剂须不晚于出生后14周6天（含当日）', '携带接种券、预诊票（予診票）与母子健康手册'],
           },
           {
             heading: '不良反应，以及延误后的处理',
@@ -1252,7 +1253,7 @@ export const ARTICLES: Article[] = [
               'Routine shots from 2 months include the five-in-one vaccine, pneumococcal vaccine, hepatitis B, and rotavirus. Have the first rotavirus dose given by 14 weeks 6 days; after that it cannot be given, so book it first.',
               'Bring municipal vouchers, the screening form, and the handbook. Check fees and booking with the municipality and clinic.',
             ],
-            bullets: ['Routine shots start at 2 months', 'First rotavirus dose by 14 weeks 6 days', 'Bring vouchers and the handbook'],
+            bullets: ['Routine shots start at 2 months', 'First rotavirus dose by 14 weeks 6 days', 'Bring vouchers, the screening form, and the handbook'],
           },
           {
             heading: 'Side effects, and what a delay means',

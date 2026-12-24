@@ -22,9 +22,9 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
         en: 'By when, and where, do I file the birth registration?',
       },
       answer: {
-        ja: '出生日を含めて14日以内に、本籍地・届出人の所在地・出生地のいずれかの市区町村窓口へ提出します。病院で記入された出生証明書と母子健康手帳を持参してください。遅れると過料の対象になる場合があります。',
-        zh: '含出生日在内14天内，提交到本籍地、申报人所在地或出生地任一市区町村窗口。带上医院填写的出生证明书和母子健康手册。迟交可能被处以过料（罚款）。',
-        en: 'Within 14 days including the birth day, at the municipal office of the registered domicile, the filer\u2019s address, or the place of birth. Bring the birth certificate completed by the hospital and the maternal health handbook. Filing late can result in a fine.',
+        ja: '出生日を含めて14日以内に提出します。両親のいずれかが日本国籍の場合は本籍地・届出人の所在地・出生地のいずれかの市区町村へ、両親とも外国籍の場合は住所地または出生地の市区町村へ提出してください。病院で記入された出生証明書と母子健康手帳を持参してください。遅れると過料の対象になる場合があります。',
+        zh: '含出生日在内14天内办理：父母一方为日本籍时可交本籍地、申报人所在地或出生地的市区町村；父母均为外国籍时交住所地或出生地的市区町村。带上医院填写的出生证明书和母子健康手册。迟交可能被处以过料（罚款）。',
+        en: 'Within 14 days including the birth day: at the municipal office of the registered domicile, the filer\u2019s address, or the place of birth if one parent is a Japanese national, or at the municipality of your address or of the place of birth if both parents are foreign nationals. Bring the birth certificate completed by the hospital and the maternal health handbook. Filing late can result in a fine.',
       },
     },
     {
@@ -46,9 +46,9 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
         en: 'By when must the baby join health insurance?',
       },
       answer: {
-        ja: '国民健康保険の届出は原則14日以内、社会保険は出生後速やかに勤務先へ被扶養者（異動）届を出します。資格確認ができるものが手元にないと1か月健診などでいったん全額自己負担になる場合があります。',
-        zh: '国民健康保险原则上14天内申报；社会保险要在出生后尽快向单位提交被扶养者（异动）届。没有个人编号保险证或资格确认书的话，1个月健诊等可能先全额自付。',
-        en: 'National Health Insurance notification is in principle within 14 days; for employee insurance, file the dependent change form with your employer promptly after birth. Without a card or certificate confirming coverage, visits such as the 1-month checkup may be charged in full upfront.',
+        ja: '国民健康保険の届出は原則14日以内、社会保険は出生後速やかに勤務先へ被扶養者（異動）届を出します。1か月健診自体は自費または自治体の公費が中心です。健診と同時に保険診療（処方など）があり、マイナ保険証・資格確認書が未着の場合はいったん全額支払い、後日新しい資格確認書類で返金を受ける場合があります。',
+        zh: '国民健康保险原则上14天内申报；社会保险要在出生后尽快向单位提交被扶养者（异动）届。1个月健诊本身多为自费或自治体公费；若健诊同时有保险诊疗（如开药）而マイナ保険証（个人编号卡医保）或资格确认书未到，可能先全额垫付、事后凭新证件退款。',
+        en: 'National Health Insurance notification is in principle within 14 days; for employee insurance, file the dependent change form with your employer promptly after birth. The 1-month checkup itself is usually self-paid or covered by the municipality; if insured care (such as a prescription) is given at the same visit before the My Number insurance card or eligibility certificate arrives, you may pay in full upfront and be refunded later with the new documents.',
       },
     },
     {
@@ -158,9 +158,9 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
         en: 'How much is the pregnancy support grant?',
       },
       answer: {
-        ja: '妊娠時に5万円、出産後に子ども1人につき5万円です。単胎なら合計10万円になります。申請先は住民票のある市区町村で、申請期限は原則として起算日から2年間です。',
-        zh: '孕期5万日元，产后每个孩子5万日元，单胎合计10万日元。向住民票所在市区町村申请，期限原则上为起算日起2年内。',
-        en: '\u00a550,000 during pregnancy and \u00a550,000 per child after birth \u2014 \u00a5100,000 total for a single baby. Apply at your municipality of residence; the deadline is in principle two years from the reference date.',
+        ja: '1回目は妊娠届出時の認定で5万円（期限は心拍確認日から2年以内）、2回目は胎児1人につき5万円で、出産予定日の8週間前から胎児の数を届け出られます（期限は出産予定日の8週間前の日から2年以内。予定日より前の出産等では起算が異なるため自治体へ確認）。単胎なら合計10万円で、申請先は住民票のある市区町村です。',
+        zh: '第一次5万日元在建档时申请认定，期限为胎心确认日起2年内；第二次按胎儿数每人5万日元，预产期前8周起可届出胎儿数，期限为预产期前8周之日（提前分娩等情形起算不同，向自治体确认）起2年内，单胎合计10万日元。向住民票所在市区町村申请。',
+        en: '\u00a550,000 first, certified at pregnancy registration with a deadline of two years from the day the heartbeat was confirmed, and then \u00a550,000 per fetus, with the fetal count reported from eight weeks before the due date and a deadline of two years from that date (the starting point differs for an early birth, so confirm with your municipality) \u2014 \u00a5100,000 total for a single baby. Apply at your municipality of residence.',
       },
     },
   ],
@@ -359,7 +359,7 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       },
       answer: {
         ja: '出産時点で日本の公的医療保険の加入資格があれば、海外出産でも加入する保険者へ申請できます。海外施設は産科医療補償制度の対象外のため金額は48.8万円で、直接支払制度は使えず全額支払い後の申請になります。期限は出産日の翌日から2年以内で、海外医療機関の証明書・渡航が確認できる書類・外国語書類の日本語訳（翻訳者の署名等）が必要です。詳細は加入する保険者へ確認してください（厚生労働省・協会けんぽ、2026年12月確認）。',
-        zh: '分娩时保留日本公的医疗保险资格的话，在海外分娩也能向所加入的保险者申请。海外设施不在产科医疗补偿制度对象内，金额为48.8万日元；不能用直接支付制度，要先全额支付再申请。期限为分娩次日起2年内，材料包括海外医疗机构证明、能确认出境的书类、外国语书类的日文翻译（需译者签名等）。详情向所加入的保险者确认（厚生劳动省、全国健康保险协会（協会けんぽ），2026年12月确认）。',
+        zh: '分娩时有日本公共医疗保险资格的话，在海外分娩也能向所加入的保险者申请。海外设施不在产科医疗补偿制度（産科医療補償制度）对象内，金额为48.8万日元；不能用直接支付制度，要先全额支付再申请。期限为分娩次日起2年内，材料包括海外医疗机构证明、能确认出境的书类、外国语书类的日文翻译（需译者签名等）。详情向所加入的保险者确认（厚生劳动省、全国健康保险协会（協会けんぽ），2026年12月确认）。',
         en: 'Yes, if you hold Japanese public health insurance eligibility at the time of birth, you can claim from your insurer even for an overseas birth. Overseas facilities are outside the obstetric compensation scheme, so the amount is \u00a5488,000, and direct payment is unavailable \u2014 you pay in full and claim afterward. The deadline is two years from the day after birth; you need the overseas facility\u2019s certificate, proof of travel, and Japanese translations of foreign-language documents (with translator signature). Confirm details with your insurer (MHLW / Kyokai Kenpo, checked Dec 2026).',
       },
     },
@@ -379,12 +379,12 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       question: {
         ja: '無痛分娩は保険がききますか？いくらかかりますか？',
         zh: '无痛分娩能用健康保险吗？要多少钱？',
-        en: 'Does insurance cover painless delivery? How much is it?',
+        en: 'Does insurance cover epidural anesthesia for labor? How much is it?',
       },
       answer: {
         ja: '無痛分娩の麻酔費用は原則自己負担の加算で、施設の公表例では約10〜15万円が目安です。東京都など自治体の助成がある場合もあります。対応の有無・時間帯・料金は施設により大きく異なるため、予約前に確認してください。',
         zh: '无痛分娩的麻醉费用原则上是自费加算，设施公布的例子约10～15万日元为参考。东京都等自治体可能有补助。是否提供、时段与收费因设施差异大，预约前确认。',
-        en: 'Anesthesia for painless delivery is in principle a self-paid add-on, around \u00a5100,000\u2013150,000 in published facility examples. Some municipalities, such as Tokyo, offer subsidies. Availability, hours, and fees vary greatly by facility, so confirm before booking.',
+        en: 'Epidural anesthesia for labor is in principle a self-paid add-on, around \u00a5100,000\u2013150,000 in published facility examples. Some municipalities, such as Tokyo, offer subsidies. Availability, hours, and fees vary greatly by facility, so confirm before booking.',
       },
     },
   ],

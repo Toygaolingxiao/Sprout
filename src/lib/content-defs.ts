@@ -200,7 +200,7 @@ export const TOPICS: TopicDef[] = [
     labelJa: '手続きとお金',
     introJa:
       '母子手帳、出生届（14日以内）、児童手当（15日以内）、出産育児一時金など、妊活から育児までの手続きと給付金を時系列でまとめました。金額・期限は自治体により異なる場合があります。',
-    introZh: '母子健康手册、出生申报（14天内）、儿童津贴（15天内）、分娩育儿补助金等，从备孕到育儿的手续与补助按时间顺序汇总。金额与期限可能因自治体而异。',
+    introZh: '母子健康手册、出生申报（14天内）、儿童津贴（15天内）、出産育児一時金（分娩育儿一次性补助）等，从备孕到育儿的手续与补助按时间顺序汇总。金额与期限可能因自治体而异。',
     introEn: "Paperwork and benefits from trying to conceive through childcare in timeline order: maternal handbook, birth registration (14 days), child allowance (15 days), childbirth lump sum. Amounts and deadlines vary by municipality.",
     keywordsJa: ['出生届 14日', '児童手当 15日以内', '出産育児一時金', '妊婦支援給付金'],
   },
@@ -208,9 +208,9 @@ export const TOPICS: TopicDef[] = [
     slug: 'shopping',
     labelJa: '買い物タイムライン',
     introJa:
-      '妊娠月数ごとに「買うもの・まだ買わないもの」を整理しました。大物は下見から、入院バッグは妊娠8ヶ月までに完成が目安です。',
-    introZh: '按怀孕月份整理“该买的·还不用买的”。大件先考察，住院包以怀孕8个月前完成为目标。',
-    introEn: "What to buy — and what to wait on — by pregnancy month. Scout big items first; aim to finish the hospital bag by month 8.",
+      '妊娠月数ごとに「買うもの・まだ買わないもの」を整理しました。大物は下見から、入院バッグは妊娠8ヶ月（28〜31週）頃までに完成が目安です。',
+    introZh: '按怀孕月份整理“该买的·还不用买的”。大件先考察，住院包以怀孕8个月（28～31周）左右完成为目标。',
+    introEn: "What to buy — and what to wait on — by pregnancy month. Scout big items first; aim to finish the hospital bag by around month 8 (weeks 28–31).",
     keywordsJa: ['妊娠8ヶ月 買うもの', '出産準備 リスト', '入院バッグ 中身', 'ベビー用品 いつ買う'],
   },
   {
@@ -244,9 +244,9 @@ export const TOPICS: TopicDef[] = [
     slug: 'hospital-bag',
     labelJa: '入院バッグの中身リスト',
     introJa:
-      '入院バッグの中身を、妊娠7ヶ月から臨月の最終確認まで時系列でまとめました。完成の目安は妊娠8ヶ月（28〜31週）まで。中身は陣痛バッグ・入院バッグ・退院用の三袋に分け、産院の持ち物リストで要否を確認してから買いましょう。',
-    introZh: '住院包的内容按时间顺序汇总：从怀孕7个月到临产前的最终确认。目标是怀孕8个月（28〜31周）前备好。分装成阵痛包、住院包、退院包三袋，先对照产院的携带清单确认要否再买。',
-    introEn: "What's in the hospital bag, in timeline order from month 7 to the final check before birth. Aim to finish by month 8 (weeks 28–31), split into three bags — labor, hospital stay, and going home — and check your hospital's packing list before buying.",
+      '入院バッグの中身を、妊娠7ヶ月から臨月の最終確認まで時系列でまとめました。完成の目安は妊娠8ヶ月（28〜31週）頃まで。中身は陣痛バッグ・入院バッグ・退院用の三袋に分け、産院の持ち物リストで要否を確認してから買いましょう。',
+    introZh: '住院包的内容按时间顺序汇总：从怀孕7个月到临产前的最终确认。目标是怀孕8个月（28～31周）左右备好。分装成阵痛包、住院包、退院包三袋，先对照产院的携带清单确认要否再买。',
+    introEn: "What's in the hospital bag, in timeline order from month 7 to the final check before birth. Aim to finish by around month 8 (weeks 28–31), split into three bags — labor, hospital stay, and going home — and check your hospital's packing list before buying.",
     keywordsJa: ['入院バッグ 中身', '入院準備 リスト', '陣痛バッグ', '入院バッグ いつまでに', '出産 入院 持ち物'],
   },
   {
@@ -255,7 +255,7 @@ export const TOPICS: TopicDef[] = [
     introJa:
       '無痛分娩の費用は自由診療で通常の分娩費用に加算され、施設公表例では10〜15万円程度です。実施施設は分娩取扱施設の約3割（2023年調査）のため、希望する場合は妊娠初期の施設選びの時点で可否と予約枠を確認しましょう。東京都では最大10万円の助成もあります。',
     introZh: '无痛分娩费用为自费项目，在普通分娩费用之外加算，设施公布的例子约10〜15万日元。开展无痛分娩的设施约占分娩设施的3成（2023年调查），希望的话要在孕早期选医院时就确认能否做、预约名额。东京都还有最高10万日元的补助。',
-    introEn: "Painless delivery is charged on top of regular delivery fees as an elective cost — published facility examples run about ¥100,000–150,000. Only about 3 in 10 delivery facilities offer it (2023 survey), so check availability and booking slots when choosing your hospital early in pregnancy. Tokyo also offers a subsidy of up to ¥100,000.",
+    introEn: "Epidural anesthesia for labor is charged on top of regular delivery fees as an elective cost — published facility examples run about ¥100,000–150,000. Only about 3 in 10 delivery facilities offer it (2023 survey), so check availability and booking slots when choosing your hospital early in pregnancy. Tokyo also offers a subsidy of up to ¥100,000.",
     keywordsJa: ['無痛分娩 費用', '無痛分娩 いくら', '無痛分娩 予約 いつ', '無痛分娩 助成金 東京'],
   },
   {
@@ -272,7 +272,7 @@ export const TOPICS: TopicDef[] = [
     labelJa: '出産費用はいくら？一時金50万円と自己負担',
     introJa:
       '出産費用の平均は約52万円、室料差額等を含む合計負担額は約59万円（厚生労働省集計・2024年度）で、出産育児一時金は原則50万円です。妊婦支援給付金（妊娠時・出産後各5万円）や高額療養費制度、医療費控除まで、お金の項目を時系列でまとめました。',
-    introZh: '分娩费用平均约52万日元，加上单间差额等合计负担约59万日元（厚生劳动省2024年度统计），分娩育儿补助金原则上为50万日元。从孕妇支援补助（孕期与产后各5万日元）、高额疗养费制度到医疗费扣除，费用项目按时间顺序汇总。',
+    introZh: '分娩费用平均约52万日元，加上单间差额等合计负担约59万日元（厚生劳动省2024年度统计），出産育児一時金（分娩育儿一次性补助）原则上为50万日元。从孕妇支援补助（孕期与产后各5万日元）、高额疗养费制度到医疗费扣除，费用项目按时间顺序汇总。',
     introEn: "Average childbirth cost is about ¥520,000, and about ¥590,000 including room charges (MHLW FY2024 figures), against a childbirth lump sum of ¥500,000 in principle. Money items in timeline order, from the pregnancy support grants (¥50,000 during pregnancy and ¥50,000 after birth) to the high-cost medical expense system and medical expense deduction.",
     keywordsJa: ['出産費用 平均', '出産育児一時金 50万円', '出産費用 自己負担', '妊婦支援給付金 5万円'],
   },
@@ -343,8 +343,8 @@ export const TOPICS: TopicDef[] = [
     labelJa: '離乳食はいつから？開始サインと月齢別の進め方',
     introJa:
       '離乳食は生後5〜6か月頃、首がすわり支えると座れる、食べ物に興味を示す、スプーンを押し出さない頃が開始の目安です。最初はなめらかな10倍がゆを小さじ1から。月齢別の固さと回数、アレルギー対策と卵の進め方、食べない時期の見直し、はちみつなど避ける食材までまとめました。',
-    introZh: '辅食从出生后5～6个月左右开始：脖子稳、扶着能坐、对食物感兴趣、勺子放进嘴里不往外推，是开始的信号。最初从顺滑的10倍粥小勺1勺开始。汇总按月龄的硬度与次数、过敏对策与鸡蛋推进、不吃时期的调整，以及蜂蜜等要避开的食材。',
-    introEn: "Weaning food starts around 5-6 months: head steady, sits with support, shows interest in food, and does not push the spoon out. Start with a teaspoon of smooth 10x porridge. Texture and frequency by month, allergy care and egg progression, refusal phases, and foods to avoid such as honey.",
+    introZh: '辅食从出生后5～6个月左右开始：脖子稳、扶着能坐、对食物感兴趣、勺子放进嘴里不往外推，是开始的信号。最初从顺滑的10倍粥茶匙1勺（约5ml）开始。汇总按月龄的硬度与次数、过敏对策与鸡蛋推进、不吃时期的调整，以及蜂蜜等要避开的食材。',
+    introEn: "Complementary foods (solids) start around 5-6 months: head steady, sits with support, shows interest in food, and does not push the spoon out. Start with a teaspoon of smooth 10x porridge. Texture and frequency by month, allergy care and egg progression, refusal phases, and foods to avoid such as honey.",
     keywordsJa: ['離乳食 いつから', '離乳食 開始 サイン', '離乳食 月齢別 進め方', '離乳食 食べない'],
   },
   {

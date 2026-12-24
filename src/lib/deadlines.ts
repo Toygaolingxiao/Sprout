@@ -127,7 +127,7 @@ export const DEADLINES: readonly DeadlineDef[] = [
   },
   {
     itemId: 'postpartum-24',
-    // 起算日=出産予定日の8週間前、申請期限は起算日から2年以内
+    // 申請開始日=出産予定日の8週間前、申請期限はその日から2年以内
     dateForDueDate: (due) => addYearsToDate(addDaysToDate(due, -56), 2),
     reminderLeadDays: [30, 7],
     label: {
@@ -136,8 +136,8 @@ export const DEADLINES: readonly DeadlineDef[] = [
       en: 'Pregnancy support grant (post-birth, ¥50,000 per child) deadline',
     },
     basis: {
-      ja: '2回目は出産予定日の8週間前から申請でき、申請期限はその起算日から2年以内です。',
-      zh: '第二次可在预产期前8周起申请，申请期限为起算日起2年内。',
+      ja: '2回目は出産予定日の8週間前から申請でき、申請期限は出産予定日の8週間前の日から2年以内です。',
+      zh: '第二次可在预产期前8周起申请，申请期限为预产期前8周之日起2年内。',
       en: 'The second payment can be claimed from 8 weeks before the due date, within 2 years of that start date.',
     },
   },
