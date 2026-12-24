@@ -29,7 +29,7 @@ function SectionHead({ eyebrow, title, href, linkLabel }: { eyebrow: string; tit
     <div className="mb-2 flex items-end justify-between gap-4 border-t-2 border-foreground/80 pt-4">
       <div>
         <p className="eyebrow">{eyebrow}</p>
-        <h2 className="mt-1 text-[22px] font-bold leading-tight tracking-tight">{title}</h2>
+        <h2 className="mt-1 text-[22px] leading-tight">{title}</h2>
       </div>
       {href && linkLabel && (
         <Link href={href} className="flex min-h-11 shrink-0 items-center gap-1 text-xs font-semibold text-primary hover:underline">
@@ -75,7 +75,7 @@ export function HomeContent({
           </p>
           <p className="num hidden text-xs text-muted-foreground sm:block">{total} items</p>
         </div>
-        <h1 className="mt-6 max-w-2xl text-[34px] font-extrabold leading-[1.25] tracking-tight text-[var(--brand-deep)] dark:text-foreground sm:text-[46px] sm:leading-[1.2]">
+        <h1 className="mt-6 max-w-2xl text-[34px] leading-[1.25] text-[var(--brand-deep)] dark:text-foreground sm:text-[46px] sm:leading-[1.2]">
           {t('content.homeHeroTitle')}
         </h1>
         <div className="mt-6 grid gap-6 sm:grid-cols-[1fr_auto] sm:items-end">

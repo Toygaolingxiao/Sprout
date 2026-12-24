@@ -69,7 +69,7 @@ export function SnapshotView({ items }: { items: readonly SnapshotItemProp[] }) 
     const reason = result.ok ? 'empty' : result.reason;
     return (
       <div className="py-6">
-        <h1 className="text-xl font-bold">{t('snapshot.title')}</h1>
+        <h1 className="text-xl">{t('snapshot.title')}</h1>
         <p className="mt-4 flex items-start gap-2 border-l-2 border-[var(--warm)] py-1 pl-4 text-sm leading-relaxed">
           <TriangleAlert size={17} className="mt-0.5 shrink-0 text-[#b34a2e]" aria-hidden="true" />
           {t(
@@ -115,7 +115,7 @@ export function SnapshotView({ items }: { items: readonly SnapshotItemProp[] }) 
 
   return (
     <div>
-      <h1 className="flex items-center gap-2 text-xl font-bold">
+      <h1 className="flex items-center gap-2 text-xl">
         <Eye size={20} className="text-primary" aria-hidden="true" />
         {t('snapshot.title')}
       </h1>
@@ -175,7 +175,7 @@ export function SnapshotView({ items }: { items: readonly SnapshotItemProp[] }) 
           </p>
         ) : confirming ? (
           <div className="border border-border p-4">
-            <h2 className="text-base font-bold">{t('snapshot.importTitle')}</h2>
+            <h2 className="text-base">{t('snapshot.importTitle')}</h2>
             <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">
               {t('snapshot.importDesc', { added: newlyAdded, already: alreadyDone })}
             </p>
@@ -260,7 +260,7 @@ export function SnapshotView({ items }: { items: readonly SnapshotItemProp[] }) 
           if (stageItems.length === 0) return null;
           return (
             <section key={stage.id} className="mt-7">
-              <h2 className="flex items-baseline gap-3 border-t border-foreground/70 pt-3 text-[17px] font-extrabold tracking-tight">
+              <h2 className="flex items-baseline gap-3 border-t border-foreground/70 pt-3 text-[17px]">
                 {t(`stage.${stage.id}` as TranslationKey)}
                 <span className="num ml-auto text-sm font-bold text-muted-foreground">
                   {stageItems.length}

@@ -23,7 +23,7 @@ export function ChecklistsIndex({
   return (
     <div className="space-y-8">
       <div>
-        <h1 className="text-xl font-bold">{t('checklist.title')}</h1>
+        <h1 className="text-xl">{t('checklist.title')}</h1>
         <p className="mt-1 text-sm text-muted-foreground">{t('content.localNote')}</p>
       </div>
 
@@ -64,7 +64,7 @@ export function ChecklistsIndex({
       </section>
 
       <section>
-        <h2 className="mb-3 text-lg font-bold">{t('content.monthsTitle')}</h2>
+        <h2 className="mb-3 text-lg">{t('content.monthsTitle')}</h2>
         <div className="flex flex-wrap gap-2">
           {MONTHS.map((month) => (
             <Link
@@ -79,7 +79,7 @@ export function ChecklistsIndex({
       </section>
 
       <section>
-        <h2 className="mb-3 text-lg font-bold">{t('content.topicsTitle')}</h2>
+        <h2 className="mb-3 text-lg">{t('content.topicsTitle')}</h2>
         <div className="flex flex-wrap gap-2">
           {TOPICS.map((topic) => (
             <Link

@@ -33,7 +33,7 @@ export default function GlobalError({
       <Card className="w-full max-w-md text-center">
         <CardContent className="pt-8 pb-6 space-y-4">
           <Frown size={52} className="mx-auto text-muted-foreground" aria-hidden="true" />
-          <h1 className="text-xl font-bold">{t('error.title')}</h1>
+          <h1 className="text-xl">{t('error.title')}</h1>
           <p className="text-sm text-muted-foreground">{t('error.body')}</p>
           <Button onClick={reset} className="mt-2">
             {t('error.retry')}

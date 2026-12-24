@@ -266,7 +266,7 @@ export const PRIVACY_COPY: Record<LegalLocale, LegalDocumentCopy> = {
         bulletItems: [
           'localStorage「sprout-local-v1」：チェック進捗と出産予定日',
           'Cookie および localStorage「sprout-locale」：表示言語',
-          'localStorage「sprout-theme」「sprout-font-size」：テーマと文字サイズ',
+          'localStorage「sprout-font-size」：文字サイズ',
           'localStorage「sprout-ads-consent-v1」：広告・Google Analytics への同意状態',
           'localStorage「sprout-analytics-opt-out-v1」：アクセス解析のオプトアウト状態',
           'localStorage「sprout_first_seen」：初回訪問日（再訪の目安の計算にのみ端末内で使用）',
@@ -320,7 +320,7 @@ export const PRIVACY_COPY: Record<LegalLocale, LegalDocumentCopy> = {
         bulletItems: [
           'localStorage "sprout-local-v1": checklist progress and due date',
           'Cookie and localStorage "sprout-locale": display language',
-          'localStorage "sprout-theme" / "sprout-font-size": theme and text size',
+          'localStorage "sprout-font-size": text size',
           'localStorage "sprout-ads-consent-v1": ad / Google Analytics consent state',
           'localStorage "sprout-analytics-opt-out-v1": analytics opt-out state',
           'localStorage "sprout_first_seen": first-visit date (used on-device only to compute the returning-visitor bucket)',
@@ -374,7 +374,7 @@ export const PRIVACY_COPY: Record<LegalLocale, LegalDocumentCopy> = {
         bulletItems: [
           'localStorage「sprout-local-v1」：清单进度与预产期',
           'Cookie 与 localStorage「sprout-locale」：显示语言',
-          'localStorage「sprout-theme」「sprout-font-size」：主题与字号',
+          'localStorage「sprout-font-size」：字号',
           'localStorage「sprout-ads-consent-v1」：广告与 Google Analytics 同意状态',
           'localStorage「sprout-analytics-opt-out-v1」：访问分析 opt-out 状态',
           'localStorage「sprout_first_seen」：首次访问日期（仅在本机用于计算回访档位）',

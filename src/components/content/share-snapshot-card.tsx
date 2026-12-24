@@ -79,7 +79,7 @@ export function ShareSnapshotCard({ allIds }: { allIds: readonly string[] }) {
 
   return (
     <section id="share-progress" className="scroll-mt-20 border-y border-border py-5">
-      <h2 className="flex items-center gap-2 text-lg font-bold">
+      <h2 className="flex items-center gap-2 text-lg">
         <Share2 size={18} className="text-primary" aria-hidden="true" />
         {t('share.title')}
       </h2>

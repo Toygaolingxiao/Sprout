@@ -17,7 +17,7 @@ export function MonthsIndex({ monthIds }: Pick<ContentIndexProps, 'monthIds'>) {
     <div className="space-y-5">
       <div className="border-t-2 border-foreground/80 pt-4">
         <p className="eyebrow">{t('content.eyebrow.months')}</p>
-        <h1 className="mt-1 text-[28px] font-extrabold leading-tight tracking-tight">{t('content.monthsTitle')}</h1>
+        <h1 className="mt-1 text-[28px] leading-tight">{t('content.monthsTitle')}</h1>
         <p className="mt-2 max-w-xl text-[15px] leading-[1.8] text-muted-foreground">{t('content.monthsDesc')}</p>
         {!local.dueDate && (
           <p className="mt-2 text-xs text-muted-foreground">

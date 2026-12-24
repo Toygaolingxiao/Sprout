@@ -47,7 +47,7 @@ export default async function ArticlesPage({
       />
       <div className="mt-6 border-t-2 border-foreground/80 pt-4">
         <p className="eyebrow">Articles</p>
-        <h1 className="mt-1.5 text-[28px] font-extrabold leading-tight tracking-tight">
+        <h1 className="mt-1.5 text-[28px] leading-tight">
           {t(locale, 'content.articlesTitle')}
         </h1>
         <p className="mt-3 max-w-xl text-[15px] leading-[1.85] text-muted-foreground">

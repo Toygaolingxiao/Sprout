@@ -14,7 +14,7 @@ export default function NotFound() {
         <CardContent className="space-y-6 pt-8 pb-6">
           <SproutLogo size={56} className="mx-auto" />
           <div className="space-y-2">
-            <h1 className="text-xl font-bold">{t('notFound.title')}</h1>
+            <h1 className="text-xl">{t('notFound.title')}</h1>
             <p className="text-sm text-muted-foreground">{t('notFound.body')}</p>
             <Link href={lp('/')} className="inline-block">
               <Button className="min-h-11">{t('notFound.cta')}</Button>

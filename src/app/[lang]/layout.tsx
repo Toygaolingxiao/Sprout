@@ -1,21 +1,10 @@
 import type { Metadata, Viewport } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import { ThemeProvider } from "@/components/theme/theme-provider";
 import { GatedAnalytics } from "@/components/analytics/gated-analytics";
 import { ServiceWorkerRegister } from "@/components/pwa/service-worker-register";
 import { AnalyticsBeacon } from "@/components/analytics/analytics-beacon";
 import { GaScript } from "@/components/analytics/ga-script";
 import "../globals.css";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
 
 export const viewport: Viewport = {
   width: 'device-width',
@@ -107,7 +96,7 @@ export default async function RootLayout({
   return (
     <html
       lang={HTML_LANG[lang]}
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className="h-full antialiased"
     >
       <body className="min-h-full flex flex-col">
         <ThemeProvider>

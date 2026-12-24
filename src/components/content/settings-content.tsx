@@ -5,7 +5,6 @@ import Link from 'next/link';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Separator } from '@/components/ui/separator';
-import { ThemeSwitcher } from '@/components/theme/theme-switcher';
 import { FontSizeSwitcher } from '@/components/theme/font-size-switcher';
 import { LanguageSwitcher } from '@/components/settings/language-switcher';
 import { APP_VERSION, RELEASE_NOTES } from '@/data/release-notes';
@@ -95,7 +94,7 @@ export function SettingsContent({ deadlineItems }: { deadlineItems: readonly Dea
   return (
     <div className="space-y-5">
       <div>
-        <h1 className="text-2xl font-bold">{t('settings.title')}</h1>
+        <h1 className="text-2xl">{t('settings.title')}</h1>
         <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
           {t('content.settingsLocalDesc')}
         </p>
@@ -157,11 +156,6 @@ export function SettingsContent({ deadlineItems }: { deadlineItems: readonly Dea
           <div className="space-y-2">
             <p className="text-sm font-medium">{t('settings.language')}</p>
             <LanguageSwitcher />
-          </div>
-          <Separator />
-          <div className="space-y-2">
-            <p className="text-sm font-medium">{t('settings.appearance')}</p>
-            <ThemeSwitcher />
           </div>
           <Separator />
           <FontSizeSwitcher />

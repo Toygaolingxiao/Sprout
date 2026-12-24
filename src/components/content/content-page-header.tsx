@@ -29,7 +29,7 @@ export function ContentPageHeader({ icon, titleKey, intro, introKey, itemCount, 
       <div className="flex items-end justify-between gap-4">
         <div className="min-w-0">
           <p className="eyebrow flex items-center gap-2"><span className="flex items-center text-primary">{icon}</span>Sprout checklist</p>
-          <h1 className="mt-1.5 text-[28px] font-extrabold leading-tight tracking-tight [word-break:keep-all] [line-break:strict]">{t(titleKey)}</h1>
+          <h1 className="mt-1.5 text-[28px] leading-tight [word-break:keep-all] [line-break:strict]">{t(titleKey)}</h1>
         </div>
         <p className="num shrink-0 text-right">
           <span className="block text-[34px] font-extrabold leading-none tracking-tight">{itemCount}</span>

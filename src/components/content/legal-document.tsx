@@ -27,14 +27,14 @@ export function LegalDocument({
             {t('nav.home')}
           </Link>
         </nav>
-        <h1 className="text-2xl font-bold">{copy.heading}</h1>
+        <h1 className="text-2xl">{copy.heading}</h1>
         <p className="mt-2 text-xs text-muted-foreground">
           {copy.updatedAtLabel}: {copy.updatedAt}
         </p>
         <div className="mt-6 space-y-6 text-sm leading-7 text-foreground/90">
           {copy.sections.map((section) => (
             <section key={section.title}>
-              <h2 className="mb-2 text-base font-bold">{section.title}</h2>
+              <h2 className="mb-2 text-base">{section.title}</h2>
               {section.lead && <p>{section.lead}</p>}
               {section.paragraphs?.map((text) => (
                 <p key={text}>{text}</p>

@@ -32,7 +32,7 @@ export function ManualContent() {
   return (
     <div className="space-y-5">
       <div>
-        <h1 className="text-2xl font-bold">{t('manual.title')}</h1>
+        <h1 className="text-2xl">{t('manual.title')}</h1>
         <p className="mt-1 text-sm text-muted-foreground">{t('manual.subtitle')}</p>
       </div>
       {SECTIONS.map((section, index) => (

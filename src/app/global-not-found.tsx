@@ -1,11 +1,7 @@
 import type { Metadata } from 'next';
-import { Geist, Geist_Mono } from 'next/font/google';
 import Link from 'next/link';
 import { SproutLogo } from '@/components/brand/sprout-logo';
 import './globals.css';
-
-const geistSans = Geist({ variable: '--font-geist-sans', subsets: ['latin'] });
-const geistMono = Geist_Mono({ variable: '--font-geist-mono', subsets: ['latin'] });
 
 export const metadata: Metadata = {
   title: 'ページが見つかりません | Sprout',
@@ -28,14 +24,14 @@ const COPY = [
  */
 export default function GlobalNotFound() {
   return (
-    <html lang="ja" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
+    <html lang="ja" className="h-full antialiased">
       <body className="min-h-full">
         <main className="flex min-h-screen items-center justify-center px-4">
           <div className="w-full max-w-md space-y-6 rounded-xl border bg-card px-6 pt-8 pb-6 text-center text-card-foreground shadow-sm">
             <SproutLogo size={56} className="mx-auto" />
             {COPY.map((c) => (
               <div key={c.lang} lang={c.lang} className="space-y-2">
-                <h1 className="text-xl font-bold">{c.title}</h1>
+                <h1 className="text-xl">{c.title}</h1>
                 <p className="text-sm text-muted-foreground">{c.body}</p>
                 <Link
                   href={c.href}

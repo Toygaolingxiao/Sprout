@@ -1,6 +1,17 @@
-export const APP_VERSION = '1.29.3';
+export const APP_VERSION = '1.29.4';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.29.4',
+    date: '2026-12-24',
+    items: [
+      '设计地基批:纸墨朱token与阶段色压深',
+      '删五套主题色与渐变',
+      'Geist退役三语系统衬线字栈',
+      '暗色重做为夜间手帐',
+      '间距刻度',
+    ],
+  },
   {
     version: '1.29.3',
     date: '2026-12-23',

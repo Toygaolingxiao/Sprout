@@ -21,11 +21,7 @@ export function Header() {
 
   return (
     <header
-      className="sticky top-0 z-50 w-full border-b border-primary/10"
-      style={{
-        background:
-          'linear-gradient(to right, var(--theme-gradient-from), var(--theme-gradient-via), var(--theme-gradient-to))',
-      }}
+      className="sticky top-0 z-50 w-full border-b border-border bg-background"
     >
       <div className="mx-auto flex h-14 w-full max-w-4xl items-center gap-3 px-4 sm:px-6">
         <Link href={lp('/')} className="flex min-h-11 flex-shrink-0 items-center gap-1.5 text-lg font-bold text-primary">

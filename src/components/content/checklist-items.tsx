@@ -228,7 +228,7 @@ export function ChecklistItems({
       ) : (
         grouped.map(({ cat, groupItems }) => (
           <section key={cat.id} className="mt-10">
-            <h2 className="flex items-baseline gap-3 border-t border-foreground/70 pt-3 text-[17px] font-extrabold tracking-tight">
+            <h2 className="flex items-baseline gap-3 border-t border-foreground/70 pt-3 text-[17px]">
               <span aria-hidden className="size-2 shrink-0 translate-y-[-1px]" style={{ backgroundColor: cat.color }} />
               {t(`category.${cat.id}` as TranslationKey)}
               <span className="num ml-auto text-sm font-bold text-muted-foreground">{groupItems.length}</span>

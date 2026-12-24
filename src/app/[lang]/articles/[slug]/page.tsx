@@ -69,7 +69,7 @@ export default async function ArticlePage({ params }: Props) {
       />
       <article className="mt-6 border-t-2 border-foreground/80 pt-4">
         <p className="eyebrow">Articles</p>
-        <h1 className="mt-1.5 text-[28px] font-extrabold leading-tight tracking-tight [word-break:keep-all] [line-break:strict]">
+        <h1 className="mt-1.5 text-[28px] leading-tight [word-break:keep-all] [line-break:strict]">
           {copy.title}
         </h1>
         <p className="num mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs text-muted-foreground">
@@ -94,7 +94,7 @@ export default async function ArticlePage({ params }: Props) {
 
         {copy.sections.map((section) => (
           <section key={section.heading} className="mt-10">
-            <h2 className="text-xl font-bold leading-snug tracking-tight">{section.heading}</h2>
+            <h2 className="text-xl leading-snug">{section.heading}</h2>
             {section.paragraphs.map((paragraph, i) => (
               <p key={i} className="mt-3 max-w-2xl text-[15px] leading-[1.9]">
                 {paragraph}
@@ -112,7 +112,7 @@ export default async function ArticlePage({ params }: Props) {
 
         {copy.sources.length > 0 && (
           <section className="mt-10">
-            <h2 className="border-b border-border pb-2 text-[13px] font-bold uppercase tracking-wider text-muted-foreground">
+            <h2 className="border-b border-border pb-2 text-[13px] uppercase tracking-wider text-muted-foreground">
               {t(locale, 'content.articleSources')}
             </h2>
             <ul className="mt-3 space-y-1.5 text-[13px] leading-relaxed text-muted-foreground">
@@ -148,7 +148,7 @@ export default async function ArticlePage({ params }: Props) {
 
       {moreArticles.length > 0 && (
         <nav aria-label={t(locale, 'content.moreArticles')} className="mt-10">
-          <h2 className="border-b border-border pb-2 text-[13px] font-bold uppercase tracking-wider text-muted-foreground">
+          <h2 className="border-b border-border pb-2 text-[13px] uppercase tracking-wider text-muted-foreground">
             {t(locale, 'content.moreArticles')}
           </h2>
           <ArticleRows lang={locale} articles={moreArticles} />
