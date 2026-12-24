@@ -35,7 +35,7 @@ export const DEADLINES: readonly DeadlineDef[] = [
     reminderLeadDays: [14, 3],
     label: {
       ja: 'RSウイルス母子免疫ワクチン接種期限（妊娠36週6日まで）',
-      zh: 'RS病毒母体免疫疫苗接种期限（妊娠36周6天前）',
+      zh: 'RS病毒母体免疫疫苗接种期限（不晚于妊娠36周6天（含当日））',
       en: 'RSV maternal vaccine deadline (by 36w6d of pregnancy)',
     },
     basis: {
@@ -116,12 +116,12 @@ export const DEADLINES: readonly DeadlineDef[] = [
     reminderLeadDays: [14, 3],
     label: {
       ja: 'ロタウイルスワクチン初回接種期限（生後14週6日まで）',
-      zh: '轮状病毒疫苗首次接种期限（出生后14周6天前）',
+      zh: '轮状病毒疫苗首次接种期限（不晚于出生后14周6天（含当日））',
       en: 'Rotavirus first dose deadline (by 14 weeks 6 days old)',
     },
     basis: {
       ja: 'ロタウイルスワクチンの初回は生後14週6日まで。過ぎると接種できないため最優先で予約してください。',
-      zh: '轮状病毒疫苗首次接种须在出生后14周6天前完成，逾期便不能接种，请优先预约。',
+      zh: '轮状病毒疫苗首次接种须在不晚于出生后14周6天（含当日）完成，逾期便不能接种，请优先预约。',
       en: 'The first rotavirus dose must be given by 14 weeks 6 days of age; after that it cannot be given at all.',
     },
   },
@@ -148,12 +148,12 @@ export const DEADLINES: readonly DeadlineDef[] = [
     reminderLeadDays: [30, 7],
     label: {
       ja: '出産育児一時金の差額申請期限（該当する場合のみ）',
-      zh: '生育育儿一次性补助差额申请期限（仅限符合条件者）',
+      zh: '生育育儿一次性补助金差额申请期限（仅限符合条件者）',
       en: 'Childbirth lump-sum difference claim deadline (only if applicable)',
     },
     basis: {
       ja: '出産費用が一時金より少なかった場合だけ差額を請求できます。期限は出産日の翌日から2年以内です。',
-      zh: '仅当分娩费用低于一次性补助时才可申请差额，期限为分娩次日起2年内。',
+      zh: '仅当分娩费用低于一次性补助金时才可申请差额，期限为分娩次日起2年内。',
       en: 'Only claimable if birth costs were below the lump sum. The deadline is 2 years from the day after birth.',
     },
   },

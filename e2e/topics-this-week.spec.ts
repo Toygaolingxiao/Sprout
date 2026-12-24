@@ -103,7 +103,7 @@ test.describe('ホーム「今週やること」', () => {
       await expect(saveDue).toBeEnabled();
     }).toPass({ timeout: 15_000 });
     await saveDue.click();
-    await expect(page.getByText('次の期限')).toBeVisible();
+    await expect(page.getByText('次の硬い期限')).toBeVisible();
     await expect(page.getByRole('link', { name: '期限をすべて見る' })).toBeVisible();
   });
 

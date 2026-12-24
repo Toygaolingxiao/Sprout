@@ -35,7 +35,7 @@ export function Header() {
             >
               Sprout<span className="text-[var(--brand-deep)]">.</span>
             </Link>
-            <p className="pb-2 text-left sm:max-w-[24ch] sm:text-right text-sm font-bold leading-snug text-muted-foreground sm:text-base">
+            <p className="pb-2 text-left text-sm font-bold leading-snug text-muted-foreground [word-break:keep-all] sm:max-w-[36ch] sm:text-right sm:text-base">
               {t('content.coverTopLeft')}
             </p>
           </div>

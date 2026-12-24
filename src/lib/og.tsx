@@ -125,8 +125,8 @@ export const SHARE_CARD_SIZE = { width: 1080, height: 1440 };
 
 const SHARE_FOOTER: Record<OgLang, string> = {
   ja: 'Sprout チェックリスト・2026年12月確認',
-  zh: 'Sprout 整理清单・2026年12月确认',
-  en: 'Sprout checklist - confirmed Dec 2026',
+  zh: 'Sprout 信息截至2026年12月',
+  en: 'Sprout checklist - Information as of Dec 2026',
 };
 
 /**

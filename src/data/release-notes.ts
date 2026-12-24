@@ -1,6 +1,15 @@
-export const APP_VERSION = '1.31.2';
+export const APP_VERSION = '1.31.3';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.31.3',
+    date: '2026-12-24',
+    items: [
+      '三语文案全面检查修正',
+      '右上类目行换行修复',
+      '期限起算口径与术语统一',
+    ],
+  },
   {
     version: '1.31.2',
     date: '2026-12-24',

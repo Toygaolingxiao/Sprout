@@ -178,11 +178,11 @@ export function HomeContent({
                   href={lp('/topics/postpartum-deadlines')}
                   className={`group flex items-baseline gap-3 border-b border-[var(--paper-solid)]/25 py-1 ${i === 0 ? 'rise-once' : i === 1 ? 'rise-once-2' : 'rise-once-3'}`}
                 >
-                  <span className="num text-[84px] font-black leading-none tracking-tight sm:text-[112px]">
+                  <span className="num shrink-0 whitespace-nowrap text-[84px] font-black leading-none tracking-tight sm:text-[112px]">
                     {d.n}
                     <small className="ml-1 text-2xl font-black text-[#FFC531]">{t('content.dayUnit')}</small>
                   </span>
-                  <span className="ml-auto text-right text-lg font-bold leading-snug group-hover:underline group-hover:underline-offset-4">
+                  <span className="ml-auto min-w-0 text-right text-base font-bold [word-break:keep-all] sm:text-lg leading-snug group-hover:underline group-hover:underline-offset-4">
                     {d.label}
                   </span>
                 </Link>

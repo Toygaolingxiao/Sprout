@@ -44,7 +44,7 @@ export const TERMS_COPY: Record<LegalLocale, LegalDocumentCopy> = {
       {
         title: '第2条（端末内データ）',
         orderedItems: [
-          'チェック状態・出産予定日・表示設定は、ユーザーの端末のブラウザ内（localStorage）に保存されます。進捗そのものは端末内に残ります。利用状況の把握のため、どの項目がチェックされたか等の匿名イベントを送る場合があり、設定のアクセス解析停止で止められます。',
+          'チェック状態・出産予定日・表示設定は、ユーザーの端末のブラウザ内（localStorage）に保存されます。進捗そのものは端末内に残ります。利用状況の把握のため、どの項目がチェックされたか等の匿名イベントを送る場合があり、設定画面の「アクセス解析の設定」から停止できます。',
           'ブラウザのデータ削除、端末の変更等により端末内データが失われる場合があります。運営者はその復旧を保証しません。設定画面のエクスポート機能によるバックアップを推奨します。',
         ],
       },
@@ -177,14 +177,14 @@ export const TERMS_COPY: Record<LegalLocale, LegalDocumentCopy> = {
       {
         title: '第1条（适用与服务内容）',
         paragraphs: [
-          '本条款规定 Sprout（以下简称「本服务」）的使用条件。本服务是免费、免注册公开备孕・怀孕・产后・育儿清单的信息网站，不提供账号注册、家庭共享或付费方案。',
+          '本条款规定 Sprout（以下简称「本服务」）的使用条件。本服务是免费、免注册公开备孕、怀孕、产后、育儿清单的信息网站，不提供账号注册、家庭共享或付费方案。',
           '使用本服务即视为同意本条款。',
         ],
       },
       {
         title: '第2条（本机数据）',
         orderedItems: [
-          '勾选状态、预产期与显示设置保存在用户本机浏览器（localStorage）中。进度本身留在本机。为了解使用情况，可能发送“勾选了哪一条”等匿名事件，可在设置的访问分析中停止。',
+          '勾选状态、预产期与显示设置保存在用户本机浏览器（localStorage）中。进度本身留在本机。为了解使用情况，可能发送“勾选了哪一条”等匿名事件，可在设置页的“访问分析设置”中停止发送。',
           '清除浏览器数据或更换设备可能导致本机数据丢失，运营方不保证恢复。建议使用设置中的导出功能备份。',
         ],
       },
@@ -201,7 +201,7 @@ export const TERMS_COPY: Record<LegalLocale, LegalDocumentCopy> = {
         orderedItems: [
           '违反法令或公序良俗的行为',
           '妨害本服务运营的行为（包括过度自动访问）',
-          '冒充出处再分发本服务内容的行为',
+          '伪造出处再分发本服务内容的行为',
           '运营方认为不适当的其他行为',
         ],
       },
@@ -226,7 +226,7 @@ export const TERMS_COPY: Record<LegalLocale, LegalDocumentCopy> = {
         paragraphs: ['运营方可根据需要变更本条款，变更后条款自在本服务公示时生效。'],
       },
       {
-        title: '第9条（准据法与管辖）',
+        title: '第9条（适用法律与管辖）',
         paragraphs: ['本条款适用日本法，相关纠纷以东京地方法院为第一审专属管辖法院。'],
       },
     ],
@@ -307,7 +307,7 @@ export const PRIVACY_COPY: Record<LegalLocale, LegalDocumentCopy> = {
           'We use Vercel Analytics to understand usage and Google AdSense for advertising. These providers may collect access information using cookies and similar technologies, handled under their own privacy policies.',
           'We also keep an anonymous access log in a database operated by our processor Supabase (the shared somme-commons project). Recorded fields are: page path and its type (stage, month, topic and similar categories), toggled checklist item IDs with category and checked state, search keywords (up to 40 characters; email-like or long digit strings are never sent), share/affiliate click types and link categories, referrer domain, display language, whether the URL had a query string, a coarse returning-visitor bucket (the first-visit date stays on your device; only the bucket is sent), and a session ID. The session ID is a pseudonymous identifier linking actions within one session; it is not used to identify individuals. IP addresses are not stored in the access-log table, although the hosting platform (such as Vercel) and our processor may record IP addresses in their operational server logs.',
           'Feedback form submissions are likewise stored in the Supabase (somme-commons) database.',
-          'Google Analytics loads only if you consent to ad display. When consented, only event names and page dimensions (such as page type) are sent to Google Analytics; search keywords and checklist-item details are not sent.',
+          'Google Analytics loads only if you consent to ad display. When consented, only event names and page type and similar page information (such as page type) are sent to Google Analytics; search keywords and checklist-item details are not sent.',
           'You can stop the anonymous access log, Vercel Analytics, and Google Analytics at any time from "Analytics settings" on the Settings page (opt-out). Sending also stops when your browser sends a Do Not Track / Global Privacy Control signal.',
           'When you follow an affiliate link to an external site, that site\'s privacy policy applies.',
         ],
@@ -359,7 +359,7 @@ export const PRIVACY_COPY: Record<LegalLocale, LegalDocumentCopy> = {
         title: '2. 访问分析、广告与反馈的保存方',
         paragraphs: [
           '本服务使用 Vercel Analytics 了解使用情况，使用 Google AdSense 投放广告。这些服务商可能通过 Cookie 等收集访问信息，其处理遵循各自的隐私政策。',
-          '此外，为改进服务，本服务会在受托方 Supabase（共享基盘 somme-commons）的数据库中记录匿名访问日志。记录字段包括：浏览页面路径及其类型（阶段、月份、专题等分类）、勾选条目的 ID 与分类和勾选状态、搜索关键词（最多40字；疑似邮箱或长数字串不发送）、分享/联盟点击类型与链接分类、来源域名、显示语言、URL 是否带查询字符串、回访档位（首次访问日期仅保存在本机，只发送粗略档位）、会话 ID。会话 ID 是把同一会话内行为关联起来的假名标识，不用于识别个人。IP 地址不保存在访问日志表中；但托管平台（如 Vercel）与受托方平台的服务器日志在运营上可能记录 IP 地址等信息。',
+          '此外，为改进服务，本服务会在受托方 Supabase（共享基础设施 somme-commons）的数据库中记录匿名访问日志。记录字段包括：浏览页面路径及其类型（阶段、月份、专题等分类）、勾选条目的 ID 与分类和勾选状态、搜索关键词（最多40字；疑似邮箱地址或长数字串不发送）、分享/联盟点击类型与链接分类、来源域名、显示语言、URL 是否带查询字符串、回访档位（首次访问日期仅保存在本机，只发送粗略档位）、会话 ID。会话 ID 是把同一会话内行为关联起来的假名化标识符，不用于识别个人。IP 地址不保存在访问日志表中；但托管平台（如 Vercel）与受托方平台的服务器日志在运营上可能记录 IP 地址等信息。',
           '反馈表单的发送内容同样保存在 Supabase（somme-commons）的数据库中。',
           'Google Analytics 仅在您同意展示广告时加载。同意时只向 Google Analytics 发送事件名与页面类型等页面维度，不发送搜索关键词或勾选条目明细。',
           '匿名访问日志、Vercel Analytics 与向 Google Analytics 的发送，可随时在设置页「访问分析设置」中停止（opt-out）。浏览器开启 Do Not Track / Global Privacy Control 信号时也会停止发送。',
@@ -428,7 +428,7 @@ export const TOKUSHO_COPY: Record<LegalLocale, LegalDocumentCopy> = {
     ],
   },
   zh: {
-    heading: '特定商业交易法相关标识',
+    heading: '特定商业交易法公示',
     updatedAtLabel: '最后更新',
     updatedAt: '2026年12月18日',
     sections: [
@@ -436,7 +436,7 @@ export const TOKUSHO_COPY: Record<LegalLocale, LegalDocumentCopy> = {
         title: '关于付费服务',
         paragraphs: [
           'Sprout 目前不销售付费方案或付费内容，全部清单均可免费使用。',
-          '通过本站广告或联盟链接进行的购买，是与各广告主・销售商之间的交易，遵循其公示条件。',
+          '通过本站广告或联盟链接进行的购买，是与各广告主、销售商之间的交易，遵循其公示条件。',
           '将来如开始付费销售，将在本页公示销售商名称、地址、联系方式、价格、支付方式与退货条件。',
         ],
       },

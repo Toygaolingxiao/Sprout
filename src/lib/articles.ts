@@ -235,20 +235,20 @@ export const ARTICLES: Article[] = [
           {
             heading: '第1步：验孕阳性后预约妇产科，先确认胎心',
             paragraphs: [
-              '月经规律、无腹痛出血的话，以月经预定日1～2周后就诊为参考；有强烈腹痛、出血、头晕、肩痛，或月经不规律，不要等参考时期，尽早就诊。初诊确认是否宫内妊娠、有无胎心、孕周，费用多为自费。',
+              '月经规律、无腹痛出血的话，以预计月经日期1～2周后就诊为参考；有强烈腹痛、出血、头晕、肩痛，或月经不规律，不要等参考时期，尽早就诊。初诊确认是否宫内孕、有无胎心、孕周，费用多为自费。',
               '确认胎心是去建档的前提。产院会给出妊娠届出书，建档时要带去市区町村，所以初诊时就把届出书与下次产检安排问清楚。',
             ],
           },
           {
             heading: '第2步：怀孕6～10周左右去市区町村建档',
             paragraphs: [
-              '怀孕6～10周左右，带产院的妊娠届出书、本人确认证件、能确认个人编号（マイナンバー）的材料，向住所地市区町村提交妊娠届出。窗口交付母子健康手册和产检受诊票（约14次分的补助券）。',
+              '怀孕6～10周左右，带产院的妊娠届出书、本人确认证件、能确认个人编号（マイナンバー）的材料，向住所地市区町村提交妊娠届出。窗口交付母子健康手册和产检受诊票（约14次份的补助券）。',
               '注意受诊票不是免费全包：超出补助的部分自付，补助额因自治体而异。能否代办、要不要预约和面谈，也因自治体而异，出发前先在自治体页面或电话确认，避免白跑。',
             ],
             bullets: [
               '时期：确认胎心后，怀孕6～10周左右',
               '携带：妊娠届出书、本人确认证件、个人编号材料',
-              '领取：母子健康手册、产检受诊票（约14次分）',
+              '领取：母子健康手册、产检受诊票（约14次份）',
               '先确认：预约、面谈、能否代办（因自治体而异）',
             ],
           },
@@ -275,7 +275,7 @@ export const ARTICLES: Article[] = [
           {
             heading: '第3步：开始定期产检，收据留好',
             paragraphs: [
-              '定期产检的参考节奏是：23周前约4周1次，24～35周约2周1次，36周后约1周1次，全程约14次。补助券对象外的检查可能自费，收据与明细留好，后续医疗费扣除等场合用得上。',
+              '定期产检的参考节奏是：至23周为止约4周1次，24～35周约2周1次，36周后约1周1次，全程约14次。补助券对象外的检查可能自费，收据与明细留好，后续医疗费扣除等场合用得上。',
               '本篇为一般信息整理，不是医疗诊断；身体不适请联系产院。窗口、材料与补助口径因自治体而异，以住所地自治体最新说明为准。',
             ],
           },
@@ -429,7 +429,7 @@ export const ARTICLES: Article[] = [
           {
             heading: '回国生娃也能领：海外48.8万，先付后申',
             paragraphs: [
-              '分娩时保留日本公的医疗保险资格的话，在海外分娩也能向所加入的保险者申请。海外设施不在产科医疗补偿制度对象内，金额为48.8万日元；不能用直接支付制度，要先全额支付再申请。',
+              '分娩时保留日本公共医疗保险资格的话，在海外分娩也能向所加入的保险者申请。海外设施不在产科医疗补偿制度对象内，金额为48.8万日元；不能用直接支付制度，要先全额支付再申请。',
               '期限为分娩次日起2年内，材料包括海外医疗机构证明、能确认出境的书类、外国语书类的日文翻译（需译者签名等）。计划回国生娃的，出发前先向保险者确认材料清单，免得回日本后补材料来回折腾。',
             ],
             bullets: [
@@ -590,14 +590,14 @@ export const ARTICLES: Article[] = [
           {
             heading: 'NIPT等出生前检查：多为自费，先问费用与对象条件',
             paragraphs: [
-              '出生前检查多为自付，费用因医疗机构而异，本文不列具体金额，因为设施之间差异大、写死反而误导。NIPT有认证设施与非认证设施之分，阳性时可能需要确诊检查；对象周数与能了解的范围也因检查而异。',
+              '出生前检查多为自付，费用因医疗机构而异，本文不列具体金额，因为设施之间差异大、写死反而误导。NIPT有认证设施与非认证设施之分，阳性时可能需要确诊检查；适用孕周与能了解的范围也因检查而异。',
               '是否接受检查、接受哪一种，包括费用与后续流程在内，事先和产院商量。把「做不做」也当作一个正当选项来讨论，而不是默认必做。',
             ],
             bullets: [
               '费用：多为自付，因设施而异，事先确认',
               'NIPT：有认证设施与非认证设施',
               '阳性时：可能需要确诊检查',
-              '对象周数与可知范围：因检查而异',
+              '适用孕周与可知范围：因检查而异',
             ],
           },
           {
@@ -610,10 +610,10 @@ export const ARTICLES: Article[] = [
           {
             heading: '日本产检的骨架：约14次定期健诊',
             paragraphs: [
-              '日本产检的骨架是定期健诊：23周前约4周1次、24～35周约2周1次、36周后约1周1次，全程约14次，内容包括血压、尿、体重、超声、血液检查等。建档时领的受诊票覆盖其中一部分，对象外检查可能自费，收据留好。',
+              '日本产检的骨架是定期健诊：至23周为止约4周1次、24～35周约2周1次、36周后约1周1次，全程约14次，内容包括血压、尿、体重、超声、血液检查等。建档时领的受诊票覆盖其中一部分，对象外检查可能自费，收据留好。',
               '把NT、NIPT、中期超声放在这条骨架上理解：定期健诊是人人走的主线，出生前检查是需要单独确认时期、费用与意愿的支线。第一次产检前列好问题清单，是最省事的准备。',
             ],
-            bullets: ['23周前约4周1次', '24～35周约2周1次', '36周后约1周1次，全程约14次', '受诊票覆盖一部分，对象外可能自费'],
+            bullets: ['至23周为止约4周1次', '24～35周约2周1次', '36周后约1周1次，全程约14次', '受诊票覆盖一部分，对象外可能自费'],
           },
           {
             heading: '去产院这样问：日文词备好，时期先确认',
@@ -737,7 +737,7 @@ export const ARTICLES: Article[] = [
     relatedTopics: ['hospital-bag', 'shopping'],
     locales: {
       zh: {
-        title: '日本入院包三包制：阵痛包、住院包、退院包清单与别急着买的',
+        title: '日本入院包三袋分装：阵痛包、住院包、退院包清单与别急着买的',
         description:
           '日本产院习惯把入院包分三袋：阵痛时马上用的、住院期间用的、退院用的。怀孕8个月前备好，先对照产院携带清单再买，避免产褥用品买重复。',
         keywords: ['日本入院包', '待产包清单', '阵痛包', '入院バッグ', '日本生娃准备'],
@@ -752,10 +752,10 @@ export const ARTICLES: Article[] = [
           {
             heading: '① 阵痛包：马上要用的放一袋',
             paragraphs: [
-              '阵痛包放的是到院后立刻要用的东西：书类一式、喝水与补充能量的小物、汗巾等。书类单独用文件袋装好，阵痛中找证件是最容易手忙脚乱的环节。',
+              '阵痛包放的是到院后立刻要用的东西：全套文件、喝水与补充能量的小物、汗巾等。书类单独用文件袋装好，阵痛中找证件是最容易手忙脚乱的环节。',
             ],
             bullets: [
-              '书类一式：母子健康手册、个人编号保险证或资格确认书、诊察券、入院书类',
+              '全套文件：母子健康手册、个人编号保险证或资格确认书、诊察券、入院书类',
               '吸管杯盖、饮料或果冻饮料',
               '汗巾、发圈、润唇膏',
               '产褥内裤1条加夜用卫生巾',
@@ -786,10 +786,10 @@ export const ARTICLES: Article[] = [
           {
             heading: '别急着买：先问产院提供什么、给多少',
             paragraphs: [
-              '三样东西建议缓买：大量新生儿尿布（产院供给多）、吸奶器（看母乳情况再说）、圆座垫（多可借）。产褥垫等产院套装里常有，问清数量再买，缺多少补多少。',
+              '三样东西建议缓买：大量新生儿尿布（产院供给多）、吸奶器（看母乳情况再说）、中空坐垫（多可借）。产褥垫等产院套装里常有，问清数量再买，缺多少补多少。',
               '购物顺序因此是：先拿产院携带清单，划掉产院提供的，再按三袋补齐。通用待产包清单只用来查漏，不用来照单全买。',
             ],
-            bullets: ['大量新生儿尿布：产院供给多，先缓', '吸奶器：看母乳情况再决定', '圆座垫：多可向产院借', '产褥用品：问清套装数量再补'],
+            bullets: ['大量新生儿尿布：产院供给多，先缓', '吸奶器：看母乳情况再决定', '中空坐垫：多可向产院借', '产褥用品：问清套装数量再补'],
           },
           {
             heading: '最后一步：让伴侣知道三袋在哪',
@@ -956,12 +956,12 @@ export const ARTICLES: Article[] = [
             heading: '孕期：建档时提出中文版手册希望',
             paragraphs: [
               '产院确认胎心后，怀孕6～10周左右向住所地市区町村提交妊娠届出，带妊娠届出书、本人确认证件与个人编号材料。母子健康手册的中文版由自治体交付，建档时向窗口提出希望；已领普通版的，有些自治体可追加交付，记录写哪本向产院与自治体双确认，就诊两本都带。',
-              '产检受诊票另外交付，约14次分，超出补助部分自付，补助额因自治体而异。能否代办、预约与面谈也因自治体而异，出发前确认。',
+              '产检受诊票另外交付，约14次份，超出补助部分自付，补助额因自治体而异。能否代办、预约与面谈也因自治体而异，出发前确认。',
             ],
             bullets: [
               '建档：确认胎心后6～10周左右，市区町村办理',
               '中文版手册：建档时提出希望，自治体交付',
-              '受诊票约14次分，超出补助自付',
+              '受诊票约14次份，超出补助自付',
             ],
           },
           {
@@ -1115,7 +1115,7 @@ export const ARTICLES: Article[] = [
       ja: {
         title: '離乳食はいつから？開始サインと月齢別の進め方',
         description:
-          '離乳食は生後5〜6か月頃の開始サインを見て始めます。固さと回数、避ける食材、食べないときの見直しを、既存のチェック項目に沿って整理します。',
+          '離乳食は生後5〜6か月頃の開始サインを見て始めます。固さと回数、避ける食材、食べないときの見直し方をまとめました。',
         keywords: ['離乳食 いつから', '離乳食 開始 サイン', '離乳食 月齢別'],
         sections: [
           {
@@ -1137,15 +1137,15 @@ export const ARTICLES: Article[] = [
         sources: ['こども家庭庁', '厚生労働省'],
       },
       zh: {
-        title: '日本辅食什么时候开始：5-6个月信号与按月龄推进',
+        title: '日本辅食什么时候开始：5–6个月的信号与按月龄推进',
         description:
-          '辅食从出生后5～6个月左右的开始信号看起。按已有清单整理硬度与次数、要避开的食材，以及不吃时的调整。',
+          '辅食从出生后5～6个月左右的开始信号看起。软硬度与次数、要避开的食材，以及不愿进食时的调整。',
         keywords: ['辅食什么时候开始', '辅食开始信号', '辅食按月龄'],
         sections: [
           {
             heading: '开始参考不只看月龄，也看进食准备',
             paragraphs: [
-              '辅食从出生后5～6个月左右开始：脖子稳、扶着能坐、对食物感兴趣、勺子放进嘴里不往外推，是开始的信号。最初从顺滑的10倍粥小勺1勺开始。',
+              '辅食从出生后5～6个月左右开始：脖子稳、扶着能坐、对食物感兴趣、勺子放进嘴里不往外推，是开始的信号。最初从十倍粥（米与水约1∶10）小勺1勺开始。',
               '因担心食物过敏而推迟开始，并没有预防效果的科学依据。有湿疹时，开始前先咨询儿科。',
             ],
             bullets: ['确认5～6个月左右的开始信号', '最初从顺滑糊状少量开始', '有湿疹的孩子开始前先咨询'],
@@ -1153,8 +1153,8 @@ export const ARTICLES: Article[] = [
           {
             heading: '按月龄的硬度，以及要避开的食材',
             paragraphs: [
-              '5～6个月为顺滑糊状、每天1次；7～8个月为舌头能压碎的硬度、每天2次为参考。9～11个月为牙龈能压碎的硬度、每天3次；12～18个月向牙龈能咀嚼的硬度推进。月龄只是参考，进度有个体差异。',
-              '1岁前不要给蜂蜜。圆形食材要切开，避免噎住。不吃的时期，逐个调整硬度、量与环境。',
+              '5～6个月为顺滑糊状、每天1次；7～8个月为舌头能压碎的硬度、每天2次为参考。9～11个月为牙龈能压碎的硬度、每天3次；12～18个月向可用牙龈咀嚼的软硬度推进。月龄只是参考，进度有个体差异。',
+              '1岁前不要给蜂蜜。圆形食材要切开，避免噎住。不愿进食的阶段，逐个调整硬度、量与环境。',
             ],
           },
         ],
@@ -1163,13 +1163,13 @@ export const ARTICLES: Article[] = [
       en: {
         title: 'When to start weaning food in Japan: signs at 5-6 months and texture by age',
         description:
-          'Start weaning around 5-6 months when readiness signs appear. This article restates checklist facts on texture, foods to avoid, and refusal phases.',
+          'Start weaning around 5–6 months when readiness signs appear: texture by age, foods to avoid, and what to do during refusal phases.',
         keywords: ['weaning food Japan', 'when to start weaning', 'baby food texture by month'],
         sections: [
           {
             heading: 'Readiness signs matter as much as age',
             paragraphs: [
-              'Weaning food starts around 5-6 months: head steady, sits with support, shows interest in food, and does not push the spoon out. Start with a teaspoon of smooth 10x porridge.',
+              'Weaning food starts around 5-6 months: head steady, sits with support, shows interest in food, and does not push the spoon out. Start with a teaspoon of rice porridge made with about ten parts water to one part rice.',
               'Delaying weaning to prevent food allergy is not supported by evidence. If the baby has eczema, consult a pediatrician before starting.',
             ],
             bullets: ['Check readiness signs around 5-6 months', 'Start with a small amount of smooth puree', 'Consult first if the baby has eczema'],
@@ -1177,7 +1177,7 @@ export const ARTICLES: Article[] = [
           {
             heading: 'Texture by month, and foods to avoid',
             paragraphs: [
-              'At 5-6 months, smooth puree once a day; at 7-8 months, tongue-mashable texture twice a day as a guide. At 9-11 months, gum-mashable texture three times a day; at 12-18 months, toward gum-chewable texture. Age is a guide and pace varies.',
+              'At 5-6 months, smooth puree once a day; at 7-8 months, soft enough to mash with the tongue texture twice a day as a guide. At 9-11 months, soft enough to mash with the gums texture three times a day; at 12-18 months, toward soft enough to chew with the gums texture. Age is a guide and pace varies.',
               'No honey under 12 months. Cut round foods to prevent choking. During refusal phases, change texture, amount, or setting one at a time.',
             ],
           },
@@ -1195,13 +1195,13 @@ export const ARTICLES: Article[] = [
       ja: {
         title: '予防接種は生後2か月から：期限のあるワクチンと遅れたとき',
         description:
-          '定期接種は生後2か月から始まります。ロタウイルス初回の期限、副反応の受診目安、遅れた場合の再開を、既存のチェック項目に沿って整理します。',
+          '定期接種は生後2か月から始まります。ロタウイルス初回の期限、副反応の受診目安、遅れた場合の再開方法をまとめました。',
         keywords: ['予防接種 スケジュール', 'ロタウイルス 期限', '予防接種 遅れた'],
         sections: [
           {
             heading: '期限のある接種から予約する',
             paragraphs: [
-              '出生後2か月から五種混合、肺炎球菌、B型肝炎、ロタウイルスなどの定期接種が始まります。ロタウイルスワクチンの初回は生後14週6日までで、過ぎると接種できません。期限のあるものから優先して予約します。',
+              '生後2か月から五種混合、肺炎球菌、B型肝炎、ロタウイルスなどの定期接種が始まります。ロタウイルスワクチンの初回は生後14週6日までで、過ぎると接種できません。期限のあるものから優先して予約します。',
               '接種券、予診票、母子健康手帳を持参します。費用と予約方法は自治体と医療機関で確認します。',
             ],
             bullets: ['生後2か月から定期接種が始まる', 'ロタウイルス初回は生後14週6日まで', '接種券と母子手帳を持参する'],
@@ -1219,21 +1219,21 @@ export const ARTICLES: Article[] = [
       zh: {
         title: '日本疫苗从出生后2个月开始：有期限的接种与延误后怎么办',
         description:
-          '定期接种从出生后2个月开始。按已有清单整理轮状病毒首剂期限、副反应就医参考，以及延误后如何续种。',
+          '定期接种从出生后2个月开始。轮状病毒首剂期限、不良反应就医判断，以及延误后如何续种。',
         keywords: ['日本疫苗时间表', '轮状病毒期限', '疫苗延误'],
         sections: [
           {
             heading: '先预约有期限的接种',
             paragraphs: [
-              '出生后2个月起开始五联、肺炎球菌、乙肝、轮状病毒等定期接种。轮状病毒疫苗首剂须在出生后14周6天前接种，过期无法补种，应最优先预约。',
-              '携带接种券、预诊表和母子健康手册。费用与预约方式请向自治体和医疗机构确认。',
+              '出生后2个月起开始五联、肺炎球菌、乙肝、轮状病毒等定期接种。轮状病毒疫苗首剂须不晚于出生后14周6天（含当日）接种，过期无法补种，应最优先预约。',
+              '携带接种券、预诊票（予診票）和母子健康手册。费用与预约方式请向自治体和医疗机构确认。',
             ],
-            bullets: ['定期接种从出生后2个月开始', '轮状病毒首剂须在出生后14周6天前', '携带接种券与母子手册'],
+            bullets: ['定期接种从出生后2个月开始', '轮状病毒首剂须不晚于出生后14周6天（含当日）', '携带接种券与母子健康手册'],
           },
           {
-            heading: '副反应，以及延误后的处理',
+            heading: '不良反应，以及延误后的处理',
             paragraphs: [
-              '接种部位发红、肿胀或发热可能作为副反应出现。萎靡、抽搐、发热持续时应就诊。未满3个月发热达38℃以上时，即使在接种后也应迅速咨询或就诊。',
+              '接种部位发红、肿胀或发热可能作为不良反应出现。萎靡、抽搐、发热持续时应就诊。未满3个月发热达38℃以上时，即使在接种后也应迅速咨询或就诊。',
               '接种延误时，已经接种的剂次仍然有效，从后续继续即可，不必从头再来。接种券遗失时，向发放的自治体咨询补发。',
             ],
           },
@@ -1243,13 +1243,13 @@ export const ARTICLES: Article[] = [
       en: {
         title: 'Vaccines in Japan from 2 months: deadline shots and what to do if delayed',
         description:
-          'Routine shots start at 2 months. This article restates checklist facts on the first rotavirus deadline, side-effect care, and restarting after a delay.',
+          'Routine shots start at 2 months: the first rotavirus deadline, side-effect care, and restarting after a delay.',
         keywords: ['Japan vaccine schedule', 'rotavirus deadline', 'missed vaccination Japan'],
         sections: [
           {
-            heading: 'Book deadline vaccines first',
+            heading: 'Book vaccines with deadlines first',
             paragraphs: [
-              'Routine shots from 2 months include the five-in-one vaccine, pneumococcal vaccine, hepatitis B, and rotavirus. Give the first rotavirus dose by 14 weeks 6 days; after that it cannot be given, so book it first.',
+              'Routine shots from 2 months include the five-in-one vaccine, pneumococcal vaccine, hepatitis B, and rotavirus. Have the first rotavirus dose given by 14 weeks 6 days; after that it cannot be given, so book it first.',
               'Bring municipal vouchers, the screening form, and the handbook. Check fees and booking with the municipality and clinic.',
             ],
             bullets: ['Routine shots start at 2 months', 'First rotavirus dose by 14 weeks 6 days', 'Bring vouchers and the handbook'],

@@ -48,7 +48,7 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       answer: {
         ja: '国民健康保険の届出は原則14日以内、社会保険は出生後速やかに勤務先へ被扶養者（異動）届を出します。資格確認ができるものが手元にないと1か月健診などでいったん全額自己負担になる場合があります。',
         zh: '国民健康保险原则上14天内申报；社会保险要在出生后尽快向单位提交被扶养者（异动）届。没有个人编号保险证或资格确认书的话，1个月健诊等可能先全额自付。',
-        en: 'National Health Insurance notification is in principle within 14 days; for employee insurance, file the dependent change form with your employer promptly after birth. Without coverage, visits such as the 1-month checkup may be charged in full upfront.',
+        en: 'National Health Insurance notification is in principle within 14 days; for employee insurance, file the dependent change form with your employer promptly after birth. Without a card or certificate confirming coverage, visits such as the 1-month checkup may be charged in full upfront.',
       },
     },
     {
@@ -271,7 +271,7 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       },
       answer: {
         ja: '出生前検査は多くが自己負担で、費用は医療機関により異なります。NIPTには認証施設と非認証施設があり、陽性の場合は確定検査が必要になることがあります。対象週数や分かる範囲も検査ごとに異なるため、受けるかどうかも含め、事前に産院で費用と内容を確認してください。本ページは一般的な情報であり、診断ではありません。',
-        zh: '出生前检查多为自付，费用因医疗机构而异。NIPT有认证设施和非认证设施，阳性时可能需要确诊检查。对象周数与能了解的范围也因检查而异，是否接受也包括在内，事先向产院确认费用与内容。本页为一般信息，不是诊断。',
+        zh: '出生前检查多为自付，费用因医疗机构而异。NIPT有认证设施和非认证设施，阳性时可能需要确诊检查。对象周数与能了解的范围也因检查而异，包括是否接受在内，都应事先向产院确认费用与内容。本页为一般信息，不是诊断。',
         en: 'Prenatal testing is mostly self-paid, and fees vary by facility. NIPT is offered at certified and non-certified facilities, and a positive result may require a confirmatory test. Eligible weeks and what each test can show also differ, so confirm cost and content with your clinic beforehand, including whether to test at all. This page is general information, not a diagnosis.',
       },
     },
@@ -309,14 +309,14 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       },
       answer: {
         ja: '風疹ワクチンは生ワクチンのため妊娠中は接種できず、抗体確認は妊娠前に済ませる必要があります。抗体が低い場合は妊娠前に接種し、接種後2か月程度は夫婦で避妊期間を確保するのが目安です。夫も同じ時期に検査しましょう。',
-        zh: '风疹疫苗是活疫苗，孕期不能接种，抗体要在怀孕前确认。抗体低的话孕前接种，接种后约2个月避孕期为参考。丈夫也应在同一时期检查。',
+        zh: '风疹疫苗是活疫苗，孕期不能接种，抗体要在怀孕前确认。抗体低的话孕前接种，接种后约2个月内避孕。丈夫也应在同一时期检查。',
         en: 'The rubella vaccine is live and cannot be given during pregnancy, so check antibodies beforehand. If low, vaccinate before pregnancy and allow about 2 months of contraception afterward. Partners should be tested at the same time.',
       },
     },
     {
       question: {
         ja: 'ブライダルチェックはいくらかかりますか？',
-        zh: '婚前检查（ブライダルチェック）要多少钱？',
+        zh: '孕前检查（ブライダルチェック）要多少钱？',
         en: 'How much does a preconception (bridal) check cost?',
       },
       answer: {
@@ -359,7 +359,7 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       },
       answer: {
         ja: '出産時点で日本の公的医療保険の加入資格があれば、海外出産でも加入する保険者へ申請できます。海外施設は産科医療補償制度の対象外のため金額は48.8万円で、直接支払制度は使えず全額支払い後の申請になります。期限は出産日の翌日から2年以内で、海外医療機関の証明書・渡航が確認できる書類・外国語書類の日本語訳（翻訳者の署名等）が必要です。詳細は加入する保険者へ確認してください（厚生労働省・協会けんぽ、2026年12月確認）。',
-        zh: '分娩时保留日本公的医疗保险资格的话，在海外分娩也能向所加入的保险者申请。海外设施不在产科医疗补偿制度对象内，金额为48.8万日元；不能用直接支付制度，要先全额支付再申请。期限为分娩次日起2年内，材料包括海外医疗机构证明、能确认出境的书类、外国语书类的日文翻译（需译者签名等）。详情向所加入的保险者确认（厚生劳动省、协会けんぽ，2026年12月确认）。',
+        zh: '分娩时保留日本公的医疗保险资格的话，在海外分娩也能向所加入的保险者申请。海外设施不在产科医疗补偿制度对象内，金额为48.8万日元；不能用直接支付制度，要先全额支付再申请。期限为分娩次日起2年内，材料包括海外医疗机构证明、能确认出境的书类、外国语书类的日文翻译（需译者签名等）。详情向所加入的保险者确认（厚生劳动省、全国健康保险协会（協会けんぽ），2026年12月确认）。',
         en: 'Yes, if you hold Japanese public health insurance eligibility at the time of birth, you can claim from your insurer even for an overseas birth. Overseas facilities are outside the obstetric compensation scheme, so the amount is \u00a5488,000, and direct payment is unavailable \u2014 you pay in full and claim afterward. The deadline is two years from the day after birth; you need the overseas facility\u2019s certificate, proof of travel, and Japanese translations of foreign-language documents (with translator signature). Confirm details with your insurer (MHLW / Kyokai Kenpo, checked Dec 2026).',
       },
     },
@@ -397,7 +397,7 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       },
       answer: {
         ja: '別の制度です。赤ちゃんファーストは東京都の事業で、育児用品や子育てサービスを選べる10万円相当（対象期間の出生は＋3万円で13万円相当）のギフトカードが届き、専用サイトでおむつ等を選べます。おむつ定期便は江戸川区・品川区など一部の区の見守り事業で、月1回程度の訪問でおむつ等を渡すもので、実施の有無は区ごとに異なります。',
-        zh: '不是。赤ちゃんファースト是东京都的事业，寄送可换育儿用品与育儿服务的10万日元礼品卡（对象期间出生再加3万、合计13万日元），在专用网站可选尿布等。尿布定期便（おむつ定期便）是江户川区、品川区等部分区的探访关怀事业，每月约1次上门送尿布等，是否实施因区而异。',
+        zh: '不是。赤ちゃんファースト是东京都的事业，寄送可换育儿用品与育儿服务的10万日元礼品卡（对象期间出生再加3万、合计13万日元），在专用网站可选尿布等。尿布定期便（おむつ定期便）是江户川区、品川区等部分区的上门探访服务，每月约1次上门送尿布等，是否实施因区而异。',
         en: 'No. Akachan First is a Tokyo program: a gift card worth ¥100,000 (¥130,000 for births in the eligible period) to choose childcare goods and services, including diapers, on a dedicated site. Omutsu teikibin is a home-visit service run by some wards such as Edogawa and Shinagawa, delivering diapers about monthly; availability differs by ward.',
       },
     },
@@ -421,7 +421,7 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       },
       answer: {
         ja: '10万円相当のギフトカードで、2026年1月1日〜2027年3月31日生まれは3万円相当が上乗せされ合計13万円相当です。2026年度生まれ（2026年4月1日〜2027年3月31日）の申請期限は2027年9月15日、カードの初回登録期限は2028年1月31日、商品申込は登録から6か月以内かつ2028年2月28日までです。年度により変わるため公式案内で確認してください。',
-        zh: '价值10万日元的礼品卡；2026年1月1日～2027年3月31日出生的再加3万日元，合计13万日元。2026年度出生（2026年4月1日～2027年3月31日）的申请期限为2027年9月15日，卡的初回登录期限2028年1月31日，商品订购为登录后6个月内且不晚于2028年2月28日。随年度变化，请确认官方说明。',
+        zh: '价值10万日元的礼品卡；2026年1月1日～2027年3月31日出生的再加3万日元，合计13万日元。2026年度出生（2026年4月1日～2027年3月31日）的申请期限为2027年9月15日，卡的首次注册期限2028年1月31日，商品订购为登录后6个月内且不晚于2028年2月28日。随年度变化，请确认官方说明。',
         en: 'A gift card worth ¥100,000, plus ¥30,000 for births from January 1, 2026 to March 31, 2027 (¥130,000 total). For FY2026 births (April 1, 2026–March 31, 2027): apply by September 15, 2027, register the card by January 31, 2028, and order within 6 months of registration and by February 28, 2028. This changes by fiscal year, so check official guidance.',
       },
     },
@@ -433,7 +433,7 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       },
       answer: {
         ja: '018サポート（月額5,000円）の申請時に同時申請するのが基本で、同時申請が済んでいれば赤ちゃんファースト側のフォームは不要です。重複申請は審査が遅れる原因になります。審査後おおむね4か月程度でギフトカードが届き、専用サイトで初回登録とアンケートをしてポイントで商品・サービスを申し込みます。里親等や転出入など同時申請の対象外の場合は、それぞれの公式ページから申請してください。',
-        zh: '原则上在申请018サポート（每月5,000日元）时同时申请，同时申请办完就不用再填赤ちゃんファースト的表单。重复申请会拖慢审查。审查后约4个月寄到礼品卡，在专用网站初回登录并填问卷，用积分订购商品与服务。里亲、转出入等不属于同时申请对象的，分别从各自官方页面申请。',
+        zh: '原则上在申请018サポート（每月5,000日元）时同时申请，同时申请办完就不用再填赤ちゃんファースト的表单。重复申请会拖慢审查。审查后约4个月寄到礼品卡，在专用网站首次注册并填问卷，用积分订购商品与服务。寄养父母（里親）、转出入等不属于同时申请对象的，分别从各自官方页面申请。',
         en: 'Apply together with 018 Support (¥5,000/month); once the joint application is done, no separate Akachan First form is needed. Duplicate applications delay screening. The gift card arrives about 4 months after screening; register on the dedicated site, answer the survey, and order goods and services with points. Cases excluded from joint application, such as foster parents or moving in/out, apply via each official page.',
       },
     },
