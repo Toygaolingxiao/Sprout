@@ -103,16 +103,15 @@ export default async function RootLayout({
           <LanguageProvider initialLocale={lang} dictionary={DICTIONARIES[lang]}>
             <div className="flex min-h-screen flex-col">
               <Header />
-              <main
-                className="mx-auto w-full max-w-2xl flex-1 px-4 py-4 sm:px-6 sm:py-8"
-                style={{ paddingBottom: 'calc(5.5rem + env(safe-area-inset-bottom, 0px))' }}
-              >
+              {/* Reading column stays narrow; the home cover breaks out
+                  full-bleed via .magazine-wide (Issue #4 batch 2). */}
+              <main className="mx-auto w-full max-w-2xl flex-1 px-4 py-4 sm:px-6 sm:py-8">
                 {children}
                 <div className="mt-10">
                   <HeaderAdBanner />
                 </div>
-                <SiteFooter />
               </main>
+              <SiteFooter />
               <WhatsNew />
               <BottomNav />
             </div>

@@ -45,12 +45,11 @@ export default async function ArticlesPage({
           { name: t(locale, 'content.articlesTitle'), path: '/articles' },
         ]}
       />
-      <div className="mt-6 border-t-2 border-foreground/80 pt-4">
-        <p className="eyebrow">Articles</p>
-        <h1 className="mt-1.5 text-[28px] leading-tight">
+      <div className="mt-6 border-t border-foreground pt-6">
+        <h1 className="text-[clamp(28px,5vw,44px)] font-black leading-[1.2]">
           {t(locale, 'content.articlesTitle')}
         </h1>
-        <p className="mt-3 max-w-xl text-[15px] leading-[1.85] text-muted-foreground">
+        <p className="mt-3 max-w-[65ch] text-[15px] leading-[1.9] text-muted-foreground">
           {t(locale, 'content.articlesDesc')}
         </p>
       </div>

@@ -51,13 +51,13 @@ export function FeedbackForm() {
           placeholder={t('contentFeedback.placeholder')}
           rows={2}
           maxLength={1000}
-          className="min-h-11 flex-1 rounded-md border border-border bg-background px-3 py-2 text-sm text-foreground"
+          className="min-h-11 flex-1 rounded-none border border-border bg-background px-3 py-2 text-sm text-foreground"
         />
         <button
           type="button"
           onClick={submit}
           disabled={!body.trim() || pending}
-          className="min-h-11 rounded-md border border-border px-4 py-2 text-sm font-medium text-foreground disabled:opacity-40"
+          className="min-h-11 rounded-none border border-border px-4 py-2 text-sm font-medium text-foreground disabled:opacity-40"
         >
           {t('contentFeedback.submit')}
         </button>

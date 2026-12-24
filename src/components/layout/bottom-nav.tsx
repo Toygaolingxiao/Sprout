@@ -10,16 +10,16 @@ export function BottomNav() {
   const { t, lp } = useTranslation();
 
   const NAV_ITEMS = [
-    { href: '/', label: t('nav.home'), Icon: House },
-    { href: '/checklists', label: t('nav.list'), Icon: CircleCheck },
-    { href: '/months', label: t('nav.months'), Icon: CalendarDays },
-    { href: '/topics/danger-signs', label: t('nav.danger'), Icon: TriangleAlert },
-    { href: '/topics/postpartum-deadlines', label: t('nav.deadlines'), Icon: CalendarClock },
+    { href: '/', label: t('nav.home'), Icon: House, danger: false },
+    { href: '/checklists', label: t('nav.list'), Icon: CircleCheck, danger: false },
+    { href: '/months', label: t('nav.months'), Icon: CalendarDays, danger: false },
+    { href: '/topics/danger-signs', label: t('nav.danger'), Icon: TriangleAlert, danger: true },
+    { href: '/topics/postpartum-deadlines', label: t('nav.deadlines'), Icon: CalendarClock, danger: false },
   ];
 
   return (
-    <nav className="fixed right-0 bottom-0 left-0 z-50 border-t border-border/60 bg-background shadow-[0_-1px_3px_rgba(0,0,0,0.06)] sm:hidden">
-      <div className="mx-auto flex max-w-lg items-center justify-around px-1 pt-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))]">
+    <nav className="fixed right-0 bottom-0 left-0 z-50 border-t border-foreground/70 bg-background sm:hidden">
+      <div className="mx-auto flex max-w-lg items-stretch justify-around px-1 pb-[env(safe-area-inset-bottom)]">
         {NAV_ITEMS.map((item) => {
           const isActive =
             item.href === '/' ? pathname === lp('/') : pathname.startsWith(lp(item.href));
@@ -27,8 +27,13 @@ export function BottomNav() {
             <Link
               key={item.href}
               href={lp(item.href)}
-              className={`flex min-w-0 flex-1 flex-col items-center gap-1 rounded-md px-1 py-2 text-[11px] transition-colors ${
-                isActive ? 'font-medium text-primary' : 'text-muted-foreground hover:text-foreground'
+              aria-current={isActive ? 'page' : undefined}
+              className={`flex min-w-0 flex-1 flex-col items-center gap-1 border-t-[3px] px-1 py-2 text-[11px] transition-colors ${
+                isActive
+                  ? 'border-[var(--brand-deep)] font-black text-foreground'
+                  : item.danger
+                    ? 'border-transparent font-bold text-[var(--shu)]'
+                    : 'border-transparent font-medium text-muted-foreground'
               }`}
             >
               <item.Icon size={22} strokeWidth={2} aria-hidden="true" />

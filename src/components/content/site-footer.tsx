@@ -6,31 +6,57 @@ import { APP_VERSION } from '@/data/release-notes';
 import { FeedbackForm } from '@/components/content/feedback-form';
 import { TriangleAlert } from 'lucide-react';
 
-/** Medical disclaimer + sources + legal links. Shown on every content page (E-E-A-T). */
+/**
+ * Magazine colophon (Issue #4 batch 2) + medical disclaimer + sources +
+ * legal links. Shown on every content page (E-E-A-T).
+ */
 export function SiteFooter() {
   const { t, lp } = useTranslation();
+  const legal = [
+    { href: '/terms', label: t('lp.terms') },
+    { href: '/privacy', label: t('lp.privacy') },
+    { href: '/tokusho', label: t('lp.tokusho') },
+    { href: '/manual', label: t('settings.manual') },
+    { href: '/settings', label: t('nav.settings') },
+  ];
   return (
-    <footer className="mt-10 space-y-3 border-t border-border/60 pt-5 pb-2 text-xs leading-relaxed text-muted-foreground">
-      <p className="flex gap-1.5"><TriangleAlert size={14} className="mt-0.5 flex-shrink-0" aria-hidden="true" /><span>{t('content.disclaimer')}</span></p>
-      <p>{t('content.sources')}</p>
-      <FeedbackForm />
-      <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
-        <Link href={lp('/terms')} className="inline-flex min-h-11 items-center hover:text-foreground">
-          {t('lp.terms')}
-        </Link>
-        <Link href={lp('/privacy')} className="inline-flex min-h-11 items-center hover:text-foreground">
-          {t('lp.privacy')}
-        </Link>
-        <Link href={lp('/tokusho')} className="inline-flex min-h-11 items-center hover:text-foreground">
-          {t('lp.tokusho')}
-        </Link>
-        <Link href={lp('/manual')} className="inline-flex min-h-11 items-center hover:text-foreground">
-          {t('settings.manual')}
-        </Link>
-        <Link href={lp('/settings')} className="inline-flex min-h-11 items-center hover:text-foreground">
-          {t('nav.settings')}
-        </Link>
-        <span className="ml-auto">Sprout v{APP_VERSION}</span>
+    <footer className="mt-16 border-t-[3px] border-foreground bg-[var(--paper-deep)]">
+      <div className="mx-auto w-full max-w-6xl px-4 pb-24 pt-10 sm:px-6 sm:pb-10">
+        <div className="grid gap-10 lg:grid-cols-12">
+          <div className="lg:col-span-5">
+            <p className="font-heading text-[44px] font-black leading-none tracking-[-0.02em]">
+              Sprout<span className="text-[var(--brand-deep)]">.</span>
+            </p>
+            <p className="mt-3 max-w-[42ch] text-sm leading-relaxed text-muted-foreground">
+              {t('content.footerTagline')}
+            </p>
+            <p className="num mt-4 text-xs tracking-[0.18em] text-muted-foreground">
+              SPROUT v{APP_VERSION}
+            </p>
+          </div>
+          <div className="space-y-3 text-xs leading-relaxed text-muted-foreground lg:col-span-4">
+            <p className="flex gap-1.5">
+              <TriangleAlert size={14} className="mt-0.5 shrink-0 text-[var(--shu)]" aria-hidden="true" />
+              <span>{t('content.disclaimer')}</span>
+            </p>
+            <p>{t('content.sources')}</p>
+          </div>
+          <div className="text-xs leading-relaxed text-muted-foreground lg:col-span-3">
+            <FeedbackForm />
+          </div>
+        </div>
+        <div className="mt-10 flex flex-wrap items-center gap-x-5 gap-y-1 border-t border-foreground/25 pt-2 text-[13px]">
+          {legal.map((item) => (
+            <Link
+              key={item.href}
+              href={lp(item.href)}
+              className="inline-flex min-h-11 items-center font-semibold hover:underline hover:underline-offset-4"
+            >
+              {item.label}
+            </Link>
+          ))}
+          <span className="ml-auto text-xs text-muted-foreground">{t('content.noLogin')}</span>
+        </div>
       </div>
     </footer>
   );

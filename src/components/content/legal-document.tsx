@@ -22,7 +22,7 @@ export function LegalDocument({
           </Link>
           <Link
             href={lp('/')}
-            className="inline-flex min-h-11 items-center rounded-full border border-border/70 bg-background px-4 text-muted-foreground transition-colors hover:text-foreground"
+            className="inline-flex min-h-11 items-center rounded-none border border-border/70 bg-background px-4 text-muted-foreground transition-colors hover:text-foreground"
           >
             {t('nav.home')}
           </Link>

@@ -38,7 +38,7 @@ export function DueDateInline({ compact = false }: { compact?: boolean }) {
           value={draft || local.dueDate || ''}
           onChange={(event) => setDraft(event.target.value)}
           onInput={(event) => setDraft(event.currentTarget.value)}
-          className="h-11 rounded-md border border-input bg-background px-3 text-sm text-foreground"
+          className="h-11 rounded-none border border-input bg-background px-3 text-sm text-foreground"
           aria-label={t('settings.dueDate')}
         />
       </label>

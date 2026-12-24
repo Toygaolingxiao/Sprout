@@ -1,6 +1,19 @@
-export const APP_VERSION = '1.29.4';
+export const APP_VERSION = '1.30.0';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.30.0',
+    date: '2026-12-24',
+    items: [
+      '视觉骨架批:杂志封面首页(报头/期号/竖排黄条/期限巨字块)',
+      '全站骨架统一:顶栏底栏页脚杂志化',
+      '语言改文字链',
+      '删英文eyebrow与hero大数字',
+      'SectionHead编辑式版式',
+      '三语大标题阶梯与暗色反转',
+      '对比度AA',
+    ],
+  },
   {
     version: '1.29.4',
     date: '2026-12-24',

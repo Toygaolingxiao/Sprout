@@ -101,7 +101,7 @@ export function SettingsContent({ deadlineItems }: { deadlineItems: readonly Dea
       </div>
 
       {message && (
-        <p role="status" className="rounded-lg border border-primary/30 bg-primary/5 px-3 py-2 text-sm">
+        <p role="status" className="rounded-none border border-primary/30 bg-primary/5 px-3 py-2 text-sm">
           {message}
         </p>
       )}
@@ -123,7 +123,7 @@ export function SettingsContent({ deadlineItems }: { deadlineItems: readonly Dea
                   event.target.value ? t('content.dueDateSaved') : t('content.dueDateCleared'),
                 );
               }}
-              className="h-11 rounded-md border border-input bg-background px-3 text-sm"
+              className="h-11 rounded-none border border-input bg-background px-3 text-sm"
               aria-label={t('settings.dueDate')}
             />
             {local.dueDate && (
@@ -275,19 +275,19 @@ export function SettingsContent({ deadlineItems }: { deadlineItems: readonly Dea
             <span className="text-muted-foreground">{t('settings.version')}</span>
             <span className="font-mono text-xs">{APP_VERSION}</span>
           </div>
-          <div className="flex items-center justify-between rounded-lg border px-3 py-2">
+          <div className="flex items-center justify-between rounded-none border px-3 py-2">
             <span className="text-muted-foreground">{t('settings.manual')}</span>
             <Link href={lp('/manual')} className="inline-flex min-h-11 items-center text-xs font-medium text-primary hover:underline">
               {t('settings.openManual')}
             </Link>
           </div>
-          <details className="rounded-lg border px-3 py-2">
+          <details className="rounded-none border px-3 py-2">
             <summary className="cursor-pointer text-sm text-muted-foreground">
               {t('settings.releaseNotesBrief')}
             </summary>
             <div className="mt-2 space-y-2">
               {RELEASE_NOTES.slice(0, 5).map((note) => (
-                <div key={note.version} className="rounded-md bg-muted/50 px-2 py-1.5">
+                <div key={note.version} className="rounded-none bg-muted/50 px-2 py-1.5">
                   <p className="text-xs font-medium">
                     v{note.version}
                     <span className="ml-1 text-muted-foreground">({note.date})</span>

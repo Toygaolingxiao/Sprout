@@ -67,9 +67,8 @@ export default async function ArticlePage({ params }: Props) {
           { name: copy.title, path: `/articles/${article.slug}` },
         ]}
       />
-      <article className="mt-6 border-t-2 border-foreground/80 pt-4">
-        <p className="eyebrow">Articles</p>
-        <h1 className="mt-1.5 text-[28px] leading-tight [word-break:keep-all] [line-break:strict]">
+      <article className="mt-6 border-t border-foreground pt-6">
+        <h1 className="text-[clamp(28px,5vw,44px)] font-black leading-[1.25] [word-break:keep-all] [line-break:strict]">
           {copy.title}
         </h1>
         <p className="num mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs text-muted-foreground">
@@ -88,20 +87,20 @@ export default async function ArticlePage({ params }: Props) {
             </span>
           )}
         </p>
-        <p className="mt-4 max-w-2xl text-[15px] leading-[1.9] text-muted-foreground">
+        <p className="mt-5 max-w-[65ch] border-l-[3px] border-[var(--kin)] pl-4 text-[16px] leading-[1.9] text-foreground/85">
           {copy.description}
         </p>
 
         {copy.sections.map((section) => (
           <section key={section.heading} className="mt-10">
-            <h2 className="text-xl leading-snug">{section.heading}</h2>
+            <h2 className="text-[24px] font-black leading-snug">{section.heading}</h2>
             {section.paragraphs.map((paragraph, i) => (
-              <p key={i} className="mt-3 max-w-2xl text-[15px] leading-[1.9]">
+              <p key={i} className="mt-3 max-w-[68ch] text-[15px] leading-[1.95]">
                 {paragraph}
               </p>
             ))}
             {section.bullets && section.bullets.length > 0 && (
-              <ul className="mt-3 max-w-2xl list-disc space-y-1.5 pl-5 text-[15px] leading-[1.85]">
+              <ul className="mt-3 max-w-[68ch] list-disc space-y-1.5 pl-5 text-[15px] leading-[1.9]">
                 {section.bullets.map((bullet, i) => (
                   <li key={i}>{bullet}</li>
                 ))}

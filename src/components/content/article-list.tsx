@@ -76,14 +76,14 @@ export function ArticleRows({
             <span className="min-w-0 flex-1">
               <time
                 dateTime={article.publishedAt}
-                className="num block text-xs text-muted-foreground"
+                className="num block text-xs font-bold tracking-[0.14em] text-muted-foreground"
               >
                 {formatArticleDate(lang, article.publishedAt)}
               </time>
-              <span className="mt-1 block text-[17px] font-bold leading-snug tracking-tight group-hover:underline group-hover:underline-offset-4">
+              <span className="mt-1.5 block font-heading text-[19px] font-black leading-snug group-hover:underline group-hover:underline-offset-4">
                 {article.title}
               </span>
-              <span className="mt-1 block text-[13px] leading-relaxed text-muted-foreground">
+              <span className="mt-1.5 block max-w-[65ch] text-[13px] leading-[1.85] text-muted-foreground">
                 {article.description}
               </span>
             </span>

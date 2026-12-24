@@ -1,8 +1,6 @@
 'use client';
 
 import Link from 'next/link';
-import { Card, CardContent } from '@/components/ui/card';
-import { Progress } from '@/components/ui/progress';
 import { STAGES } from '@/data/seed/stages';
 import { MONTHS, TOPICS } from '@/lib/content-defs';
 import type { ContentIndexProps, DeadlineItemProp } from '@/lib/content';
@@ -11,7 +9,6 @@ import { DeadlineCard } from '@/components/content/deadline-card';
 import { useLocalState } from '@/lib/local-progress';
 import { useTranslation } from '@/lib/i18n/context';
 import type { TranslationKey } from '@/lib/i18n';
-import { StageIcon } from '@/components/brand/sprout-logo';
 
 export function ChecklistsIndex({
   stageIds,
@@ -21,50 +18,56 @@ export function ChecklistsIndex({
   const local = useLocalState();
 
   return (
-    <div className="space-y-8">
-      <div>
-        <h1 className="text-xl">{t('checklist.title')}</h1>
-        <p className="mt-1 text-sm text-muted-foreground">{t('content.localNote')}</p>
+    <div className="space-y-10">
+      <div className="border-t border-foreground pt-6">
+        <h1 className="text-[clamp(28px,5vw,44px)] font-black leading-[1.2]">{t('checklist.title')}</h1>
+        <p className="mt-3 max-w-[65ch] text-[15px] leading-[1.9] text-muted-foreground">{t('content.localNote')}</p>
       </div>
 
       <ShareSnapshotCard allIds={Object.values(stageIds).flat()} />
 
       <DeadlineCard items={deadlineItems} />
 
-      <section className="grid gap-3">
-        {STAGES.map((stage) => {
+      <section>
+        <ol className="border-t border-foreground/60">
+        {STAGES.map((stage, i) => {
           const items = stageIds[stage.id] ?? [];
           const done = items.filter((id) => local.completed[id]).length;
           return (
-            <Link key={stage.id} href={lp(`/checklists/${stage.id}`)}>
-              <Card className="transition-shadow hover:shadow-md">
-                <CardContent className="flex items-center gap-3 py-4">
-                  <StageIcon stage={stage.id} size={30} className="text-primary" />
-                  <div className="min-w-0 flex-1">
-                    <p className="font-semibold">{t(`stage.${stage.id}` as TranslationKey)}</p>
-                    <p className="mt-0.5 text-xs text-muted-foreground">
-                      {t(`stage.${stage.id}.desc` as TranslationKey)}
-                    </p>
-                    <div className="mt-2 flex items-center gap-2">
-                      <Progress
-                        value={items.length > 0 ? (done / items.length) * 100 : 0}
-                        className="h-1.5 flex-1"
+            <li key={stage.id} className="border-b border-border">
+              <Link href={lp(`/checklists/${stage.id}`)} className="group flex items-center gap-4 py-5">
+                <span className="num text-sm font-black tracking-[0.2em] text-[var(--brand-deep)]">
+                  {String(i + 1).padStart(2, '0')}
+                </span>
+                <span className="min-w-0 flex-1">
+                  <span className="block font-heading text-[22px] font-black leading-tight group-hover:underline group-hover:underline-offset-4">
+                    {t(`stage.${stage.id}` as TranslationKey)}
+                  </span>
+                  <span className="mt-1 block text-xs text-muted-foreground">
+                    {t(`stage.${stage.id}.desc` as TranslationKey)}
+                  </span>
+                  <span className="mt-3 flex items-center gap-3">
+                    <span className="block h-px flex-1 bg-border" aria-hidden="true">
+                      <span
+                        className="block h-[3px] -translate-y-px bg-[var(--brand-leaf)] transition-all duration-500"
+                        style={{ width: `${items.length > 0 ? (done / items.length) * 100 : 0}%` }}
                       />
-                      <span className="w-14 text-right text-xs text-muted-foreground">
-                        {done}/{items.length}
-                      </span>
-                    </div>
-                  </div>
-                  <span className="text-lg text-muted-foreground">›</span>
-                </CardContent>
-              </Card>
-            </Link>
+                    </span>
+                    <span className="num w-14 text-right text-xs font-bold text-muted-foreground">
+                      {done}/{items.length}
+                    </span>
+                  </span>
+                </span>
+                <span aria-hidden="true" className="text-lg text-muted-foreground transition-transform group-hover:translate-x-0.5">›</span>
+              </Link>
+            </li>
           );
         })}
+        </ol>
       </section>
 
       <section>
-        <h2 className="mb-3 text-lg">{t('content.monthsTitle')}</h2>
+        <h2 className="mb-3 border-t border-foreground pt-5 text-[26px] font-black">{t('content.monthsTitle')}</h2>
         <div className="flex flex-wrap gap-2">
           {MONTHS.map((month) => (
             <Link
@@ -79,7 +82,7 @@ export function ChecklistsIndex({
       </section>
 
       <section>
-        <h2 className="mb-3 text-lg">{t('content.topicsTitle')}</h2>
+        <h2 className="mb-3 border-t border-foreground pt-5 text-[26px] font-black">{t('content.topicsTitle')}</h2>
         <div className="flex flex-wrap gap-2">
           {TOPICS.map((topic) => (
             <Link

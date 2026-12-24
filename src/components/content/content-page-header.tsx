@@ -25,18 +25,15 @@ export function ContentPageHeader({ icon, titleKey, intro, introKey, itemCount, 
   const { locale, t } = useTranslation();
   const introText = introKey ? t(introKey) : intro?.[locale];
   return (
-    <div className="mt-6 border-t-2 border-foreground/80 pt-4">
-      <div className="flex items-end justify-between gap-4">
-        <div className="min-w-0">
-          <p className="eyebrow flex items-center gap-2"><span className="flex items-center text-primary">{icon}</span>Sprout checklist</p>
-          <h1 className="mt-1.5 text-[28px] leading-tight [word-break:keep-all] [line-break:strict]">{t(titleKey)}</h1>
-        </div>
-        <p className="num shrink-0 text-right">
-          <span className="block text-[34px] font-extrabold leading-none tracking-tight">{itemCount}</span>
-          <span className="mt-1 block text-[11px] text-muted-foreground">{badge ? badge[locale] : t('content.itemsCount', { n: itemCount })}</span>
-        </p>
+    <div className="mt-6 border-t border-foreground pt-6">
+      <div className="flex items-start justify-between gap-4">
+        <h1 className="min-w-0 text-[clamp(28px,5vw,44px)] font-black leading-[1.2] [word-break:keep-all] [line-break:strict]">{t(titleKey)}</h1>
+        <span className="mt-2 shrink-0 text-[var(--brand-deep)]" aria-hidden="true">{icon}</span>
       </div>
-      {introText && <p className="mt-3 max-w-xl text-[15px] leading-[1.85] text-muted-foreground">{introText}</p>}
+      <p className="num mt-3 text-xs font-bold tracking-[0.18em] text-muted-foreground">
+        {badge ? badge[locale] : t('content.itemsCount', { n: itemCount })}
+      </p>
+      {introText && <p className="mt-4 max-w-[65ch] text-[15px] leading-[1.9] text-muted-foreground">{introText}</p>}
     </div>
   );
 }
