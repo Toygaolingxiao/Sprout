@@ -19,9 +19,9 @@ export default async function Image({ params }: { params: Promise<{ lang: string
   if (!stage) return makeOgImage('チェックリスト', '妊活から育児まで181項目');
   const count = templatesForStage(stage.id).length;
   const label = t(locale, `stage.${stage.id}` as TranslationKey);
-  if (locale === 'ja') return makeOgImage(`${stage.label}チェックリスト`, `${count}項目・登録不要でそのままチェック`, 'ja');
-  if (locale === 'zh') return makeOgImage(`${label}清单`, `${count}项・无需注册即可勾选`, 'zh');
-  return makeOgImage(`${label} checklist`, `${count} items - no sign-up`, 'en');
+  if (locale === 'ja') return makeOgImage(`${stage.label}チェックリスト`, `${count}項目・終わったものからチェック`, 'ja');
+  if (locale === 'zh') return makeOgImage(`${label}清单`, `${count}项・办完一条勾一条`, 'zh');
+  return makeOgImage(`${label} checklist`, `${count} items, tick as you go`, 'en');
 }
 
 export const dynamicParams = false;

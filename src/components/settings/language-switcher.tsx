@@ -23,33 +23,36 @@ export function LanguageSwitcher({ variant = 'default', className }: LanguageSwi
   const compact = variant === 'compact';
 
   if (compact) {
-    // Text links separated by slashes (magazine skeleton), no pill chrome.
+    // Always-visible segmented switcher in the sticky nav (mobile included):
+    // the switcher itself is the proof of three languages, no slogan needed.
     return (
-      <div className={cn('inline-flex flex-nowrap items-center text-[13px]', className)}>
+      <div
+        className={cn(
+          'inline-flex flex-nowrap items-stretch border-2 border-foreground text-sm',
+          className,
+        )}
+        role="group"
+        aria-label="Language / 言語 / 语言"
+      >
         {LOCALES.map(([key, label], i) => (
-          <span key={key} className="inline-flex items-center">
-            {i > 0 && (
-              <span aria-hidden="true" className="px-0.5 text-muted-foreground">
-                /
-              </span>
+          <button
+            key={key}
+            type="button"
+            disabled={switching}
+            aria-busy={switching && locale !== key}
+            aria-label={label}
+            aria-current={locale === key ? 'true' : undefined}
+            onClick={() => setLocale(key)}
+            className={cn(
+              'inline-flex min-h-11 min-w-11 items-center justify-center whitespace-nowrap px-2.5 font-bold transition-colors disabled:opacity-60 sm:px-3.5',
+              i > 0 && 'border-l border-foreground/40',
+              locale === key
+                ? 'bg-foreground text-background'
+                : 'bg-transparent text-foreground/70 hover:bg-foreground/10 hover:text-foreground',
             )}
-            <button
-              type="button"
-              disabled={switching}
-              aria-busy={switching && locale !== key}
-              aria-label={label}
-              aria-current={locale === key ? 'true' : undefined}
-              onClick={() => setLocale(key)}
-              className={cn(
-                'inline-flex min-h-11 items-center whitespace-nowrap px-1 transition-colors disabled:opacity-60',
-                locale === key
-                  ? 'font-black text-foreground underline decoration-[var(--kin)] decoration-[3px] underline-offset-4'
-                  : 'font-medium text-muted-foreground hover:text-foreground hover:underline hover:underline-offset-4',
-              )}
-            >
-              {SHORT_LABELS[key]}
-            </button>
-          </span>
+          >
+            {SHORT_LABELS[key]}
+          </button>
         ))}
       </div>
     );

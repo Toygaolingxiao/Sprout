@@ -54,29 +54,22 @@ export function formatArticleDate(lang: Locale, iso: string): string {
 export function ArticleRows({
   lang,
   articles,
-  numbered = false,
 }: {
   lang: Locale;
   articles: ArticleSummary[];
-  numbered?: boolean;
 }) {
   return (
     <ol>
-      {articles.map((article, i) => (
+      {articles.map((article) => (
         <li key={article.slug} className="border-b border-border">
           <Link
             href={localePath(lang, `/articles/${article.slug}`)}
             className="group flex items-baseline gap-4 py-4"
           >
-            {numbered && (
-              <span className="num text-xs font-bold text-muted-foreground">
-                {String(i + 1).padStart(2, '0')}
-              </span>
-            )}
             <span className="min-w-0 flex-1">
               <time
                 dateTime={article.publishedAt}
-                className="num block text-xs font-bold tracking-[0.14em] text-muted-foreground"
+                className="num block text-xs font-bold text-muted-foreground"
               >
                 {formatArticleDate(lang, article.publishedAt)}
               </time>

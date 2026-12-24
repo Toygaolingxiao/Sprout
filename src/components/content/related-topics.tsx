@@ -17,19 +17,16 @@ export function RelatedTopics({ lang, slugs }: { lang: Locale; slugs: TopicSlug[
   if (slugs.length === 0) return null;
   return (
     <nav aria-label={HEADING[lang]} className="mt-10">
-      <h2 className="border-b border-border pb-2 text-[13px] uppercase tracking-wider text-muted-foreground">
+      <h2 className="border-t-2 border-foreground pt-4 text-xl font-black">
         {HEADING[lang]}
       </h2>
       <ol>
-        {slugs.map((slug, i) => (
+        {slugs.map((slug) => (
           <li key={slug} className="border-b border-border">
             <Link
               href={localePath(lang, `/topics/${slug}`)}
               className="group flex min-h-11 items-baseline gap-4 py-3"
             >
-              <span className="num text-xs font-bold text-muted-foreground">
-                {String(i + 1).padStart(2, '0')}
-              </span>
               <span className="text-[15px] font-bold tracking-tight group-hover:underline group-hover:underline-offset-4">
                 {t(lang, `topic.${slug}` as TranslationKey)}
               </span>

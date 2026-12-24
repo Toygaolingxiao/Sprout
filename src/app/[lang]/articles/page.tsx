@@ -54,7 +54,7 @@ export default async function ArticlesPage({
         </p>
       </div>
       <div className="mt-4">
-        <ArticleRows lang={locale} articles={articles} numbered />
+        <ArticleRows lang={locale} articles={articles} />
       </div>
     </div>
   );

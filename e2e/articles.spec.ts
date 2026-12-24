@@ -63,7 +63,7 @@ test.describe('記事一覧・詳細', () => {
   test('ホームに記事セクションと入口があり、設定はフッターから到達できる', async ({ page }) => {
     await page.goto('/ja');
     await expect(page.getByRole('heading', { level: 2, name: '記事' })).toBeVisible();
-    await expect(page.getByRole('link', { name: /記事一覧を見る/ })).toBeVisible();
+    await expect(page.getByRole('link', { name: /記事をすべて見る/ })).toBeVisible();
     await expect(page.locator('a[href^="/ja/articles/"]').first()).toBeVisible();
     // Nav entry (header on desktop / bottom nav on mobile)
     await expect(page.locator('a[href="/ja/articles"]:visible').first()).toBeVisible();

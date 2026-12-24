@@ -11,9 +11,9 @@ export const size = OG_SIZE;
 export const contentType = 'image/png';
 
 const SUBTITLE: Record<Locale, (n: number) => string> = {
-  ja: (n) => `${n}項目チェックリスト・登録不要`,
-  zh: (n) => `${n}项清单・无需注册`,
-  en: (n) => `${n} items - no sign-up`,
+  ja: (n) => `${n}項目チェックリスト`,
+  zh: (n) => `${n}项清单・办完一条勾一条`,
+  en: (n) => `${n} items, tick as you go`,
 };
 
 export default async function Image({ params }: { params: Promise<{ lang: string; topic: string }> }) {

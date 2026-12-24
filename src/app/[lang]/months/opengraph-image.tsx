@@ -10,6 +10,7 @@ export const contentType = 'image/png';
 
 export default async function Image({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
-  if (lang !== 'ja') return makeOgImage('Pregnancy & baby checklists', '181 items - no sign-up, progress on your device');
+  if (lang === 'zh') return makeOgImage('按月指南', '怀孕1到10个月、产后1个月，现在该做什么', 'zh');
+  if (lang === 'en') return makeOgImage('Having a baby in Japan? Everything to file, by month', '181 items, progress stays on your phone', 'en');
   return makeOgImage('妊娠月数別ガイド', '妊娠1〜10ヶ月・産後1ヶ月、今やることがわかる');
 }

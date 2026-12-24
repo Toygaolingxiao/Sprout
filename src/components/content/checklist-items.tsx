@@ -335,7 +335,7 @@ function ChecklistItemCard({
               {title}
             </h3>
             {category && (
-              <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-muted-foreground">
+              <span className="inline-flex items-center gap-1.5 text-[11px] font-bold text-muted-foreground">
                 <span aria-hidden className="size-1.5" style={{ backgroundColor: category.color }} />
                 {t(`category.${category.id}` as TranslationKey)}
               </span>

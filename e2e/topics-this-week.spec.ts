@@ -92,7 +92,7 @@ test.describe('ホーム「今週やること」', () => {
     await expect(page.getByRole('link', { name: /月別ガイド/ }).first()).toBeVisible();
   });
 
-  test('ホームで予定日を入れると次の硬い期限が出る', async ({ page }) => {
+  test('ホームで予定日を入れると次の期限が出る', async ({ page }) => {
     await page.goto('/ja');
     const due = jstDatePlus(140);
     const dueInput = page.getByLabel('出産予定日');
@@ -103,8 +103,8 @@ test.describe('ホーム「今週やること」', () => {
       await expect(saveDue).toBeEnabled();
     }).toPass({ timeout: 15_000 });
     await saveDue.click();
-    await expect(page.getByText('次の硬い期限')).toBeVisible();
-    await expect(page.getByRole('link', { name: '期限カレンダーを見る' })).toBeVisible();
+    await expect(page.getByText('次の期限')).toBeVisible();
+    await expect(page.getByRole('link', { name: '期限をすべて見る' })).toBeVisible();
   });
 
   test('予定日設定時は今週分が未完了優先・上限付きで出て、チェックが共通する', async ({ page }) => {

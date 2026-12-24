@@ -7,8 +7,8 @@ import { FeedbackForm } from '@/components/content/feedback-form';
 import { TriangleAlert } from 'lucide-react';
 
 /**
- * Magazine colophon (Issue #4 batch 2) + medical disclaimer + sources +
- * legal links. Shown on every content page (E-E-A-T).
+ * Ink footer block: wordmark, plain category line, medical disclaimer,
+ * sources, feedback, legal links. Shown on every content page (E-E-A-T).
  */
 export function SiteFooter() {
   const { t, lp } = useTranslation();
@@ -20,32 +20,30 @@ export function SiteFooter() {
     { href: '/settings', label: t('nav.settings') },
   ];
   return (
-    <footer className="mt-16 border-t-[3px] border-foreground bg-[var(--paper-deep)]">
+    <footer className="mt-20 bg-[var(--ink-solid)] text-[var(--paper-solid)]">
       <div className="mx-auto w-full max-w-6xl px-4 pb-24 pt-10 sm:px-6 sm:pb-10">
         <div className="grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <p className="font-heading text-[44px] font-black leading-none tracking-[-0.02em]">
-              Sprout<span className="text-[var(--brand-deep)]">.</span>
+              Sprout<span className="text-[#7BD88F]">.</span>
             </p>
-            <p className="mt-3 max-w-[42ch] text-sm leading-relaxed text-muted-foreground">
+            <p className="mt-3 max-w-[42ch] text-sm leading-relaxed text-[var(--paper-solid)]/75">
               {t('content.footerTagline')}
             </p>
-            <p className="num mt-4 text-xs tracking-[0.18em] text-muted-foreground">
-              SPROUT v{APP_VERSION}
-            </p>
+            <p className="num mt-4 text-xs text-[var(--paper-solid)]/60">Sprout v{APP_VERSION}</p>
           </div>
-          <div className="space-y-3 text-xs leading-relaxed text-muted-foreground lg:col-span-4">
+          <div className="space-y-3 text-xs leading-relaxed text-[var(--paper-solid)]/75 lg:col-span-4">
             <p className="flex gap-1.5">
-              <TriangleAlert size={14} className="mt-0.5 shrink-0 text-[var(--shu)]" aria-hidden="true" />
+              <TriangleAlert size={14} className="mt-0.5 shrink-0 text-[#FF9A8A]" aria-hidden="true" />
               <span>{t('content.disclaimer')}</span>
             </p>
             <p>{t('content.sources')}</p>
           </div>
-          <div className="text-xs leading-relaxed text-muted-foreground lg:col-span-3">
+          <div className="text-xs leading-relaxed text-[var(--paper-solid)]/75 lg:col-span-3 [&_button]:border-[var(--paper-solid)]/50 [&_textarea]:border-[var(--paper-solid)]/50 [&_textarea]:bg-transparent [&_textarea]:text-[var(--paper-solid)]">
             <FeedbackForm />
           </div>
         </div>
-        <div className="mt-10 flex flex-wrap items-center gap-x-5 gap-y-1 border-t border-foreground/25 pt-2 text-[13px]">
+        <div className="mt-10 flex flex-wrap items-center gap-x-5 gap-y-1 border-t border-[var(--paper-solid)]/25 pt-2 text-[13px]">
           {legal.map((item) => (
             <Link
               key={item.href}
@@ -55,7 +53,6 @@ export function SiteFooter() {
               {item.label}
             </Link>
           ))}
-          <span className="ml-auto text-xs text-muted-foreground">{t('content.noLogin')}</span>
         </div>
       </div>
     </footer>

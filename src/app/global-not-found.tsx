@@ -27,7 +27,7 @@ export default function GlobalNotFound() {
     <html lang="ja" className="h-full antialiased">
       <body className="min-h-full">
         <main className="flex min-h-screen items-center justify-center px-4">
-          <div className="w-full max-w-md space-y-6 rounded-xl border bg-card px-6 pt-8 pb-6 text-center text-card-foreground shadow-sm">
+          <div className="w-full max-w-md space-y-6 border-2 border-foreground bg-card px-6 pt-8 pb-6 text-center text-card-foreground">
             <SproutLogo size={56} className="mx-auto" />
             {COPY.map((c) => (
               <div key={c.lang} lang={c.lang} className="space-y-2">

@@ -15,7 +15,7 @@
      selected by :lang() rules below; these defaults are Japanese. */
   --font-sans: var(--font-sans-lang, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", sans-serif);
   --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
-  --font-heading: var(--font-heading-lang, "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif);
+  --font-heading: var(--font-heading-lang, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", sans-serif);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -56,30 +56,28 @@
 
 :root {
   --app-font-scale: 1;
-  /* Design tokens: "a mother-child handbook you can check off" (Issue #4,
-     batch 1 foundation). Paper is neutral, colour is an event:
-     shu (vermillion) means deadline/danger and nothing else. */
+  /* Design tokens v2: white form paper, cool ink, one green accent.
+     Shu (vermillion) means deadline/danger and nothing else. */
   --shadow-card: none;
   --shadow-raised: 0 1px 0 rgb(43 38 32 / 0.08);
-  --paper: #FAF6EE;
-  --paper-deep: #F1E9D8;
-  --ink: #2B2620;
-  --ink-soft: #6B6156;
-  --brand-deep: #1E5631;
-  --brand-leaf: #3E7C2B;
-  --shu: #A93224;
-  /* Magazine batch (Issue #4 batch 2): kin yellow from the B cover's
-     vertical strip / highlighter; solid fills stay constant across
-     light/dark so white text on them keeps AA contrast. */
-  --kin: #F2C94C;
-  --shu-solid: #A93224;
-  --brand-solid: #1E5631;
-  --ink-solid: #211D18;
-  --paper-solid: #FAF6EE;
-  --ai: #2E4A62;
-  --kincha: #8A5A14;
-  --clay: #9C4A2A;
-  --line: #E3D9C6;
+  --paper: #FFFFFF;
+  --paper-deep: #F0F2EE;
+  --ink: #14161A;
+  --ink-soft: #454B52;
+  --brand-deep: #0B5A30;
+  --brand-leaf: #12703C;
+  --shu: #B42318;
+  /* Solid fills stay constant across light/dark so white text on them
+     keeps AA contrast. Kin is reserved for the current-month cell. */
+  --kin: #F5C518;
+  --shu-solid: #B42318;
+  --brand-solid: #0B5A30;
+  --ink-solid: #14161A;
+  --paper-solid: #FFFFFF;
+  --ai: #454B52;
+  --kincha: #7A4D00;
+  --clay: #B42318;
+  --line: #D8DCD4;
   /* Legacy aliases kept for existing components. */
   --warm: var(--shu);
   --warm-soft: var(--paper-deep);
@@ -114,28 +112,28 @@
 /* Per-language font stacks: serif headings, sans body, one skeleton. */
 :lang(ja) {
   --font-sans-lang: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", sans-serif;
-  --font-heading-lang: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
+  --font-heading-lang: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", sans-serif;
   --leading-body: 1.9;
 }
 
 :lang(zh) {
   --font-sans-lang: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
-  --font-heading-lang: "Songti SC", "STSong", "Noto Serif SC", serif;
+  --font-heading-lang: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
   --leading-body: 1.9;
 }
 
 :lang(en) {
   --font-sans-lang: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --font-heading-lang: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-heading-lang: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --leading-body: 1.7;
 }
 
 :root {
   --background: var(--paper);
   --foreground: var(--ink);
-  --card: #FDFBF5;
+  --card: #FFFFFF;
   --card-foreground: var(--ink);
-  --popover: #FDFBF5;
+  --popover: #FFFFFF;
   --popover-foreground: var(--ink);
   --primary: var(--brand-deep);
   --primary-foreground: var(--paper);
@@ -154,7 +152,7 @@
   --chart-3: var(--clay);
   --chart-4: var(--ai);
   --chart-5: var(--shu);
-  --radius: 0.25rem;
+  --radius: 0rem;
   --sidebar: var(--paper-deep);
   --sidebar-foreground: var(--ink);
   --sidebar-primary: var(--brand-deep);
@@ -163,9 +161,9 @@
   --sidebar-accent-foreground: var(--ink);
   --sidebar-border: var(--line);
   --sidebar-ring: var(--brand-deep);
-  --theme-completed-bg: rgb(62 124 43 / 0.08);
-  --theme-completed-border: rgb(62 124 43 / 0.35);
-  --theme-tip-bg: rgb(241 233 216 / 0.7);
+  --theme-completed-bg: rgb(18 112 60 / 0.08);
+  --theme-completed-border: rgb(18 112 60 / 0.4);
+  --theme-tip-bg: #F0F2EE;
   --theme-tip-border: var(--line);
   --theme-tip-title: var(--kincha);
   --theme-tip-text: var(--ink-soft);
@@ -173,60 +171,59 @@
   --theme-restore-text: var(--brand-deep);
 }
 
-/* Night-feeding dark mode: a handbook at night, not default grey.
-   Every text colour below is >= 6.8:1 on --background. */
+/* Dark mode: ink-black paper. Text colours are >= 7:1 on --background. */
 .dark {
-  --paper: #1C1A16;
-  --paper-deep: #2A2620;
-  --ink: #FAF6EE;
-  --ink-soft: #B8AE9E;
-  --brand-deep: #8FCB9B;
-  --brand-leaf: #A5D68F;
-  --shu: #E88A76;
-  --kin: #E3B93E;
-  --ai: #9DB8CC;
-  --kincha: #D9B36A;
-  --clay: #E09A76;
-  --line: #3A352C;
-  --background: #1C1A16;
-  --foreground: #FAF6EE;
-  --card: #24211B;
-  --card-foreground: #FAF6EE;
-  --popover: #24211B;
-  --popover-foreground: #FAF6EE;
-  --primary: #8FCB9B;
-  --primary-foreground: #1C1A16;
-  --secondary: #2A2620;
-  --secondary-foreground: #FAF6EE;
-  --muted: #2A2620;
-  --muted-foreground: #B8AE9E;
-  --accent: #2A2620;
-  --accent-foreground: #FAF6EE;
-  --destructive: #E88A76;
-  --border: #3A352C;
-  --input: #3A352C;
-  --ring: #8FCB9B;
-  --chart-1: #A5D68F;
-  --chart-2: #D9B36A;
-  --chart-3: #E09A76;
-  --chart-4: #9DB8CC;
-  --chart-5: #E88A76;
-  --sidebar: #24211B;
-  --sidebar-foreground: #FAF6EE;
-  --sidebar-primary: #8FCB9B;
-  --sidebar-primary-foreground: #1C1A16;
-  --sidebar-accent: #2A2620;
-  --sidebar-accent-foreground: #FAF6EE;
-  --sidebar-border: #3A352C;
-  --sidebar-ring: #8FCB9B;
-  --theme-completed-bg: rgb(143 203 155 / 0.10);
-  --theme-completed-border: rgb(143 203 155 / 0.35);
-  --theme-tip-bg: rgb(42 38 32 / 0.8);
-  --theme-tip-border: #3A352C;
-  --theme-tip-title: #D9B36A;
-  --theme-tip-text: #B8AE9E;
-  --theme-restore-bg: #2A2620;
-  --theme-restore-text: #8FCB9B;
+  --paper: #0F1114;
+  --paper-deep: #181B20;
+  --ink: #F2F4F1;
+  --ink-soft: #B9BFC7;
+  --brand-deep: #7BD88F;
+  --brand-leaf: #7BD88F;
+  --shu: #FF9A8A;
+  --kin: #F5C518;
+  --ai: #B9BFC7;
+  --kincha: #E8C46A;
+  --clay: #FF9A8A;
+  --line: #2A2E36;
+  --background: #0F1114;
+  --foreground: #F2F4F1;
+  --card: #15181D;
+  --card-foreground: #F2F4F1;
+  --popover: #15181D;
+  --popover-foreground: #F2F4F1;
+  --primary: #7BD88F;
+  --primary-foreground: #0F1114;
+  --secondary: #181B20;
+  --secondary-foreground: #F2F4F1;
+  --muted: #181B20;
+  --muted-foreground: #B9BFC7;
+  --accent: #181B20;
+  --accent-foreground: #F2F4F1;
+  --destructive: #FF9A8A;
+  --border: #2A2E36;
+  --input: #2A2E36;
+  --ring: #7BD88F;
+  --chart-1: #7BD88F;
+  --chart-2: #E8C46A;
+  --chart-3: #FF9A8A;
+  --chart-4: #B9BFC7;
+  --chart-5: #FF9A8A;
+  --sidebar: #15181D;
+  --sidebar-foreground: #F2F4F1;
+  --sidebar-primary: #7BD88F;
+  --sidebar-primary-foreground: #0F1114;
+  --sidebar-accent: #181B20;
+  --sidebar-accent-foreground: #F2F4F1;
+  --sidebar-border: #2A2E36;
+  --sidebar-ring: #7BD88F;
+  --theme-completed-bg: rgb(123 216 143 / 0.10);
+  --theme-completed-border: rgb(123 216 143 / 0.4);
+  --theme-tip-bg: #181B20;
+  --theme-tip-border: #2A2E36;
+  --theme-tip-title: #E8C46A;
+  --theme-tip-text: #B9BFC7;
+  --theme-restore-bg: #181B20;
+  --theme-restore-text: #7BD88F;
 }
 
 @layer base {
@@ -241,8 +238,8 @@
   }
   h1, h2 {
     font-family: var(--font-heading);
-    font-weight: 600;
-    line-height: 1.35;
+    font-weight: 800;
+    line-height: 1.25;
     /* No negative tracking on CJK headings: square glyphs crowd together. */
     letter-spacing: 0;
     /* Avoid mid-word breaks in Japanese headings (e.g. 目/安). */
@@ -291,40 +288,24 @@
 @keyframes check-pop { 0% { transform: scale(.6); } 60% { transform: scale(1.15); } 100% { transform: scale(1); } }
 .check-pop { animation: check-pop .25s ease; }
 
-/* Editorial utilities (v1.20 de-AI redesign) */
-.eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted-foreground); }
-
-/* Magazine skeleton (Issue #4 batch 2, B cover + A accents).
-   Swiss/editorial: flat colour blocks, 1px hairlines, no shadows,
-   square corners. Parameters extracted from design-directions/b-magazine. */
 html, body { overflow-x: clip; }
 /* Full-bleed breakout from the narrow reading column (home cover). */
 .magazine-wide { width: 100vw; margin-left: calc(50% - 50vw); }
-/* Vertical decorative strip (aria-hidden; never carries key info). */
-.vert-strip { writing-mode: vertical-rl; text-orientation: mixed; letter-spacing: 0.5em; }
-:lang(en) .vert-strip { letter-spacing: 0.18em; }
-/* Highlighter stroke under the cover title's marked phrase (A accent). */
-.marker { box-shadow: inset 0 -0.24em 0 var(--kin); }
-.dark .marker { box-shadow: inset 0 -0.24em 0 rgb(227 185 62 / 0.55); }
-/* Barcode strip on the deadline block (B cover). */
-.barcode {
-  height: 44px;
-  background: repeating-linear-gradient(90deg, currentColor 0 3px, transparent 3px 7px, currentColor 7px 8px, transparent 8px 14px);
+/* Vertical handbook strip (aria-hidden; never carries key info). */
+.vert-strip { writing-mode: vertical-rl; text-orientation: mixed; letter-spacing: 0.34em; }
+:lang(en) .vert-strip { letter-spacing: 0.14em; }
+/* Form-paper grid (申請書の欄): hairline cells behind the home hero only.
+   One orchestrated entrance: the deadline numerals rise once on load. */
+.form-grid {
+  background-image:
+    linear-gradient(to right, var(--line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--line) 1px, transparent 1px);
+  background-size: 56px 56px;
 }
-/* Washi tape (A accent, quota: at most two per page). */
-.tape {
-  position: absolute; width: 132px; height: 30px; pointer-events: none;
-  background: rgb(242 201 76 / 0.72);
-  clip-path: polygon(2% 0, 98% 6%, 100% 92%, 0 100%);
-}
-/* Vermillion deadline stamp (A accent, one per page). */
-.stamp {
-  place-items: center; text-align: center;
-  width: 84px; height: 84px; border: 3px solid var(--shu-solid); border-radius: 50%;
-  color: var(--shu-solid); font-weight: 900; line-height: 1.3;
-  transform: rotate(-12deg); opacity: 0.92;
-}
-.dark .stamp { border-color: var(--shu); color: var(--shu); }
+@keyframes rise-once { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+.rise-once { animation: rise-once 0.55s ease both; }
+.rise-once-2 { animation: rise-once 0.55s ease 0.12s both; }
+.rise-once-3 { animation: rise-once 0.55s ease 0.24s both; }
 /* Restrained micro-interaction: slight lift, no shadow. */
 .lift { transition: transform 0.18s ease, border-color 0.18s ease, background-color 0.18s ease; }
 .lift:hover { transform: translateY(-2px); }

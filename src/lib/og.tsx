@@ -10,9 +10,9 @@ const FONT_FAMILY: Record<Exclude<OgLang, 'en'>, string> = {
 };
 
 const BADGE: Record<OgLang, string> = {
-  ja: '登録不要・無料チェックリスト',
-  zh: '无需注册・免费清单',
-  en: 'Free checklists, no sign-up',
+  ja: '日本での出産手続きチェックリスト',
+  zh: '日本孕产手续清单',
+  en: 'Japan pregnancy paperwork',
 };
 
 /**
@@ -51,7 +51,7 @@ export async function makeOgImage(title: string, subtitle: string, lang: OgLang 
     lang === 'en' ? null : await loadCjkFont(lang, `${title}${subtitle}${badge}Sprout`);
   const useFallback = lang !== 'en' && !font;
   const shownTitle = useFallback ? 'Sprout' : title;
-  const shownSubtitle = useFallback ? 'Pregnancy & baby checklists - no sign-up' : subtitle;
+  const shownSubtitle = useFallback ? 'Pregnancy and baby paperwork in Japan' : subtitle;
   const shownBadge = useFallback ? BADGE.en : badge;
   const fontFamily = font && lang !== 'en' ? FONT_FAMILY[lang] : 'sans-serif';
   // Long localized titles (en/zh topic labels) shrink to stay inside the card.
@@ -66,16 +66,18 @@ export async function makeOgImage(title: string, subtitle: string, lang: OgLang 
           display: 'flex',
           flexDirection: 'column',
           justifyContent: 'center',
-          padding: '72px',
-          background: 'linear-gradient(135deg, #eef7ea 0%, #d9edd2 55%, #bfe3b4 100%)',
+          padding: '64px 72px',
+          background: '#FFFFFF',
+          borderTop: '18px solid #0B5A30',
+          borderBottom: '6px solid #14161A',
           fontFamily,
         }}
       >
-        <div style={{ display: 'flex', alignItems: 'center', gap: 16, fontSize: 40, fontWeight: 700, color: '#2f6b2a' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 16, fontSize: 40, fontWeight: 700, color: '#14161A' }}>
           <svg width="52" height="52" viewBox="0 0 100 100">
-            <path d="M50 54 C50 40 41 29 25 27 C25 43 34 54 50 54 Z" fill="#57a639" />
-            <path d="M50 48 C50 32 59 20 76 18 C76 35 66 48 50 48 Z" fill="#2f7d32" />
-            <path d="M50 86 L50 52" stroke="#2f7d32" strokeWidth="7" strokeLinecap="round" fill="none" />
+            <path d="M50 54 C50 40 41 29 25 27 C25 43 34 54 50 54 Z" fill="#12703C" />
+            <path d="M50 48 C50 32 59 20 76 18 C76 35 66 48 50 48 Z" fill="#0B5A30" />
+            <path d="M50 86 L50 52" stroke="#0B5A30" strokeWidth="7" strokeLinecap="round" fill="none" />
           </svg>
           Sprout
         </div>
@@ -86,12 +88,12 @@ export async function makeOgImage(title: string, subtitle: string, lang: OgLang 
             fontSize: titleSize,
             fontWeight: 700,
             lineHeight: 1.25,
-            color: '#1c3319',
+            color: '#14161A',
           }}
         >
           {shownTitle}
         </div>
-        <div style={{ display: 'flex', marginTop: 28, fontSize: 38, color: '#46603f' }}>
+        <div style={{ display: 'flex', marginTop: 28, fontSize: 38, color: '#454B52' }}>
           {shownSubtitle}
         </div>
         <div
@@ -100,8 +102,8 @@ export async function makeOgImage(title: string, subtitle: string, lang: OgLang 
             marginTop: 48,
             fontSize: 30,
             color: '#ffffff',
-            background: '#3d8b37',
-            borderRadius: 999,
+            background: '#0B5A30',
+            borderRadius: 0,
             padding: '12px 28px',
             alignSelf: 'flex-start',
           }}
@@ -141,7 +143,7 @@ export async function makeShareCardImage(title: string, lines: string[], lang: O
       : await loadCjkFont(lang, `${title}${lines.join('')}${footer}Sprout`);
   const useFallback = lang !== 'en' && !font;
   const shownTitle = useFallback ? 'Sprout checklist' : title;
-  const shownLines = useFallback ? ['Pregnancy & baby checklists', 'No sign-up'] : lines;
+  const shownLines = useFallback ? ['Pregnancy paperwork in Japan', 'Sorted by month'] : lines;
   const shownFooter = useFallback ? SHARE_FOOTER.en : footer;
   const fontFamily = font && lang !== 'en' ? FONT_FAMILY[lang] : 'sans-serif';
   const titleSize = shownTitle.length > 30 ? 58 : shownTitle.length > 18 ? 68 : 80;
@@ -155,15 +157,17 @@ export async function makeShareCardImage(title: string, lines: string[], lang: O
           display: 'flex',
           flexDirection: 'column',
           padding: '84px 76px',
-          background: 'linear-gradient(160deg, #eef7ea 0%, #d9edd2 55%, #bfe3b4 100%)',
+          background: '#FFFFFF',
+          borderTop: '22px solid #0B5A30',
+          borderBottom: '8px solid #14161A',
           fontFamily,
         }}
       >
-        <div style={{ display: 'flex', alignItems: 'center', gap: 16, fontSize: 42, fontWeight: 700, color: '#2f6b2a' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 16, fontSize: 42, fontWeight: 700, color: '#14161A' }}>
           <svg width="54" height="54" viewBox="0 0 100 100">
-            <path d="M50 54 C50 40 41 29 25 27 C25 43 34 54 50 54 Z" fill="#57a639" />
-            <path d="M50 48 C50 32 59 20 76 18 C76 35 66 48 50 48 Z" fill="#2f7d32" />
-            <path d="M50 86 L50 52" stroke="#2f7d32" strokeWidth="7" strokeLinecap="round" fill="none" />
+            <path d="M50 54 C50 40 41 29 25 27 C25 43 34 54 50 54 Z" fill="#12703C" />
+            <path d="M50 48 C50 32 59 20 76 18 C76 35 66 48 50 48 Z" fill="#0B5A30" />
+            <path d="M50 86 L50 52" stroke="#0B5A30" strokeWidth="7" strokeLinecap="round" fill="none" />
           </svg>
           Sprout
         </div>
@@ -174,7 +178,7 @@ export async function makeShareCardImage(title: string, lines: string[], lang: O
             fontSize: titleSize,
             fontWeight: 700,
             lineHeight: 1.3,
-            color: '#1c3319',
+            color: '#14161A',
           }}
         >
           {shownTitle}
@@ -188,18 +192,18 @@ export async function makeShareCardImage(title: string, lines: string[], lang: O
                   width: 34,
                   height: 34,
                   marginTop: 10,
-                  border: '4px solid #3d8b37',
-                  borderRadius: 9,
+                  border: '5px solid #0B5A30',
+                  borderRadius: 0,
                   flexShrink: 0,
                 }}
               />
-              <div style={{ display: 'flex', fontSize: 42, lineHeight: 1.45, color: '#243d20' }}>
+              <div style={{ display: 'flex', fontSize: 42, lineHeight: 1.45, color: '#14161A' }}>
                 {line}
               </div>
             </div>
           ))}
         </div>
-        <div style={{ display: 'flex', marginTop: 'auto', fontSize: 30, color: '#46603f' }}>
+        <div style={{ display: 'flex', marginTop: 'auto', fontSize: 30, color: '#454B52' }}>
           {shownFooter}
         </div>
       </div>

@@ -4,7 +4,7 @@ test.describe('内容ホーム（content-first）', () => {
   test('登録不要の内容ホームが表示される', async ({ page }) => {
     await page.goto('/');
     await expect(page).toHaveURL(/\/ja$/);
-    await expect(page.locator('h1')).toContainText('この一冊');
+    await expect(page.locator('h1')).toContainText('月ごとに並べてあります');
     await expect(page.getByText(/181項目/).first()).toBeVisible();
     await expect(page.locator('header a[href="/login"]')).toHaveCount(0);
   });

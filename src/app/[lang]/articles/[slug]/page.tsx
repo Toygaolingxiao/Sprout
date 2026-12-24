@@ -111,7 +111,7 @@ export default async function ArticlePage({ params }: Props) {
 
         {copy.sources.length > 0 && (
           <section className="mt-10">
-            <h2 className="border-b border-border pb-2 text-[13px] uppercase tracking-wider text-muted-foreground">
+            <h2 className="border-t-2 border-foreground pt-4 text-xl font-black">
               {t(locale, 'content.articleSources')}
             </h2>
             <ul className="mt-3 space-y-1.5 text-[13px] leading-relaxed text-muted-foreground">
@@ -147,7 +147,7 @@ export default async function ArticlePage({ params }: Props) {
 
       {moreArticles.length > 0 && (
         <nav aria-label={t(locale, 'content.moreArticles')} className="mt-10">
-          <h2 className="border-b border-border pb-2 text-[13px] uppercase tracking-wider text-muted-foreground">
+          <h2 className="border-t-2 border-foreground pt-4 text-xl font-black">
             {t(locale, 'content.moreArticles')}
           </h2>
           <ArticleRows lang={locale} articles={moreArticles} />

@@ -6,13 +6,13 @@ import { useTranslation } from '@/lib/i18n/context';
 import { LanguageSwitcher } from '@/components/settings/language-switcher';
 
 /**
- * Magazine skeleton (Issue #4 batch 2): ink top strip, Sprout. masthead
- * with issue block on the home cover, compact masthead elsewhere, and a
- * sticky hairline nav row with text-link language switching.
+ * Form-paper masthead: big Sprout wordmark on the home page with a plain
+ * category line beside it, compact wordmark elsewhere. Sticky nav row with
+ * the always-visible language switcher (日本語 / 中文 / English).
  */
 export function Header() {
   const pathname = usePathname();
-  const { locale, t, lp } = useTranslation();
+  const { t, lp } = useTranslation();
   const isHome = pathname === lp('/');
 
   const NAV = [
@@ -23,43 +23,26 @@ export function Header() {
     { href: '/settings', label: t('nav.settings'), danger: false, hideMobile: true },
   ];
 
-  const now = new Date();
-  const issueDate =
-    locale === 'en'
-      ? `${now.toLocaleDateString('en-US', { month: 'long', year: 'numeric' })} issue`
-      : `${now.getFullYear()}年${now.getMonth() + 1}月号`;
-
   return (
     <>
       <header>
-        <div className="bg-[var(--ink-solid)] text-[var(--paper-solid)]">
-          <div className="mx-auto flex w-full max-w-6xl items-baseline justify-between gap-4 px-4 py-2 text-[11px] tracking-[0.22em] sm:px-6 sm:text-xs">
-            <span className="truncate">{t('content.coverTopLeft')}</span>
-            <span className="hidden shrink-0 sm:block">{t('content.coverTopRight')}</span>
-          </div>
-        </div>
-
         {isHome && (
-          <div className="mx-auto flex w-full max-w-6xl items-end justify-between gap-4 px-4 pb-4 pt-6 sm:px-6 sm:pt-8">
+          <div className="mx-auto flex w-full max-w-6xl flex-wrap items-end justify-between gap-x-6 gap-y-2 px-4 pb-5 pt-7 sm:px-6 sm:pt-10">
             <Link
               href={lp('/')}
               aria-label="Sprout"
-              className="font-heading text-[52px] font-black leading-[0.95] tracking-[-0.02em] sm:text-[76px]"
+              className="font-heading text-[64px] font-black leading-[0.9] tracking-[-0.03em] sm:text-[104px]"
             >
               Sprout<span className="text-[var(--brand-deep)]">.</span>
             </Link>
-            <div className="shrink-0 pb-1 text-right text-[13px] leading-[1.9]">
-              <span className="inline-block bg-[var(--shu-solid)] px-2.5 py-0.5 font-bold text-[var(--paper-solid)]">
-                {t('content.issueSpecial')}
-              </span>
-              <span className="num mt-1 block">{issueDate}</span>
-              <span className="block text-muted-foreground">{t('content.issueRange')}</span>
-            </div>
+            <p className="pb-2 text-left sm:max-w-[24ch] sm:text-right text-sm font-bold leading-snug text-muted-foreground sm:text-base">
+              {t('content.coverTopLeft')}
+            </p>
           </div>
         )}
       </header>
 
-      <div className="sticky top-0 z-50 border-y border-foreground/70 bg-background">
+      <div className="sticky top-0 z-50 border-y-2 border-foreground bg-background">
         <div className="mx-auto flex w-full max-w-6xl items-center gap-2 px-4 sm:gap-4 sm:px-6">
           {!isHome && (
             <Link
@@ -85,7 +68,7 @@ export function Header() {
                     item.danger
                       ? 'text-[var(--shu)] hover:underline hover:underline-offset-4'
                       : isActive
-                        ? 'text-foreground underline decoration-[var(--kin)] decoration-[3px] underline-offset-4'
+                        ? 'text-foreground underline decoration-[var(--brand-deep)] decoration-[3px] underline-offset-4'
                         : 'text-foreground/80 hover:text-foreground hover:underline hover:underline-offset-4'
                   }`}
                 >

@@ -39,7 +39,7 @@ export function ProgressOverview({ items, compact = false }: { items: ProgressIt
           return (
             <div key={cat.id} className="flex items-center gap-2 text-xs">
               <span className="flex w-16 items-center justify-end gap-1 truncate text-right font-medium">
-                <span aria-hidden className="size-2 flex-shrink-0 rounded-full" style={{ backgroundColor: cat.color }} />
+                <span aria-hidden className="size-2 flex-shrink-0 " style={{ backgroundColor: cat.color }} />
                 {t(`category.${cat.id}` as TranslationKey)}
               </span>
               <Progress value={catPct} className="h-1.5 flex-1" />

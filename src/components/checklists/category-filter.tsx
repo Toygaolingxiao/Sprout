@@ -44,7 +44,7 @@ export function CategoryFilter({ value, onChange }: CategoryFilterProps) {
           }
           onClick={() => onChange(cat.id)}
         >
-          <span aria-hidden className="mr-1.5 size-2 rounded-full" style={{ backgroundColor: value === cat.id ? '#fff' : cat.color }} />
+          <span aria-hidden className="mr-1.5 size-2 " style={{ backgroundColor: value === cat.id ? '#fff' : cat.color }} />
           {t(`category.${cat.id}` as TranslationKey)}
         </Badge>
       ))}

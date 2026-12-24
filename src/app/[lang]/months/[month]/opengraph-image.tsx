@@ -19,7 +19,7 @@ export default async function Image({ params }: { params: Promise<{ lang: string
   const label = t(locale, `month.${def.slug}` as TranslationKey);
   if (locale === 'ja') return makeOgImage(`${def.labelJa}にやること`, `${def.weeksJa}・${count}項目チェックリスト`, 'ja');
   if (locale === 'zh') return makeOgImage(`${label}要做的事`, `${def.weeksZh}・${count}项清单`, 'zh');
-  return makeOgImage(`${label}: what to do`, `${def.weeksEn} - ${count} items, no sign-up`, 'en');
+  return makeOgImage(`${label}: what to do`, `${def.weeksEn} - ${count} items`, 'en');
 }
 
 export const dynamicParams = false;

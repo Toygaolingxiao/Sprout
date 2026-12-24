@@ -17,29 +17,24 @@ import { ArrowRight, ArrowUpRight, CalendarDays, TriangleAlert } from 'lucide-re
 import type { TranslationKey } from '@/lib/i18n';
 
 /**
- * Magazine cover home (Issue #4 batch 2): B-magazine skeleton with A-techo
- * accents (one stamp, at most two washi tapes, highlighter on the title).
- * Swiss/editorial rules: flat colour blocks, 1px hairlines, no shadows,
- * square corners, alternating section layouts, tabular numerals.
+ * Home as a city-office form: white paper with hairline cells, a vertical
+ * 母子健康手帳 strip, one plain headline, and the three post-birth deadline
+ * numerals set large enough to be the picture. Green is the only accent;
+ * vermillion appears only on deadlines and danger.
  */
 
 function SectionHead({
-  index,
   title,
   href,
   linkLabel,
 }: {
-  index: string;
   title: string;
   href?: string;
   linkLabel?: string;
 }) {
   return (
-    <div className="flex flex-wrap items-end justify-between gap-x-4 gap-y-1 border-t border-foreground pt-5">
-      <div className="flex items-baseline gap-4">
-        <span className="num text-sm font-black tracking-[0.3em] text-[var(--shu)]">{index}</span>
-        <h2 className="text-[32px] font-black leading-none sm:text-[44px]">{title}</h2>
-      </div>
+    <div className="flex flex-wrap items-end justify-between gap-x-4 gap-y-1 border-t-[6px] border-foreground pt-5">
+      <h2 className="text-[34px] font-black leading-none sm:text-[48px]">{title}</h2>
       {href && linkLabel && (
         <Link
           href={href}
@@ -59,7 +54,6 @@ function todayLocal(): string {
 }
 
 const FEATURED_TOPIC_SLUGS = ['postpartum-deadlines', 'childbirth-cost', 'omutsu-teikibin-tokyo'] as const;
-const FEATURED_RULES = ['border-[var(--shu-solid)]', 'border-foreground', 'border-[var(--brand-solid)]'] as const;
 
 export function HomeContent({
   total,
@@ -96,33 +90,26 @@ export function HomeContent({
   return (
     <div className="magazine-wide">
       {/* ── Cover: vertical strip / headline / deadline block (≈6:4) ── */}
-      <section className="border-b border-foreground/70">
-        <div className="mx-auto grid w-full max-w-6xl grid-cols-[44px_minmax(0,1fr)] sm:grid-cols-[56px_minmax(0,1fr)] lg:grid-cols-[64px_minmax(0,1fr)_360px]">
-          <div aria-hidden="true" className="flex items-center justify-center bg-[var(--kin)] py-10 text-[#2B2620]">
+      <section className="border-b-2 border-foreground">
+        <div className="mx-auto grid w-full max-w-6xl grid-cols-[44px_minmax(0,1fr)] sm:grid-cols-[60px_minmax(0,1fr)] lg:grid-cols-[72px_minmax(0,1fr)_380px]">
+          <div aria-hidden="true" className="flex items-start justify-center border-r border-border bg-[var(--brand-solid)] py-10 text-[var(--paper-solid)]">
             <span className="vert-strip font-heading text-lg font-black sm:text-2xl">{t('content.vertStrip')}</span>
           </div>
 
-          <div className="relative px-5 py-10 sm:px-10 sm:py-14">
-            <span aria-hidden="true" className="tape left-8 top-4 -rotate-[4deg]" />
-            <p className="mt-4 text-[13px] font-black tracking-[0.32em] text-[var(--shu)]">
-              {t('content.coverKicker')}
-            </p>
+          <div className="form-grid relative px-5 py-12 sm:px-10 sm:py-16">
             <h1
-              className={`mt-5 font-heading font-black ${
+              className={`font-heading font-black ${
                 locale === 'en'
-                  ? 'text-[clamp(34px,4.6vw,62px)] leading-[1.08]'
-                  : 'text-[clamp(38px,6.2vw,84px)] leading-[1.16]'
+                  ? 'text-[clamp(38px,5vw,68px)] leading-[1.05]'
+                  : 'text-[clamp(36px,5vw,68px)] leading-[1.18]'
               }`}
             >
-              {t('content.coverTitlePre').split('|').map((part, i, arr) => (
+              {t('content.coverTitle').split('|').map((part, i, arr) => (
                 <span key={i}>
                   {part}
                   {i < arr.length - 1 && <br />}
                 </span>
               ))}
-              {locale !== 'en' && <br />}
-              <span className="marker whitespace-nowrap text-[var(--brand-deep)]">{t('content.coverTitleMark')}</span>
-              {t('content.coverTitlePost')}
             </h1>
             <p className="mt-7 max-w-[62ch] text-[17px] leading-[1.95] text-foreground/85">
               {t('content.coverLead', { n: total })}
@@ -132,7 +119,7 @@ export function HomeContent({
               {local.dueDate && currentSlug ? (
                 <Link
                   href={lp(`/months/${currentSlug}`)}
-                  className="inline-flex min-h-[52px] items-center gap-2 bg-[var(--ink-solid)] px-7 font-black text-[var(--paper-solid)] transition-colors hover:bg-[var(--brand-solid)] dark:bg-[var(--paper-solid)] dark:text-[#211D18] dark:hover:bg-[var(--kin)]"
+                  className="inline-flex min-h-[52px] items-center gap-2 bg-[var(--ink-solid)] px-7 font-black text-[var(--paper-solid)] transition-colors hover:bg-[var(--brand-solid)] dark:bg-[var(--paper-solid)] dark:text-[#211D18] dark:hover:bg-[#7BD88F]"
                 >
                   {t('content.currentMonth')}：{t(`month.${currentSlug}` as TranslationKey)}
                   <ArrowRight size={16} aria-hidden="true" />
@@ -140,7 +127,7 @@ export function HomeContent({
               ) : (
                 <Link
                   href={lp('/months')}
-                  className="inline-flex min-h-[52px] items-center gap-2 bg-[var(--ink-solid)] px-7 font-black text-[var(--paper-solid)] transition-colors hover:bg-[var(--brand-solid)] dark:bg-[var(--paper-solid)] dark:text-[#211D18] dark:hover:bg-[var(--kin)]"
+                  className="inline-flex min-h-[52px] items-center gap-2 bg-[var(--ink-solid)] px-7 font-black text-[var(--paper-solid)] transition-colors hover:bg-[var(--brand-solid)] dark:bg-[var(--paper-solid)] dark:text-[#211D18] dark:hover:bg-[#7BD88F]"
                 >
                   {t('content.coverCtaMonths')}
                   <ArrowRight size={16} aria-hidden="true" />
@@ -148,7 +135,7 @@ export function HomeContent({
               )}
               <Link
                 href={lp('/topics/postpartum-deadlines')}
-                className="inline-flex min-h-[52px] items-center border-2 border-foreground px-6 font-black transition-colors hover:bg-[var(--kin)] hover:text-[#2B2620]"
+                className="inline-flex min-h-[52px] items-center border-2 border-foreground bg-background px-6 font-black transition-colors hover:bg-[var(--paper-deep)]"
               >
                 {t('content.coverCtaDeadlines')}
               </Link>
@@ -180,38 +167,28 @@ export function HomeContent({
               </div>
             )}
 
-            <span aria-hidden="true" className="stamp absolute bottom-8 right-8 hidden text-[15px] xl:grid">
-              <span>
-                {t('content.stampLine1')}
-                <br />
-                {t('content.stampLine2')}
-              </span>
-            </span>
           </div>
 
-          <aside className="relative col-span-2 bg-[var(--brand-solid)] px-6 py-9 text-[var(--paper-solid)] sm:px-9 lg:col-span-1 lg:py-11">
-            <h2 className="text-sm font-black tracking-[0.32em] text-[var(--kin)]">
-              {t('content.deadlineBlockTitle')}
-            </h2>
-            <div className="mt-2">
-              {deadlines.map((d) => (
+          <aside className="relative col-span-2 bg-[var(--ink-solid)] px-6 py-9 text-[var(--paper-solid)] sm:px-9 lg:col-span-1 lg:py-11">
+            <h2 className="text-lg font-black leading-snug">{t('content.deadlineBlockTitle')}</h2>
+            <div className="mt-3">
+              {deadlines.map((d, i) => (
                 <Link
                   key={d.n}
                   href={lp('/topics/postpartum-deadlines')}
-                  className="group flex items-baseline gap-3 border-b border-[var(--paper-solid)]/25 py-2"
+                  className={`group flex items-baseline gap-3 border-b border-[var(--paper-solid)]/25 py-1 ${i === 0 ? 'rise-once' : i === 1 ? 'rise-once-2' : 'rise-once-3'}`}
                 >
-                  <span className="num text-[72px] font-black leading-none tracking-tight sm:text-[92px]">
+                  <span className="num text-[84px] font-black leading-none tracking-tight sm:text-[112px]">
                     {d.n}
-                    <small className="ml-1 text-xl font-black">{t('content.dayUnit')}</small>
+                    <small className="ml-1 text-2xl font-black text-[#FF9A8A]">{t('content.dayUnit')}</small>
                   </span>
-                  <span className="ml-auto text-right font-bold leading-snug group-hover:underline group-hover:underline-offset-4">
+                  <span className="ml-auto text-right text-lg font-bold leading-snug group-hover:underline group-hover:underline-offset-4">
                     {d.label}
                   </span>
                 </Link>
               ))}
             </div>
-            <p className="mt-5 text-sm leading-[1.9] text-[#DCEAD9]">{t('content.deadlineBlockNote')}</p>
-            <div aria-hidden="true" className="barcode mt-7 text-[var(--paper-solid)]/90" />
+            <p className="mt-5 text-sm leading-[1.9] text-[var(--paper-solid)]/75">{t('content.deadlineBlockNote')}</p>
           </aside>
         </div>
       </section>
@@ -224,7 +201,7 @@ export function HomeContent({
             {t('topic.danger-signs')}
           </span>
           <span className="text-right text-[13px] font-bold leading-snug group-hover:underline group-hover:underline-offset-4 sm:text-base">
-            {t('content.dangerStrip')} →
+            {t('content.dangerStrip')}
           </span>
         </span>
       </Link>
@@ -239,9 +216,7 @@ export function HomeContent({
             {nextDeadline && (
               <section className="lg:col-span-5" aria-label={t('content.nextHardDeadline')}>
                 <div className="border border-foreground/60 p-6">
-                  <p className="text-[12px] font-black tracking-[0.28em] text-[var(--shu)]">
-                    {t('content.nextHardDeadline')}
-                  </p>
+                  <p className="text-sm font-black text-[var(--shu)]">{t('content.nextHardDeadline')}</p>
                   <p className="mt-3 font-heading text-[24px] font-black leading-snug">
                     {nextItem ? (
                       <Link
@@ -291,7 +266,7 @@ export function HomeContent({
 
         {/* ── Stages: four-cell strong grid, unequal columns ── */}
         <section className="mt-20 sm:mt-28">
-          <SectionHead index="01" title={t('content.stagesMagTitle')} href={lp('/checklists')} linkLabel={t('content.stageListTitle')} />
+          <SectionHead title={t('content.stagesMagTitle')} href={lp('/checklists')} linkLabel={t('content.stageListTitle')} />
           <ol className="mt-8 grid gap-px border border-foreground/60 bg-foreground/25 sm:grid-cols-2 lg:grid-cols-[1.15fr_1fr_1fr_0.95fr]">
             {STAGES.map((stage, i) => {
               const items = stageIds[stage.id] ?? [];
@@ -299,33 +274,22 @@ export function HomeContent({
               const pct = items.length > 0 ? Math.round((stageDone / items.length) * 100) : 0;
               const dark = i === STAGES.length - 1;
               return (
-                <li key={stage.id} className={dark ? 'bg-[var(--ink-solid)] text-[var(--paper-solid)]' : i === 0 ? 'bg-[var(--paper-deep)]' : 'bg-background'}>
+                <li key={stage.id} className={dark ? 'bg-[var(--ink-solid)] text-[var(--paper-solid)]' : i === 0 ? 'bg-[var(--brand-solid)] text-[var(--paper-solid)]' : 'bg-background'}>
                   <Link href={lp(`/checklists/${stage.id}`)} className="lift group flex h-full flex-col p-6 sm:min-h-[248px] sm:p-7">
-                    <span
-                      className={`num text-[13px] font-black tracking-[0.3em] ${
-                        stage.id === 'postpartum'
-                          ? 'text-[var(--shu)]'
-                          : dark
-                            ? 'text-[var(--kin)]'
-                            : 'text-[var(--brand-deep)]'
-                      }`}
-                    >
-                      {String(i + 1).padStart(2, '0')}
-                    </span>
-                    <span className="mt-3 font-heading text-[34px] font-black leading-tight group-hover:underline group-hover:underline-offset-4">
+                    <span className="font-heading text-[38px] font-black leading-tight group-hover:underline group-hover:underline-offset-4">
                       {t(`stage.${stage.id}` as TranslationKey)}
                     </span>
-                    <span className={`mt-3 text-sm leading-[1.85] ${dark ? 'text-[var(--paper-solid)]/75' : 'text-muted-foreground'}`}>
+                    <span className={`mt-3 text-sm leading-[1.85] ${dark || i === 0 ? 'text-[var(--paper-solid)]/80' : 'text-muted-foreground'}`}>
                       {t(`stage.${stage.id}.period` as TranslationKey)}
                     </span>
                     <span className="mt-auto pt-6">
-                      <span className={`block h-px w-full ${dark ? 'bg-[var(--paper-solid)]/30' : 'bg-border'}`} aria-hidden="true">
+                      <span className={`block h-px w-full ${dark || i === 0 ? 'bg-[var(--paper-solid)]/30' : 'bg-border'}`} aria-hidden="true">
                         <span
-                          className="block h-[3px] -translate-y-px bg-[var(--brand-leaf)] transition-all duration-500"
+                          className={`block h-[3px] -translate-y-px transition-all duration-500 ${i === 0 ? 'bg-[var(--paper-solid)]' : 'bg-[var(--brand-leaf)]'}`}
                           style={{ width: `${pct}%` }}
                         />
                       </span>
-                      <span className={`num mt-3 flex items-baseline justify-between text-xs ${dark ? 'text-[var(--paper-solid)]/75' : 'text-muted-foreground'}`}>
+                      <span className={`num mt-3 flex items-baseline justify-between text-xs ${dark || i === 0 ? 'text-[var(--paper-solid)]/80' : 'text-muted-foreground'}`}>
                         <span>{t('content.itemsCount', { n: items.length })}</span>
                         <span className="font-black">
                           {stageDone}/{items.length}
@@ -342,11 +306,8 @@ export function HomeContent({
         {/* ── Months: left anchor head, right two-column index ── */}
         <section className="mt-20 grid gap-8 sm:mt-28 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-4">
-            <div className="border-t border-foreground pt-5 lg:sticky lg:top-20">
-              <div className="flex items-baseline gap-4">
-                <span className="num text-sm font-black tracking-[0.3em] text-[var(--shu)]">02</span>
-                <h2 className="text-[32px] font-black leading-none sm:text-[44px]">{t('content.monthsTitle')}</h2>
-              </div>
+            <div className="border-t-[6px] border-foreground pt-5 lg:sticky lg:top-20">
+              <h2 className="text-[34px] font-black leading-none sm:text-[48px]">{t('content.monthsTitle')}</h2>
               <p className="mt-4 max-w-[42ch] text-sm leading-[1.9] text-muted-foreground">{t('content.monthsDesc')}</p>
               <Link
                 href={lp('/months')}
@@ -365,17 +326,17 @@ export function HomeContent({
                   <Link href={lp(`/months/${month.slug}`)} className="group flex min-h-11 items-baseline gap-3 py-3">
                     <span
                       aria-hidden="true"
-                      className={`size-2 shrink-0 translate-y-[-1px] ${isCurrent ? 'bg-[var(--shu-solid)]' : 'bg-border'}`}
+                      className={`size-2.5 shrink-0 translate-y-[-1px] ${isCurrent ? 'bg-[var(--brand-solid)]' : 'bg-border'}`}
                     />
                     <span
                       className={`font-heading text-lg leading-snug group-hover:underline group-hover:underline-offset-4 ${
-                        isCurrent ? 'font-black text-[var(--shu)]' : 'font-bold'
+                        isCurrent ? 'font-black text-[var(--brand-deep)]' : 'font-bold'
                       }`}
                     >
                       {t(`month.${month.slug}` as TranslationKey)}
                     </span>
                     {isCurrent && (
-                      <span className="shrink-0 text-[11px] font-black tracking-wider text-[var(--shu)]">
+                      <span className="shrink-0 bg-[var(--brand-solid)] px-1.5 py-0.5 text-[11px] font-black text-[var(--paper-solid)]">
                         {t('content.currentMonth')}
                       </span>
                     )}
@@ -392,13 +353,13 @@ export function HomeContent({
 
         {/* ── Topics: featured three + index ── */}
         <section id="topics" className="mt-20 scroll-mt-20 sm:mt-28">
-          <SectionHead index="03" title={t('content.topicsMagTitle')} />
+          <SectionHead title={t('content.topicsMagTitle')} />
           <div className="mt-8 grid gap-10 md:grid-cols-3 md:gap-8">
-            {featuredTopics.map((topic, i) => (
+            {featuredTopics.map((topic) => (
               <Link
                 key={topic.slug}
                 href={lp(`/topics/${topic.slug}`)}
-                className={`lift group block border-t-[3px] pt-5 ${FEATURED_RULES[i % FEATURED_RULES.length]}`}
+                className="lift group block border-t-[6px] border-foreground pt-5"
               >
                 <span className="block font-heading text-[24px] font-black leading-[1.45] group-hover:underline group-hover:underline-offset-4">
                   {t(`topic.${topic.slug}` as TranslationKey)}
@@ -412,16 +373,11 @@ export function HomeContent({
               </Link>
             ))}
           </div>
-          <h3 className="mt-14 text-[12px] font-black tracking-[0.28em] text-muted-foreground">
-            {t('content.topicsIndexTitle')}
-          </h3>
+          <h3 className="mt-14 text-xl font-black">{t('content.topicsIndexTitle')}</h3>
           <ol className="mt-3 grid gap-x-12 border-t border-foreground/60 sm:grid-cols-2 lg:grid-cols-3">
-            {indexTopics.map((topic, i) => (
+            {indexTopics.map((topic) => (
               <li key={topic.slug} className="border-b border-border">
                 <Link href={lp(`/topics/${topic.slug}`)} className="group flex min-h-11 items-baseline gap-3 py-3">
-                  <span className="num shrink-0 text-xs font-black text-muted-foreground">
-                    {String(i + 1).padStart(2, '0')}
-                  </span>
                   <span className="min-w-0 text-[15px] font-bold leading-snug group-hover:underline group-hover:underline-offset-4">
                     {t(`topic.${topic.slug}` as TranslationKey)}
                   </span>
@@ -437,11 +393,10 @@ export function HomeContent({
         {/* ── Articles: lead story (7) + rows (5) ── */}
         {leadArticle && (
           <section className="mt-20 sm:mt-28">
-            <SectionHead index="04" title={t('content.articlesTitle')} href={lp('/articles')} linkLabel={t('content.viewAllArticles')} />
+            <SectionHead title={t('content.articlesTitle')} href={lp('/articles')} linkLabel={t('content.viewAllArticles')} />
             <div className="mt-8 grid gap-10 lg:grid-cols-12 lg:gap-12">
               <Link href={lp(`/articles/${leadArticle.slug}`)} className="group relative block lg:col-span-7">
-                <span aria-hidden="true" className="tape -top-3 left-6 rotate-[3deg]" />
-                <time dateTime={leadArticle.publishedAt} className="num block pt-4 text-xs font-bold tracking-[0.18em] text-muted-foreground">
+                <time dateTime={leadArticle.publishedAt} className="num block text-xs font-bold text-muted-foreground">
                   {formatArticleDate(locale, leadArticle.publishedAt)}
                 </time>
                 <span className="mt-3 block font-heading text-[32px] font-black leading-[1.3] group-hover:underline group-hover:underline-offset-4 sm:text-[42px]">
@@ -537,13 +492,12 @@ function ThisWeek({
 
   return (
     <section aria-label={t('content.thisWeek')}>
-      <div className="flex items-baseline gap-4 border-t border-foreground pt-5">
-        <span aria-hidden="true" className="text-sm font-black text-[var(--shu)]">＊</span>
-        <h2 className="text-[28px] font-black leading-none sm:text-[36px]">{t('content.thisWeek')}</h2>
+      <div className="border-t-[6px] border-foreground pt-5">
+        <h2 className="text-[30px] font-black leading-none sm:text-[40px]">{t('content.thisWeek')}</h2>
       </div>
       <p className="mb-1 mt-3 text-[13px] leading-relaxed text-muted-foreground">
         {week !== null && (
-          <span className="mr-2 font-black text-[var(--shu)]">
+            <span className="mr-2 font-black text-[var(--brand-deep)]">
             {t('content.gestationalWeek', { w: week })}
           </span>
         )}

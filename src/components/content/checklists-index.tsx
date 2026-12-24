@@ -19,8 +19,8 @@ export function ChecklistsIndex({
 
   return (
     <div className="space-y-10">
-      <div className="border-t border-foreground pt-6">
-        <h1 className="text-[clamp(28px,5vw,44px)] font-black leading-[1.2]">{t('checklist.title')}</h1>
+      <div className="border-t-[6px] border-foreground pt-6">
+        <h1 className="text-[clamp(32px,5.5vw,52px)] font-black leading-[1.18]">{t('checklist.title')}</h1>
         <p className="mt-3 max-w-[65ch] text-[15px] leading-[1.9] text-muted-foreground">{t('content.localNote')}</p>
       </div>
 
@@ -30,17 +30,14 @@ export function ChecklistsIndex({
 
       <section>
         <ol className="border-t border-foreground/60">
-        {STAGES.map((stage, i) => {
+        {STAGES.map((stage) => {
           const items = stageIds[stage.id] ?? [];
           const done = items.filter((id) => local.completed[id]).length;
           return (
             <li key={stage.id} className="border-b border-border">
               <Link href={lp(`/checklists/${stage.id}`)} className="group flex items-center gap-4 py-5">
-                <span className="num text-sm font-black tracking-[0.2em] text-[var(--brand-deep)]">
-                  {String(i + 1).padStart(2, '0')}
-                </span>
                 <span className="min-w-0 flex-1">
-                  <span className="block font-heading text-[22px] font-black leading-tight group-hover:underline group-hover:underline-offset-4">
+                  <span className="block font-heading text-[26px] font-black leading-tight group-hover:underline group-hover:underline-offset-4">
                     {t(`stage.${stage.id}` as TranslationKey)}
                   </span>
                   <span className="mt-1 block text-xs text-muted-foreground">
@@ -67,7 +64,7 @@ export function ChecklistsIndex({
       </section>
 
       <section>
-        <h2 className="mb-3 border-t border-foreground pt-5 text-[26px] font-black">{t('content.monthsTitle')}</h2>
+        <h2 className="mb-3 border-t-[6px] border-foreground pt-5 text-[30px] font-black">{t('content.monthsTitle')}</h2>
         <div className="flex flex-wrap gap-2">
           {MONTHS.map((month) => (
             <Link
@@ -82,7 +79,7 @@ export function ChecklistsIndex({
       </section>
 
       <section>
-        <h2 className="mb-3 border-t border-foreground pt-5 text-[26px] font-black">{t('content.topicsTitle')}</h2>
+        <h2 className="mb-3 border-t-[6px] border-foreground pt-5 text-[30px] font-black">{t('content.topicsTitle')}</h2>
         <div className="flex flex-wrap gap-2">
           {TOPICS.map((topic) => (
             <Link

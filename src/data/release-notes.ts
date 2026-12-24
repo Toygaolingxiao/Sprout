@@ -1,6 +1,15 @@
-export const APP_VERSION = '1.30.0';
+export const APP_VERSION = '1.31.0';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.31.0',
+    date: '2026-12-24',
+    items: [
+      'サイト全体のデザインを作り直しました。白い紙面に、期限の数字を大きく置いています',
+      '文章を書き直しました。登録や言語の宣伝文句をやめ、やることをそのまま書いています',
+      '言語の切り替えを常に見える形にしました（日本語・中文・English）',
+    ],
+  },
   {
     version: '1.30.0',
     date: '2026-12-24',
