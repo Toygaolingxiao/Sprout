@@ -179,9 +179,9 @@ export function ChecklistItems({
       {hasDangerItem && !isDangerPage && (
         <Link
           href={lpDanger}
-          className="mt-5 flex min-h-11 items-center gap-2 border-l-2 border-[var(--warm)] py-1 pl-4 text-sm font-bold text-[#8a3b22] hover:underline hover:underline-offset-4 dark:text-orange-200"
+          className="mt-5 flex min-h-11 items-center gap-2 border-l-2 border-[var(--warm)] py-1 pl-4 text-sm font-bold text-[#A03A1E] hover:underline hover:underline-offset-4 dark:text-orange-200"
         >
-          <TriangleAlert size={17} className="flex-shrink-0 text-[#b34a2e]" aria-hidden="true" /> {t('content.dangerCta')} ›
+          <TriangleAlert size={17} className="flex-shrink-0 text-[#C23B22]" aria-hidden="true" /> {t('content.dangerCta')} ›
         </Link>
       )}
 
@@ -361,7 +361,7 @@ function ChecklistItemCard({
             </p>
           )}
           {deadlineDate && (
-            <p className="num mt-1 flex flex-wrap items-center gap-x-2 text-xs font-bold text-[#8a3b22] dark:text-orange-200">
+            <p className="num mt-1 flex flex-wrap items-center gap-x-2 text-xs font-bold text-[#A03A1E] dark:text-orange-200">
               <span className="inline-flex items-center gap-1">
                 <TriangleAlert size={12} aria-hidden="true" />
                 {t('deadline.chip', { date: deadlineDate })}

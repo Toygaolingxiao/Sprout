@@ -1,6 +1,16 @@
-export const APP_VERSION = '1.31.1';
+export const APP_VERSION = '1.31.2';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.31.2',
+    date: '2026-12-24',
+    items: [
+      '明亮温暖色彩:朝光杏子纸面+新芽绿+向日葵黄',
+      '期限面板改新芽绿',
+      '暗色暖夜厨房',
+      'OG与分享卡同步暖色',
+    ],
+  },
   {
     version: '1.31.1',
     date: '2026-12-25',

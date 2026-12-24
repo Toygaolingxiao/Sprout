@@ -56,28 +56,29 @@
 
 :root {
   --app-font-scale: 1;
-  /* Design tokens v2: white form paper, cool ink, one green accent.
-     Shu (vermillion) means deadline/danger and nothing else. */
+  /* Design tokens v3: morning light and new sprouts. Apricot-lit paper,
+     warm cocoa ink, sprout green, sunflower, sakura-berry. Shu (warm
+     coral-red) means deadline/danger and nothing else. */
   --shadow-card: none;
   --shadow-raised: 0 1px 0 rgb(43 38 32 / 0.08);
-  --paper: #FFFFFF;
-  --paper-deep: #F0F2EE;
-  --ink: #14161A;
-  --ink-soft: #454B52;
-  --brand-deep: #0B5A30;
-  --brand-leaf: #12703C;
-  --shu: #B42318;
+  --paper: #FFF6E9;
+  --paper-deep: #FFE9CF;
+  --ink: #3A2A20;
+  --ink-soft: #6E5847;
+  --brand-deep: #176B2E;
+  --brand-leaf: #1E7A34;
+  --shu: #C23B22;
   /* Solid fills stay constant across light/dark so white text on them
      keeps AA contrast. Kin is reserved for the current-month cell. */
-  --kin: #F5C518;
-  --shu-solid: #B42318;
-  --brand-solid: #0B5A30;
-  --ink-solid: #14161A;
-  --paper-solid: #FFFFFF;
-  --ai: #454B52;
-  --kincha: #7A4D00;
-  --clay: #B42318;
-  --line: #D8DCD4;
+  --kin: #FFC531;
+  --shu-solid: #C23B22;
+  --brand-solid: #176B2E;
+  --ink-solid: #402E22;
+  --paper-solid: #FFF6E9;
+  --ai: #6B4E9E;
+  --kincha: #8A5A00;
+  --clay: #B83A5E;
+  --line: #EFD7B8;
   /* Legacy aliases kept for existing components. */
   --warm: var(--shu);
   --warm-soft: var(--paper-deep);
@@ -131,9 +132,9 @@
 :root {
   --background: var(--paper);
   --foreground: var(--ink);
-  --card: #FFFFFF;
+  --card: #FFFBF3;
   --card-foreground: var(--ink);
-  --popover: #FFFFFF;
+  --popover: #FFFBF3;
   --popover-foreground: var(--ink);
   --primary: var(--brand-deep);
   --primary-foreground: var(--paper);
@@ -161,9 +162,9 @@
   --sidebar-accent-foreground: var(--ink);
   --sidebar-border: var(--line);
   --sidebar-ring: var(--brand-deep);
-  --theme-completed-bg: rgb(18 112 60 / 0.08);
-  --theme-completed-border: rgb(18 112 60 / 0.4);
-  --theme-tip-bg: #F0F2EE;
+  --theme-completed-bg: rgb(30 122 52 / 0.10);
+  --theme-completed-border: rgb(30 122 52 / 0.45);
+  --theme-tip-bg: #FFE9CF;
   --theme-tip-border: var(--line);
   --theme-tip-title: var(--kincha);
   --theme-tip-text: var(--ink-soft);
@@ -171,59 +172,59 @@
   --theme-restore-text: var(--brand-deep);
 }
 
-/* Dark mode: ink-black paper. Text colours are >= 7:1 on --background. */
+/* Dark mode: warm night kitchen. Text colours are >= 8:1 on --background. */
 .dark {
-  --paper: #0F1114;
-  --paper-deep: #181B20;
-  --ink: #F2F4F1;
-  --ink-soft: #B9BFC7;
-  --brand-deep: #7BD88F;
-  --brand-leaf: #7BD88F;
-  --shu: #FF9A8A;
-  --kin: #F5C518;
-  --ai: #B9BFC7;
-  --kincha: #E8C46A;
-  --clay: #FF9A8A;
-  --line: #2A2E36;
-  --background: #0F1114;
-  --foreground: #F2F4F1;
-  --card: #15181D;
-  --card-foreground: #F2F4F1;
-  --popover: #15181D;
-  --popover-foreground: #F2F4F1;
-  --primary: #7BD88F;
-  --primary-foreground: #0F1114;
-  --secondary: #181B20;
-  --secondary-foreground: #F2F4F1;
-  --muted: #181B20;
-  --muted-foreground: #B9BFC7;
-  --accent: #181B20;
-  --accent-foreground: #F2F4F1;
-  --destructive: #FF9A8A;
-  --border: #2A2E36;
-  --input: #2A2E36;
-  --ring: #7BD88F;
-  --chart-1: #7BD88F;
-  --chart-2: #E8C46A;
-  --chart-3: #FF9A8A;
-  --chart-4: #B9BFC7;
-  --chart-5: #FF9A8A;
-  --sidebar: #15181D;
-  --sidebar-foreground: #F2F4F1;
-  --sidebar-primary: #7BD88F;
-  --sidebar-primary-foreground: #0F1114;
-  --sidebar-accent: #181B20;
-  --sidebar-accent-foreground: #F2F4F1;
-  --sidebar-border: #2A2E36;
-  --sidebar-ring: #7BD88F;
-  --theme-completed-bg: rgb(123 216 143 / 0.10);
-  --theme-completed-border: rgb(123 216 143 / 0.4);
-  --theme-tip-bg: #181B20;
-  --theme-tip-border: #2A2E36;
-  --theme-tip-title: #E8C46A;
-  --theme-tip-text: #B9BFC7;
-  --theme-restore-bg: #181B20;
-  --theme-restore-text: #7BD88F;
+  --paper: #261B13;
+  --paper-deep: #35251A;
+  --ink: #FFF3E4;
+  --ink-soft: #DCC0A6;
+  --brand-deep: #93E5A4;
+  --brand-leaf: #93E5A4;
+  --shu: #FFB199;
+  --kin: #FFC531;
+  --ai: #C9A8FF;
+  --kincha: #FFCE6B;
+  --clay: #FFA8C0;
+  --line: #4E3826;
+  --background: #261B13;
+  --foreground: #FFF3E4;
+  --card: #2E2016;
+  --card-foreground: #FFF3E4;
+  --popover: #2E2016;
+  --popover-foreground: #FFF3E4;
+  --primary: #93E5A4;
+  --primary-foreground: #261B13;
+  --secondary: #35251A;
+  --secondary-foreground: #FFF3E4;
+  --muted: #35251A;
+  --muted-foreground: #DCC0A6;
+  --accent: #35251A;
+  --accent-foreground: #FFF3E4;
+  --destructive: #FFB199;
+  --border: #4E3826;
+  --input: #4E3826;
+  --ring: #93E5A4;
+  --chart-1: #93E5A4;
+  --chart-2: #FFCE6B;
+  --chart-3: #FFA8C0;
+  --chart-4: #C9A8FF;
+  --chart-5: #FFB199;
+  --sidebar: #2E2016;
+  --sidebar-foreground: #FFF3E4;
+  --sidebar-primary: #93E5A4;
+  --sidebar-primary-foreground: #261B13;
+  --sidebar-accent: #35251A;
+  --sidebar-accent-foreground: #FFF3E4;
+  --sidebar-border: #4E3826;
+  --sidebar-ring: #93E5A4;
+  --theme-completed-bg: rgb(147 229 164 / 0.12);
+  --theme-completed-border: rgb(147 229 164 / 0.45);
+  --theme-tip-bg: #35251A;
+  --theme-tip-border: #4E3826;
+  --theme-tip-title: #FFCE6B;
+  --theme-tip-text: #DCC0A6;
+  --theme-restore-bg: #35251A;
+  --theme-restore-text: #93E5A4;
 }
 
 @layer base {

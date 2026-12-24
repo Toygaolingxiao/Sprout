@@ -71,7 +71,7 @@ export function SnapshotView({ items }: { items: readonly SnapshotItemProp[] }) 
       <div className="py-6">
         <h1 className="text-xl">{t('snapshot.title')}</h1>
         <p className="mt-4 flex items-start gap-2 border-l-2 border-[var(--warm)] py-1 pl-4 text-sm leading-relaxed">
-          <TriangleAlert size={17} className="mt-0.5 shrink-0 text-[#b34a2e]" aria-hidden="true" />
+          <TriangleAlert size={17} className="mt-0.5 shrink-0 text-[#C23B22]" aria-hidden="true" />
           {t(
             reason === 'unsupported-version'
               ? 'snapshot.unsupported'

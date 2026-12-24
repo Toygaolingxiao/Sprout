@@ -67,17 +67,17 @@ export async function makeOgImage(title: string, subtitle: string, lang: OgLang 
           flexDirection: 'column',
           justifyContent: 'center',
           padding: '64px 72px',
-          background: '#FFFFFF',
-          borderTop: '18px solid #0B5A30',
-          borderBottom: '6px solid #14161A',
+          background: '#FFF6E9',
+          borderTop: '18px solid #176B2E',
+          borderBottom: '6px solid #3A2A20',
           fontFamily,
         }}
       >
-        <div style={{ display: 'flex', alignItems: 'center', gap: 16, fontSize: 40, fontWeight: 700, color: '#14161A' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 16, fontSize: 40, fontWeight: 700, color: '#3A2A20' }}>
           <svg width="52" height="52" viewBox="0 0 100 100">
-            <path d="M50 54 C50 40 41 29 25 27 C25 43 34 54 50 54 Z" fill="#12703C" />
-            <path d="M50 48 C50 32 59 20 76 18 C76 35 66 48 50 48 Z" fill="#0B5A30" />
-            <path d="M50 86 L50 52" stroke="#0B5A30" strokeWidth="7" strokeLinecap="round" fill="none" />
+            <path d="M50 54 C50 40 41 29 25 27 C25 43 34 54 50 54 Z" fill="#1E7A34" />
+            <path d="M50 48 C50 32 59 20 76 18 C76 35 66 48 50 48 Z" fill="#176B2E" />
+            <path d="M50 86 L50 52" stroke="#176B2E" strokeWidth="7" strokeLinecap="round" fill="none" />
           </svg>
           Sprout
         </div>
@@ -88,12 +88,12 @@ export async function makeOgImage(title: string, subtitle: string, lang: OgLang 
             fontSize: titleSize,
             fontWeight: 700,
             lineHeight: 1.25,
-            color: '#14161A',
+            color: '#3A2A20',
           }}
         >
           {shownTitle}
         </div>
-        <div style={{ display: 'flex', marginTop: 28, fontSize: 38, color: '#454B52' }}>
+        <div style={{ display: 'flex', marginTop: 28, fontSize: 38, color: '#6E5847' }}>
           {shownSubtitle}
         </div>
         <div
@@ -102,7 +102,7 @@ export async function makeOgImage(title: string, subtitle: string, lang: OgLang 
             marginTop: 48,
             fontSize: 30,
             color: '#ffffff',
-            background: '#0B5A30',
+            background: '#176B2E',
             borderRadius: 0,
             padding: '12px 28px',
             alignSelf: 'flex-start',
@@ -157,17 +157,17 @@ export async function makeShareCardImage(title: string, lines: string[], lang: O
           display: 'flex',
           flexDirection: 'column',
           padding: '84px 76px',
-          background: '#FFFFFF',
-          borderTop: '22px solid #0B5A30',
-          borderBottom: '8px solid #14161A',
+          background: '#FFF6E9',
+          borderTop: '22px solid #176B2E',
+          borderBottom: '8px solid #3A2A20',
           fontFamily,
         }}
       >
-        <div style={{ display: 'flex', alignItems: 'center', gap: 16, fontSize: 42, fontWeight: 700, color: '#14161A' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 16, fontSize: 42, fontWeight: 700, color: '#3A2A20' }}>
           <svg width="54" height="54" viewBox="0 0 100 100">
-            <path d="M50 54 C50 40 41 29 25 27 C25 43 34 54 50 54 Z" fill="#12703C" />
-            <path d="M50 48 C50 32 59 20 76 18 C76 35 66 48 50 48 Z" fill="#0B5A30" />
-            <path d="M50 86 L50 52" stroke="#0B5A30" strokeWidth="7" strokeLinecap="round" fill="none" />
+            <path d="M50 54 C50 40 41 29 25 27 C25 43 34 54 50 54 Z" fill="#1E7A34" />
+            <path d="M50 48 C50 32 59 20 76 18 C76 35 66 48 50 48 Z" fill="#176B2E" />
+            <path d="M50 86 L50 52" stroke="#176B2E" strokeWidth="7" strokeLinecap="round" fill="none" />
           </svg>
           Sprout
         </div>
@@ -178,7 +178,7 @@ export async function makeShareCardImage(title: string, lines: string[], lang: O
             fontSize: titleSize,
             fontWeight: 700,
             lineHeight: 1.3,
-            color: '#14161A',
+            color: '#3A2A20',
           }}
         >
           {shownTitle}
@@ -192,18 +192,18 @@ export async function makeShareCardImage(title: string, lines: string[], lang: O
                   width: 34,
                   height: 34,
                   marginTop: 10,
-                  border: '5px solid #0B5A30',
+                  border: '5px solid #176B2E',
                   borderRadius: 0,
                   flexShrink: 0,
                 }}
               />
-              <div style={{ display: 'flex', fontSize: 42, lineHeight: 1.45, color: '#14161A' }}>
+              <div style={{ display: 'flex', fontSize: 42, lineHeight: 1.45, color: '#3A2A20' }}>
                 {line}
               </div>
             </div>
           ))}
         </div>
-        <div style={{ display: 'flex', marginTop: 'auto', fontSize: 30, color: '#454B52' }}>
+        <div style={{ display: 'flex', marginTop: 'auto', fontSize: 30, color: '#6E5847' }}>
           {shownFooter}
         </div>
       </div>

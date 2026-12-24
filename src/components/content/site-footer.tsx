@@ -25,7 +25,7 @@ export function SiteFooter() {
         <div className="grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <p className="font-heading text-[44px] font-black leading-none tracking-[-0.02em]">
-              Sprout<span className="text-[#7BD88F]">.</span>
+              Sprout<span className="text-[#93E5A4]">.</span>
             </p>
             <p className="mt-3 max-w-[42ch] text-sm leading-relaxed text-[var(--paper-solid)]/75">
               {t('content.footerTagline')}
@@ -34,7 +34,7 @@ export function SiteFooter() {
           </div>
           <div className="space-y-3 text-xs leading-relaxed text-[var(--paper-solid)]/75 lg:col-span-4">
             <p className="flex gap-1.5">
-              <TriangleAlert size={14} className="mt-0.5 shrink-0 text-[#FF9A8A]" aria-hidden="true" />
+              <TriangleAlert size={14} className="mt-0.5 shrink-0 text-[#FFB199]" aria-hidden="true" />
               <span>{t('content.disclaimer')}</span>
             </p>
             <p>{t('content.sources')}</p>

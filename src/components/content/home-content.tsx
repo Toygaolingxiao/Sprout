@@ -119,7 +119,7 @@ export function HomeContent({
               {local.dueDate && currentSlug ? (
                 <Link
                   href={lp(`/months/${currentSlug}`)}
-                  className="inline-flex min-h-[52px] items-center gap-2 bg-[var(--ink-solid)] px-7 font-black text-[var(--paper-solid)] transition-colors hover:bg-[var(--brand-solid)] dark:bg-[var(--paper-solid)] dark:text-[#211D18] dark:hover:bg-[#7BD88F]"
+                  className="inline-flex min-h-[52px] items-center gap-2 bg-[var(--ink-solid)] px-7 font-black text-[var(--paper-solid)] transition-colors hover:bg-[var(--brand-solid)] dark:bg-[var(--paper-solid)] dark:text-[#402E22] dark:hover:bg-[#93E5A4]"
                 >
                   {t('content.currentMonth')}：{t(`month.${currentSlug}` as TranslationKey)}
                   <ArrowRight size={16} aria-hidden="true" />
@@ -127,7 +127,7 @@ export function HomeContent({
               ) : (
                 <Link
                   href={lp('/months')}
-                  className="inline-flex min-h-[52px] items-center gap-2 bg-[var(--ink-solid)] px-7 font-black text-[var(--paper-solid)] transition-colors hover:bg-[var(--brand-solid)] dark:bg-[var(--paper-solid)] dark:text-[#211D18] dark:hover:bg-[#7BD88F]"
+                  className="inline-flex min-h-[52px] items-center gap-2 bg-[var(--ink-solid)] px-7 font-black text-[var(--paper-solid)] transition-colors hover:bg-[var(--brand-solid)] dark:bg-[var(--paper-solid)] dark:text-[#402E22] dark:hover:bg-[#93E5A4]"
                 >
                   {t('content.coverCtaMonths')}
                   <ArrowRight size={16} aria-hidden="true" />
@@ -169,7 +169,7 @@ export function HomeContent({
 
           </div>
 
-          <aside className="relative col-span-2 bg-[var(--ink-solid)] px-6 py-9 text-[var(--paper-solid)] sm:px-9 lg:col-span-1 lg:py-11">
+          <aside className="relative col-span-2 bg-[var(--brand-solid)] px-6 py-9 text-[var(--paper-solid)] sm:px-9 lg:col-span-1 lg:py-11">
             <h2 className="text-lg font-black leading-snug">{t('content.deadlineBlockTitle')}</h2>
             <div className="mt-3">
               {deadlines.map((d, i) => (
@@ -180,7 +180,7 @@ export function HomeContent({
                 >
                   <span className="num text-[84px] font-black leading-none tracking-tight sm:text-[112px]">
                     {d.n}
-                    <small className="ml-1 text-2xl font-black text-[#FF9A8A]">{t('content.dayUnit')}</small>
+                    <small className="ml-1 text-2xl font-black text-[#FFC531]">{t('content.dayUnit')}</small>
                   </span>
                   <span className="ml-auto text-right text-lg font-bold leading-snug group-hover:underline group-hover:underline-offset-4">
                     {d.label}

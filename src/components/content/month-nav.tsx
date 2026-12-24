@@ -15,7 +15,7 @@ export function MonthNav({ slug }: { slug: string }) {
       {prev ? (
         <Link
           href={lp(`/months/${prev.slug}`)}
-          className="flex min-h-11 items-center border border-foreground/50 px-3 font-bold transition-colors hover:bg-[var(--kin)] hover:text-[#2B2620]"
+          className="flex min-h-11 items-center border border-foreground/50 px-3 font-bold transition-colors hover:bg-[var(--kin)] hover:text-[#3A2A20]"
         >
           ‹ {t(`month.${prev.slug}` as TranslationKey)}
         </Link>
@@ -28,7 +28,7 @@ export function MonthNav({ slug }: { slug: string }) {
       {next ? (
         <Link
           href={lp(`/months/${next.slug}`)}
-          className="flex min-h-11 items-center border border-foreground/50 px-3 font-bold transition-colors hover:bg-[var(--kin)] hover:text-[#2B2620]"
+          className="flex min-h-11 items-center border border-foreground/50 px-3 font-bold transition-colors hover:bg-[var(--kin)] hover:text-[#3A2A20]"
         >
           {t(`month.${next.slug}` as TranslationKey)} ›
         </Link>
