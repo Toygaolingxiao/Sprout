@@ -1,6 +1,11 @@
-export const APP_VERSION = '1.31.0';
+export const APP_VERSION = '1.31.1';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.31.1',
+    date: '2026-12-25',
+    items: ['フッターに Somme Atlas へのリンクを追加しました'],
+  },
   {
     version: '1.31.0',
     date: '2026-12-24',

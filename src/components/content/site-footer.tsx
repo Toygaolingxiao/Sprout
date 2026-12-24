@@ -53,6 +53,12 @@ export function SiteFooter() {
               {item.label}
             </Link>
           ))}
+          <a
+            href="https://sommeatlas.com"
+            className="inline-flex min-h-11 items-center font-semibold hover:underline hover:underline-offset-4"
+          >
+            Somme Atlas
+          </a>
         </div>
       </div>
     </footer>
