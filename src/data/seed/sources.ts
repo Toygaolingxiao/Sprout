@@ -50,7 +50,6 @@ const ITEM_SOURCES: Record<string, OrgKey[]> = {
   'prenatal_care-11': ['mhlw'],
   'prenatal_care-12': ['mhlw', 'municipal'],
   'prenatal_care-13': ['mhlw'],
-  'prenatal_care-14': ['mhlw'],
   'prenatal_care-17': ['mhlw'],
   'prenatal_care-19': ['mhlw'],
   'prenatal_care-20': ['maff', 'mhlw'],

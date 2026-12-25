@@ -25,7 +25,7 @@ export const MONTHS: MonthDef[] = [
     weeksEn: 'Weeks 0–7',
     introJa:
       '妊娠1ヶ月（0〜3週）はまだ気づかないことが多い時期です。検査薬が陽性になったら産婦人科を予約し、つわり対策と危険サインを先に押さえましょう。',
-    introZh: '怀孕1个月（0〜3周）时很多人还没察觉。验孕阳性后尽快预约妇产科，并先了解孕吐对策与危险信号。',
+    introZh: '怀孕1个月（0〜3周）时，很多人还没察觉。验孕阳性后尽快预约妇产科，先看清孕吐怎么办、哪些是危险信号。',
     introEn: "Many people don't notice month 1 (weeks 0–3) yet. Once a test is positive, book an OB/GYN visit and learn the morning-sickness tips and danger signs first.",
   },
   {
@@ -35,7 +35,7 @@ export const MONTHS: MonthDef[] = [
     weeksZh: '8〜11周',
     weeksEn: 'Weeks 8–11',
     introJa: '母子手帳の受け取りと妊婦健診の開始が中心。つわりのピークとも重なるので、無理のない過ごし方を二人で決めましょう。',
-    introZh: '以领取母子健康手册、开始产检为中心。这也是孕吐高峰期，和伴侣商量好不勉强的过法。',
+    introZh: '这段时间主要是领母子健康手册、开始产检。也正赶上孕吐最厉害的时候，和伴侣商量好，别硬撑。',
     introEn: "Centered on getting the maternal health handbook and starting prenatal checkups. Morning sickness peaks now, so agree on a pace that doesn't overdo it.",
   },
   {
@@ -45,7 +45,7 @@ export const MONTHS: MonthDef[] = [
     weeksZh: '12〜15周',
     weeksEn: 'Weeks 12–15',
     introJa: '出産する病院を決め、出生前検査について話し合う時期。体調が落ち着いてきたら今後の手続きとお金の見通しも確認を。',
-    introZh: '决定分娩医院、商量产前筛查的时期。身体稳定后也确认后续手续与费用安排。',
+    introZh: '该定下准备生产的医院了，也和家人商量要不要做产前筛查。身体稳一点后，再看后面的手续和费用怎么安排。',
     introEn: "Time to choose a delivery hospital and discuss prenatal screening. Once you feel steadier, check the paperwork and money outlook too.",
   },
   {
@@ -55,7 +55,7 @@ export const MONTHS: MonthDef[] = [
     weeksZh: '16〜19周',
     weeksEn: 'Weeks 16–19',
     introJa: '安定期に入り、職場への報告や産休手続きを進める時期。安産祈願と大物の下見もこの頃から。',
-    introZh: '进入安定期，推进向职场报告与产假手续。安产祈愿和大件用品的考察也从这时开始。',
+    introZh: '进入安定期，要告诉公司、办产假手续。安产祈愿、大件用品先去看看，也从这时开始。',
     introEn: "The stable period begins: tell your workplace and start maternity-leave paperwork. Safe-delivery prayers and scouting big items start around now.",
   },
   {
@@ -65,7 +65,7 @@ export const MONTHS: MonthDef[] = [
     weeksZh: '20〜23周',
     weeksEn: 'Weeks 20–23',
     introJa: '胎動を感じ始める時期。大物を揃え始め、マタニティ歯科健診や貧血・便秘対策も忘れずに。',
-    introZh: '开始感受到胎动。陆续备齐大件用品，别忘了孕期牙科检查与贫血、便秘对策。',
+    introZh: '开始能感觉到胎动了。大件用品陆续备起来，别忘了孕期牙科检查，贫血、便秘也要注意。',
     introEn: "You'll start feeling fetal movement. Begin gathering big items, and don't forget the maternity dental checkup and anemia/constipation care.",
   },
   {
@@ -75,7 +75,7 @@ export const MONTHS: MonthDef[] = [
     weeksZh: '24〜27周',
     weeksEn: 'Weeks 24–27',
     introJa: '妊娠糖尿病スクリーニング（24〜28週頃）の時期。新生児用品は少量ずつ、出産育児一時金などの制度確認も。',
-    introZh: '妊娠糖尿病筛查（约24〜28周）的时期。新生儿用品少量备齐，也确认分娩育儿补助等制度。',
+    introZh: '要做妊娠糖尿病筛查（约24〜28周）。新生儿用品少量先备，也确认生孩子的一次性补助等制度。',
     introEn: "Gestational diabetes screening time (around weeks 24–28). Buy newborn items in small amounts and confirm benefits like the childbirth lump sum.",
   },
   {
@@ -85,7 +85,7 @@ export const MONTHS: MonthDef[] = [
     weeksZh: '28〜31周',
     weeksEn: 'Weeks 28–31',
     introJa: '入院バッグを完成させ、両親学級に参加する時期。高額療養費制度の確認も済ませておきましょう。',
-    introZh: '完成住院包、参加双亲课堂的时期。高额疗养费制度也一并确认好。',
+    introZh: '把住院包备好，去上双亲课堂。高额疗养费制度也一并问清。',
     introEn: "Finish the hospital bag and attend a parents' class. Confirm the high-cost medical expense system as well.",
   },
   {
@@ -95,7 +95,7 @@ export const MONTHS: MonthDef[] = [
     weeksZh: '32〜35周',
     weeksEn: 'Weeks 32–35',
     introJa: 'ベビー用品の設置練習と備蓄、産後の分担決めが中心。名前の候補も絞っていきましょう。',
-    introZh: '以婴儿用品的安装练习、储备物资和产后分工为中心。名字候选也逐步缩小范围。',
+    introZh: '练一下婴儿用品怎么装，备些物资，商量好产后怎么分工。名字候选也慢慢缩小范围。',
     introEn: "Practice setting up baby gear, stock up, and decide postpartum roles. Narrow down name candidates too.",
   },
   {
@@ -105,7 +105,7 @@ export const MONTHS: MonthDef[] = [
     weeksZh: '36〜39周',
     weeksEn: 'Weeks 36–39',
     introJa: 'いよいよ臨月。陣痛・破水時の対応と連絡先を確認し、買い足しは不足分だけに絞りましょう。',
-    introZh: '临产在即。确认阵痛、破水时的应对与联系方式，补购只补不足的部分。',
+    introZh: '快到预产期了。确认阵痛、破水时怎么办、打给谁，东西只补缺的。',
     introEn: "Almost there. Confirm what to do when contractions or water-breaking start, and only top up what's missing.",
   },
   {
@@ -115,7 +115,7 @@ export const MONTHS: MonthDef[] = [
     weeksZh: '分娩〜出生后30天',
     weeksEn: 'Birth to day 30',
     introJa: '出生届（14日以内）・児童手当（15日以内）など期限のある手続きが集中する時期。母体の回復と授乳リズムの確立も最優先です。',
-    introZh: '出生申报（14天内）、儿童津贴（15天内）等有期限的手续集中的时期。母体恢复与建立哺乳节奏同样优先。',
+    introZh: '出生申报（14天内）、儿童津贴（15天内）这些有期限的手续都挤在这段时间。妈妈身体恢复、把哺乳节奏定下来，同样重要。',
     introEn: "Deadline paperwork clusters here: birth registration (14 days) and child allowance (15 days). Recovery and establishing feeding rhythm come first too.",
   },
 ];
@@ -191,7 +191,7 @@ export const TOPICS: TopicDef[] = [
     labelJa: '危険サイン・受診の目安',
     introJa:
       '大量の出血、破水、胎動の減少、激しい頭痛など、様子を見ずに産院へ連絡すべきサイン、産後うつの観察と相談先、赤ちゃんの発熱時の受診目安をまとめました。迷ったらまずかかりつけの産院へ電話、重症の場合は119へ。このページは診断ではありません。',
-    introZh: '大量出血、破水、胎动减少、剧烈头痛等不要观望、应立即联系产院的信号，以及产后抑郁的观察与求助、婴儿发热的就医参考。拿不准时先给产院打电话，严重时拨打119。本页不是诊断。',
+    introZh: '大量出血、破水、胎动减少、剧烈头痛——出现这些不要观望，马上联系准备生产的医院。还有产后抑郁怎么观察、去哪求助，宝宝发烧什么时候去看医生。拿不准先给医院打电话，严重时打119。本页不是诊断。',
     introEn: "Signs to contact your maternity hospital about right away — heavy bleeding, water breaking, reduced fetal movement, severe headache — plus postpartum depression watch-points and infant fever care. When in doubt, call your hospital first; call 119 if severe. This page is not a diagnosis.",
     keywordsJa: ['妊娠 危険サイン', '破水 対応', '胎動 減った', '産後うつ サイン', '赤ちゃん 発熱 受診'],
   },
@@ -200,7 +200,7 @@ export const TOPICS: TopicDef[] = [
     labelJa: '手続きとお金',
     introJa:
       '母子手帳、出生届（14日以内）、児童手当（15日以内）、出産育児一時金など、妊活から育児までの手続きと給付金を時系列でまとめました。金額・期限は自治体により異なる場合があります。',
-    introZh: '母子健康手册、出生申报（14天内）、儿童津贴（15天内）、出産育児一時金（分娩育儿一次性补助）等，从备孕到育儿的手续与补助按时间顺序汇总。金额与期限可能因自治体而异。',
+    introZh: '母子健康手册、出生申报（14天内）、儿童津贴（15天内）、生孩子的一次性补助等，从备孕到育儿的手续和补助，按时间顺序整理好了。金额和期限各市/区可能不一样。',
     introEn: "Paperwork and benefits from trying to conceive through childcare in timeline order: maternal handbook, birth registration (14 days), child allowance (15 days), childbirth lump sum. Amounts and deadlines vary by municipality.",
     keywordsJa: ['出生届 14日', '児童手当 15日以内', '出産育児一時金', '妊婦支援給付金'],
   },
@@ -209,7 +209,7 @@ export const TOPICS: TopicDef[] = [
     labelJa: '買い物タイムライン',
     introJa:
       '妊娠月数ごとに「買うもの・まだ買わないもの」を整理しました。大物は下見から、入院バッグは妊娠8ヶ月（28〜31週）頃までに完成が目安です。',
-    introZh: '按怀孕月份整理“该买的·还不用买的”。大件先考察，住院包以怀孕8个月（28～31周）左右完成为目标。',
+    introZh: '按怀孕月份整理“该买的、还不用买的”。大件先去看看，住院包争取在怀孕8个月（28～31周）左右备好。',
     introEn: "What to buy — and what to wait on — by pregnancy month. Scout big items first; aim to finish the hospital bag by around month 8 (weeks 28–31).",
     keywordsJa: ['妊娠8ヶ月 買うもの', '出産準備 リスト', '入院バッグ 中身', 'ベビー用品 いつ買う'],
   },
@@ -218,7 +218,7 @@ export const TOPICS: TopicDef[] = [
     labelJa: '妊娠初期の症状と受診の目安',
     introJa:
       '眠気・胸の張り・頻尿・便秘・つわりなど妊娠初期によくある変化をまとめました。これらは生理前や体調不良でも起こるため、症状だけで妊娠かどうかは判定できません。強い腹痛・出血・めまいがある場合は、検査薬の結果や健診を待たずに受診してください。本ページは一般的な情報であり、診断ではありません。',
-    introZh: '汇总嗜睡、胸部胀痛、尿频、便秘、孕吐等孕初期常见变化。这些在月经前或身体不适时也会出现，仅凭症状无法判定是否怀孕。有强烈腹痛、出血、头晕时，不要等验孕结果或产检，应就医。本页为一般信息，不是诊断。',
+    introZh: '嗜睡、胸胀痛、尿频、便秘、孕吐，这些孕初期常见的变化都整理在这里。月经前或身体不舒服时也会这样，光凭症状判断不了是不是怀孕。有强烈腹痛、出血、头晕时，别等验孕结果或产检，直接去看医生。本页只是一般信息，不是诊断。',
     introEn: "Common early-pregnancy changes — sleepiness, breast tenderness, frequent urination, constipation, nausea. These also happen before a period or when unwell, so symptoms alone can't confirm pregnancy. With severe abdominal pain, bleeding, or dizziness, seek care without waiting for a test result or checkup. This page is general information, not a diagnosis.",
     keywordsJa: ['妊娠初期 症状', '妊娠初期 いつから', '妊娠初期 おりもの', '生理前 妊娠初期 違い'],
   },
@@ -227,7 +227,7 @@ export const TOPICS: TopicDef[] = [
     labelJa: 'つわり対策（食べ方・水分・受診ライン）',
     introJa:
       'つわりは妊娠5〜16週頃に多い症状です。少量頻回の食事とこまめな水分、におい対策、パートナーの分担をまとめました。24時間以上水分が摂れない、尿が少ない、めまい、急な体重減少がある場合は妊娠悪阻の可能性があり、当日受診してください。我慢するものではありません。',
-    introZh: '孕吐多见于怀孕5〜16周左右。汇总少量多餐与勤补水、气味对策、伴侣分工。24小时以上无法摄入水分、尿少、头晕、体重急减时可能是妊娠剧吐，应当天就医。孕吐不是要忍耐的事。',
+    introZh: '孕吐多在怀孕5〜16周左右。少量多餐、勤喝水、避开气味的办法、伴侣怎么分工，都写在这里。24小时以上喝不下水、尿少、头晕、体重掉得快，可能是妊娠剧吐，要当天去看医生。孕吐不用硬忍。',
     introEn: "Morning sickness is common around weeks 5–16. Small frequent meals, steady fluids, smell countermeasures, and partner roles. If you can't keep fluids down for over 24 hours, urinate little, feel dizzy, or lose weight quickly, it may be hyperemesis — seek care the same day. It is not something to just endure.",
     keywordsJa: ['つわり対策', 'つわり いつから いつまで', 'つわり 食べ物', '妊娠悪阻 受診'],
   },
@@ -236,7 +236,7 @@ export const TOPICS: TopicDef[] = [
     labelJa: '母子手帳のもらい方（妊娠届出・受診票・外国語版・紛失時）',
     introJa:
       '産院で妊娠を確認し心拍が確認できたら、住所地の市区町村へ妊娠届出をして母子健康手帳と妊婦健診の受診票を受け取ります。時期は妊娠6〜10週頃が目安です。窓口・予約・面談の有無、代理申請の可否、受診票の助成額は自治体により異なるため、事前に確認しましょう。',
-    introZh: '在日本“建档”对应的手续是妊娠届出：在产院确认怀孕并看到胎心后，向住所地市区町村提交，领取母子健康手册和产检受诊票，时间以怀孕6～10周左右为参考。中文版母子健康手册由自治体交付，建档时提出希望即可，对应语言与交付方式因自治体而异。国内说的“唐筛、大排畸、四维”在日本没有同名项目，接近的是NT测量、出生前检查（NIPT等）和中期超声，具体项目与时期请向产院确认，本页不做诊断。窗口、预约、面谈、能否代办、受诊票补助额也因自治体而异。',
+    introZh: '在日本“建档”对应的手续是妊娠届出：在准备生产的医院确认怀孕、看到胎心后，去住的地方的市/区役所办，领母子健康手册和产检补助券（受診票），时间大概在怀孕6～10周。中文版母子健康手册由你住的市/区发放，建档时说一声想要就行，有哪些语言、怎么发，各市/区不一样。国内说的“唐筛、大排畸、四维”在日本没有同名项目，接近的是NT测量、出生前检查（NIPT等）和中期超声，具体项目和时间向医院问清，本页不做诊断。柜台、预约、面谈、能不能代办、补助券能补多少，也各市/区不一样。',
     introEn: "Once a heartbeat is confirmed at your clinic, file a pregnancy notification with your municipality to receive the maternal health handbook and prenatal checkup vouchers, around weeks 6–10. Offices, appointments, interviews, proxy applications, and voucher amounts vary by municipality, so check in advance.",
     keywordsJa: ['母子手帳 もらい方', '母子手帳 いつもらう', '妊娠届出書', '母子手帳 紛失', '外国語版 母子健康手帳'],
   },
@@ -245,7 +245,7 @@ export const TOPICS: TopicDef[] = [
     labelJa: '入院バッグの中身リスト',
     introJa:
       '入院バッグの中身を、妊娠7ヶ月から臨月の最終確認まで時系列でまとめました。完成の目安は妊娠8ヶ月（28〜31週）頃まで。中身は陣痛バッグ・入院バッグ・退院用の三袋に分け、産院の持ち物リストで要否を確認してから買いましょう。',
-    introZh: '住院包的内容按时间顺序汇总：从怀孕7个月到临产前的最终确认。目标是怀孕8个月（28～31周）左右备好。分装成阵痛包、住院包、退院包三袋，先对照产院的携带清单确认要否再买。',
+    introZh: '住院包要装什么，按时间顺序整理：从怀孕7个月到临产前最后确认。争取怀孕8个月（28〜31周）左右备好，分成阵痛包、住院包、退院包三袋。先对照准备生产的医院的携带清单，确认要不要再买。',
     introEn: "What's in the hospital bag, in timeline order from month 7 to the final check before birth. Aim to finish by around month 8 (weeks 28–31), split into three bags — labor, hospital stay, and going home — and check your hospital's packing list before buying.",
     keywordsJa: ['入院バッグ 中身', '入院準備 リスト', '陣痛バッグ', '入院バッグ いつまでに', '出産 入院 持ち物'],
   },
@@ -254,7 +254,7 @@ export const TOPICS: TopicDef[] = [
     labelJa: '無痛分娩の費用と予約時期',
     introJa:
       '無痛分娩の費用は自由診療で通常の分娩費用に加算され、施設公表例では10〜15万円程度です。実施施設は分娩取扱施設の約3割（2023年調査）のため、希望する場合は妊娠初期の施設選びの時点で可否と予約枠を確認しましょう。東京都では最大10万円の助成もあります。',
-    introZh: '无痛分娩费用为自费项目，在普通分娩费用之外加算，设施公布的例子约10〜15万日元。开展无痛分娩的设施约占分娩设施的3成（2023年调查），希望的话要在孕早期选医院时就确认能否做、预约名额。东京都还有最高10万日元的补助。',
+    introZh: '无痛分娩是自费的，在普通分娩费用之外另外加，医院公布的例子约10〜15万日元。能做无痛分娩的医院约占能生孩子的医院的3成（2023年调查），想要的话，孕早期选医院时就问清能不能做、有没有预约名额。东京都还有最高10万日元的补助。',
     introEn: "Epidural anesthesia for labor is charged on top of regular delivery fees as an elective cost — published facility examples run about ¥100,000–150,000. Only about 3 in 10 delivery facilities offer it (2023 survey), so check availability and booking slots when choosing your hospital early in pregnancy. Tokyo also offers a subsidy of up to ¥100,000.",
     keywordsJa: ['無痛分娩 費用', '無痛分娩 いくら', '無痛分娩 予約 いつ', '無痛分娩 助成金 東京'],
   },
@@ -263,7 +263,7 @@ export const TOPICS: TopicDef[] = [
     labelJa: '産休・育休の手続きと給付金',
     introJa:
       '産休・育休の手続きを、職場への報告から復職準備までまとめました。産前休業は出産予定日の6週間前から、育児休業の申出は開始予定日の1か月前までが目安。育児休業給付金は休業開始から180日目まで賃金の67％、以降50％が目安です。2025年4月からは、夫婦とも対象期間に14日以上休むなどの条件で出生後休業支援給付金として13％が最大28日分上乗せされ、合計80％になる場合があります。',
-    introZh: '产假与育儿假的手续汇总：从向职场报告到复职准备。产前休假从预产期6周前起，育儿假申请以开始预定日1个月前为目标。育儿假补助金在休假开始后180天内约为工资的67%，之后为50%。2025年4月起，夫妻双方在对象期间各休14天以上等条件下，出生后休业支援给付金再加发13%、最多28天，合计可达80%。',
+    introZh: '产假、育儿假的手续，从告诉公司到准备回公司上班，都整理在这里。产前休假从预产期6周前开始，育儿假争取在开始前1个月申请。育儿假补助在休假开始后180天内约为工资的67%，之后50%。2025年4月起，夫妻双方在规定期间各休14天以上等条件下，出生后休业支援给付金再加13%、最多28天，合计可达80%。',
     introEn: "Maternity and parental leave procedures, from telling your workplace to preparing to return. Maternity leave starts 6 weeks before the due date; apply for parental leave at least 1 month before it starts. The parental leave benefit is about 67% of wages for the first 180 days, then 50%. Since April 2025, when both parents take at least 14 days of leave in the eligible period, a post-birth leave support benefit adds 13% for up to 28 days, bringing the total to 80%.",
     keywordsJa: ['産休 手続き', '育休 手続き', '育児休業給付金 67%', '出産手当金', '産後パパ育休'],
   },
@@ -272,7 +272,7 @@ export const TOPICS: TopicDef[] = [
     labelJa: '出産費用はいくら？一時金50万円と自己負担',
     introJa:
       '出産費用の平均は約52万円、室料差額等を含む合計負担額は約59万円（厚生労働省集計・2024年度）で、出産育児一時金は原則50万円です。妊婦支援給付金（妊娠時・出産後各5万円）や高額療養費制度、医療費控除まで、お金の項目を時系列でまとめました。',
-    introZh: '分娩费用平均约52万日元，加上单间差额等合计负担约59万日元（厚生劳动省2024年度统计），出産育児一時金（分娩育儿一次性补助）原则上为50万日元。从孕妇支援补助（孕期与产后各5万日元）、高额疗养费制度到医疗费扣除，费用项目按时间顺序汇总。',
+    introZh: '分娩费用平均约52万日元，加上单间差额等一共约59万日元（厚生劳动省2024年度统计），生孩子的一次性补助一般是50万日元。从孕妇支援补助（怀孕时和产后各5万日元）、高额疗养费制度到医疗费扣除，费用项目按时间顺序整理好了。',
     introEn: "Average childbirth cost is about ¥520,000, and about ¥590,000 including room charges (MHLW FY2024 figures), against a childbirth lump sum of ¥500,000 in principle. Money items in timeline order, from the pregnancy support grants (¥50,000 during pregnancy and ¥50,000 after birth) to the high-cost medical expense system and medical expense deduction.",
     keywordsJa: ['出産費用 平均', '出産育児一時金 50万円', '出産費用 自己負担', '妊婦支援給付金 5万円'],
   },
@@ -281,7 +281,7 @@ export const TOPICS: TopicDef[] = [
     labelJa: '保活の進め方（見学・申込時期）',
     introJa:
       '保活は妊娠中から始めるのが目安です。認可保育園の4月入園申込は前年秋（10〜12月頃、自治体により異なる）が一般的で、結果は1〜2月頃。見学・申込・慣らし保育から復職準備までをまとめました。',
-    introZh: '保活（找保育园）以孕期开始为目标。认可保育园4月入园的申请一般在前一年秋天（约10〜12月，因自治体而异），结果在1〜2月左右。从参观、申请、适应保育到复职准备一并汇总。',
+    introZh: '保活（找保育园）最好怀孕时就开始。认可保育园4月入园一般在前一年秋天申请（约10〜12月，各市/区不一样），结果在1〜2月左右。从参观、申请、适应保育到准备回公司上班，都写在这里。',
     introEn: "Start nursery hunting (hokatsu) during pregnancy. Applications for April entry to licensed nurseries usually open the previous autumn (around October–December, varying by municipality), with results around January–February. Tours, application, settling-in care, and returning to work, in order.",
     keywordsJa: ['保活 いつから', '保育園 申込 時期', '4月入園 申込', '保育園 見学'],
   },
@@ -290,7 +290,7 @@ export const TOPICS: TopicDef[] = [
     labelJa: '保育園申込の時期はいつ？（4月入園・途中入園）',
     introJa:
       '認可保育園の4月入園申込は前年秋（10〜12月頃）が一般的で、結果は1〜2月頃。途中入園は空きが出た場合のみで、申込締切は自治体ごとに決まっています。0歳児クラスか1歳児クラスか、出生前申込の可否も含め、正確な時期は自治体により大きく異なるため「入園のしおり」と窓口で確認してください。見学から復職までの全体の進め方は保活ガイドにまとめています。',
-    introZh: '认可保育园4月入园申请一般在前一年秋天（约10〜12月），结果在1〜2月左右。途中入园只有出现空位时才可能，申请截止由各自治体规定。进0岁班还是1岁班、能否出生前申请等，准确时机因自治体差异很大，请看“入园指南”并向窗口确认。从参观到复职的整体流程见保活指南。',
+    introZh: '认可保育园4月入园一般在前一年秋天申请（约10〜12月），结果在1〜2月左右。途中入园只有有空位时才行，申请截止各市/区自己定。进0岁班还是1岁班、能不能出生前申请，准确时间各市/区差别很大，看“入园指南”，也去柜台问。从参观到回公司上班的整体流程，见保活指南。',
     introEn: "Applications for April entry to licensed nurseries usually open the previous autumn (around October–December), with results around January–February. Mid-year entry depends on vacancies, and deadlines are set by each municipality. Exact timing — including age-0 vs age-1 class and whether you can apply before birth — varies greatly by municipality, so check the enrollment guide and the childcare desk. The full process from tours to returning to work is in the hokatsu guide.",
     keywordsJa: ['保育園 申込 いつ', '保育園 途中入園 申込', '0歳 1歳 保育園 どちら', '保育園 出生前申込'],
   },  {
@@ -298,7 +298,7 @@ export const TOPICS: TopicDef[] = [
     labelJa: '産後手続き期限カレンダー（出生届14日・児童手当15日）',
     introJa:
       '出産後の手続きは期限の短い順に進めます。健康保険の扶養届は出生から5日以内（社会保険）、出生届は出生日を含めて14日以内、児童手当は出生翌日から15日以内が原則です。外国籍の子は在留資格取得の30日以内も加わります。金額・必要書類は自治体・加入保険により異なるため、退院前に担当と窓口を決めておきましょう。',
-    introZh: '生娃后的手续按期限短的顺序办：健康保险扶养申报出生后5天内（社会保险）、出生申报含出生日在内14天内、儿童津贴出生次日起15天内为原则。外国籍宝宝还要加在留资格取得的30天内。金额与材料因自治体、保险而异，退院前先定好谁去哪个窗口。',
+    introZh: '生完孩子的手续按期限短的先办：健康保险扶养申报出生后5天内（社会保险）、出生申报含出生日14天内、儿童津贴一般出生第二天起15天内。外国籍宝宝还要在30天内办在留资格取得。金额和材料看你住的市/区和保险，出院前先定好谁去哪个柜台。',
     introEn: "Postpartum paperwork in deadline order: health-insurance dependent filing within 5 days of birth (employee insurance), birth registration within 14 days including the birth day, and child allowance within 15 days from the day after birth. Foreign-national babies add the 30-day status-of-residence application. Amounts and documents vary by municipality and insurer, so assign owners and offices before discharge.",
     keywordsJa: ['産後 手続き 期限', '出生届 14日以内', '児童手当 15日以内', '赤ちゃん 健康保険 5日'],
   },
@@ -307,7 +307,7 @@ export const TOPICS: TopicDef[] = [
     labelJa: '里帰り出産スケジュール（予約・紹介状・受診票）',
     introJa:
       '里帰り出産は分娩予約が妊娠8〜12週頃から始まる施設もあり、里帰り先の初診は妊娠32〜34週頃までが目安の施設が多いです。紹介状と母子健康手帳、妊婦健診受診票の償還払いの扱い、児童手当など住民地での申請、里帰りしない場合の産後サポートまでを時系列でまとめました。施設・自治体により異なるため事前確認が前提です。',
-    introZh: '回老家分娩（里帰り）的分娩预约有些设施怀孕8～12周就开始，里帰り先的初诊多以怀孕32～34周前为参考。汇总介绍信、母子健康手册、产检受诊票的偿还支付、儿童津贴等在住民地的申请，以及不回老家时的产后支援。设施与自治体各异，务必事先确认。',
+    introZh: '回老家生娃（里帰り）：有些医院怀孕8～12周就开始接分娩预约，老家那边的医院第一次看诊，很多要求在怀孕32～34周前。介绍信、母子健康手册、产检补助券先付后报销怎么处理、儿童津贴等在住民票所在地怎么申请、不回老家时产后能得到什么支持，都按时间顺序整理好了。医院和市/区各不一样，提前问清。',
     introEn: "Satogaeri (returning to family for birth): some facilities take delivery bookings from weeks 8-12, and the first visit at the satogaeri hospital is often by weeks 32-34. Referral letters, the handbook, voucher reimbursement, applying for child allowance at your registered address, and support if you do not return home — in timeline order. Rules vary by facility and municipality, so confirm in advance.",
     keywordsJa: ['里帰り出産 いつから', '里帰り出産 予約', '里帰り 紹介状', '妊婦健診 受診票 償還払い'],
   },
@@ -316,7 +316,7 @@ export const TOPICS: TopicDef[] = [
     labelJa: '在日外国人・国際カップルの妊娠・出産手続き',
     introJa:
       '在日外国人・国際カップルの妊娠から出産後の手続きをまとめました。妊娠届出と外国語版母子健康手帳、妊婦支援給付金（妊娠時・出産後各5万円）、出生届14日以内、外国籍の子の在留資格取得30日以内、国籍・パスポートの確認まで。金額・期限・必要書類は自治体と入管、大使館・領事館の最新案内で確認してください。',
-    introZh: '在日华人、国际夫妻从怀孕到产后的手续汇总：妊娠届出（建档）与中文版母子健康手册、孕妇支援补助（孕期与产后各5万日元）、出生申报14天内、外国籍宝宝在留资格取得30天内、国籍与护照确认。金额、期限与材料请以自治体、入管、大使馆领事馆的最新说明为准。',
+    introZh: '在日华人、国际夫妻从怀孕到产后的手续：建档（妊娠届出）和中文版母子健康手册、孕妇支援补助（怀孕时和产后各5万日元）、出生申报14天内、外国籍宝宝在留资格取得30天内、国籍和护照怎么确认。金额、期限和材料，以你住的市/区、入管、大使馆领事馆的最新说明为准。',
     introEn: "Pregnancy and birth procedures for foreign residents and international couples in Japan: pregnancy registration and foreign-language handbook, pregnancy support grants (¥50,000 during pregnancy and ¥50,000 after birth), birth registration within 14 days, the baby's status of residence within 30 days, and nationality/passport checks. Confirm amounts, deadlines and documents with your municipality, immigration, and embassy or consulate.",
     keywordsJa: ['外国人 出産 手続き 日本', '赤ちゃん 在留資格 30日', '外国語版 母子健康手帳', '国際結婚 出生届'],
   },
@@ -325,7 +325,7 @@ export const TOPICS: TopicDef[] = [
     labelJa: '予防接種スケジュール（生後2か月から・副反応・遅れた場合）',
     introJa:
       '定期接種は生後2か月から五種混合・肺炎球菌・B型肝炎・ロタウイルスが始まります。ロタウイルス初回は生後14週6日までで、過ぎると接種できません。副反応と受診の目安、遅れた場合・同時接種・接種券をなくした場合、健診の時期までまとめました。接種券・費用・予約方法は自治体により異なります。',
-    introZh: '定期疫苗从出生后2个月开始：五联、肺炎球菌、乙肝、轮状病毒。轮状病毒首剂须在出生后14周6天前，过期无法补种。汇总副反应与就医时机、晚打怎么办、同时接种、接种券丢失，以及健诊时期。接种券、费用与预约方式因自治体而异。',
+    introZh: '定期疫苗从出生后2个月开始：五联、肺炎球菌、乙肝、轮状病毒。轮状病毒第一剂要在出生后14周6天前打，过期不能补种。副反应和什么时候去看医生、晚打怎么办、能不能同时打、接种券丢了怎么办，还有宝宝体检的时间，都写在这里。接种券、费用和怎么预约，各市/区不一样。',
     introEn: "Routine vaccination starts at 2 months: 5-in-1, pneumococcal, hepatitis B, and rotavirus. The first rotavirus dose is due by 14 weeks 6 days and cannot be given after. Side effects and when to seek care, delays, combined vaccination, lost vouchers, and health-check timing. Vouchers, costs, and booking vary by municipality.",
     keywordsJa: ['予防接種 スケジュール 生後2か月', 'ロタウイルス 14週6日', '予防接種 副反応 発熱', '予防接種 遅れた'],
   },
@@ -334,7 +334,7 @@ export const TOPICS: TopicDef[] = [
     labelJa: '妊活チェックリスト（葉酸・風疹抗体・検査の目安）',
     introJa:
       '妊活の土台をまとめました。葉酸は食事に加えて400μg/日（妊娠1か月以上前〜妊娠3か月が目安）で、サプリ・強化食品には上限があります。風疹抗体は妊娠前に確認し、接種後は2か月程度の避妊期間が目安です。ブライダルチェック、受診の目安期間、妊娠検査薬の判定時期まで。本ページは一般的な情報であり、診断ではありません。',
-    introZh: '备孕的基础清单：叶酸在饮食之外每天400μg（怀孕前1个月以上至怀孕3个月为参考），补充剂与强化食品有上限。风疹抗体要在怀孕前确认，接种后约2个月避孕期为参考。还有婚前检查、就诊参考时期、验孕棒判定时期。本页为一般信息，不是诊断。',
+    introZh: '备孕先打好基础：叶酸除了饮食每天再吃400μg（大概从怀孕前1个月以上到怀孕3个月），补充剂和强化食品有上限。风疹抗体要在怀孕前确认，打完疫苗后约2个月避孕。还有婚前检查、什么时候该去看医生、验孕棒什么时候测。本页只是一般信息，不是诊断。',
     introEn: "Trying-to-conceive basics: folic acid 400µg/day on top of food (from at least 1 month before to month 3 of pregnancy), with an upper limit for supplements and fortified foods. Check rubella antibodies before pregnancy, with about 2 months of contraception after vaccination. Preconception checks, when to seek care, and pregnancy-test timing. This page is general information, not a diagnosis.",
     keywordsJa: ['妊活 チェックリスト', '葉酸 いつから 400μg', '風疹抗体 妊活', 'ブライダルチェック'],
   },
@@ -343,7 +343,7 @@ export const TOPICS: TopicDef[] = [
     labelJa: '離乳食はいつから？開始サインと月齢別の進め方',
     introJa:
       '離乳食は生後5〜6か月頃、首がすわり支えると座れる、食べ物に興味を示す、スプーンを押し出さない頃が開始の目安です。最初はなめらかな10倍がゆを小さじ1から。月齢別の固さと回数、アレルギー対策と卵の進め方、食べない時期の見直し、はちみつなど避ける食材までまとめました。',
-    introZh: '辅食从出生后5～6个月左右开始：脖子稳、扶着能坐、对食物感兴趣、勺子放进嘴里不往外推，是开始的信号。最初从顺滑的10倍粥茶匙1勺（约5ml）开始。汇总按月龄的硬度与次数、过敏对策与鸡蛋推进、不吃时期的调整，以及蜂蜜等要避开的食材。',
+    introZh: '辅食从出生后5～6个月左右开始：脖子稳、扶着能坐、对食物感兴趣、勺子放进嘴里不往外推，就是开始的信号。先从顺滑的10倍粥小勺1勺（约5ml）开始。按月龄的硬度与次数、过敏怎么防与鸡蛋怎么加、不吃的时候怎么调整、蜂蜜等要避开的食材，都写在这里。',
     introEn: "Complementary foods (solids) start around 5-6 months: head steady, sits with support, shows interest in food, and does not push the spoon out. Start with a teaspoon of smooth 10x porridge. Texture and frequency by month, allergy care and egg progression, refusal phases, and foods to avoid such as honey.",
     keywordsJa: ['離乳食 いつから', '離乳食 開始 サイン', '離乳食 月齢別 進め方', '離乳食 食べない'],
   },
@@ -353,7 +353,7 @@ export const TOPICS: TopicDef[] = [
     introJa:
       '「おむつ定期便」と東京都の「赤ちゃんファースト」は別制度です。下の対照とチェックリストで、対象・申請・期限を先に確認してください。金額と期限の詳細はFAQにまとめています。',
     introZh:
-      '“尿布定期便”和东京都“赤ちゃんファースト”是两套制度。请先看下方对照与申请清单。金额与期限细节见FAQ。',
+      '“尿布定期便”和东京都“赤ちゃんファースト”是两套制度。先看下面的对照和申请清单，金额和期限细节见FAQ。',
     introEn:
       "Tokyo's diaper home-visit programs and Akachan First are different schemes. Use the comparison and checklist below first; amounts and deadlines are in the FAQ.",
     keywordsJa: ['おむつ定期便 赤ちゃんファースト', '東京都 おむつ定期便', '板橋区 おむつ定期便', '赤ちゃんファースト 申請', '赤ちゃんファースト いくら'],
@@ -363,7 +363,7 @@ export const TOPICS: TopicDef[] = [
     labelJa: '早産・低出生体重児の届出と養育医療・退院後のフォロー',
     introJa:
       '早産や低出生体重で生まれた場合の、低体重児の届出、未熟児養育医療、退院後の健診と自治体の訪問指導をまとめました。診断や治療方針は扱いません。手続きの前に産院と市区町村の案内を確認してください。',
-    introZh: '早产或低出生体重时的低体重儿申报、未熟儿养育医疗、出院后健诊与自治体访视指导汇总。不涉及诊断或治疗方案。办理前请确认产院与市区町村说明。',
+    introZh: '早产或低出生体重时，低体重儿申报、未熟儿养育医疗、出院后的宝宝体检和你住的市/区上门访视，都整理在这里。不谈诊断和治疗方案。办之前先看准备生产的医院和市/区役所的说明。',
     introEn: 'Filing for a low-birth-weight baby, medical aid for immature infants, and follow-up checkups and municipal home visits after discharge. This page does not diagnose or set treatment. Check hospital and municipal guidance before applying.',
     keywordsJa: ['低出生体重児 届出', '未熟児養育医療', '早産 退院後'],
   },
@@ -372,7 +372,7 @@ export const TOPICS: TopicDef[] = [
     labelJa: '小児慢性特定疾病の医療費助成（申請窓口と指定医）',
     introJa:
       '小児慢性特定疾病の医療費助成は、対象疾病と重症度の基準を満たす児童について、指定医の医療意見書をもとに都道府県等が支給認定する制度です。対象年齢は原則18歳未満で、継続治療が必要と認められる場合は20歳未満を含みます。申請窓口と対象疾病は公式案内で確認してください。',
-    introZh: '小儿慢性特定疾病医疗费补助，是对符合对象疾病与重症度标准的儿童，依据指定医的医疗意见书由都道府县等认定给付的制度。对象年龄原则上未满18岁，认定需继续治疗时可包括未满20岁。申请窗口与对象疾病请确认官方说明。',
+    introZh: '小儿慢性特定疾病医疗费补助：孩子符合规定的疾病和重症程度时，凭指定医生的医疗意见书，由都道府县等认定、发补助。年龄一般未满18岁，认定还要继续治疗的，可到未满20岁。去哪个柜台申请、哪些疾病符合，看官方说明。',
     introEn: 'Medical-cost aid for pediatric chronic specified diseases is certified by the prefecture or designated city based on a designated doctor’s opinion, for children who meet disease and severity criteria. Eligibility is generally under 18, or under 20 if continued treatment is recognized. Check official lists and desks before applying.',
     keywordsJa: ['小児慢性特定疾病 医療費助成', '小児慢性 申請', '指定医 医療意見書'],
   },

@@ -1,6 +1,14 @@
-export const APP_VERSION = '1.31.4';
+export const APP_VERSION = '1.31.5';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.31.5',
+    date: '2026-12-25',
+    items: [
+      '中国語の全コンテンツ（チェックリスト181項目・記事・FAQ・专题）を自然な表現に全面見直し',
+      'v1.31.4の事実修正をすべて取り込んだ上で自治体・産院・窗口などの行政用語を日常表現に統一',
+    ],
+  },
   {
     version: '1.31.4',
     date: '2026-12-25',
