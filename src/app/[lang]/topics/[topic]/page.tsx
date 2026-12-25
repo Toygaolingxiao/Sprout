@@ -15,6 +15,7 @@ import { TopicFaq } from '@/components/content/topic-faq';
 import { faqsForTopic } from '@/lib/topic-faqs';
 import { DeadlineCard } from '@/components/content/deadline-card';
 import { deadlineItemProps } from '@/lib/content';
+import { TOPIC_AUDIENCE } from '@/lib/topic-audience';
 import { pageMetadata } from '@/lib/seo';
 import { isLocale, LOCALES, t, type Locale, type TranslationKey } from '@/lib/i18n';
 import { Baby, BookHeart, CalendarClock, CalendarDays, CalendarSearch, Citrus, ClipboardList, Globe, HeartPulse, Home, JapaneseYen, Luggage, ShoppingCart, Sprout, Stethoscope, Syringe, TriangleAlert, UtensilsCrossed, Gift } from 'lucide-react';
@@ -107,6 +108,7 @@ export default async function TopicPage({ params }: Props) {
         intro={{ ja: def.introJa, zh: def.introZh, en: def.introEn }}
         itemCount={items.length}
       />
+      {def.slug !== 'danger-signs' && <TopicAudience slug={def.slug} locale={locale} />}
       {def.slug === 'postpartum-deadlines' && (
         <div className="mb-6">
           <DeadlineCard items={deadlineItemProps(locale)} />
@@ -123,6 +125,9 @@ export default async function TopicPage({ params }: Props) {
         collapsibleFilters={def.slug !== 'danger-signs'}
         showSponsorLinks={def.slug === 'shopping' || def.slug === 'hospital-bag'}
       />
+      {def.slug === 'danger-signs' && (
+        <div className="mt-6"><TopicAudience slug={def.slug} locale={locale} /></div>
+      )}
       <p className="mt-6 text-xs leading-relaxed text-muted-foreground">{UNIFIED_NOTE[locale]}</p>
       <MonthGuideCta />
       <TopicFaq lang={locale} entries={faqsForTopic(def.slug, locale)} />
@@ -132,6 +137,24 @@ export default async function TopicPage({ params }: Props) {
         <ShareButtons path={`/topics/${def.slug}`} title={locale === 'en' ? `${label} (${items.length} ${ITEMS[locale]})` : `${label}（${items.length}${ITEMS[locale]}）`} />
       </div>
     </div>
+  );
+}
+
+/** 「こんな人に」self-check. On danger-signs it sits after the checklist so
+ * the first danger item stays in the initial viewport. */
+function TopicAudience({ slug, locale }: { slug: TopicSlug; locale: Locale }) {
+  return (
+    <section aria-label={t(locale, 'content.topicAudienceTitle')} className="mb-6 border border-foreground/40 px-4 py-3">
+      <h2 className="text-sm font-black">{t(locale, 'content.topicAudienceTitle')}</h2>
+      <ul className="mt-2 space-y-1 text-sm leading-relaxed text-muted-foreground">
+        {TOPIC_AUDIENCE[slug][locale].map((line) => (
+          <li key={line} className="flex gap-2">
+            <span aria-hidden="true" className="font-black text-[var(--brand-deep)]">✓</span>
+            <span>{line}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }
 

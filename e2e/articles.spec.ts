@@ -10,7 +10,7 @@ const FIRST_SLUG = 'postpartum-three-deadlines';
 const FIRST_TITLES: Record<string, RegExp> = {
   ja: /産後の14日・15日・30日/,
   zh: /日本生娃后14\/15\/30三期限/,
-  en: /After Birth in Japan/,
+  en: /After birth in Japan/,
 };
 
 test.describe('記事一覧・詳細', () => {

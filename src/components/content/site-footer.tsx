@@ -39,7 +39,7 @@ export function SiteFooter() {
             </p>
             <p>{t('content.sources')}</p>
           </div>
-          <div className="text-xs leading-relaxed text-[var(--paper-solid)]/75 lg:col-span-3 [&_button]:border-[var(--paper-solid)]/50 [&_textarea]:border-[var(--paper-solid)]/50 [&_textarea]:bg-transparent [&_textarea]:text-[var(--paper-solid)]">
+          <div className="text-xs leading-relaxed text-[var(--paper-solid)]/75 lg:col-span-3">
             <FeedbackForm />
           </div>
         </div>

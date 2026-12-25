@@ -1,0 +1,66 @@
+# Content signals: search indexing and AI-search citation are welcome;
+# collecting content to train or fine-tune AI models is not.
+# (Same signal KomeSomme declares; see https://contentsignals.org)
+
+User-Agent: *
+Content-Signal: search=yes,ai-train=no,use=reference
+Allow: /
+Disallow: /api/
+
+# AI search / answer crawlers: allowed explicitly
+User-Agent: OAI-SearchBot
+User-Agent: ChatGPT-User
+User-Agent: PerplexityBot
+User-Agent: Perplexity-User
+User-Agent: Claude-SearchBot
+User-Agent: Claude-User
+Allow: /
+Disallow: /api/
+
+# Training crawlers: disallowed
+User-Agent: GPTBot
+Disallow: /
+
+User-Agent: ClaudeBot
+Disallow: /
+
+User-Agent: anthropic-ai
+Disallow: /
+
+User-Agent: Claude-Web
+Disallow: /
+
+User-Agent: Google-Extended
+Disallow: /
+
+User-Agent: Applebot-Extended
+Disallow: /
+
+User-Agent: CCBot
+Disallow: /
+
+User-Agent: Bytespider
+Disallow: /
+
+User-Agent: Amazonbot
+Disallow: /
+
+User-Agent: meta-externalagent
+Disallow: /
+
+User-Agent: cohere-ai
+Disallow: /
+
+User-Agent: Diffbot
+Disallow: /
+
+User-Agent: MistralAI-Training
+Disallow: /
+
+User-Agent: GoogleOther
+Disallow: /
+
+User-Agent: Google-CloudVertexBot
+Disallow: /
+
+Sitemap: https://sprout.sommeatlas.com/sitemap.xml

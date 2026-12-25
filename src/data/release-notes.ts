@@ -1,6 +1,16 @@
-export const APP_VERSION = '1.31.5';
+export const APP_VERSION = '1.31.6';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.31.6',
+    date: '2026-12-25',
+    items: [
+      '判断型标题公式',
+      '专题页适合谁三条',
+      'robots AI搜索信号',
+      '页脚反馈对比度修复',
+    ],
+  },
   {
     version: '1.31.5',
     date: '2026-12-25',

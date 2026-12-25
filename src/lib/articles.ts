@@ -158,7 +158,7 @@ export const ARTICLES: Article[] = [
         sources: ['法務省', 'こども家庭庁', '出入国在留管理庁', '協会けんぽ'],
       },
       en: {
-        title: 'After Birth in Japan: The 14-, 15-, and 30-Day Deadlines',
+        title: 'After birth in Japan: the 14-, 15-, and 30-day deadlines, in order',
         description:
           'Birth registration in 14 days, child allowance in 15, baby residence status in 30, plus health insurance deadlines.',
         keywords: ['birth registration Japan 14 days', 'child allowance Japan 15 days', 'baby residence status 30 days', 'postpartum procedures Japan'],
@@ -283,7 +283,7 @@ export const ARTICLES: Article[] = [
         sources: ['こども家庭庁', '日本産科婦人科学会', '厚生労働省'],
       },
       ja: {
-        title: '妊娠届出の流れと外国語版母子健康手帳の申請方法',
+        title: '妊娠届出の流れ｜心拍確認後、外国語版母子健康手帳の申請まで',
         description:
           '妊娠届出は心拍確認後、妊娠6〜10週頃に市区町村へ。母子健康手帳と妊婦健診受診票の受け取り、外国語版手帳の希望の伝え方、妊婦支援給付金までまとめました。',
         keywords: ['妊娠届出 いつ', '母子健康手帳 もらい方', '外国語版 母子健康手帳', '妊婦健診 受診票', '妊婦支援給付金'],
@@ -678,7 +678,7 @@ export const ARTICLES: Article[] = [
         sources: ['日本産科婦人科学会', 'こども家庭庁', '厚生労働省'],
       },
       en: {
-        title: 'Prenatal Screening in Japan: NT, NIPT, and Mid-Pregnancy Ultrasound',
+        title: 'Prenatal screening in Japan: NT, NIPT, and mid-pregnancy ultrasound, and what each tells you',
         description:
           'NT, NIPT, and mid-pregnancy ultrasound in Japan: timing, self-paid costs, and sex-disclosure policy by facility.',
         keywords: ['NIPT Japan cost', 'NT scan Japan', 'prenatal testing Japan', 'mid pregnancy ultrasound Japan', 'baby sex disclosure Japan'],
@@ -868,7 +868,7 @@ export const ARTICLES: Article[] = [
         sources: ['こども家庭庁', '日本産科婦人科学会'],
       },
       en: {
-        title: 'The Three-Bag Hospital Packing System for Birth in Japan',
+        title: 'Hospital bag in Japan: three bags for labor, stay, and going home',
         description:
           'Labor, hospital-stay, and discharge bags for birth in Japan: pack around month 8 (weeks 28–31) and check your hospital list first.',
         keywords: ['hospital bag Japan birth', 'labor bag checklist Japan', 'what to pack hospital birth Japan', 'discharge bag baby Japan'],
@@ -1054,7 +1054,7 @@ export const ARTICLES: Article[] = [
         sources: ['こども家庭庁', '法務省', '出入国在留管理庁', '厚生労働省'],
       },
       en: {
-        title: 'Pregnancy and Birth Procedures in Japan for Foreign Residents and International Couples',
+        title: 'Having a baby in Japan as a foreign resident: registration to baby’s residence status',
         description:
           'Pregnancy registration, support grants, 14-day birth registration, and 30-day baby residence status in Japan.',
         keywords: ['foreign residents pregnancy Japan procedures', 'baby residence status Japan 30 days', 'foreign language handbook Japan', 'international couple birth Japan'],
