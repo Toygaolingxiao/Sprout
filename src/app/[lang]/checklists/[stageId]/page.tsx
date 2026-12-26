@@ -13,6 +13,8 @@ import { pageMetadata } from '@/lib/seo';
 import { isLocale, LOCALES, t, type Locale, type TranslationKey } from '@/lib/i18n';
 import type { LifeStage } from '@/types';
 import { StageIcon } from '@/components/brand/sprout-logo';
+import { STAGE_ILLUSTRATIONS } from '@/lib/illustrations';
+import { PageIllustration } from '@/components/content/page-illustration';
 
 interface Props {
   params: Promise<{ lang: string; stageId: string }>;
@@ -80,6 +82,9 @@ export default async function StageChecklistPage({ params }: Props) {
         introKey={`stage.${stage.id}.period` as TranslationKey}
         itemCount={items.length}
       />
+      {STAGE_ILLUSTRATIONS[stage.id] && (
+        <PageIllustration illustration={STAGE_ILLUSTRATIONS[stage.id]} locale={locale} className="mt-6" />
+      )}
       <ChecklistItems items={localizeItems(items, locale)} collapsibleFilters />
       <MonthGuideCta />
       <div className="mt-5">

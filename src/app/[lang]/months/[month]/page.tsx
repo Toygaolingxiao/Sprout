@@ -11,6 +11,8 @@ import { RelatedTopics } from '@/components/content/related-topics';
 import { pageMetadata } from '@/lib/seo';
 import { isLocale, LOCALES, t, type Locale, type TranslationKey } from '@/lib/i18n';
 import { CalendarDays } from 'lucide-react';
+import { monthIllustration } from '@/lib/illustrations';
+import { PageIllustration } from '@/components/content/page-illustration';
 
 interface Props {
   params: Promise<{ lang: string; month: string }>;
@@ -105,6 +107,7 @@ export default async function MonthPage({ params }: Props) {
         itemCount={items.length}
         badge={{ ja: def.weeksJa, zh: def.weeksZh, en: def.weeksEn }}
       />
+      <PageIllustration illustration={monthIllustration(def.slug)} locale={locale} className="mt-6" />
       <ChecklistItems
         items={localizeItems(items, locale)}
         showStage

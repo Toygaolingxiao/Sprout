@@ -11,6 +11,8 @@ import { SponsorLinks } from '@/components/checklists/sponsor-links';
 import { ProgressOverview } from '@/components/checklists/progress-overview';
 import { CalendarDays, ChevronDown, ChevronRight, Download, Mars, PartyPopper, TriangleAlert, Venus } from 'lucide-react';
 import { ShareButtons } from '@/components/content/share-buttons';
+import Image from 'next/image';
+import { EMPTY_DONE_ILLUSTRATION, EMPTY_SEARCH_ILLUSTRATION } from '@/lib/illustrations';
 import { CATEGORIES, CATEGORY_MAP } from '@/data/seed/categories';
 import { DANGER_SIGN_IDS, monthSlugForOffset } from '@/lib/content-defs';
 import { useTranslation } from '@/lib/i18n/context';
@@ -48,7 +50,7 @@ export function ChecklistItems({
   collapsibleFilters = false,
   groupPostpartum = false,
 }: ChecklistItemsProps) {
-  const { t, lp } = useTranslation();
+  const { locale, t, lp } = useTranslation();
   const lpDanger = lp('/topics/danger-signs');
   const local = useLocalState();
   const [categoryFilter, setCategoryFilter] = useState<CategoryId | 'all'>('all');
@@ -186,13 +188,23 @@ export function ChecklistItems({
       )}
 
       {items.length > 0 && progressItems.every((i) => i.completed) && (
-        <p className="mt-5 border-y border-primary/30 py-3 text-center text-sm font-semibold">
-          <PartyPopper size={16} className="mr-1.5 inline align-[-2px] text-primary" aria-hidden="true" />{t('content.completed')} {items.length}/{items.length}
-        </p>
+        <div className="mt-5">
+          <figure className="journal-photo mx-auto max-w-md">
+            <Image src={EMPTY_DONE_ILLUSTRATION.src} alt={EMPTY_DONE_ILLUSTRATION.alt[locale]} width={1280} height={720} sizes="(max-width: 640px) 100vw, 448px" className="h-auto w-full" loading="lazy" />
+          </figure>
+          <p className="mt-4 border-y border-primary/30 py-3 text-center text-sm font-semibold">
+            <PartyPopper size={16} className="mr-1.5 inline align-[-2px] text-primary" aria-hidden="true" />{t('content.completed')} {items.length}/{items.length}
+          </p>
+        </div>
       )}
 
       {filtered.length === 0 ? (
-        <p className="py-8 text-center text-sm text-muted-foreground">{t('checklist.noTasks')}</p>
+        <div className="py-8">
+          <figure className="journal-photo mx-auto max-w-md">
+            <Image src={EMPTY_SEARCH_ILLUSTRATION.src} alt={EMPTY_SEARCH_ILLUSTRATION.alt[locale]} width={1280} height={720} sizes="(max-width: 640px) 100vw, 448px" className="h-auto w-full" loading="lazy" />
+          </figure>
+          <p className="mt-4 text-center text-sm text-muted-foreground">{t('checklist.noTasks')}</p>
+        </div>
       ) : preserveOrder ? (
         <div className="mt-2">
           {filtered.map((item) => (

@@ -1,4 +1,16 @@
 import { ImageResponse } from 'next/og';
+import { readFile } from 'node:fs/promises';
+import path from 'node:path';
+
+/** Journal illustration backgrounds, embedded as data URIs for satori. */
+async function illustrationDataUri(name: string): Promise<string | null> {
+  try {
+    const buf = await readFile(path.join(process.cwd(), 'public', 'illustrations', name));
+    return `data:image/jpeg;base64,${buf.toString('base64')}`;
+  } catch {
+    return null;
+  }
+}
 
 export const OG_SIZE = { width: 1200, height: 630 };
 
@@ -56,6 +68,7 @@ export async function makeOgImage(title: string, subtitle: string, lang: OgLang 
   const fontFamily = font && lang !== 'en' ? FONT_FAMILY[lang] : 'sans-serif';
   // Long localized titles (en/zh topic labels) shrink to stay inside the card.
   const titleSize = shownTitle.length > 42 ? 52 : shownTitle.length > 26 ? 62 : 76;
+  const bg = await illustrationDataUri('og-background.jpg');
 
   return new ImageResponse(
     (
@@ -68,6 +81,7 @@ export async function makeOgImage(title: string, subtitle: string, lang: OgLang 
           justifyContent: 'center',
           padding: '64px 72px',
           background: '#FFF6E8',
+          ...(bg ? { backgroundImage: `url(${bg})`, backgroundSize: '1200px 630px' } : {}),
           borderTop: '18px solid #C45C6A',
           borderBottom: '6px solid #4A3228',
           fontFamily,
@@ -147,6 +161,7 @@ export async function makeShareCardImage(title: string, lines: string[], lang: O
   const shownFooter = useFallback ? SHARE_FOOTER.en : footer;
   const fontFamily = font && lang !== 'en' ? FONT_FAMILY[lang] : 'sans-serif';
   const titleSize = shownTitle.length > 30 ? 58 : shownTitle.length > 18 ? 68 : 80;
+  const bg = await illustrationDataUri('share-card-background.jpg');
 
   return new ImageResponse(
     (
@@ -158,6 +173,7 @@ export async function makeShareCardImage(title: string, lines: string[], lang: O
           flexDirection: 'column',
           padding: '84px 76px',
           background: '#FFF6E8',
+          ...(bg ? { backgroundImage: `linear-gradient(rgba(255,246,232,0.88), rgba(255,246,232,0.88)), url(${bg})`, backgroundSize: '1080px 1440px' } : {}),
           borderTop: '22px solid #C45C6A',
           borderBottom: '8px solid #4A3228',
           fontFamily,

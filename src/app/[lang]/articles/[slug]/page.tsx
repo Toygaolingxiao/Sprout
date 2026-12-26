@@ -11,6 +11,8 @@ import { RelatedTopics } from '@/components/content/related-topics';
 import { ShareButtons } from '@/components/content/share-buttons';
 import { ArticleJsonLd } from '@/components/content/structured-data';
 import { pageMetadata } from '@/lib/seo';
+import { ARTICLE_ILLUSTRATIONS } from '@/lib/illustrations';
+import { PageIllustration } from '@/components/content/page-illustration';
 import { isLocale, LOCALES, t, type Locale } from '@/lib/i18n';
 
 interface Props {
@@ -90,6 +92,9 @@ export default async function ArticlePage({ params }: Props) {
         <p className="sticky-note mt-8 max-w-[65ch] px-5 py-4 text-[16px] leading-[1.9]">
           {copy.description}
         </p>
+        {ARTICLE_ILLUSTRATIONS[article.slug] && (
+          <PageIllustration illustration={ARTICLE_ILLUSTRATIONS[article.slug]} locale={locale} className="mt-8" />
+        )}
 
         {copy.sections.map((section) => (
           <section key={section.heading} className="mt-10">

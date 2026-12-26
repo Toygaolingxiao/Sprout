@@ -16,6 +16,8 @@ import { faqsForTopic } from '@/lib/topic-faqs';
 import { DeadlineCard } from '@/components/content/deadline-card';
 import { deadlineItemProps } from '@/lib/content';
 import { TOPIC_AUDIENCE } from '@/lib/topic-audience';
+import { TOPIC_ILLUSTRATIONS } from '@/lib/illustrations';
+import { PageIllustration } from '@/components/content/page-illustration';
 import { pageMetadata } from '@/lib/seo';
 import { isLocale, LOCALES, t, type Locale, type TranslationKey } from '@/lib/i18n';
 import { Baby, BookHeart, CalendarClock, CalendarDays, CalendarSearch, Citrus, ClipboardList, Globe, HeartPulse, Home, JapaneseYen, Luggage, ShoppingCart, Sprout, Stethoscope, Syringe, TriangleAlert, UtensilsCrossed, Gift } from 'lucide-react';
@@ -108,6 +110,9 @@ export default async function TopicPage({ params }: Props) {
         intro={{ ja: def.introJa, zh: def.introZh, en: def.introEn }}
         itemCount={items.length}
       />
+      {def.slug !== 'danger-signs' && TOPIC_ILLUSTRATIONS[def.slug] && (
+        <PageIllustration illustration={TOPIC_ILLUSTRATIONS[def.slug]} locale={locale} className="mt-6 mb-6" />
+      )}
       {def.slug !== 'danger-signs' && <TopicAudience slug={def.slug} locale={locale} />}
       {def.slug === 'postpartum-deadlines' && (
         <div className="mb-6">
@@ -126,7 +131,10 @@ export default async function TopicPage({ params }: Props) {
         showSponsorLinks={def.slug === 'shopping' || def.slug === 'hospital-bag'}
       />
       {def.slug === 'danger-signs' && (
-        <div className="mt-6"><TopicAudience slug={def.slug} locale={locale} /></div>
+        <>
+          <PageIllustration illustration={TOPIC_ILLUSTRATIONS['danger-signs']} locale={locale} className="mt-8" />
+          <div className="mt-6"><TopicAudience slug={def.slug} locale={locale} /></div>
+        </>
       )}
       <p className="mt-6 text-xs leading-relaxed text-muted-foreground">{UNIFIED_NOTE[locale]}</p>
       <MonthGuideCta />

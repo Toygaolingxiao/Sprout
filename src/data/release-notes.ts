@@ -1,6 +1,15 @@
-export const APP_VERSION = '1.31.9';
+export const APP_VERSION = '1.31.10';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.31.10',
+    date: '2026-12-26',
+    items: [
+      '全テーマ・記事・月別・ステージに手帳風イラストを追加',
+      'シェアカードとOG画像にイラスト背景',
+      '既存イラストを圧縮して表示を軽く',
+    ],
+  },
   {
     version: '1.31.9',
     date: '2026-12-26',
