@@ -2,14 +2,16 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
-import { Check, Eye, Import, TriangleAlert } from 'lucide-react';
+import { Check, Import, TriangleAlert } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Checkbox } from '@/components/ui/checkbox';
 import { Progress } from '@/components/ui/progress';
+import { PageIllustration } from '@/components/content/page-illustration';
 import { STAGES } from '@/data/seed/stages';
 import { decodeSnapshot, type SnapshotDecodeResult } from '@/lib/snapshot';
 import { mergeSnapshotProgress, useLocalState } from '@/lib/local-progress';
 import { itemAnchorId } from '@/lib/item-utils';
+import { SNAPSHOT_ILLUSTRATION } from '@/lib/illustrations';
 import { useTranslation } from '@/lib/i18n/context';
 import type { TranslationKey } from '@/lib/i18n';
 import type { LifeStage } from '@/types';
@@ -30,7 +32,7 @@ type Tab = 'remaining' | 'done' | 'all';
  * (confirm dialog, union-only merge) touches localStorage.
  */
 export function SnapshotView({ items }: { items: readonly SnapshotItemProp[] }) {
-  const { t, lp } = useTranslation();
+  const { locale, t, lp } = useTranslation();
   const local = useLocalState();
   const [result, setResult] = useState<SnapshotDecodeResult | null>(null);
   const [tab, setTab] = useState<Tab>('remaining');
@@ -68,10 +70,13 @@ export function SnapshotView({ items }: { items: readonly SnapshotItemProp[] }) 
   if (!data) {
     const reason = result.ok ? 'empty' : result.reason;
     return (
-      <div className="py-6">
-        <h1 className="text-xl">{t('snapshot.title')}</h1>
-        <p className="mt-4 flex items-start gap-2 border-l-2 border-[var(--warm)] py-1 pl-4 text-sm leading-relaxed">
-          <TriangleAlert size={17} className="mt-0.5 shrink-0 text-[#C23B22]" aria-hidden="true" />
+      <div className="space-y-6">
+        <div className="journal-rule">
+          <h1 className="text-[clamp(32px,5.5vw,48px)] font-normal leading-[1.28]">{t('snapshot.title')}</h1>
+        </div>
+        <PageIllustration illustration={SNAPSHOT_ILLUSTRATION} locale={locale} />
+        <p className="flex items-start gap-2 border-l-2 border-[var(--shu)] py-1 pl-4 text-sm leading-relaxed">
+          <TriangleAlert size={17} className="mt-0.5 shrink-0 text-[var(--shu)]" aria-hidden="true" />
           {t(
             reason === 'unsupported-version'
               ? 'snapshot.unsupported'
@@ -82,7 +87,7 @@ export function SnapshotView({ items }: { items: readonly SnapshotItemProp[] }) 
         </p>
         <Link
           href={lp('/checklists')}
-          className="mt-6 inline-flex min-h-11 items-center bg-primary px-5 text-sm font-bold text-primary-foreground transition-colors hover:bg-primary/90"
+          className="inline-flex min-h-11 items-center bg-primary px-5 text-sm font-bold text-primary-foreground transition-colors hover:bg-primary/90"
         >
           {t('snapshot.goChecklists')}
         </Link>
@@ -115,13 +120,15 @@ export function SnapshotView({ items }: { items: readonly SnapshotItemProp[] }) 
 
   return (
     <div>
-      <h1 className="flex items-center gap-2 text-xl">
-        <Eye size={20} className="text-primary" aria-hidden="true" />
-        {t('snapshot.title')}
-      </h1>
-      <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">
-        {t('snapshot.readonlyNote')}
-      </p>
+      <div className="journal-rule">
+        <h1 className="text-[clamp(32px,5.5vw,48px)] font-normal leading-[1.28]">
+          {t('snapshot.title')}
+        </h1>
+        <p className="mt-3 max-w-[65ch] text-[15px] leading-[1.9] text-muted-foreground">
+          {t('snapshot.readonlyNote')}
+        </p>
+      </div>
+      <PageIllustration illustration={SNAPSHOT_ILLUSTRATION} locale={locale} className="mt-6" />
       <p className="num mt-2 text-xs text-muted-foreground">
         {t('snapshot.asOf', { date: data.snapshotDate })}
         {data.dueDate && <> · {t('snapshot.dueIncluded', { date: data.dueDate })}</>}
@@ -260,7 +267,7 @@ export function SnapshotView({ items }: { items: readonly SnapshotItemProp[] }) 
           if (stageItems.length === 0) return null;
           return (
             <section key={stage.id} className="mt-7">
-              <h2 className="flex items-baseline gap-3 border-t border-foreground/70 pt-3 text-[17px]">
+              <h2 className="journal-rule flex items-baseline gap-3 text-[22px] font-normal">
                 {t(`stage.${stage.id}` as TranslationKey)}
                 <span className="num ml-auto text-sm font-bold text-muted-foreground">
                   {stageItems.length}

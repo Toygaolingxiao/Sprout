@@ -1,6 +1,15 @@
-export const APP_VERSION = '1.31.10';
+export const APP_VERSION = '1.31.11';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.31.11',
+    date: '2026-12-26',
+    items: [
+      '一覧ページとホーム下半分に手帐イラストを追加',
+      '内側ページの幅をヘッダーに揃え角丸と色付きフィルタをやめた',
+      '設定・マニュアル・共有・法律ページ・404を手帐スタイルに統一',
+    ],
+  },
   {
     version: '1.31.10',
     date: '2026-12-26',

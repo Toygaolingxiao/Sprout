@@ -13,7 +13,7 @@ export function PageIllustration({
   className?: string;
 }) {
   return (
-    <figure className={`journal-photo ${className}`}>
+    <figure className={`journal-photo block ${className}`}>
       <Image
         src={illustration.src}
         alt={illustration.alt[locale]}

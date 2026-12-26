@@ -80,7 +80,7 @@ export function AdsenseSlot({
       <ins
         ref={slotRef}
         className={cn(
-          'adsbygoogle block w-full overflow-hidden rounded-lg border border-border/60 bg-muted/20',
+          'adsbygoogle block w-full overflow-hidden rounded-none border border-border/60 bg-muted/20',
           compact && '!h-[108px] sm:!h-[120px]',
           className,
         )}

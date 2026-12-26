@@ -15,8 +15,8 @@ export function Header() {
   const isHome = pathname === lp('/');
 
   const NAV = [
-    { href: '/months', label: t('nav.months'), danger: false, hideMobile: false },
-    { href: '/checklists', label: t('nav.list'), danger: false, hideMobile: false },
+    { href: '/months', label: t('nav.months'), danger: false, hideMobile: true },
+    { href: '/checklists', label: t('nav.list'), danger: false, hideMobile: true },
     { href: '/articles', label: t('nav.articles'), danger: false, hideMobile: false },
     { href: '/topics/danger-signs', label: t('nav.danger'), danger: true, hideMobile: true },
     { href: '/settings', label: t('nav.settings'), danger: false, hideMobile: true },
@@ -43,15 +43,13 @@ export function Header() {
 
       <div className="sticky top-0 z-50 border-y border-[var(--line)] bg-background/95">
         <div className="mx-auto flex w-full max-w-6xl items-center gap-2 px-4 sm:gap-4 sm:px-6">
-          {!isHome && (
-            <Link
-              href={lp('/')}
-              aria-label="Sprout"
-              className="flex min-h-11 shrink-0 items-center font-heading text-[26px] font-normal leading-none"
-            >
-              Sprout<span className="text-[var(--brand-deep)]">.</span>
-            </Link>
-          )}
+          <Link
+            href={lp('/')}
+            aria-label="Sprout"
+            className="flex min-h-11 shrink-0 items-center font-heading text-[22px] font-normal leading-none sm:text-[26px]"
+          >
+            Sprout<span className="text-[var(--brand-deep)]">.</span>
+          </Link>
           <nav
             className="scrollbar-hide flex min-w-0 flex-1 items-center gap-1 overflow-x-auto sm:gap-3"
             aria-label={t('lp.mainNav')}

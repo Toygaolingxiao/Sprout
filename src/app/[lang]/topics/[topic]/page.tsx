@@ -20,35 +20,10 @@ import { TOPIC_ILLUSTRATIONS } from '@/lib/illustrations';
 import { PageIllustration } from '@/components/content/page-illustration';
 import { pageMetadata } from '@/lib/seo';
 import { isLocale, LOCALES, t, type Locale, type TranslationKey } from '@/lib/i18n';
-import { Baby, BookHeart, CalendarClock, CalendarDays, CalendarSearch, Citrus, ClipboardList, Globe, HeartPulse, Home, JapaneseYen, Luggage, ShoppingCart, Sprout, Stethoscope, Syringe, TriangleAlert, UtensilsCrossed, Gift } from 'lucide-react';
 
 interface Props {
   params: Promise<{ lang: string; topic: string }>;
 }
-
-const TOPIC_ICONS: Record<TopicSlug, typeof TriangleAlert> = {
-  'danger-signs': TriangleAlert,
-  'procedures-money': ClipboardList,
-  shopping: ShoppingCart,
-  'hospital-bag': Luggage,
-  'painless-delivery': HeartPulse,
-  'parental-leave': CalendarClock,
-  'childbirth-cost': JapaneseYen,
-  'nursery-application': Baby,
-  'early-pregnancy-symptoms': Stethoscope,
-  'morning-sickness': Citrus,
-  'maternal-health-handbook': BookHeart,
-  'nursery-application-timing': CalendarSearch,
-  'postpartum-deadlines': CalendarDays,
-  'satogaeri-delivery': Home,
-  'foreign-residents-japan': Globe,
-  'vaccination-schedule': Syringe,
-  'trying-to-conceive': Sprout,
-  'weaning-food': UtensilsCrossed,
-  'omutsu-teikibin-tokyo': Gift,
-  'preterm-follow-up': Baby,
-  'pediatric-chronic-disease': Stethoscope,
-};
 
 export function generateStaticParams() {
   return LOCALES.flatMap((lang) => TOPICS.map((topic) => ({ lang, topic: topic.slug })));
@@ -105,15 +80,14 @@ export default async function TopicPage({ params }: Props) {
         ]}
       />
       <ContentPageHeader
-        icon={(() => { const Icon = TOPIC_ICONS[def.slug]; return <Icon size={28} strokeWidth={2} aria-hidden="true" />; })()}
         titleKey={`topic.${def.slug}` as TranslationKey}
         intro={{ ja: def.introJa, zh: def.introZh, en: def.introEn }}
         itemCount={items.length}
       />
-      {def.slug !== 'danger-signs' && TOPIC_ILLUSTRATIONS[def.slug] && (
+      {TOPIC_ILLUSTRATIONS[def.slug] && (
         <PageIllustration illustration={TOPIC_ILLUSTRATIONS[def.slug]} locale={locale} className="mt-6 mb-6" />
       )}
-      {def.slug !== 'danger-signs' && <TopicAudience slug={def.slug} locale={locale} />}
+      <TopicAudience slug={def.slug} locale={locale} />
       {def.slug === 'postpartum-deadlines' && (
         <div className="mb-6">
           <DeadlineCard items={deadlineItemProps(locale)} />
@@ -130,12 +104,6 @@ export default async function TopicPage({ params }: Props) {
         collapsibleFilters={def.slug !== 'danger-signs'}
         showSponsorLinks={def.slug === 'shopping' || def.slug === 'hospital-bag'}
       />
-      {def.slug === 'danger-signs' && (
-        <>
-          <PageIllustration illustration={TOPIC_ILLUSTRATIONS['danger-signs']} locale={locale} className="mt-8" />
-          <div className="mt-6"><TopicAudience slug={def.slug} locale={locale} /></div>
-        </>
-      )}
       <p className="mt-6 text-xs leading-relaxed text-muted-foreground">{UNIFIED_NOTE[locale]}</p>
       <MonthGuideCta />
       <TopicFaq lang={locale} entries={faqsForTopic(def.slug, locale)} />
@@ -148,8 +116,7 @@ export default async function TopicPage({ params }: Props) {
   );
 }
 
-/** 「こんな人に」self-check. On danger-signs it sits after the checklist so
- * the first danger item stays in the initial viewport. */
+/** 「こんな人に」self-check, shown under the journal illustration. */
 function TopicAudience({ slug, locale }: { slug: TopicSlug; locale: Locale }) {
   return (
     <section aria-label={t(locale, 'content.topicAudienceTitle')} className="sticky-note mb-8 mt-4 px-5 py-4">

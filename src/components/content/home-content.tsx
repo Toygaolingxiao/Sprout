@@ -16,6 +16,7 @@ import { DueDateInline } from '@/components/content/due-date-inline';
 import { deadlineEvents } from '@/lib/deadlines';
 import { ArrowRight, ArrowUpRight, CalendarDays, TriangleAlert } from 'lucide-react';
 import type { TranslationKey } from '@/lib/i18n';
+import { ARTICLE_ILLUSTRATIONS, TOPIC_ILLUSTRATIONS, monthIllustration } from '@/lib/illustrations';
 
 /**
  * Home as a Xiaohongshu journal: cream paper, handwritten headings,
@@ -92,7 +93,7 @@ export function HomeContent({
       {/* ── Cover: journal headline + illustration, then stamp deadlines ── */}
       <section className="border-b border-[var(--line)]">
         <div className="mx-auto grid w-full max-w-6xl items-center gap-8 px-4 py-8 sm:px-6 sm:py-10 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)]">
-          <div>
+          <div className="order-2 lg:order-1">
             <p className="font-heading text-lg text-[var(--brand-deep)]">{t('content.journalScribble')}</p>
             <h1
               className={`mt-2 font-heading font-normal ${
@@ -165,7 +166,7 @@ export function HomeContent({
             )}
           </div>
 
-          <div className="journal-photo">
+          <div className="journal-photo order-1 block lg:order-2">
             <Image
               src="/illustrations/journal-hero.jpg"
               alt={t('content.journalHeroAlt')}
@@ -180,7 +181,7 @@ export function HomeContent({
         </div>
 
         <aside className="mx-auto grid w-full max-w-6xl items-center gap-6 px-4 pb-8 sm:px-6 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)]">
-          <div className="journal-photo">
+          <div className="journal-photo block">
             <Image
               src="/illustrations/journal-stamps.jpg"
               alt={t('content.journalStampsAlt')}
@@ -214,18 +215,29 @@ export function HomeContent({
         </aside>
       </section>
 
-      {/* ── Danger strip: full-bleed vermillion ── */}
-      <Link href={lp('/topics/danger-signs')} className="group block bg-[var(--shu-solid)] text-[var(--paper-solid)]">
-        <span className="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 px-4 py-4 sm:px-6">
-          <span className="flex items-center gap-2 text-base font-black sm:text-xl">
-            <TriangleAlert size={20} className="shrink-0" aria-hidden="true" />
-            {t('topic.danger-signs')}
+      <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
+        <Link href={lp('/topics/danger-signs')} className="group mt-10 grid items-center gap-6 border-y border-dashed border-[var(--line)] py-6 sm:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]">
+          <span className="journal-photo block">
+            <Image
+              src={TOPIC_ILLUSTRATIONS['danger-signs'].src}
+              alt={TOPIC_ILLUSTRATIONS['danger-signs'].alt[locale]}
+              width={640}
+              height={360}
+              sizes="(max-width: 640px) 100vw, 420px"
+              className="h-auto w-full"
+            />
           </span>
-          <span className="text-right text-[13px] font-bold leading-snug group-hover:underline group-hover:underline-offset-4 sm:text-base">
-            {t('content.dangerStrip')}
+          <span>
+            <span className="flex items-center gap-2 font-heading text-[26px] font-normal leading-snug text-[var(--shu)] [word-break:keep-all] sm:text-[32px]">
+              <TriangleAlert size={22} className="shrink-0" aria-hidden="true" />
+              {t('topic.danger-signs')}
+            </span>
+            <span className="mt-3 block text-sm leading-[1.9] text-muted-foreground group-hover:underline group-hover:underline-offset-4">
+              {t('content.dangerStrip')}
+            </span>
           </span>
-        </span>
-      </Link>
+        </Link>
+      </div>
 
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
         {/* ── Personal: this week (7) + next deadline (5) ── */}
@@ -270,25 +282,32 @@ export function HomeContent({
         {/* ── Foreign-residents path: editorial row ── */}
         <Link
           href={lp('/topics/foreign-residents-japan')}
-          className="group mt-14 grid items-baseline gap-2 border-y border-foreground/60 py-6 sm:grid-cols-[minmax(0,5fr)_minmax(0,6fr)_auto] sm:gap-8"
+          className="group mt-14 grid items-center gap-6 border-y border-dashed border-[var(--line)] py-6 sm:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)]"
         >
-          <span className="font-heading text-[26px] font-black leading-tight group-hover:underline group-hover:underline-offset-4">
-            {t('content.foreignPath')}
+          <span className="journal-photo block">
+            <Image
+              src={TOPIC_ILLUSTRATIONS['foreign-residents-japan'].src}
+              alt={TOPIC_ILLUSTRATIONS['foreign-residents-japan'].alt[locale]}
+              width={640}
+              height={360}
+              sizes="(max-width: 640px) 100vw, 420px"
+              className="h-auto w-full"
+            />
           </span>
-          <span className="max-w-[62ch] text-sm leading-[1.85] text-muted-foreground">
-            {t('content.foreignPathDesc')}
+          <span>
+            <span className="block font-heading text-[26px] font-normal leading-snug [word-break:keep-all] group-hover:underline group-hover:underline-offset-4">
+              {t('content.foreignPath')}
+            </span>
+            <span className="mt-3 block max-w-[62ch] text-sm leading-[1.85] text-muted-foreground">
+              {t('content.foreignPathDesc')}
+            </span>
           </span>
-          <ArrowUpRight
-            size={22}
-            className="hidden shrink-0 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 sm:block"
-            aria-hidden="true"
-          />
         </Link>
 
         {/* ── Stages: four-cell strong grid, unequal columns ── */}
         <section className="mt-20 sm:mt-28">
           <SectionHead title={t('content.stagesMagTitle')} href={lp('/checklists')} linkLabel={t('content.stageListTitle')} />
-          <div className="journal-photo mt-8">
+          <div className="journal-photo mt-8 block">
             <Image
               src="/illustrations/journal-stages.jpg"
               alt={t('content.journalStagesAlt')}
@@ -305,11 +324,11 @@ export function HomeContent({
               const pct = items.length > 0 ? Math.round((stageDone / items.length) * 100) : 0;
               return (
                 <li key={stage.id} className="border-b border-dashed border-[var(--line)] lg:border-b-0 lg:border-r lg:last:border-r-0">
-                  <Link href={lp(`/checklists/${stage.id}`)} className="lift group flex h-full flex-col px-1 py-5 sm:px-4">
+                  <Link href={lp(`/checklists/${stage.id}`)} className="lift group flex h-full flex-col px-2 py-6 sm:px-5">
                     <span className="font-heading text-[28px] font-normal leading-tight group-hover:underline group-hover:underline-offset-4">
                       {t(`stage.${stage.id}` as TranslationKey)}
                     </span>
-                    <span className="mt-2 text-sm leading-[1.85] text-muted-foreground">
+                    <span className="mt-3 text-sm leading-[1.9] text-muted-foreground">
                       {t(`stage.${stage.id}.period` as TranslationKey)}
                     </span>
                     <span className="mt-auto pt-5">
@@ -334,7 +353,7 @@ export function HomeContent({
         </section>
 
         <section className="mt-16 grid items-center gap-8 sm:mt-20 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)]">
-          <div className="journal-photo">
+          <div className="journal-photo block">
             <Image
               src="/illustrations/journal-check.jpg"
               alt={t('content.journalCheckAlt')}
@@ -371,32 +390,41 @@ export function HomeContent({
               </Link>
             </div>
           </div>
-          <ol className="sm:columns-2 sm:gap-12 lg:col-span-8">
+          <ol className="grid gap-6 sm:grid-cols-2 lg:col-span-8">
             {MONTHS.map((month) => {
               const isCurrent = month.slug === currentSlug;
               const count = (monthIds[month.slug] ?? []).length;
+              const illustration = monthIllustration(month.slug);
               return (
-                <li key={month.slug} className="break-inside-avoid border-b border-border">
-                  <Link href={lp(`/months/${month.slug}`)} className="group flex min-h-11 items-baseline gap-3 py-3">
-                    <span
-                      aria-hidden="true"
-                      className={`size-2.5 shrink-0 translate-y-[-1px] ${isCurrent ? 'bg-[var(--brand-solid)]' : 'bg-border'}`}
-                    />
-                    <span
-                      className={`font-heading text-lg leading-snug group-hover:underline group-hover:underline-offset-4 ${
-                        isCurrent ? 'font-black text-[var(--brand-deep)]' : 'font-bold'
-                      }`}
-                    >
-                      {t(`month.${month.slug}` as TranslationKey)}
+                <li key={month.slug}>
+                  <Link href={lp(`/months/${month.slug}`)} className="lift group grid grid-cols-[88px_minmax(0,1fr)] items-center gap-4">
+                    <span className="journal-photo block">
+                      <Image
+                        src={illustration.src}
+                        alt=""
+                        width={176}
+                        height={99}
+                        sizes="88px"
+                        className="h-auto w-full"
+                      />
                     </span>
-                    {isCurrent && (
-                      <span className="shrink-0 bg-[var(--brand-solid)] px-1.5 py-0.5 text-[11px] font-black text-[var(--paper-solid)]">
-                        {t('content.currentMonth')}
+                    <span>
+                      <span
+                        className={`block font-heading text-lg leading-snug group-hover:underline group-hover:underline-offset-4 ${
+                          isCurrent ? 'text-[var(--brand-deep)]' : ''
+                        }`}
+                      >
+                        {t(`month.${month.slug}` as TranslationKey)}
                       </span>
-                    )}
-                    <span className="num ml-auto shrink-0 text-xs text-muted-foreground">
-                      {locale === 'zh' ? month.weeksZh : locale === 'en' ? month.weeksEn : month.weeksJa}
-                      <span className="ml-3 font-black text-foreground/70">{count}</span>
+                      <span className="num mt-1 flex flex-wrap items-baseline gap-x-3 text-xs text-muted-foreground">
+                        <span>{locale === 'zh' ? month.weeksZh : locale === 'en' ? month.weeksEn : month.weeksJa}</span>
+                        <span className="font-black text-foreground/70">{count}</span>
+                        {isCurrent && (
+                          <span className="bg-[var(--brand-solid)] px-1.5 py-0.5 text-[11px] font-black text-[var(--paper-solid)]">
+                            {t('content.currentMonth')}
+                          </span>
+                        )}
+                      </span>
                     </span>
                   </Link>
                 </li>
@@ -415,7 +443,19 @@ export function HomeContent({
                 href={lp(`/topics/${topic.slug}`)}
                 className="lift journal-rule group block"
               >
-                <span className="block font-heading text-[24px] font-black leading-[1.45] group-hover:underline group-hover:underline-offset-4">
+                {TOPIC_ILLUSTRATIONS[topic.slug] && (
+                  <span className="journal-photo mb-4 block">
+                    <Image
+                      src={TOPIC_ILLUSTRATIONS[topic.slug].src}
+                      alt={TOPIC_ILLUSTRATIONS[topic.slug].alt[locale]}
+                      width={480}
+                      height={270}
+                      sizes="(max-width: 768px) 100vw, 33vw"
+                      className="h-auto w-full"
+                    />
+                  </span>
+                )}
+                <span className="block font-heading text-[24px] font-normal leading-[1.45] [word-break:keep-all] group-hover:underline group-hover:underline-offset-4">
                   {t(`topic.${topic.slug}` as TranslationKey)}
                 </span>
                 <span className="mt-3 line-clamp-3 block text-sm leading-[1.85] text-muted-foreground">
@@ -427,16 +467,30 @@ export function HomeContent({
               </Link>
             ))}
           </div>
-          <h3 className="mt-14 text-xl font-black">{t('content.topicsIndexTitle')}</h3>
-          <ol className="mt-3 grid gap-x-12 border-t border-foreground/60 sm:grid-cols-2 lg:grid-cols-3">
+          <h3 className="journal-rule mt-14 text-xl font-normal">{t('content.topicsIndexTitle')}</h3>
+          <ol className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {indexTopics.map((topic) => (
-              <li key={topic.slug} className="border-b border-border">
-                <Link href={lp(`/topics/${topic.slug}`)} className="group flex min-h-11 items-baseline gap-3 py-3">
-                  <span className="min-w-0 text-[15px] font-bold leading-snug group-hover:underline group-hover:underline-offset-4">
-                    {t(`topic.${topic.slug}` as TranslationKey)}
-                  </span>
-                  <span className="num ml-auto shrink-0 text-xs text-muted-foreground">
-                    {topicCounts[topic.slug] ?? 0}
+              <li key={topic.slug}>
+                <Link href={lp(`/topics/${topic.slug}`)} className="lift group block">
+                  {TOPIC_ILLUSTRATIONS[topic.slug] && (
+                    <span className="journal-photo block">
+                      <Image
+                        src={TOPIC_ILLUSTRATIONS[topic.slug].src}
+                        alt=""
+                        width={480}
+                        height={270}
+                        sizes="(max-width: 768px) 100vw, 33vw"
+                        className="h-auto w-full"
+                      />
+                    </span>
+                  )}
+                  <span className="mt-3 flex items-baseline gap-3">
+                    <span className="min-w-0 text-[15px] font-bold leading-snug [word-break:keep-all] group-hover:underline group-hover:underline-offset-4">
+                      {t(`topic.${topic.slug}` as TranslationKey)}
+                    </span>
+                    <span className="num ml-auto shrink-0 text-xs text-muted-foreground">
+                      {topicCounts[topic.slug] ?? 0}
+                    </span>
                   </span>
                 </Link>
               </li>
@@ -450,10 +504,22 @@ export function HomeContent({
             <SectionHead title={t('content.articlesTitle')} href={lp('/articles')} linkLabel={t('content.viewAllArticles')} />
             <div className="mt-8 grid gap-10 lg:grid-cols-12 lg:gap-12">
               <Link href={lp(`/articles/${leadArticle.slug}`)} className="group relative block lg:col-span-7">
+                {ARTICLE_ILLUSTRATIONS[leadArticle.slug] && (
+                  <span className="journal-photo mb-5 block">
+                    <Image
+                      src={ARTICLE_ILLUSTRATIONS[leadArticle.slug].src}
+                      alt={ARTICLE_ILLUSTRATIONS[leadArticle.slug].alt[locale]}
+                      width={800}
+                      height={450}
+                      sizes="(max-width: 1024px) 100vw, 640px"
+                      className="h-auto w-full"
+                    />
+                  </span>
+                )}
                 <time dateTime={leadArticle.publishedAt} className="num block text-xs font-bold text-muted-foreground">
                   {formatArticleDate(locale, leadArticle.publishedAt)}
                 </time>
-                <span className="mt-3 block font-heading text-[32px] font-black leading-[1.3] group-hover:underline group-hover:underline-offset-4 sm:text-[42px]">
+                <span className="mt-3 block font-heading text-[32px] font-normal leading-[1.3] group-hover:underline group-hover:underline-offset-4 sm:text-[42px]">
                   {leadArticle.title}
                 </span>
                 <span className="mt-4 block max-w-[62ch] text-[15px] leading-[1.9] text-muted-foreground">
@@ -465,7 +531,7 @@ export function HomeContent({
                 </span>
               </Link>
               <div className="lg:col-span-5">
-                <ArticleRows lang={locale} articles={restArticles} />
+                <ArticleRows lang={locale} articles={restArticles} showThumbnails />
               </div>
             </div>
           </section>

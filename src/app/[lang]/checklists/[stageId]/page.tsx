@@ -12,7 +12,6 @@ import { Breadcrumbs } from '@/components/content/breadcrumbs';
 import { pageMetadata } from '@/lib/seo';
 import { isLocale, LOCALES, t, type Locale, type TranslationKey } from '@/lib/i18n';
 import type { LifeStage } from '@/types';
-import { StageIcon } from '@/components/brand/sprout-logo';
 import { STAGE_ILLUSTRATIONS } from '@/lib/illustrations';
 import { PageIllustration } from '@/components/content/page-illustration';
 
@@ -77,7 +76,6 @@ export default async function StageChecklistPage({ params }: Props) {
       />
       <StageTabs active={stage.id} />
       <ContentPageHeader
-        icon={<StageIcon stage={stage.id} size={28} />}
         titleKey={`stage.${stage.id}` as TranslationKey}
         introKey={`stage.${stage.id}.period` as TranslationKey}
         itemCount={items.length}

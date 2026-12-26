@@ -28,7 +28,7 @@ export function LanguageSwitcher({ variant = 'default', className }: LanguageSwi
     return (
       <div
         className={cn(
-          'inline-flex flex-nowrap items-stretch border-2 border-foreground text-sm',
+          'inline-flex flex-nowrap items-stretch border border-[var(--line)] text-sm',
           className,
         )}
         role="group"

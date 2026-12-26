@@ -338,8 +338,13 @@
 .check-pop { animation: check-pop .25s ease; }
 
 html, body { overflow-x: clip; }
-/* Full-bleed breakout from the narrow reading column (home cover). */
+/* Full-bleed breakout from the journal column (home cover). */
 .magazine-wide { width: 100vw; margin-left: calc(50% - 50vw); }
+.journal-panel {
+  border-top: 1px dashed var(--line);
+  border-bottom: 1px dashed var(--line);
+  padding: 1.25rem 0;
+}
 /* Journal section divider: dashed washi rule, not a heavy black bar. */
 .journal-rule {
   border-top: 1px dashed var(--line);
@@ -348,7 +353,6 @@ html, body { overflow-x: clip; }
 /* Photo sitting on the journal page, with a strip of washi tape. */
 .journal-photo {
   position: relative;
-  display: block;
 }
 .journal-photo::before {
   content: "";

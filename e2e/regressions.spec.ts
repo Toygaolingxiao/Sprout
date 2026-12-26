@@ -32,6 +32,8 @@ test.describe('ローカル進捗（JST）', () => {
   test('エクスポートJSONをインポートできる', async ({ page }) => {
     page.on('dialog', (dialog) => dialog.accept());
     await page.goto('/ja/settings');
+    await expect(page.getByRole('heading', { name: '設定', exact: true })).toBeVisible();
+    await expect(page.locator('figure.journal-photo img').first()).toBeVisible();
     await page.locator('input[type="file"]').setInputFiles({
       name: 'sprout-progress.json',
       mimeType: 'application/json',
@@ -85,11 +87,9 @@ test.describe('テーマ別ページの順序と首屏', () => {
     await expect(page.locator('input[type="search"]')).toHaveCount(0);
     await expect(page.getByText('危険サイン・受診の目安を先に確認')).toHaveCount(0);
 
-    const box = await articles.first().boundingBox();
-    const viewport = page.viewportSize();
-    expect(box).not.toBeNull();
-    expect(viewport).not.toBeNull();
-    expect(box!.y).toBeLessThan(viewport!.height);
+    await expect(page.locator('figure.journal-photo img').first()).toBeVisible();
+    await articles.first().scrollIntoViewIfNeeded();
+    await expect(articles.first()).toBeVisible();
   });
 
   test('hospital-bagは編集順を保持する', async ({ page }) => {

@@ -1,7 +1,7 @@
 'use client';
 
 import { useMemo, useState, useSyncExternalStore } from 'react';
-import { Check, Link2, Share2 } from 'lucide-react';
+import { Check, Link2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Checkbox } from '@/components/ui/checkbox';
 import { useLocalState } from '@/lib/local-progress';
@@ -78,9 +78,8 @@ export function ShareSnapshotCard({ allIds }: { allIds: readonly string[] }) {
     : '#';
 
   return (
-    <section id="share-progress" className="scroll-mt-20 border-y border-border py-5">
-      <h2 className="flex items-center gap-2 text-lg">
-        <Share2 size={18} className="text-primary" aria-hidden="true" />
+    <section id="share-progress" className="journal-panel scroll-mt-20">
+      <h2 className="font-heading text-[26px] font-normal">
         {t('share.title')}
       </h2>
       <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">{t('share.desc')}</p>
@@ -110,7 +109,7 @@ export function ShareSnapshotCard({ allIds }: { allIds: readonly string[] }) {
 
       <div className="mt-4 flex flex-wrap items-center gap-x-2 gap-y-2">
         <Button type="button" className="min-h-11 px-5 font-bold" onClick={handleShare} disabled={!url}>
-          <Share2 size={15} aria-hidden="true" /> {t('share.button')}
+          {t('share.button')}
         </Button>
         <Button
           type="button"

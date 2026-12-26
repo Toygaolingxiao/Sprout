@@ -69,8 +69,8 @@ export default async function ArticlePage({ params }: Props) {
           { name: copy.title, path: `/articles/${article.slug}` },
         ]}
       />
-      <article className="mt-6 border-t border-foreground pt-6">
-        <h1 className="text-[clamp(28px,5vw,44px)] font-black leading-[1.25] [word-break:keep-all] [line-break:strict]">
+      <article className="journal-rule mt-6">
+        <h1 className="text-[clamp(28px,5vw,44px)] font-normal leading-[1.25] [word-break:keep-all] [line-break:strict]">
           {copy.title}
         </h1>
         <p className="num mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs text-muted-foreground">
@@ -98,7 +98,7 @@ export default async function ArticlePage({ params }: Props) {
 
         {copy.sections.map((section) => (
           <section key={section.heading} className="mt-10">
-            <h2 className="text-[24px] font-black leading-snug">{section.heading}</h2>
+            <h2 className="text-[24px] font-normal leading-snug">{section.heading}</h2>
             {section.paragraphs.map((paragraph, i) => (
               <p key={i} className="mt-3 max-w-[68ch] text-[15px] leading-[1.95]">
                 {paragraph}
@@ -116,7 +116,7 @@ export default async function ArticlePage({ params }: Props) {
 
         {copy.sources.length > 0 && (
           <section className="mt-10">
-            <h2 className="border-t-2 border-foreground pt-4 text-xl font-black">
+            <h2 className="journal-rule text-xl font-normal">
               {t(locale, 'content.articleSources')}
             </h2>
             <ul className="mt-3 space-y-1.5 text-[13px] leading-relaxed text-muted-foreground">
@@ -152,7 +152,7 @@ export default async function ArticlePage({ params }: Props) {
 
       {moreArticles.length > 0 && (
         <nav aria-label={t(locale, 'content.moreArticles')} className="mt-10">
-          <h2 className="border-t-2 border-foreground pt-4 text-xl font-black">
+          <h2 className="journal-rule text-xl font-normal">
             {t(locale, 'content.moreArticles')}
           </h2>
           <ArticleRows lang={locale} articles={moreArticles} />

@@ -11,7 +11,7 @@ export interface LocalizedText {
 }
 
 interface ContentPageHeaderProps {
-  icon: ReactNode;
+  icon?: ReactNode;
   titleKey: TranslationKey;
   /** Localized intro shown under the title (ja is the SEO/SSR default). */
   intro?: LocalizedText;
@@ -21,15 +21,12 @@ interface ContentPageHeaderProps {
   badge?: LocalizedText;
 }
 
-export function ContentPageHeader({ icon, titleKey, intro, introKey, itemCount, badge }: ContentPageHeaderProps) {
+export function ContentPageHeader({ titleKey, intro, introKey, itemCount, badge }: ContentPageHeaderProps) {
   const { locale, t } = useTranslation();
   const introText = introKey ? t(introKey) : intro?.[locale];
   return (
     <div className="journal-rule mt-8">
-      <div className="flex items-start justify-between gap-4">
-        <h1 className="min-w-0 text-[clamp(30px,5.5vw,48px)] font-normal leading-[1.28] [word-break:keep-all] [line-break:strict]">{t(titleKey)}</h1>
-        <span className="mt-1 grid size-12 shrink-0 place-items-center border border-[var(--line)] text-[var(--brand-deep)]" aria-hidden="true">{icon}</span>
-      </div>
+      <h1 className="min-w-0 text-[clamp(30px,5.5vw,48px)] font-normal leading-[1.28] [word-break:keep-all] [line-break:strict]">{t(titleKey)}</h1>
       <p className="num mt-4 inline-block border border-[var(--line)] px-2.5 py-1 text-xs font-bold">
         {badge ? badge[locale] : t('content.itemsCount', { n: itemCount })}
       </p>

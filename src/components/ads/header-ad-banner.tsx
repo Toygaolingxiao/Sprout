@@ -72,7 +72,7 @@ export function HeaderAdBanner() {
 
   if (adsConsent !== 'granted') {
     return (
-      <div className="rounded-md border border-border/70 bg-muted/30 px-3 py-2">
+      <div className="border border-dashed border-[var(--line)] bg-[var(--paper-deep)] px-3 py-2">
         <p className="text-xs font-medium text-foreground">{t('ads.consentTitle')}</p>
         <p className="mt-1 text-xs text-muted-foreground">{t('ads.consentDescription')}</p>
         <div className="mt-2 flex gap-2">

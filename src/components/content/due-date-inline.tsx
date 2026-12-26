@@ -7,7 +7,7 @@ import { useTranslation } from '@/lib/i18n/context';
 
 /** Inline due-date setter so visitors can set a date without opening Settings. */
 export function DueDateInline({ compact = false }: { compact?: boolean }) {
-  const { t } = useTranslation();
+  const { locale, t } = useTranslation();
   const local = useLocalState();
   const inputRef = useRef<HTMLInputElement>(null);
   const [draft, setDraft] = useState(local.dueDate ?? '');
@@ -35,6 +35,7 @@ export function DueDateInline({ compact = false }: { compact?: boolean }) {
         <input
           ref={inputRef}
           type="date"
+          lang={locale === 'zh' ? 'zh-CN' : locale}
           value={draft || local.dueDate || ''}
           onChange={(event) => setDraft(event.target.value)}
           onInput={(event) => setDraft(event.currentTarget.value)}

@@ -189,7 +189,7 @@ export function ChecklistItems({
 
       {items.length > 0 && progressItems.every((i) => i.completed) && (
         <div className="mt-5">
-          <figure className="journal-photo mx-auto max-w-md">
+          <figure className="journal-photo mx-auto block max-w-md">
             <Image src={EMPTY_DONE_ILLUSTRATION.src} alt={EMPTY_DONE_ILLUSTRATION.alt[locale]} width={1280} height={720} sizes="(max-width: 640px) 100vw, 448px" className="h-auto w-full" loading="lazy" />
           </figure>
           <p className="mt-4 border-y border-primary/30 py-3 text-center text-sm font-semibold">
@@ -200,7 +200,7 @@ export function ChecklistItems({
 
       {filtered.length === 0 ? (
         <div className="py-8">
-          <figure className="journal-photo mx-auto max-w-md">
+          <figure className="journal-photo mx-auto block max-w-md">
             <Image src={EMPTY_SEARCH_ILLUSTRATION.src} alt={EMPTY_SEARCH_ILLUSTRATION.alt[locale]} width={1280} height={720} sizes="(max-width: 640px) 100vw, 448px" className="h-auto w-full" loading="lazy" />
           </figure>
           <p className="mt-4 text-center text-sm text-muted-foreground">{t('checklist.noTasks')}</p>
@@ -347,8 +347,7 @@ function ChecklistItemCard({
               {title}
             </h3>
             {category && (
-              <span className="inline-flex items-center gap-1.5 text-[11px] font-bold text-muted-foreground">
-                <span aria-hidden className="size-1.5" style={{ backgroundColor: category.color }} />
+              <span className="inline-flex items-center text-[11px] font-bold text-muted-foreground">
                 {t(`category.${category.id}` as TranslationKey)}
               </span>
             )}

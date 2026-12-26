@@ -65,9 +65,8 @@ export function DeadlineCard({
   }
 
   return (
-    <section id="deadlines" className="scroll-mt-20 border-y border-border py-5">
-      <h2 className="flex items-center gap-2 text-lg">
-        <CalendarPlus size={18} className="text-primary" aria-hidden="true" />
+    <section id="deadlines" className="journal-panel scroll-mt-20">
+      <h2 className="font-heading text-[26px] font-normal">
         {t('deadline.title')}
       </h2>
       <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">{t('deadline.desc')}</p>

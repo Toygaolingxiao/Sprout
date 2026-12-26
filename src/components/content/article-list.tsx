@@ -1,7 +1,9 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
 import { localePath, type Locale } from '@/lib/i18n/shared';
 import type { Article } from '@/lib/articles';
+import { ARTICLE_ILLUSTRATIONS } from '@/lib/illustrations';
 
 /**
  * Slim per-locale article summary. Server pages assemble these from
@@ -49,45 +51,61 @@ export function formatArticleDate(lang: Locale, iso: string): string {
 /**
  * Editorial article rows (date + title + description), shared by the
  * articles index, the home Articles section, and related/more lists.
- * Same hairline-row language as the home Topics index.
  */
 export function ArticleRows({
   lang,
   articles,
+  showThumbnails = false,
 }: {
   lang: Locale;
   articles: ArticleSummary[];
+  showThumbnails?: boolean;
 }) {
   return (
     <ol>
-      {articles.map((article) => (
-        <li key={article.slug} className="border-b border-border">
-          <Link
-            href={localePath(lang, `/articles/${article.slug}`)}
-            className="group flex items-baseline gap-4 py-4"
-          >
-            <span className="min-w-0 flex-1">
-              <time
-                dateTime={article.publishedAt}
-                className="num block text-xs font-bold text-muted-foreground"
-              >
-                {formatArticleDate(lang, article.publishedAt)}
-              </time>
-              <span className="mt-1.5 block font-heading text-[19px] font-black leading-snug group-hover:underline group-hover:underline-offset-4">
-                {article.title}
+      {articles.map((article) => {
+        const illustration = ARTICLE_ILLUSTRATIONS[article.slug];
+        return (
+          <li key={article.slug} className="border-b border-dashed border-[var(--line)]">
+            <Link
+              href={localePath(lang, `/articles/${article.slug}`)}
+              className="group flex items-start gap-4 py-4"
+            >
+              {showThumbnails && illustration && (
+                <span className="journal-photo relative mt-1 hidden w-28 shrink-0 sm:block">
+                  <Image
+                    src={illustration.src}
+                    alt=""
+                    width={224}
+                    height={126}
+                    sizes="112px"
+                    className="h-auto w-full"
+                  />
+                </span>
+              )}
+              <span className="min-w-0 flex-1">
+                <time
+                  dateTime={article.publishedAt}
+                  className="num block text-xs font-bold text-muted-foreground"
+                >
+                  {formatArticleDate(lang, article.publishedAt)}
+                </time>
+                <span className="mt-1.5 block font-heading text-[19px] font-normal leading-snug group-hover:underline group-hover:underline-offset-4">
+                  {article.title}
+                </span>
+                <span className="mt-1.5 block max-w-[65ch] text-[13px] leading-[1.85] text-muted-foreground">
+                  {article.description}
+                </span>
               </span>
-              <span className="mt-1.5 block max-w-[65ch] text-[13px] leading-[1.85] text-muted-foreground">
-                {article.description}
-              </span>
-            </span>
-            <ArrowUpRight
-              size={15}
-              className="shrink-0 translate-y-0.5 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-              aria-hidden="true"
-            />
-          </Link>
-        </li>
-      ))}
+              <ArrowUpRight
+                size={15}
+                className="shrink-0 translate-y-0.5 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                aria-hidden="true"
+              />
+            </Link>
+          </li>
+        );
+      })}
     </ol>
   );
 }

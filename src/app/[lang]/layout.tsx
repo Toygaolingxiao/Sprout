@@ -103,9 +103,9 @@ export default async function RootLayout({
           <LanguageProvider initialLocale={lang} dictionary={DICTIONARIES[lang]}>
             <div className="flex min-h-screen flex-col">
               <Header />
-              {/* Reading column stays narrow; the home cover breaks out
-                  full-bleed via .magazine-wide (Issue #4 batch 2). */}
-              <main className="mx-auto w-full max-w-2xl flex-1 px-4 py-4 sm:px-6 sm:py-8">
+              {/* Journal pages share the header width. The home cover still
+                  breaks out full-bleed via .magazine-wide. */}
+              <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-4 pb-24 sm:px-6 sm:py-8 sm:pb-8">
                 {children}
                 <div className="mt-10">
                   <HeaderAdBanner />

@@ -24,7 +24,7 @@ export function FontSizeSwitcher() {
             type="button"
             onClick={() => setFontSize(option.id)}
             aria-label={t(`settings.textSize.${option.id}` as TranslationKey)}
-            className={`min-h-11 w-full rounded-lg border px-3 py-2 text-center transition-colors ${
+            className={`min-h-11 w-full rounded-none border px-3 py-2 text-center transition-colors ${
               fontSize === option.id
                 ? 'border-primary bg-primary/10 text-primary'
                 : 'border-border bg-background text-muted-foreground hover:bg-muted/70'

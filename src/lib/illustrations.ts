@@ -179,3 +179,24 @@ export const NOT_FOUND_ILLUSTRATION = ill('not-found',
   '分かれ道の道しるべと小さな芽のイラスト',
   '岔路口路标和小芽的插图',
   'Illustration of a small sprout beside a wooden signpost on a winding path');
+export const MONTHS_INDEX_ILLUSTRATION = ill('index-months',
+  '月ごとの見出しが付いた手帳、鉢植えの芽、木の暦のイラスト',
+  '带月份标签的手帐、盆栽小芽和木制日历的插图',
+  'Illustration of a journal with month tabs, a potted sprout and a wooden calendar');
+export const ARTICLES_INDEX_ILLUSTRATION = ill('index-articles',
+  'リボンで結んだ手帳と万年筆、湯のみのイラスト',
+  '用丝带系好的手帐、钢笔和茶杯的插图',
+  'Illustration of journals tied with a ribbon, a fountain pen and a tea cup');
+export const SETTINGS_ILLUSTRATION = ill('page-settings',
+  '開いた手帳と万年筆、鉢植えの芽のイラスト',
+  '打开的手帐、钢笔和盆栽小芽的插图',
+  'Illustration of an open journal, a fountain pen and a potted sprout');
+export const SNAPSHOT_ILLUSTRATION = ill('page-snapshot',
+  '並んだ二冊の手帳と鉢植えの芽のイラスト',
+  '并排两本手帐和盆栽小芽的插图',
+  'Illustration of two journals side by side with a potted sprout');
+export const CHECKLISTS_INDEX_ILLUSTRATION = ill('journal-check',
+  '手帳のチェックリスト。四角いチェック欄と植物の飾り',
+  '手帐清单页，方框勾选与植物边饰',
+  'A journal checklist page with square boxes and botanical borders');
+export const MANUAL_ILLUSTRATION = SETTINGS_ILLUSTRATION;

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import Link from 'next/link';
-import { SproutLogo } from '@/components/brand/sprout-logo';
+import { NOT_FOUND_ILLUSTRATION } from '@/lib/illustrations';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -25,17 +26,29 @@ const COPY = [
 export default function GlobalNotFound() {
   return (
     <html lang="ja" className="h-full antialiased">
-      <body className="min-h-full">
-        <main className="flex min-h-screen items-center justify-center px-4">
-          <div className="w-full max-w-md space-y-6 border-2 border-foreground bg-card px-6 pt-8 pb-6 text-center text-card-foreground">
-            <SproutLogo size={56} className="mx-auto" />
+      <body className="min-h-full bg-background text-foreground">
+        <main className="mx-auto w-full max-w-6xl px-4 py-10 sm:px-6">
+          <p className="font-heading text-[42px] font-normal leading-none">
+            Sprout<span className="text-[var(--brand-deep)]">.</span>
+          </p>
+          <figure className="journal-photo mt-8 block">
+            <Image
+              src={NOT_FOUND_ILLUSTRATION.src}
+              alt={NOT_FOUND_ILLUSTRATION.alt.ja}
+              width={1280}
+              height={720}
+              sizes="(max-width: 1024px) 100vw, 896px"
+              className="h-auto w-full"
+            />
+          </figure>
+          <div className="mt-10 grid gap-8 sm:grid-cols-3">
             {COPY.map((c) => (
-              <div key={c.lang} lang={c.lang} className="space-y-2">
-                <h1 className="text-xl">{c.title}</h1>
-                <p className="text-sm text-muted-foreground">{c.body}</p>
+              <div key={c.lang} lang={c.lang} className="journal-rule space-y-3">
+                <h1 className="text-xl font-normal">{c.title}</h1>
+                <p className="text-sm leading-[1.9] text-muted-foreground">{c.body}</p>
                 <Link
                   href={c.href}
-                  className="inline-flex min-h-11 items-center justify-center rounded-lg bg-primary px-4 text-sm font-medium text-primary-foreground"
+                  className="inline-flex min-h-11 items-center justify-center bg-primary px-4 text-sm font-medium text-primary-foreground"
                 >
                   {c.cta}
                 </Link>

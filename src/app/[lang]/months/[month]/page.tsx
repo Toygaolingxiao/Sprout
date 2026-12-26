@@ -10,7 +10,6 @@ import { Breadcrumbs } from '@/components/content/breadcrumbs';
 import { RelatedTopics } from '@/components/content/related-topics';
 import { pageMetadata } from '@/lib/seo';
 import { isLocale, LOCALES, t, type Locale, type TranslationKey } from '@/lib/i18n';
-import { CalendarDays } from 'lucide-react';
 import { monthIllustration } from '@/lib/illustrations';
 import { PageIllustration } from '@/components/content/page-illustration';
 
@@ -97,7 +96,6 @@ export default async function MonthPage({ params }: Props) {
         ]}
       />
       <ContentPageHeader
-        icon={<CalendarDays size={28} strokeWidth={2} aria-hidden="true" />}
         titleKey={`month.${def.slug}` as TranslationKey}
         intro={{
           ja: `${def.weeksJa}。${def.introJa}`,
