@@ -79,6 +79,11 @@
   --kincha: #8A5A00;
   --clay: #B83A5E;
   --line: #EFD7B8;
+  /* Sticky note (付箋): sunflower-pale paper, used sparingly (1-2 per page)
+     for self-check / key-point boxes. Ink on it is 11.9:1. */
+  --sticky: #FFEFA8;
+  --sticky-ink: #3A2A20;
+  --tape: rgb(255 197 49 / 0.55);
   /* Legacy aliases kept for existing components. */
   --warm: var(--shu);
   --warm-soft: var(--paper-deep);
@@ -186,6 +191,9 @@
   --kincha: #FFCE6B;
   --clay: #FFA8C0;
   --line: #4E3826;
+  --sticky: #57451A;
+  --sticky-ink: #FFF3E4;
+  --tape: rgb(255 197 49 / 0.35);
   --background: #261B13;
   --foreground: #FFF3E4;
   --card: #2E2016;
@@ -286,6 +294,42 @@
 .card-lift { transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
 .card-lift:hover { border-color: var(--brand-leaf); }
 .num { font-variant-numeric: tabular-nums; }
+/* Sticky note with washi tape (from the A 手帳 collage direction, quota:
+   1-2 per page, only where the content is a note to self). */
+.sticky-note {
+  position: relative;
+  background: var(--sticky);
+  color: var(--sticky-ink);
+  box-shadow: 0 2px 6px rgb(58 42 32 / 0.14);
+  transform: rotate(-0.4deg);
+}
+.sticky-note::before {
+  content: "";
+  position: absolute;
+  top: -11px;
+  left: 50%;
+  width: 96px;
+  height: 22px;
+  background: var(--tape);
+  transform: translateX(-50%) rotate(-2deg);
+  clip-path: polygon(2% 0, 98% 8%, 100% 92%, 0 100%);
+  pointer-events: none;
+}
+/* Tape-only accent for blocks that keep their own fill (deadline panel). */
+.tape-top { position: relative; }
+.tape-top::before {
+  content: "";
+  position: absolute;
+  top: -11px;
+  left: 28px;
+  width: 110px;
+  height: 22px;
+  background: var(--tape);
+  transform: rotate(-3deg);
+  clip-path: polygon(2% 0, 98% 8%, 100% 92%, 0 100%);
+  pointer-events: none;
+  z-index: 1;
+}
 @keyframes check-pop { 0% { transform: scale(.6); } 60% { transform: scale(1.15); } 100% { transform: scale(1); } }
 .check-pop { animation: check-pop .25s ease; }
 

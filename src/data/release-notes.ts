@@ -1,6 +1,14 @@
-export const APP_VERSION = '1.31.7';
+export const APP_VERSION = '1.31.8';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.31.8',
+    date: '2026-12-26',
+    items: [
+      '付箋とマスキングテープの意匠を再導入',
+      'テーマページの「こんな人に」と記事の要点が付箋に、期限パネルにテープ',
+    ],
+  },
   {
     version: '1.31.7',
     date: '2026-12-26',

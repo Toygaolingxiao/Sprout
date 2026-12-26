@@ -87,7 +87,7 @@ export default async function ArticlePage({ params }: Props) {
             </span>
           )}
         </p>
-        <p className="mt-5 max-w-[65ch] border-l-[3px] border-[var(--kin)] pl-4 text-[16px] leading-[1.9] text-foreground/85">
+        <p className="sticky-note mt-8 max-w-[65ch] px-5 py-4 text-[16px] leading-[1.9]">
           {copy.description}
         </p>
 

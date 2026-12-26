@@ -144,7 +144,7 @@ export default async function TopicPage({ params }: Props) {
  * the first danger item stays in the initial viewport. */
 function TopicAudience({ slug, locale }: { slug: TopicSlug; locale: Locale }) {
   return (
-    <section aria-label={t(locale, 'content.topicAudienceTitle')} className="mb-6 border border-foreground/40 px-4 py-3">
+    <section aria-label={t(locale, 'content.topicAudienceTitle')} className="sticky-note mb-8 mt-4 px-5 py-4">
       <h2 className="text-sm font-black">{t(locale, 'content.topicAudienceTitle')}</h2>
       <ul className="mt-2 space-y-1 text-sm leading-relaxed text-muted-foreground">
         {TOPIC_AUDIENCE[slug][locale].map((line) => (

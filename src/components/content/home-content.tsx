@@ -169,7 +169,7 @@ export function HomeContent({
 
           </div>
 
-          <aside className="relative col-span-2 bg-[var(--brand-solid)] px-6 py-9 text-[var(--paper-solid)] sm:px-9 lg:col-span-1 lg:py-11">
+          <aside className="tape-top relative col-span-2 bg-[var(--brand-solid)] px-6 py-9 text-[var(--paper-solid)] sm:px-9 lg:col-span-1 lg:py-11">
             <h2 className="text-lg font-black leading-snug">{t('content.deadlineBlockTitle')}</h2>
             <div className="mt-3">
               {deadlines.map((d, i) => (
