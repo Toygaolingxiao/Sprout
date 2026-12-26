@@ -1,6 +1,14 @@
-export const APP_VERSION = '1.31.6';
+export const APP_VERSION = '1.31.7';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.31.7',
+    date: '2026-12-26',
+    items: [
+      '産後期限記事に年末年始・閉庁日の扱いを三言語追加',
+      '出生届14日目の翌開庁日延長と児童手当15日の注意',
+    ],
+  },
   {
     version: '1.31.6',
     date: '2026-12-25',

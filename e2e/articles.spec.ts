@@ -34,7 +34,7 @@ test.describe('記事一覧・詳細', () => {
     expect(article).toBeTruthy();
     expect(article.headline).toMatch(FIRST_TITLES.ja);
     expect(article.datePublished).toBe('2026-12-21');
-    expect(article.dateModified).toBe('2026-12-21');
+    expect(article.dateModified).toBe('2026-12-26');
     expect(article.inLanguage).toBe('ja');
     expect(article.author).toMatchObject({ '@type': 'Organization', name: 'Sprout' });
     expect(article.mainEntityOfPage['@id']).toContain(`/ja/articles/${FIRST_SLUG}`);

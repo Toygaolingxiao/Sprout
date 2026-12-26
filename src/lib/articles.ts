@@ -32,7 +32,7 @@ export const ARTICLES: Article[] = [
   {
     slug: 'postpartum-three-deadlines',
     publishedAt: '2026-12-21',
-    updatedAt: '2026-12-21',
+    updatedAt: '2026-12-26',
     relatedTopics: ['postpartum-deadlines', 'procedures-money', 'foreign-residents-japan'],
     locales: {
       zh: {
@@ -88,6 +88,21 @@ export const ARTICLES: Article[] = [
             ],
           },
           {
+            heading: '期限最后一天赶上役所休息怎么办',
+            paragraphs: [
+              '出生申报有一条明确规则：第14天赶上周六日、节假日或年末年始闭厅，期限顺延到下一个开厅日（依据地方自治法）。举个年末的例子：2026年12月16–22日出生，第14天落在12月29日–1月4日；如果住的市/区12月29日–1月3日闭厅，期限统一到1月4日（周一）。多数市区町村年末闭厅是12月29日–1月3日，年内最后开厅多为12月28日（周一），但各市/区规定不一样，以官网说明为准。',
+              '夜间和休息日窗口只是先收下材料：很多市/区夜间或休息日能交出生申报，但不当场审查，下一个开厅日审查无误后才按提交日受理；母子健康手册的届出済証明（申报完成证明）和儿童津贴当场办不了，要开厅日再跑一趟。',
+              '儿童津贴的15天不要卡最后一天：第15天赶上闭厅时是否顺延，条文上不明确，不能指望顺延。第15天落在闭厅期的，赶在闭厅前最后一个开厅日办，或年始第一个开厅日，并提前确认住的市/区能不能邮寄或网上申请。例子：2026年12月14–19日出生，第15天落在12月29日–1月3日，年内能办就12月28日办；12月20日出生，第15天是1月4日。',
+              '在留资格30天、健康保险5天和14天，期限落在闭厅期时怎么算没有统一口径，提前向入管、公司或市/区役所确认，别等最后一天。',
+            ],
+            bullets: [
+              '出生申报第14天闭厅：顺延到下一个开厅日',
+              '夜间/休息日窗口：只收材料，证明和儿童津贴开厅日再办',
+              '儿童津贴15天：顺延不明确，提前办并确认邮寄/网上申请',
+              '在留30天、医保5/14天：提前向入管/公司/市/区确认',
+            ],
+          },
+          {
             heading: '出院前自查：谁去办、去哪个柜台、带什么，一次定好',
             paragraphs: [
               '产后第一周又累又缺觉，不适合临时查制度。最好怀孕时或住院时就分好工：谁去市/区役所办出生申报和儿童津贴、谁向公司交扶养申报、谁去入管（外国籍宝宝），材料装成一袋，三个截止日写进两个人的日历。',
@@ -101,7 +116,7 @@ export const ARTICLES: Article[] = [
             ],
           },
         ],
-        sources: ['法務省', 'こども家庭庁', '出入国在留管理庁', '協会けんぽ'],
+        sources: ['法務省', 'こども家庭庁', '出入国在留管理庁', '協会けんぽ', '地方自治法'],
       },
       ja: {
         title: '産後の14日・15日・30日：出生届・児童手当・在留資格の期限まとめ',
@@ -147,6 +162,21 @@ export const ARTICLES: Article[] = [
             bullets: ['社会保険：扶養届は出生から5日以内が原則', '国民健康保険：原則14日以内に市区町村へ', '保険診療で資格確認ができない場合は全額自己負担になる場合あり'],
           },
           {
+            heading: '期限の最終日が役所の休みなら',
+            paragraphs: [
+              '出生届には明確なルールがあります。14日目が土日・祝日・年末年始の閉庁日に当たる場合、期限は翌開庁日まで延びます（地方自治法）。年末の例では、2026年12月16日〜22日生まれは14日目が12月29日〜1月4日に当たり、お住まいの市区町村が12月29日〜1月3日閉庁なら期限は1月4日（月）です。多くの市区町村は12月29日〜1月3日が閉庁で、年内最終開庁日は12月28日（月）のことが多いですが、条例により異なるため公式案内で確認してください。',
+              '夜間・休日受付は預かりのみです。夜間や休日に出生届を受け付ける市区町村でも、その場では審査せず、翌開庁日に審査して問題がなければ提出日で受理されます。母子健康手帳の届出済証明や児童手当はその場では手続きできず、開庁日に改めて行く必要があります。',
+              '児童手当の15日目は待たないでください。15日目が閉庁日の場合に期限が延びるかどうかは条文上明確でないため、延びる前提で待つのは危険です。15日目が閉庁期間に当たる場合は、閉庁前の最終開庁日か年始最初の開庁日に申請し、郵送やマイナポータルでの電子申請ができるか事前に確認してください。例えば2026年12月14日〜19日生まれは15日目が12月29日〜1月3日に当たるため、年内に済ませるなら12月28日です。12月20日生まれの15日目は1月4日です。',
+              '在留資格の30日、健康保険の5日・14日については、最終日が閉庁期間に当たる場合の扱いに統一した口径を確認できていません。期限が近づく前に、入管・勤務先・市区町村へ確認してください。',
+            ],
+            bullets: [
+              '出生届14日目が閉庁日：翌開庁日まで延長',
+              '夜間・休日受付：預かりのみ、証明と児童手当は開庁日に',
+              '児童手当15日：延長の可否が不明確、早めに申請し郵送・電子申請を確認',
+              '在留30日・健康保険5日/14日：入管・勤務先・市区町村へ事前確認',
+            ],
+          },
+          {
             heading: '退院前の確認リスト',
             paragraphs: [
               '産後1週間は体力的にも余裕がありません。妊娠中か入院中に、市区町村・勤務先・入管の担当を分担し、書類をひとまとめにして、3つの締切日を双方のカレンダーへ入れておきましょう。',
@@ -155,7 +185,7 @@ export const ARTICLES: Article[] = [
             bullets: ['締切日を別々に計算してカレンダーへ', '出生証明書と母子健康手帳をひとまとめに', '里帰りでも児童手当は住民地で申請', '外国籍の子は出生届のあと30日以内に入管へ'],
           },
         ],
-        sources: ['法務省', 'こども家庭庁', '出入国在留管理庁', '協会けんぽ'],
+        sources: ['法務省', 'こども家庭庁', '出入国在留管理庁', '協会けんぽ', '地方自治法'],
       },
       en: {
         title: 'After birth in Japan: the 14-, 15-, and 30-day deadlines, in order',
@@ -201,6 +231,21 @@ export const ARTICLES: Article[] = [
             bullets: ['Employee insurance: dependent filing within 5 days in principle', 'National Health Insurance: within 14 days in principle', 'Insured treatment without a card can mean paying in full upfront'],
           },
           {
+            heading: 'If a deadline falls on a day the office is closed',
+            paragraphs: [
+              'Birth registration has a clear rule: if day 14 falls on a weekend, a public holiday, or the year-end closure, the deadline moves to the next open day (under the Local Autonomy Act). A year-end example: for a baby born on 16–22 December 2026, day 14 falls between 29 December and 4 January; if your municipality is closed from 29 December to 3 January, the deadline is 4 January (Monday) in each case. Most municipalities close from 29 December to 3 January, with the last open day of the year often 28 December (Monday), but this is set by local ordinance, so check your municipality’s official notice.',
+              'Night and holiday desks only hold the form. Many municipalities accept the birth registration at night or on holidays, but they do not review it on the spot; it is reviewed on the next open day and, if in order, accepted as of the submission date. The registration stamp in the maternal and child health handbook and the child allowance cannot be done then — both need a trip on an open day.',
+              'Do not wait until day 15 for the child allowance. Whether the deadline moves when day 15 falls during a closure is not clear in the rules, so do not count on an extension. If day 15 falls in the closure period, apply on the last open day before it or the first open day after, and check in advance whether your municipality accepts filing by post or online. For example, for a baby born on 14–19 December 2026, day 15 falls between 29 December and 3 January, so 28 December is the day to aim for within the year; for a baby born on 20 December, day 15 is 4 January.',
+              'For the 30-day residence-status deadline and the 5- and 14-day health-insurance deadlines, we could not confirm a uniform rule for deadlines falling in a closure period. Ask immigration, your employer, or your municipality in advance rather than waiting until the last day.',
+            ],
+            bullets: [
+              'Birth registration day 14 closed: moves to the next open day',
+              'Night/holiday desk: holds the form only; stamp and allowance need an open day',
+              'Child allowance day 15: extension unclear — apply early, check post/online filing',
+              'Residence 30 days, insurance 5/14 days: confirm in advance',
+            ],
+          },
+          {
             heading: 'Before discharge: assign people, offices, and documents',
             paragraphs: [
               'The first postpartum week is no time to research systems from scratch. During pregnancy or the hospital stay, split the tasks — municipality, employer, and immigration if applicable — bundle the documents, and put all three cutoffs in both parents’ calendars.',
@@ -209,7 +254,7 @@ export const ARTICLES: Article[] = [
             bullets: ['Calculate each cutoff separately', 'Keep the birth certificate and handbook together', 'Apply for child allowance at your registered address even during satogaeri', 'Foreign-national baby: birth registration first, immigration within 30 days'],
           },
         ],
-        sources: ['Ministry of Justice', 'Children and Families Agency', 'Immigration Services Agency', 'Japan Health Insurance Association (Kyokai Kenpo)'],
+        sources: ['Ministry of Justice', 'Children and Families Agency', 'Immigration Services Agency', 'Japan Health Insurance Association (Kyokai Kenpo)', 'Local Autonomy Act'],
       },
     },
   },
