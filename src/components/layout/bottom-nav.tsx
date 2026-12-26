@@ -18,7 +18,7 @@ export function BottomNav() {
   ];
 
   return (
-    <nav className="fixed right-0 bottom-0 left-0 z-50 border-t border-foreground/70 bg-background sm:hidden">
+    <nav className="fixed right-0 bottom-0 left-0 z-50 border-t border-[var(--line)] bg-background sm:hidden">
       <div className="mx-auto flex max-w-lg items-stretch justify-around px-1 pb-[env(safe-area-inset-bottom)]">
         {NAV_ITEMS.map((item) => {
           const isActive =

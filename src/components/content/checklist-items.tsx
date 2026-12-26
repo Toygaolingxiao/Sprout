@@ -323,7 +323,7 @@ function ChecklistItemCard({
         <Checkbox
           checked={completed}
           onCheckedChange={handleToggle}
-          className={`relative mt-0.5 size-6 rounded-[3px] after:absolute after:-inset-2.5 after:content-[''] ${completed ? "check-pop" : ""}`}
+          className={`relative mt-0.5 size-6 rounded-none after:absolute after:-inset-2.5 after:content-[''] ${completed ? "check-pop" : ""}`}
           aria-label={title}
         />
         <div className="min-w-0 flex-1">

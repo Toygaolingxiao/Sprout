@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import Link from 'next/link';
 import { STAGES } from '@/data/seed/stages';
 import { MONTHS, TOPICS, currentMonthSlug, gestationalWeek, monthSlugForOffset, weekWindow } from '@/lib/content-defs';
@@ -17,10 +18,9 @@ import { ArrowRight, ArrowUpRight, CalendarDays, TriangleAlert } from 'lucide-re
 import type { TranslationKey } from '@/lib/i18n';
 
 /**
- * Home as a city-office form: white paper with hairline cells, a vertical
- * 母子健康手帳 strip, one plain headline, and the three post-birth deadline
- * numerals set large enough to be the picture. Green is the only accent;
- * vermillion appears only on deadlines and danger.
+ * Home as a Xiaohongshu journal: cream paper, handwritten headings,
+ * washi-taped illustrations, and the three post-birth deadlines in rose.
+ * Vermillion stays reserved for danger.
  */
 
 function SectionHead({
@@ -33,8 +33,8 @@ function SectionHead({
   linkLabel?: string;
 }) {
   return (
-    <div className="flex flex-wrap items-end justify-between gap-x-4 gap-y-1 border-t-[6px] border-foreground pt-5">
-      <h2 className="text-[34px] font-black leading-none sm:text-[48px]">{title}</h2>
+    <div className="journal-rule flex flex-wrap items-end justify-between gap-x-4 gap-y-1">
+      <h2 className="text-[32px] font-normal leading-tight sm:text-[42px]">{title}</h2>
       {href && linkLabel && (
         <Link
           href={href}
@@ -89,19 +89,16 @@ export function HomeContent({
 
   return (
     <div className="magazine-wide">
-      {/* ── Cover: vertical strip / headline / deadline block (≈6:4) ── */}
-      <section className="border-b-2 border-foreground">
-        <div className="mx-auto grid w-full max-w-6xl grid-cols-[44px_minmax(0,1fr)] sm:grid-cols-[60px_minmax(0,1fr)] lg:grid-cols-[72px_minmax(0,1fr)_380px]">
-          <div aria-hidden="true" className="flex items-start justify-center border-r border-border bg-[var(--brand-solid)] py-10 text-[var(--paper-solid)]">
-            <span className="vert-strip font-heading text-lg font-black sm:text-2xl">{t('content.vertStrip')}</span>
-          </div>
-
-          <div className="form-grid relative px-5 py-12 sm:px-10 sm:py-16">
+      {/* ── Cover: journal headline + illustration, then stamp deadlines ── */}
+      <section className="border-b border-[var(--line)]">
+        <div className="mx-auto grid w-full max-w-6xl items-center gap-8 px-4 py-8 sm:px-6 sm:py-10 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)]">
+          <div>
+            <p className="font-heading text-lg text-[var(--brand-deep)]">{t('content.journalScribble')}</p>
             <h1
-              className={`font-heading font-black ${
+              className={`mt-2 font-heading font-normal ${
                 locale === 'en'
-                  ? 'text-[clamp(38px,5vw,68px)] leading-[1.05]'
-                  : 'text-[clamp(36px,5vw,68px)] leading-[1.18]'
+                  ? 'text-[clamp(32px,4.6vw,52px)] leading-[1.2]'
+                  : 'text-[clamp(30px,4.6vw,48px)] leading-[1.35]'
               }`}
             >
               {t('content.coverTitle').split('|').map((part, i, arr) => (
@@ -111,15 +108,15 @@ export function HomeContent({
                 </span>
               ))}
             </h1>
-            <p className="mt-7 max-w-[62ch] text-[17px] leading-[1.95] text-foreground/85">
+            <p className="mt-5 max-w-[62ch] text-[16px] leading-[1.9] text-foreground/85">
               {t('content.coverLead', { n: total })}
             </p>
 
-            <div className="mt-9 flex flex-wrap items-center gap-4">
+            <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3">
               {local.dueDate && currentSlug ? (
                 <Link
                   href={lp(`/months/${currentSlug}`)}
-                  className="inline-flex min-h-[52px] items-center gap-2 bg-[var(--ink-solid)] px-7 font-black text-[var(--paper-solid)] transition-colors hover:bg-[var(--brand-solid)] dark:bg-[var(--paper-solid)] dark:text-[#402E22] dark:hover:bg-[#93E5A4]"
+                  className="inline-flex min-h-11 items-center gap-2 border-b-2 border-[var(--brand-deep)] font-bold text-[var(--brand-deep)]"
                 >
                   {t('content.currentMonth')}：{t(`month.${currentSlug}` as TranslationKey)}
                   <ArrowRight size={16} aria-hidden="true" />
@@ -127,7 +124,7 @@ export function HomeContent({
               ) : (
                 <Link
                   href={lp('/months')}
-                  className="inline-flex min-h-[52px] items-center gap-2 bg-[var(--ink-solid)] px-7 font-black text-[var(--paper-solid)] transition-colors hover:bg-[var(--brand-solid)] dark:bg-[var(--paper-solid)] dark:text-[#402E22] dark:hover:bg-[#93E5A4]"
+                  className="inline-flex min-h-11 items-center gap-2 border-b-2 border-[var(--brand-deep)] font-bold text-[var(--brand-deep)]"
                 >
                   {t('content.coverCtaMonths')}
                   <ArrowRight size={16} aria-hidden="true" />
@@ -135,7 +132,7 @@ export function HomeContent({
               )}
               <Link
                 href={lp('/topics/postpartum-deadlines')}
-                className="inline-flex min-h-[52px] items-center border-2 border-foreground bg-background px-6 font-black transition-colors hover:bg-[var(--paper-deep)]"
+                className="inline-flex min-h-11 items-center border-b border-dashed border-[var(--ink-soft)] font-bold"
               >
                 {t('content.coverCtaDeadlines')}
               </Link>
@@ -145,16 +142,16 @@ export function HomeContent({
             </div>
 
             {!local.dueDate && (
-              <div className="mt-9 max-w-md border-t border-border pt-5">
+              <div className="mt-7 max-w-md border-t border-dashed border-[var(--line)] pt-5">
                 <DueDateInline />
               </div>
             )}
 
             {done > 0 && (
-              <div className="mt-7 flex max-w-xl items-baseline gap-4">
+              <div className="mt-6 flex max-w-xl items-baseline gap-4">
                 <p className="num shrink-0 text-sm text-muted-foreground">
                   {t('content.progressSummary', { done, total })}
-                  <span className="ml-2 font-black text-foreground">
+                  <span className="ml-2 font-bold text-foreground">
                     {total > 0 ? Math.round((done / total) * 100) : 0}%
                   </span>
                 </p>
@@ -166,31 +163,55 @@ export function HomeContent({
                 </div>
               </div>
             )}
-
           </div>
 
-          <aside className="tape-top relative col-span-2 bg-[var(--brand-solid)] px-6 py-9 text-[var(--paper-solid)] sm:px-9 lg:col-span-1 lg:py-11">
-            <h2 className="text-lg font-black leading-snug">{t('content.deadlineBlockTitle')}</h2>
+          <div className="journal-photo">
+            <Image
+              src="/illustrations/journal-hero.jpg"
+              alt={t('content.journalHeroAlt')}
+              width={1152}
+              height={864}
+              sizes="(max-width: 1024px) 100vw, 520px"
+              className="h-auto w-full"
+              loading="eager"
+              fetchPriority="high"
+            />
+          </div>
+        </div>
+
+        <aside className="mx-auto grid w-full max-w-6xl items-center gap-6 px-4 pb-8 sm:px-6 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)]">
+          <div className="journal-photo">
+            <Image
+              src="/illustrations/journal-stamps.jpg"
+              alt={t('content.journalStampsAlt')}
+              width={1280}
+              height={720}
+              sizes="(max-width: 1024px) 100vw, 560px"
+              className="h-auto w-full"
+            />
+          </div>
+          <div>
+            <h2 className="font-heading text-xl font-normal leading-snug sm:text-2xl">{t('content.deadlineBlockTitle')}</h2>
             <div className="mt-3">
               {deadlines.map((d, i) => (
                 <Link
                   key={d.n}
                   href={lp('/topics/postpartum-deadlines')}
-                  className={`group flex items-baseline gap-3 border-b border-[var(--paper-solid)]/25 py-1 ${i === 0 ? 'rise-once' : i === 1 ? 'rise-once-2' : 'rise-once-3'}`}
+                  className={`group flex items-baseline gap-3 border-b border-dashed border-[var(--line)] py-2 ${i === 0 ? 'rise-once' : i === 1 ? 'rise-once-2' : 'rise-once-3'}`}
                 >
-                  <span className="num shrink-0 whitespace-nowrap text-[84px] font-black leading-none tracking-tight sm:text-[112px]">
+                  <span className="num shrink-0 whitespace-nowrap text-[52px] font-normal leading-none text-[var(--brand-deep)] sm:text-[64px]">
                     {d.n}
-                    <small className="ml-1 text-2xl font-black text-[#FFC531]">{t('content.dayUnit')}</small>
+                    <small className="ml-1 text-lg text-[var(--ink-soft)]">{t('content.dayUnit')}</small>
                   </span>
-                  <span className="ml-auto min-w-0 text-right text-base font-bold [word-break:keep-all] sm:text-lg leading-snug group-hover:underline group-hover:underline-offset-4">
+                  <span className="ml-auto min-w-0 text-right text-base font-bold [word-break:keep-all] leading-snug group-hover:underline group-hover:underline-offset-4">
                     {d.label}
                   </span>
                 </Link>
               ))}
             </div>
-            <p className="mt-5 text-sm leading-[1.9] text-[var(--paper-solid)]/75">{t('content.deadlineBlockNote')}</p>
-          </aside>
-        </div>
+            <p className="mt-4 text-sm leading-[1.9] text-muted-foreground">{t('content.deadlineBlockNote')}</p>
+          </div>
+        </aside>
       </section>
 
       {/* ── Danger strip: full-bleed vermillion ── */}
@@ -215,7 +236,7 @@ export function HomeContent({
             </div>
             {nextDeadline && (
               <section className="lg:col-span-5" aria-label={t('content.nextHardDeadline')}>
-                <div className="border border-foreground/60 p-6">
+                <div className="border border-dashed border-[var(--line)] p-6">
                   <p className="text-sm font-black text-[var(--shu)]">{t('content.nextHardDeadline')}</p>
                   <p className="mt-3 font-heading text-[24px] font-black leading-snug">
                     {nextItem ? (
@@ -267,31 +288,40 @@ export function HomeContent({
         {/* ── Stages: four-cell strong grid, unequal columns ── */}
         <section className="mt-20 sm:mt-28">
           <SectionHead title={t('content.stagesMagTitle')} href={lp('/checklists')} linkLabel={t('content.stageListTitle')} />
-          <ol className="mt-8 grid gap-px border border-foreground/60 bg-foreground/25 sm:grid-cols-2 lg:grid-cols-[1.15fr_1fr_1fr_0.95fr]">
-            {STAGES.map((stage, i) => {
+          <div className="journal-photo mt-8">
+            <Image
+              src="/illustrations/journal-stages.jpg"
+              alt={t('content.journalStagesAlt')}
+              width={1280}
+              height={720}
+              sizes="(max-width: 1152px) 100vw, 1152px"
+              className="h-auto w-full"
+            />
+          </div>
+          <ol className="mt-4 grid gap-0 sm:grid-cols-2 lg:grid-cols-4">
+            {STAGES.map((stage) => {
               const items = stageIds[stage.id] ?? [];
               const stageDone = items.filter((id) => local.completed[id]).length;
               const pct = items.length > 0 ? Math.round((stageDone / items.length) * 100) : 0;
-              const dark = i === STAGES.length - 1;
               return (
-                <li key={stage.id} className={dark ? 'bg-[var(--ink-solid)] text-[var(--paper-solid)]' : i === 0 ? 'bg-[var(--brand-solid)] text-[var(--paper-solid)]' : 'bg-background'}>
-                  <Link href={lp(`/checklists/${stage.id}`)} className="lift group flex h-full flex-col p-6 sm:min-h-[248px] sm:p-7">
-                    <span className="font-heading text-[38px] font-black leading-tight group-hover:underline group-hover:underline-offset-4">
+                <li key={stage.id} className="border-b border-dashed border-[var(--line)] lg:border-b-0 lg:border-r lg:last:border-r-0">
+                  <Link href={lp(`/checklists/${stage.id}`)} className="lift group flex h-full flex-col px-1 py-5 sm:px-4">
+                    <span className="font-heading text-[28px] font-normal leading-tight group-hover:underline group-hover:underline-offset-4">
                       {t(`stage.${stage.id}` as TranslationKey)}
                     </span>
-                    <span className={`mt-3 text-sm leading-[1.85] ${dark || i === 0 ? 'text-[var(--paper-solid)]/80' : 'text-muted-foreground'}`}>
+                    <span className="mt-2 text-sm leading-[1.85] text-muted-foreground">
                       {t(`stage.${stage.id}.period` as TranslationKey)}
                     </span>
-                    <span className="mt-auto pt-6">
-                      <span className={`block h-px w-full ${dark || i === 0 ? 'bg-[var(--paper-solid)]/30' : 'bg-border'}`} aria-hidden="true">
+                    <span className="mt-auto pt-5">
+                      <span className="block h-px w-full bg-border" aria-hidden="true">
                         <span
-                          className={`block h-[3px] -translate-y-px transition-all duration-500 ${i === 0 ? 'bg-[var(--paper-solid)]' : 'bg-[var(--brand-leaf)]'}`}
+                          className="block h-[3px] -translate-y-px bg-[var(--brand-leaf)] transition-all duration-500"
                           style={{ width: `${pct}%` }}
                         />
                       </span>
-                      <span className={`num mt-3 flex items-baseline justify-between text-xs ${dark || i === 0 ? 'text-[var(--paper-solid)]/80' : 'text-muted-foreground'}`}>
+                      <span className="num mt-3 flex items-baseline justify-between text-xs text-muted-foreground">
                         <span>{t('content.itemsCount', { n: items.length })}</span>
-                        <span className="font-black">
+                        <span className="font-bold">
                           {stageDone}/{items.length}
                         </span>
                       </span>
@@ -303,11 +333,35 @@ export function HomeContent({
           </ol>
         </section>
 
+        <section className="mt-16 grid items-center gap-8 sm:mt-20 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)]">
+          <div className="journal-photo">
+            <Image
+              src="/illustrations/journal-check.jpg"
+              alt={t('content.journalCheckAlt')}
+              width={1280}
+              height={720}
+              sizes="(max-width: 1024px) 100vw, 560px"
+              className="h-auto w-full"
+            />
+          </div>
+          <div>
+            <p className="font-heading text-2xl leading-snug sm:text-[32px]">{t('content.deadline14')}</p>
+            <p className="mt-3 max-w-[42ch] text-sm leading-[1.9] text-muted-foreground">{t('content.deadlineBlockNote')}</p>
+            <Link
+              href={lp('/topics/postpartum-deadlines')}
+              className="mt-3 inline-flex min-h-11 items-center gap-1 font-bold text-[var(--brand-deep)] hover:underline hover:underline-offset-4"
+            >
+              {t('content.coverCtaDeadlines')}
+              <ArrowRight size={14} aria-hidden="true" />
+            </Link>
+          </div>
+        </section>
+
         {/* ── Months: left anchor head, right two-column index ── */}
         <section className="mt-20 grid gap-8 sm:mt-28 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-4">
-            <div className="border-t-[6px] border-foreground pt-5 lg:sticky lg:top-20">
-              <h2 className="text-[34px] font-black leading-none sm:text-[48px]">{t('content.monthsTitle')}</h2>
+            <div className="journal-rule lg:sticky lg:top-20">
+              <h2 className="text-[32px] font-normal leading-tight sm:text-[42px]">{t('content.monthsTitle')}</h2>
               <p className="mt-4 max-w-[42ch] text-sm leading-[1.9] text-muted-foreground">{t('content.monthsDesc')}</p>
               <Link
                 href={lp('/months')}
@@ -359,7 +413,7 @@ export function HomeContent({
               <Link
                 key={topic.slug}
                 href={lp(`/topics/${topic.slug}`)}
-                className="lift group block border-t-[6px] border-foreground pt-5"
+                className="lift journal-rule group block"
               >
                 <span className="block font-heading text-[24px] font-black leading-[1.45] group-hover:underline group-hover:underline-offset-4">
                   {t(`topic.${topic.slug}` as TranslationKey)}
@@ -492,8 +546,8 @@ function ThisWeek({
 
   return (
     <section aria-label={t('content.thisWeek')}>
-      <div className="border-t-[6px] border-foreground pt-5">
-        <h2 className="text-[30px] font-black leading-none sm:text-[40px]">{t('content.thisWeek')}</h2>
+      <div className="journal-rule">
+        <h2 className="text-[28px] font-normal leading-tight sm:text-[36px]">{t('content.thisWeek')}</h2>
       </div>
       <p className="mb-1 mt-3 text-[13px] leading-relaxed text-muted-foreground">
         {week !== null && (

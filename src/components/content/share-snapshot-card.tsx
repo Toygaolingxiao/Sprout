@@ -97,7 +97,7 @@ export function ShareSnapshotCard({ allIds }: { allIds: readonly string[] }) {
           <Checkbox
             checked={includeDue}
             onCheckedChange={(checked) => setIncludeDue(checked === true)}
-            className="size-5 rounded-[3px]"
+            className="size-5 rounded-none"
           />
           {t('share.includeDue')}
           <span className="num text-muted-foreground">（{local.dueDate}）</span>

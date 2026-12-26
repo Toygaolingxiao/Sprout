@@ -56,34 +56,33 @@
 
 :root {
   --app-font-scale: 1;
-  /* Design tokens v3: morning light and new sprouts. Apricot-lit paper,
-     warm cocoa ink, sprout green, sunflower, sakura-berry. Shu (warm
-     coral-red) means deadline/danger and nothing else. */
+  /* Design tokens v4: Xiaohongshu journal. Cream paper, cocoa ink,
+     rose accents, washi tape. Shu means deadline/danger and nothing else. */
   --shadow-card: none;
-  --shadow-raised: 0 1px 0 rgb(43 38 32 / 0.08);
-  --paper: #FFF6E9;
-  --paper-deep: #FFE9CF;
-  --ink: #3A2A20;
-  --ink-soft: #6E5847;
-  --brand-deep: #176B2E;
-  --brand-leaf: #1E7A34;
-  --shu: #C23B22;
-  /* Solid fills stay constant across light/dark so white text on them
+  --shadow-raised: 0 1px 0 rgb(74 50 40 / 0.08);
+  --paper: #FFF6E8;
+  --paper-deep: #F3E4CC;
+  --ink: #4A3228;
+  --ink-soft: #8A6554;
+  --brand-deep: #C45C6A;
+  --brand-leaf: #5EA35A;
+  --shu: #C24B4B;
+  /* Solid fills stay constant across light/dark so light text on them
      keeps AA contrast. Kin is reserved for the current-month cell. */
-  --kin: #FFC531;
-  --shu-solid: #C23B22;
-  --brand-solid: #176B2E;
-  --ink-solid: #402E22;
-  --paper-solid: #FFF6E9;
+  --kin: #E8B86A;
+  --shu-solid: #C24B4B;
+  --brand-solid: #C45C6A;
+  --ink-solid: #4A3228;
+  --paper-solid: #FFF6E8;
   --ai: #6B4E9E;
   --kincha: #8A5A00;
-  --clay: #B83A5E;
-  --line: #EFD7B8;
+  --clay: #C45C6A;
+  --line: #E4D0B4;
   /* Sticky note (付箋): sunflower-pale paper, used sparingly (1-2 per page)
      for self-check / key-point boxes. Ink on it is 11.9:1. */
-  --sticky: #FFEFA8;
-  --sticky-ink: #3A2A20;
-  --tape: rgb(255 197 49 / 0.55);
+  --sticky: #FFE9B8;
+  --sticky-ink: #4A3228;
+  --tape: rgb(232 184 106 / 0.62);
   /* Legacy aliases kept for existing components. */
   --warm: var(--shu);
   --warm-soft: var(--paper-deep);
@@ -118,19 +117,19 @@
 /* Per-language font stacks: serif headings, sans body, one skeleton. */
 :lang(ja) {
   --font-sans-lang: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", sans-serif;
-  --font-heading-lang: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", sans-serif;
+  --font-heading-lang: "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", "Noto Serif JP", serif;
   --leading-body: 1.9;
 }
 
 :lang(zh) {
   --font-sans-lang: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
-  --font-heading-lang: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  --font-heading-lang: "Kaiti SC", "STKaiti", "KaiTi", "楷体", serif;
   --leading-body: 1.9;
 }
 
 :lang(en) {
   --font-sans-lang: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --font-heading-lang: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-heading-lang: Georgia, "Times New Roman", serif;
   --leading-body: 1.7;
 }
 
@@ -167,8 +166,8 @@
   --sidebar-accent-foreground: var(--ink);
   --sidebar-border: var(--line);
   --sidebar-ring: var(--brand-deep);
-  --theme-completed-bg: rgb(30 122 52 / 0.10);
-  --theme-completed-border: rgb(30 122 52 / 0.45);
+  --theme-completed-bg: rgb(196 92 106 / 0.10);
+  --theme-completed-border: rgb(196 92 106 / 0.45);
   --theme-tip-bg: #FFE9CF;
   --theme-tip-border: var(--line);
   --theme-tip-title: var(--kincha);
@@ -179,60 +178,60 @@
 
 /* Dark mode: warm night kitchen. Text colours are >= 8:1 on --background. */
 .dark {
-  --paper: #261B13;
-  --paper-deep: #35251A;
-  --ink: #FFF3E4;
-  --ink-soft: #DCC0A6;
-  --brand-deep: #93E5A4;
-  --brand-leaf: #93E5A4;
-  --shu: #FFB199;
-  --kin: #FFC531;
+  --paper: #2A211C;
+  --paper-deep: #3A2C24;
+  --ink: #F6EDE4;
+  --ink-soft: #D7BBA8;
+  --brand-deep: #E8A0A8;
+  --brand-leaf: #A8D4A4;
+  --shu: #F0A0A0;
+  --kin: #E8B86A;
   --ai: #C9A8FF;
   --kincha: #FFCE6B;
-  --clay: #FFA8C0;
-  --line: #4E3826;
+  --clay: #E8A0A8;
+  --line: #4A3A30;
   --sticky: #57451A;
-  --sticky-ink: #FFF3E4;
-  --tape: rgb(255 197 49 / 0.35);
-  --background: #261B13;
-  --foreground: #FFF3E4;
-  --card: #2E2016;
-  --card-foreground: #FFF3E4;
-  --popover: #2E2016;
-  --popover-foreground: #FFF3E4;
-  --primary: #93E5A4;
-  --primary-foreground: #261B13;
-  --secondary: #35251A;
-  --secondary-foreground: #FFF3E4;
-  --muted: #35251A;
-  --muted-foreground: #DCC0A6;
-  --accent: #35251A;
-  --accent-foreground: #FFF3E4;
-  --destructive: #FFB199;
-  --border: #4E3826;
-  --input: #4E3826;
-  --ring: #93E5A4;
-  --chart-1: #93E5A4;
+  --sticky-ink: #F6EDE4;
+  --tape: rgb(232 184 106 / 0.38);
+  --background: #2A211C;
+  --foreground: #F6EDE4;
+  --card: #332820;
+  --card-foreground: #F6EDE4;
+  --popover: #332820;
+  --popover-foreground: #F6EDE4;
+  --primary: #E8A0A8;
+  --primary-foreground: #2A211C;
+  --secondary: #3A2C24;
+  --secondary-foreground: #F6EDE4;
+  --muted: #3A2C24;
+  --muted-foreground: #D7BBA8;
+  --accent: #3A2C24;
+  --accent-foreground: #F6EDE4;
+  --destructive: #F0A0A0;
+  --border: #4A3A30;
+  --input: #4A3A30;
+  --ring: #E8A0A8;
+  --chart-1: #A8D4A4;
   --chart-2: #FFCE6B;
-  --chart-3: #FFA8C0;
+  --chart-3: #E8A0A8;
   --chart-4: #C9A8FF;
-  --chart-5: #FFB199;
-  --sidebar: #2E2016;
-  --sidebar-foreground: #FFF3E4;
-  --sidebar-primary: #93E5A4;
-  --sidebar-primary-foreground: #261B13;
-  --sidebar-accent: #35251A;
-  --sidebar-accent-foreground: #FFF3E4;
-  --sidebar-border: #4E3826;
-  --sidebar-ring: #93E5A4;
-  --theme-completed-bg: rgb(147 229 164 / 0.12);
-  --theme-completed-border: rgb(147 229 164 / 0.45);
-  --theme-tip-bg: #35251A;
-  --theme-tip-border: #4E3826;
+  --chart-5: #F0A0A0;
+  --sidebar: #332820;
+  --sidebar-foreground: #F6EDE4;
+  --sidebar-primary: #E8A0A8;
+  --sidebar-primary-foreground: #2A211C;
+  --sidebar-accent: #3A2C24;
+  --sidebar-accent-foreground: #F6EDE4;
+  --sidebar-border: #4A3A30;
+  --sidebar-ring: #E8A0A8;
+  --theme-completed-bg: rgb(232 160 168 / 0.12);
+  --theme-completed-border: rgb(232 160 168 / 0.45);
+  --theme-tip-bg: #3A2C24;
+  --theme-tip-border: #4A3A30;
   --theme-tip-title: #FFCE6B;
-  --theme-tip-text: #DCC0A6;
-  --theme-restore-bg: #35251A;
-  --theme-restore-text: #93E5A4;
+  --theme-tip-text: #D7BBA8;
+  --theme-restore-bg: #3A2C24;
+  --theme-restore-text: #E8A0A8;
 }
 
 @layer base {
@@ -244,10 +243,15 @@
     @apply bg-background text-foreground;
     line-height: var(--leading-body, 1.9);
     text-rendering: optimizeLegibility;
+    background-image: radial-gradient(rgb(196 92 106 / 0.07) 0.7px, transparent 0.7px);
+    background-size: 18px 18px;
+  }
+  .dark body {
+    background-image: radial-gradient(rgb(232 160 168 / 0.08) 0.7px, transparent 0.7px);
   }
   h1, h2 {
     font-family: var(--font-heading);
-    font-weight: 800;
+    font-weight: 700;
     line-height: 1.25;
     /* No negative tracking on CJK headings: square glyphs crowd together. */
     letter-spacing: 0;
@@ -336,16 +340,28 @@
 html, body { overflow-x: clip; }
 /* Full-bleed breakout from the narrow reading column (home cover). */
 .magazine-wide { width: 100vw; margin-left: calc(50% - 50vw); }
-/* Vertical handbook strip (aria-hidden; never carries key info). */
-.vert-strip { writing-mode: vertical-rl; text-orientation: mixed; letter-spacing: 0.34em; }
-:lang(en) .vert-strip { letter-spacing: 0.14em; }
-/* Form-paper grid (申請書の欄): hairline cells behind the home hero only.
-   One orchestrated entrance: the deadline numerals rise once on load. */
-.form-grid {
-  background-image:
-    linear-gradient(to right, var(--line) 1px, transparent 1px),
-    linear-gradient(to bottom, var(--line) 1px, transparent 1px);
-  background-size: 56px 56px;
+/* Journal section divider: dashed washi rule, not a heavy black bar. */
+.journal-rule {
+  border-top: 1px dashed var(--line);
+  padding-top: 1.25rem;
+}
+/* Photo sitting on the journal page, with a strip of washi tape. */
+.journal-photo {
+  position: relative;
+  display: block;
+}
+.journal-photo::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 18%;
+  width: 92px;
+  height: 20px;
+  background: var(--tape);
+  transform: rotate(-4deg);
+  clip-path: polygon(2% 0, 98% 8%, 100% 92%, 0 100%);
+  pointer-events: none;
+  z-index: 1;
 }
 @keyframes rise-once { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 .rise-once { animation: rise-once 0.55s ease both; }

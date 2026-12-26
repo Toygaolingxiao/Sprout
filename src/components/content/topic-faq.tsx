@@ -22,7 +22,7 @@ export function TopicFaq({
   return (
     <section aria-label={HEADING[lang]} className="mt-10">
       <FaqJsonLd entries={entries} />
-      <h2 className="border-t-2 border-foreground pt-4 text-xl font-black">
+      <h2 className="journal-rule text-xl font-normal">
         {HEADING[lang]}
       </h2>
       <div>

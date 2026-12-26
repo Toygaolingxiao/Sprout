@@ -1,6 +1,15 @@
-export const APP_VERSION = '1.31.8';
+export const APP_VERSION = '1.31.9';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.31.9',
+    date: '2026-12-26',
+    items: [
+      'ホームを小红书手帐スタイルに切り替え、挿絵を追加',
+      '見出しを手書き風にし、産後期限の数字をローズで表示',
+      '挿絵生成用のスクリプトとスキルを追加',
+    ],
+  },
   {
     version: '1.31.8',
     date: '2026-12-26',

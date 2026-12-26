@@ -91,7 +91,7 @@ export function DeadlineCard({
                   <Checkbox
                     checked={isSelected(event.def.itemId)}
                     onCheckedChange={(checked) => toggle(event.def.itemId, checked === true)}
-                    className="mt-1 size-5 shrink-0 rounded-[3px]"
+                    className="mt-1 size-5 shrink-0 rounded-none"
                     aria-label={event.def.label[locale]}
                   />
                   <div className="min-w-0 flex-1">

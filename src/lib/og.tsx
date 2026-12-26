@@ -67,9 +67,9 @@ export async function makeOgImage(title: string, subtitle: string, lang: OgLang 
           flexDirection: 'column',
           justifyContent: 'center',
           padding: '64px 72px',
-          background: '#FFF6E9',
-          borderTop: '18px solid #176B2E',
-          borderBottom: '6px solid #3A2A20',
+          background: '#FFF6E8',
+          borderTop: '18px solid #C45C6A',
+          borderBottom: '6px solid #4A3228',
           fontFamily,
         }}
       >
@@ -102,7 +102,7 @@ export async function makeOgImage(title: string, subtitle: string, lang: OgLang 
             marginTop: 48,
             fontSize: 30,
             color: '#ffffff',
-            background: '#176B2E',
+            background: '#C45C6A',
             borderRadius: 0,
             padding: '12px 28px',
             alignSelf: 'flex-start',
@@ -157,9 +157,9 @@ export async function makeShareCardImage(title: string, lines: string[], lang: O
           display: 'flex',
           flexDirection: 'column',
           padding: '84px 76px',
-          background: '#FFF6E9',
-          borderTop: '22px solid #176B2E',
-          borderBottom: '8px solid #3A2A20',
+          background: '#FFF6E8',
+          borderTop: '22px solid #C45C6A',
+          borderBottom: '8px solid #4A3228',
           fontFamily,
         }}
       >
@@ -192,7 +192,7 @@ export async function makeShareCardImage(title: string, lines: string[], lang: O
                   width: 34,
                   height: 34,
                   marginTop: 10,
-                  border: '5px solid #176B2E',
+                  border: '5px solid #C45C6A',
                   borderRadius: 0,
                   flexShrink: 0,
                 }}

@@ -185,7 +185,7 @@ export function SnapshotView({ items }: { items: readonly SnapshotItemProp[] }) 
                   <Checkbox
                     checked={applyDue}
                     onCheckedChange={(checked) => setApplyDue(checked === true)}
-                    className="size-5 rounded-[3px]"
+                    className="size-5 rounded-none"
                   />
                   {t('snapshot.importDueLabel', { date: data.dueDate })}
                 </label>
@@ -277,7 +277,7 @@ export function SnapshotView({ items }: { items: readonly SnapshotItemProp[] }) 
                       >
                         <span
                           aria-hidden
-                          className={`flex size-5 shrink-0 items-center justify-center rounded-[3px] border ${
+                          className={`flex size-5 shrink-0 items-center justify-center rounded-none border ${
                             done
                               ? 'border-primary bg-primary text-primary-foreground'
                               : 'border-input text-transparent'

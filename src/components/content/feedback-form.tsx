@@ -40,10 +40,10 @@ export function FeedbackForm() {
 
   return (
     <div className="space-y-2">
-      <p className="text-sm font-bold text-[var(--paper-solid)]">{t('contentFeedback.title')}</p>
+      <p className="text-sm font-bold text-foreground">{t('contentFeedback.title')}</p>
       <p>{t('contentFeedback.desc')}</p>
       <p className="text-xs">{t('contentFeedback.privacyNote')}</p>
-      {failed && <p className="text-xs font-semibold text-[#FFB199]">{t('contentFeedback.fail')}</p>}
+      {failed && <p className="text-xs font-semibold text-[var(--shu)]">{t('contentFeedback.fail')}</p>}
       <div className="flex flex-col gap-2 sm:flex-row">
         <textarea
           value={body}
@@ -51,13 +51,13 @@ export function FeedbackForm() {
           placeholder={t('contentFeedback.placeholder')}
           rows={2}
           maxLength={1000}
-          className="min-h-11 flex-1 rounded-none border border-[var(--paper-solid)]/60 bg-transparent px-3 py-2 text-sm text-[var(--paper-solid)] placeholder:text-[var(--paper-solid)]/55 focus:border-[var(--paper-solid)] focus:outline-none"
+          className="min-h-11 flex-1 rounded-none border border-[var(--line)] bg-background px-3 py-2 text-sm text-foreground placeholder:text-muted-foreground focus:border-[var(--brand-deep)] focus:outline-none"
         />
         <button
           type="button"
           onClick={submit}
           disabled={!body.trim() || pending}
-          className="min-h-11 shrink-0 rounded-none border border-[var(--paper-solid)] px-4 py-2 text-sm font-bold text-[var(--paper-solid)] enabled:hover:bg-[var(--paper-solid)] enabled:hover:text-[var(--ink-solid)] disabled:opacity-50"
+          className="min-h-11 shrink-0 rounded-none border border-[var(--brand-deep)] px-4 py-2 text-sm font-bold text-[var(--brand-deep)] enabled:hover:bg-[var(--brand-deep)] enabled:hover:text-[var(--paper-solid)] disabled:opacity-50"
         >
           {t('contentFeedback.submit')}
         </button>

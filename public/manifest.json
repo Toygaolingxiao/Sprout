@@ -4,8 +4,8 @@
   "description": "妊活から育児までのチェックリスト。登録不要、進捗は端末に保存。",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#FFF6E9",
-  "theme_color": "#1E7A34",
+  "background_color": "#FFF6E8",
+  "theme_color": "#C45C6A",
   "orientation": "portrait",
   "icons": [
     {
