@@ -151,6 +151,10 @@ export function recordAccess(event: AccessEvent, meta: AccessMeta = {}): void {
       for (const key of ['page_type', 'stage', 'month', 'topic', 'lang'] as const) {
         if (merged[key] !== undefined) gaMeta[key] = merged[key];
       }
+      // Article slug only; affiliate slugs stay first-party as before.
+      if (merged.page_type === 'article' && merged.slug !== undefined) {
+        gaMeta.slug = merged.slug;
+      }
       window.gtag('event', event, gaMeta);
     }
 

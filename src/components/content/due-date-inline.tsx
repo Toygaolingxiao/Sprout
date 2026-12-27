@@ -1,7 +1,8 @@
 'use client';
 
 import { useRef, useState } from 'react';
-import { setDueDate, useLocalState } from '@/lib/local-progress';
+import { isDueDateWithinSoftRange, setDueDate, useLocalState } from '@/lib/local-progress';
+import { PersistWarning } from '@/components/content/persist-warning';
 import { isValidDateString } from '@/lib/item-utils';
 import { useTranslation } from '@/lib/i18n/context';
 
@@ -19,6 +20,14 @@ export function DueDateInline({ compact = false }: { compact?: boolean }) {
   function save() {
     const value = currentValue();
     if (!isValidDateString(value)) return;
+    // Soft range check: confirm a date far outside any real pregnancy
+    // (usually a mistyped year) before building a schedule from it.
+    if (
+      !isDueDateWithinSoftRange(value) &&
+      !window.confirm(t('content.dueDateRangeConfirm', { date: value }))
+    ) {
+      return;
+    }
     setDueDate(value);
   }
 
@@ -45,10 +54,11 @@ export function DueDateInline({ compact = false }: { compact?: boolean }) {
       </label>
       <button
         type="submit"
-        className="inline-flex min-h-11 items-center bg-primary px-5 text-sm font-bold text-primary-foreground transition-colors hover:bg-primary/90"
+        className="inline-flex min-h-11 items-center bg-primary px-5 text-sm font-bold text-primary-foreground transition-colors hover:underline hover:underline-offset-4"
       >
         {t('deadline.setDue')}
       </button>
+      <PersistWarning />
     </form>
   );
 }

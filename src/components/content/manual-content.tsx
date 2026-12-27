@@ -36,7 +36,7 @@ export function ManualContent() {
         <h1 className="text-[clamp(32px,5.5vw,48px)] font-normal leading-[1.28]">{t('manual.title')}</h1>
         <p className="mt-3 max-w-[65ch] text-[15px] leading-[1.9] text-muted-foreground">{t('manual.subtitle')}</p>
       </div>
-      <PageIllustration illustration={MANUAL_ILLUSTRATION} locale={locale} />
+      <PageIllustration illustration={MANUAL_ILLUSTRATION} locale={locale} variant="banner" />
       {SECTIONS.map((section, index) => (
         <section key={section.titleKey} className="journal-panel">
           <h2 className="font-heading text-[26px] font-normal">

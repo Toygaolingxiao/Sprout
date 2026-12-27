@@ -45,7 +45,8 @@ const MAX_BODY_BYTES = 8192;
 const META_ENUMS: Record<string, ReadonlySet<string>> = {
   lang: new Set(['ja', 'zh', 'en']),
   page_type: new Set([
-    'home', 'checklists', 'stage', 'months', 'month', 'topic',
+    'home', 'checklists', 'stage', 'months', 'month', 'topics', 'topic',
+    'articles', 'article', 'snapshot',
     'settings', 'manual', 'privacy', 'terms', 'tokusho', 'other',
   ]),
   returning: new Set(['new', '1d', '2-7d', '8-30d', '31d+']),
@@ -94,21 +95,25 @@ export async function POST(request: Request) {
       return NextResponse.json({ ok: true, skipped: true });
     }
 
-    // Same-origin only: browsers always send Origin on POST beacons; a
-    // mismatched Origin means a cross-site forgery attempt. Missing Origin
-    // (some privacy tools strip it) is tolerated, other guards still apply.
+    // Same-origin only, and Origin is required: browsers always send it on
+    // POST beacons (fetch and sendBeacon alike), so a missing or mismatched
+    // Origin is not our own page. This stops casual cross-site/scripted
+    // forgery from polluting the observatory; a determined non-browser
+    // client can still forge the header, which the rate limit bounds.
     const origin = request.headers.get('origin');
     const host = request.headers.get('host');
-    if (origin && host) {
-      let originHost: string | null = null;
-      try {
-        originHost = new URL(origin).host;
-      } catch {
-        originHost = null;
-      }
-      if (originHost !== host) {
-        return NextResponse.json({ ok: true, skipped: true });
-      }
+    let originHost: string | null = null;
+    try {
+      originHost = origin ? new URL(origin).host : null;
+    } catch {
+      originHost = null;
+    }
+    if (!originHost || !host || originHost !== host) {
+      return NextResponse.json({ ok: true, skipped: true });
+    }
+    const fetchSite = request.headers.get('sec-fetch-site');
+    if (fetchSite && fetchSite !== 'same-origin' && fetchSite !== 'none') {
+      return NextResponse.json({ ok: true, skipped: true });
     }
     const contentLength = Number(request.headers.get('content-length') ?? 0);
     if (contentLength > MAX_BODY_BYTES) {
@@ -128,14 +133,17 @@ export async function POST(request: Request) {
     if (!ALLOWED_EVENTS.has(event)) {
       return NextResponse.json({ ok: true, skipped: true });
     }
+    const rawPath =
+      typeof data?.path === 'string' ? data.path.split(/[?#]/)[0].slice(0, 200) : '';
+    // Same-site path shape only; anything else is stored as null.
     const path =
-      typeof data?.path === 'string'
-        ? data.path.split(/[?#]/)[0].slice(0, 200) || null
+      rawPath.startsWith('/') && !rawPath.startsWith('//') && !/[\s\\]/.test(rawPath)
+        ? rawPath
         : null;
-    const sessionId =
-      typeof data?.sessionId === 'string'
-        ? data.sessionId.trim().slice(0, 80) || null
-        : null;
+    const rawSessionId = typeof data?.sessionId === 'string' ? data.sessionId.trim() : '';
+    // Client ids are randomUUID() (or the s_… fallback / 'anon'); reject
+    // arbitrary strings so the column cannot be stuffed with junk.
+    const sessionId = /^[A-Za-z0-9_-]{1,64}$/.test(rawSessionId) ? rawSessionId : null;
     const meta = sanitizeMeta(data?.meta);
 
     const url = process.env.SOMME_COMMONS_SUPABASE_URL?.replace(/\/$/, '');

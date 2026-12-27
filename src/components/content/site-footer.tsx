@@ -25,7 +25,7 @@ export function SiteFooter() {
         <div className="grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <p className="font-heading text-[40px] font-normal leading-none">
-              Sprout<span className="text-[var(--brand-deep)]">.</span>
+              Sprout<span className="text-[var(--brand-decor)]">.</span>
             </p>
             <p className="mt-3 max-w-[42ch] text-sm leading-relaxed text-muted-foreground">
               {t('content.footerTagline')}

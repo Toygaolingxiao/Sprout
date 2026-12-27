@@ -2,7 +2,7 @@ import type { Locale } from '@/lib/i18n/shared';
 
 /**
  * Source attribution for checklist items whose tips do not already embed a
- * 出典 line (29 items carry one in their tips text). Only items backed by a
+ * 出典 line (36 items carry one in their tips text). Only items backed by a
  * verifiable public source (ministries, agencies, academic societies, or
  * the reader's own municipality for locally-run schemes) are listed here;
  * shopping, lifestyle and celebration items intentionally have no source
@@ -140,6 +140,23 @@ const ITEM_SOURCES: Record<string, OrgKey[]> = {
   'childcare-36': ['cfa', 'mhlw'],
   'childcare-37': ['cfa', 'municipal'],
   'pregnancy-71': ['municipal'],
+  // 2026-12-27 audit P1-3, verified against official publications:
+  // pregnancy-2 MHLW 出産なび (facility services/costs published for comparison);
+  // pregnancy-7 CFA maternal-health manual (family attentiveness during morning sickness);
+  // prenatal_care-18 Food Safety Commission health-food message (excess-intake risk, diet first);
+  // postpartum-22 MHLW sleep guide 2023 (sleep deprivation and postpartum depression risk);
+  // postpartum-23 MHLW dietary reference values (breastfeeding energy addition, no drastic cuts);
+  // childcare-15 FSA (NISA principal risk / long-term diversification, 学資保険 product disclosure).
+  // Left without a source on purpose: prenatal_care-21 (no official guidance
+  // backs warming habits for fertility; the item itself says so) and
+  // postpartum-17 (初穂料 amount is custom, already hedged as 一般的な相場;
+  // no ministry/society publication backs the figure).
+  'pregnancy-2': ['mhlw'],
+  'pregnancy-7': ['cfa'],
+  'prenatal_care-18': ['fsc'],
+  'postpartum-22': ['mhlw'],
+  'postpartum-23': ['mhlw'],
+  'childcare-15': ['fsa'],
 };
 
 /** Localized source line for an item, or null when it has none here. */

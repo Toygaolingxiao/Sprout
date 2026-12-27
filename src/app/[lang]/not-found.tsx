@@ -16,8 +16,8 @@ export default function NotFound() {
           alt={NOT_FOUND_ILLUSTRATION.alt[locale]}
           width={1280}
           height={720}
-          sizes="(max-width: 1024px) 100vw, 896px"
-          className="h-auto w-full"
+          sizes="(max-width: 1024px) calc(100vw - 32px), 896px"
+          className="h-44 w-full object-cover sm:h-64"
         />
       </figure>
       <div className="journal-rule mt-8">

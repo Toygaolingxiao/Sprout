@@ -37,6 +37,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${copy.title} | Sprout`,
     description: copy.description,
     keywords: copy.keywords,
+    type: 'article',
+    publishedTime: article.publishedAt,
+    modifiedTime: article.updatedAt,
   });
 }
 

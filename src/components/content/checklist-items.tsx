@@ -39,6 +39,8 @@ interface ChecklistItemsProps {
   collapsibleFilters?: boolean;
   /** Postpartum month 1: group by hard deadlines / recovery / other paperwork. */
   groupPostpartum?: boolean;
+  /** Danger-signs: no progress box above the first sign. */
+  hideProgress?: boolean;
 }
 
 export function ChecklistItems({
@@ -49,6 +51,7 @@ export function ChecklistItems({
   hideFilters = false,
   collapsibleFilters = false,
   groupPostpartum = false,
+  hideProgress = false,
 }: ChecklistItemsProps) {
   const { locale, t, lp } = useTranslation();
   const lpDanger = lp('/topics/danger-signs');
@@ -159,10 +162,12 @@ export function ChecklistItems({
     // page <main> (which includes ad + footer); otherwise the bar gets
     // pushed up under the fixed header when scrolled to the page bottom.
     <div className="contents">
-      <div className="mt-6 border-y border-border py-4">
-        <ProgressOverview items={progressItems} compact />
-        <p className="mt-2 text-xs leading-relaxed text-muted-foreground">{t('content.localNote')}</p>
-      </div>
+      {!hideProgress && (
+        <div className="mt-4 border-y border-border py-3">
+          <ProgressOverview items={progressItems} compact />
+          <p className="mt-2 hidden text-xs leading-relaxed text-muted-foreground sm:block">{t('content.localNote')}</p>
+        </div>
+      )}
 
       {!hideFilters &&
         (collapsibleFilters ? (
@@ -219,7 +224,7 @@ export function ChecklistItems({
         </div>
       ) : groupPostpartum ? (
         postpartumGroups(filtered, t).map(({ key, title, groupItems }) => (
-          <section key={key} className="mt-10">
+          <section key={key} className="mt-6">
             <h2 className="flex items-baseline gap-3 border-t border-foreground/70 pt-3 text-[17px] font-extrabold tracking-tight">
               {title}
               <span className="num ml-auto text-sm font-bold text-muted-foreground">{groupItems.length}</span>
@@ -239,7 +244,7 @@ export function ChecklistItems({
         ))
       ) : (
         grouped.map(({ cat, groupItems }) => (
-          <section key={cat.id} className="mt-10">
+          <section key={cat.id} className="mt-6">
             <h2 className="flex items-baseline gap-3 border-t border-foreground/70 pt-3 text-[17px]">
               <span aria-hidden className="size-2 shrink-0 translate-y-[-1px]" style={{ backgroundColor: cat.color }} />
               {t(`category.${cat.id}` as TranslationKey)}
@@ -329,7 +334,7 @@ function ChecklistItemCard({
       id={itemAnchorId(item.id)}
       className={`scroll-mt-56 border-b border-border transition-colors target:bg-primary/5 ${
         isDanger && !completed ? 'border-l-2 border-l-[var(--warm)] pl-3' : ''
-      } ${completed ? 'opacity-75' : ''}`}
+      }`}
     >
       <div className="flex items-start gap-3 py-4">
         <Checkbox
@@ -393,7 +398,7 @@ function ChecklistItemCard({
                 type="button"
                 onClick={() => setExpanded((v) => !v)}
                 aria-expanded={expanded}
-                className="flex min-h-11 items-center gap-1 px-1 text-xs font-medium text-primary transition-colors hover:text-primary/80"
+                className="flex min-h-11 items-center gap-1 px-1 text-xs font-medium text-primary transition-colors hover:underline hover:underline-offset-4"
               >
                 {expanded ? <ChevronDown size={14} aria-hidden="true" /> : <ChevronRight size={14} aria-hidden="true" />}
                 <span>{expanded ? t('checklist.hideTip') : t('checklist.showTip')}</span>
@@ -403,7 +408,7 @@ function ChecklistItemCard({
             {monthSlug && (
               <Link
                 href={lp(`/months/${monthSlug}#${itemAnchorId(item.id)}`)}
-                className="flex min-h-11 items-center px-1 text-xs font-medium text-primary transition-colors hover:text-primary/80"
+                className="flex min-h-11 items-center px-1 text-xs font-medium text-primary transition-colors hover:underline hover:underline-offset-4"
               >
                 <CalendarDays size={13} className="mr-1" aria-hidden="true" /> {t(`month.${monthSlug}` as TranslationKey)} · {t('content.viewInMonth')} ›
               </Link>
@@ -421,7 +426,7 @@ function ChecklistItemCard({
           </p>
           <TipsList text={tips} />
           {item.source && (
-            <p className="pt-1 text-xs leading-relaxed opacity-80">{item.source}</p>
+            <p className="pt-1 text-xs leading-relaxed text-muted-foreground">{item.source}</p>
           )}
         </div>
       )}
@@ -448,7 +453,7 @@ function TipsList({ text }: { text: string }) {
           }
           if (/^(出典|来源|Source)[:：]/.test(line)) {
             return (
-              <li key={i} className="list-none pt-1 text-xs leading-relaxed opacity-80">
+              <li key={i} className="list-none pt-1 text-xs leading-relaxed text-muted-foreground">
                 <Linkify text={line} />
               </li>
             );
@@ -518,7 +523,7 @@ function Linkify({ text }: { text: string }) {
             href={part}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-primary underline underline-offset-2 hover:text-primary/80"
+            className="text-primary underline underline-offset-2 hover:underline hover:underline-offset-4"
           >
             {getLinkLabel(part)}
           </a>

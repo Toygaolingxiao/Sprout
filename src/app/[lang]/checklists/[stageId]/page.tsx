@@ -81,7 +81,7 @@ export default async function StageChecklistPage({ params }: Props) {
         itemCount={items.length}
       />
       {STAGE_ILLUSTRATIONS[stage.id] && (
-        <PageIllustration illustration={STAGE_ILLUSTRATIONS[stage.id]} locale={locale} className="mt-6" />
+        <PageIllustration illustration={STAGE_ILLUSTRATIONS[stage.id]} locale={locale} className="mt-5" variant="banner" />
       )}
       <ChecklistItems items={localizeItems(items, locale)} collapsibleFilters />
       <MonthGuideCta />

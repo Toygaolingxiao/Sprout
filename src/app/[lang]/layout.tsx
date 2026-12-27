@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { ThemeProvider } from "@/components/theme/theme-provider";
+import { THEME_INIT_SCRIPT } from "@/components/theme/theme-script";
 import { GatedAnalytics } from "@/components/analytics/gated-analytics";
 import { ServiceWorkerRegister } from "@/components/pwa/service-worker-register";
 import { AnalyticsBeacon } from "@/components/analytics/analytics-beacon";
@@ -78,6 +79,12 @@ export function generateStaticParams() {
 
 export const dynamicParams = false;
 
+const SKIP_TO_CONTENT: Record<Locale, string> = {
+  ja: '本文へスキップ',
+  zh: '跳到主要内容',
+  en: 'Skip to main content',
+};
+
 /**
  * Root layout (the [lang] segment is the top-most layout, so <html lang>
  * is correct in the first SSR paint for /ja, /zh and /en — no client-side
@@ -97,15 +104,26 @@ export default async function RootLayout({
     <html
       lang={HTML_LANG[lang]}
       className="h-full antialiased"
+      suppressHydrationWarning
     >
+      <head>
+        {/* Pre-paint dark class + font size: no white flash on cold load. */}
+        <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
+      </head>
       <body className="min-h-full flex flex-col">
         <ThemeProvider>
           <LanguageProvider initialLocale={lang} dictionary={DICTIONARIES[lang]}>
             <div className="flex min-h-screen flex-col">
+              <a
+                href="#main-content"
+                className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:inline-flex focus:min-h-11 focus:items-center focus:bg-[var(--brand-solid)] focus:px-4 focus:font-bold focus:text-[var(--paper-solid)]"
+              >
+                {SKIP_TO_CONTENT[lang]}
+              </a>
               <Header />
               {/* Journal pages share the header width. The home cover still
                   breaks out full-bleed via .magazine-wide. */}
-              <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-4 pb-24 sm:px-6 sm:py-8 sm:pb-8">
+              <main id="main-content" tabIndex={-1} className="mx-auto w-full max-w-6xl flex-1 px-4 py-4 pb-24 outline-none sm:px-6 sm:py-8 sm:pb-8">
                 {children}
                 <div className="mt-10">
                   <HeaderAdBanner />

@@ -11,7 +11,7 @@
         display: grid;
         place-items: center;
         font-family: sans-serif;
-        background: #fafaf5;
+        background: #fff6e8;
         color: #1f2933;
       }
       main {
@@ -26,7 +26,23 @@
   <body>
     <main>
       <h1>Sprout</h1>
-      <p>オフラインです。接続が戻ってから、もう一度開いてください。</p>
+      <p id="offline-message">オフラインです。接続が戻ってから、もう一度開いてください。</p>
     </main>
+    <script>
+      // Static shell page: pick the message language from the browser.
+      // Japanese stays the no-JS fallback above.
+      (function () {
+        var messages = {
+          ja: 'オフラインです。接続が戻ってから、もう一度開いてください。',
+          zh: '现在是离线状态。等网络恢复后再重新打开吧。',
+          en: 'You are offline. Please reopen Sprout once your connection is back.',
+        };
+        var lang = (navigator.language || 'ja').slice(0, 2).toLowerCase();
+        if (messages[lang]) {
+          document.documentElement.lang = lang === 'zh' ? 'zh-CN' : lang;
+          document.getElementById('offline-message').textContent = messages[lang];
+        }
+      })();
+    </script>
   </body>
 </html>

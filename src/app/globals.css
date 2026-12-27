@@ -63,23 +63,40 @@
   --paper: #FFF6E8;
   --paper-deep: #F3E4CC;
   --ink: #4A3228;
-  --ink-soft: #8A6554;
-  --brand-deep: #C45C6A;
-  --brand-leaf: #5EA35A;
-  --shu: #C24B4B;
-  /* Solid fills stay constant across light/dark so light text on them
-     keeps AA contrast. Kin is reserved for the current-month cell. */
+  /* Text tokens measured 2026-12-27 (WCAG relative luminance) against
+     paper / paper-deep / card / sticky; every value below is >= 4.5:1
+     (AA for small text) on all four:
+       ink-soft  #7A5546  6.10 / 5.22 / 6.33 / 5.47
+       brand-deep #A84454 5.41 / 4.64 / 5.62 / 4.86
+       brand-leaf #357035 5.57 / 4.77 / 5.78 / 5.00
+       shu       #B03A3A  5.58 / 4.78 / 5.79 / 5.01
+     The original journal rose #C45C6A (3.85 on paper) survives only as
+     --brand-decor / --clay for large display type and decoration, where
+     the 3:1 large-text bar applies; never use it for small text. */
+  --ink-soft: #7A5546;
+  --brand-deep: #A84454;
+  --brand-decor: #C45C6A;
+  --brand-leaf: #357035;
+  --shu: #B03A3A;
+  /* Solid fills stay constant across light/dark. Paper text on them:
+     brand-solid 5.41:1, shu-solid 5.58:1 (AA). Kin is decorative only
+     (1.70:1 on paper) and reserved for the current-month cell. */
   --kin: #E8B86A;
-  --shu-solid: #C24B4B;
-  --brand-solid: #C45C6A;
+  --shu-solid: #B03A3A;
+  --brand-solid: #A84454;
   --ink-solid: #4A3228;
   --paper-solid: #FFF6E8;
   --ai: #6B4E9E;
   --kincha: #8A5A00;
   --clay: #C45C6A;
   --line: #E4D0B4;
+  /* Input/checkbox borders are essential UI boundaries (WCAG non-text
+     3:1), unlike the decorative dashed --line: #9C7B5F is 3.62 on paper,
+     3.10 on paper-deep, 3.76 on card. */
+  --input-line: #9C7B5F;
   /* Sticky note (付箋): sunflower-pale paper, used sparingly (1-2 per page)
-     for self-check / key-point boxes. Ink on it is 11.9:1. */
+     for self-check / key-point boxes. Ink on it is 9.90:1; ink-soft text
+     is 5.47:1. Body copy inside a sticky note stays ink-coloured. */
   --sticky: #FFE9B8;
   --sticky-ink: #4A3228;
   --tape: rgb(232 184 106 / 0.62);
@@ -150,7 +167,7 @@
   --accent-foreground: var(--ink);
   --destructive: var(--shu);
   --border: var(--line);
-  --input: var(--line);
+  --input: var(--input-line);
   --ring: var(--brand-deep);
   --chart-1: var(--brand-leaf);
   --chart-2: var(--kincha);
@@ -166,8 +183,8 @@
   --sidebar-accent-foreground: var(--ink);
   --sidebar-border: var(--line);
   --sidebar-ring: var(--brand-deep);
-  --theme-completed-bg: rgb(196 92 106 / 0.10);
-  --theme-completed-border: rgb(196 92 106 / 0.45);
+  --theme-completed-bg: rgb(168 68 84 / 0.10);
+  --theme-completed-border: rgb(168 68 84 / 0.45);
   --theme-tip-bg: #FFE9CF;
   --theme-tip-border: var(--line);
   --theme-tip-title: var(--kincha);
@@ -176,13 +193,16 @@
   --theme-restore-text: var(--brand-deep);
 }
 
-/* Dark mode: warm night kitchen. Text colours are >= 8:1 on --background. */
+/* Dark mode: warm night kitchen. Measured 2026-12-27: every text token
+   is >= 6.4:1 on background/paper-deep/card (rose is the lowest at
+   7.52 / 6.40 / 6.84); sticky-ink on sticky is 7.99:1. All pass AA. */
 .dark {
   --paper: #2A211C;
   --paper-deep: #3A2C24;
   --ink: #F6EDE4;
   --ink-soft: #D7BBA8;
   --brand-deep: #E8A0A8;
+  --brand-decor: #E8A0A8;
   --brand-leaf: #A8D4A4;
   --shu: #F0A0A0;
   --kin: #E8B86A;
@@ -190,9 +210,10 @@
   --kincha: #FFCE6B;
   --clay: #E8A0A8;
   --line: #4A3A30;
+  --input-line: #8A7261;
   --sticky: #57451A;
   --sticky-ink: #F6EDE4;
-  --tape: rgb(232 184 106 / 0.38);
+  --tape: rgb(232 184 106 / 0.55);
   --background: #2A211C;
   --foreground: #F6EDE4;
   --card: #332820;
@@ -209,7 +230,7 @@
   --accent-foreground: #F6EDE4;
   --destructive: #F0A0A0;
   --border: #4A3A30;
-  --input: #4A3A30;
+  --input: var(--input-line);
   --ring: #E8A0A8;
   --chart-1: #A8D4A4;
   --chart-2: #FFCE6B;
@@ -374,3 +395,20 @@ html, body { overflow-x: clip; }
 /* Restrained micro-interaction: slight lift, no shadow. */
 .lift { transition: transform 0.18s ease, border-color 0.18s ease, background-color 0.18s ease; }
 .lift:hover { transform: translateY(-2px); }
+
+/* Native controls (date inputs, scrollbars) follow the colour scheme. */
+:root { color-scheme: light; }
+.dark { color-scheme: dark; }
+/* Night kitchen: cream illustrations are dimmed so they are not the
+   brightest thing on the page; the journal colours stay recognisable. */
+.dark img[src*="/illustrations/"] { filter: brightness(0.88) saturate(0.92); }
+/* Card thumbnails already carry tape inside the illustration; the CSS
+   washi strip is kept for large photos only. */
+.journal-photo-plain::before { content: none; }
+/* Global 404: an inline head script stamps the URL language on <html>
+   before first paint, so only that language renders (one <h1> in the
+   accessibility tree). Without JS all three lang-tagged blocks show. */
+html[data-nf-lang] [data-nf] { display: none; }
+html[data-nf-lang="ja"] [data-nf="ja"],
+html[data-nf-lang="zh"] [data-nf="zh"],
+html[data-nf-lang="en"] [data-nf="en"] { display: block; }

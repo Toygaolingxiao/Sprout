@@ -52,12 +52,25 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const items = templatesForTopic(def.slug);
   const label = t(locale, `topic.${def.slug}` as TranslationKey);
   const intro = locale === 'zh' ? def.introZh : locale === 'en' ? def.introEn : def.introJa;
+  // Labels that already carry a parenthetical get a separator instead of a
+  // second bracket pair: 「…（14日・15日…）・8項目」 not 「…）（8項目）」.
+  const hasParen = label.includes('（') || label.includes('(');
+  const count =
+    locale === 'en'
+      ? hasParen
+        ? ` - ${items.length} ${ITEMS[locale]}`
+        : ` (${items.length} ${ITEMS[locale]})`
+      : hasParen
+        ? `・${items.length}${ITEMS[locale]}`
+        : `（${items.length}${ITEMS[locale]}）`;
   return pageMetadata({
     lang: locale,
     path: `/topics/${def.slug}`,
-    title: locale === 'en' ? `${label} (${items.length} ${ITEMS[locale]}) | Sprout` : `${label}（${items.length}${ITEMS[locale]}）| Sprout`,
+    title: `${label}${count} | Sprout`,
     description: `${intro} ${NOTE[locale]}`,
-    keywords: locale === 'ja' ? def.keywordsJa : undefined,
+    // No meta keywords on topic pages in any locale (2026-12-27): they were
+    // Japanese-only, carry no search weight, and inventing zh/en sets for
+    // consistency's sake would be filler. def.keywordsJa is now unused.
   });
 }
 
@@ -85,10 +98,20 @@ export default async function TopicPage({ params }: Props) {
         intro={{ ja: def.introJa, zh: def.introZh, en: def.introEn }}
         itemCount={items.length}
       />
-      {TOPIC_ILLUSTRATIONS[def.slug] && (
-        <PageIllustration illustration={TOPIC_ILLUSTRATIONS[def.slug]} locale={locale} className="mt-6 mb-6" />
+      {def.slug === 'danger-signs' ? (
+        /* Action first: the 119 / call-your-hospital zone and the sign
+           list itself must be in the first mobile screen. The journal
+           illustration and the audience sticky note move below the list
+           (emotion kept, just not in front of the action). */
+        <DangerActionZone locale={locale} />
+      ) : (
+        <>
+          {TOPIC_ILLUSTRATIONS[def.slug] && (
+            <PageIllustration illustration={TOPIC_ILLUSTRATIONS[def.slug]} locale={locale} className="mt-6 mb-6" />
+          )}
+          <TopicAudience slug={def.slug} locale={locale} />
+        </>
       )}
-      <TopicAudience slug={def.slug} locale={locale} />
       {def.slug === 'postpartum-deadlines' && (
         <>
           <YearEndClosureNotice locale={locale} />
@@ -100,14 +123,25 @@ export default async function TopicPage({ params }: Props) {
       {def.slug === 'omutsu-teikibin-tokyo' && (
         <TokyoProgramCompare locale={locale} />
       )}
+      <div id={def.slug === 'danger-signs' ? 'danger-items' : undefined} className="contents scroll-mt-20">
       <ChecklistItems
         items={localizeItems(items, locale)}
         showStage
         preserveOrder
         hideFilters={def.slug === 'danger-signs'}
+        hideProgress={def.slug === 'danger-signs'}
         collapsibleFilters={def.slug !== 'danger-signs'}
         showSponsorLinks={def.slug === 'shopping' || def.slug === 'hospital-bag'}
       />
+      </div>
+      {def.slug === 'danger-signs' && (
+        <>
+          <TopicAudience slug={def.slug} locale={locale} />
+          {TOPIC_ILLUSTRATIONS[def.slug] && (
+            <PageIllustration illustration={TOPIC_ILLUSTRATIONS[def.slug]} locale={locale} className="mt-6 mb-6" />
+          )}
+        </>
+      )}
       <p className="mt-6 text-xs leading-relaxed text-muted-foreground">{UNIFIED_NOTE[locale]}</p>
       <MonthGuideCta />
       <TopicFaq lang={locale} entries={faqsForTopic(def.slug, locale)} />
@@ -120,12 +154,56 @@ export default async function TopicPage({ params }: Props) {
   );
 }
 
+
+/** Danger-signs action zone: call the hospital first, 119 if severe.
+ *  Wording mirrors the topic intro / first checklist item; no new
+ *  medical guidance is introduced here. */
+function DangerActionZone({ locale }: { locale: Locale }) {
+  const copy = {
+    ja: {
+      title: 'まず産院へ電話。重症・つながらないときは119',
+      body: '出血・破水・胎動の減少など、下のサインがあれば様子を見ずに連絡してください。',
+      call: '119に電話する',
+      list: 'サイン一覧を見る',
+    },
+    zh: {
+      title: '先给产院打电话；严重或联系不上时打119',
+      body: '出现下面这些信号（出血、破水、胎动减少等），不要观望，马上联系医院。',
+      call: '拨打119',
+      list: '看信号清单',
+    },
+    en: {
+      title: 'Call your maternity hospital first; call 119 if severe or unreachable',
+      body: 'If you have any sign below — bleeding, waters breaking, reduced fetal movement — do not wait and see.',
+      call: 'Call 119',
+      list: 'See the sign list',
+    },
+  }[locale];
+  return (
+    <section aria-label={copy.title} className="mt-5 border-l-4 border-[var(--shu)] bg-[var(--paper-deep)] px-4 py-4">
+      <h2 className="text-lg font-black leading-snug text-[var(--shu)]">{copy.title}</h2>
+      <p className="mt-1.5 text-sm leading-relaxed">{copy.body}</p>
+      <div className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-2">
+        <a
+          href="tel:119"
+          className="inline-flex min-h-11 items-center bg-[var(--shu-solid)] px-5 font-bold text-[var(--paper-solid)]"
+        >
+          {copy.call}
+        </a>
+        <a href="#danger-items" className="inline-flex min-h-11 items-center font-bold underline underline-offset-4">
+          {copy.list}
+        </a>
+      </div>
+    </section>
+  );
+}
+
 /** 「こんな人に」self-check, shown under the journal illustration. */
 function TopicAudience({ slug, locale }: { slug: TopicSlug; locale: Locale }) {
   return (
-    <section aria-label={t(locale, 'content.topicAudienceTitle')} className="sticky-note mb-8 mt-4 px-5 py-4">
+    <section aria-label={t(locale, 'content.topicAudienceTitle')} className="sticky-note mb-6 mt-3 px-4 py-3 sm:px-5">
       <h2 className="text-sm font-black">{t(locale, 'content.topicAudienceTitle')}</h2>
-      <ul className="mt-2 space-y-1 text-sm leading-relaxed text-muted-foreground">
+      <ul className="mt-1.5 flex flex-wrap gap-x-5 gap-y-1 text-sm leading-relaxed">
         {TOPIC_AUDIENCE[slug][locale].map((line) => (
           <li key={line} className="flex gap-2">
             <span aria-hidden="true" className="font-black text-[var(--brand-deep)]">✓</span>

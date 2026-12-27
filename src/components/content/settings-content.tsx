@@ -16,7 +16,10 @@ import {
   resetLocalState,
   exportLocalStateJson,
   importLocalStateJson,
+  isDueDateWithinSoftRange,
+  MAX_IMPORT_BYTES,
 } from '@/lib/local-progress';
+import { PersistWarning } from '@/components/content/persist-warning';
 import { useTranslation } from '@/lib/i18n/context';
 import {
   ADS_CONSENT_KEY,
@@ -78,9 +81,26 @@ export function SettingsContent({ deadlineItems }: { deadlineItems: readonly Dea
   }
 
   async function handleImportFile(file: File) {
+    if (file.size > MAX_IMPORT_BYTES) {
+      setMessage(t('content.importTooLarge'));
+      return;
+    }
     if (!window.confirm(t('content.importConfirm'))) return;
     const text = await file.text();
-    setMessage(importLocalStateJson(text) ? t('content.importOk') : t('content.importFail'));
+    const result = importLocalStateJson(text);
+    if (!result.ok) {
+      setMessage(
+        result.error === 'too_large'
+          ? t('content.importTooLarge')
+          : result.error === 'persist_failed'
+            ? t('content.persistFail')
+            : t('content.importFail'),
+      );
+    } else if (result.dropped > 0) {
+      setMessage(t('content.importOkDropped', { count: result.dropped }));
+    } else {
+      setMessage(t('content.importOk'));
+    }
   }
 
   function handleReset() {
@@ -99,7 +119,9 @@ export function SettingsContent({ deadlineItems }: { deadlineItems: readonly Dea
         </p>
       </div>
 
-      <PageIllustration illustration={SETTINGS_ILLUSTRATION} locale={locale} />
+      <PageIllustration illustration={SETTINGS_ILLUSTRATION} locale={locale} variant="banner" />
+
+      <PersistWarning />
 
       {message && (
         <p role="status" className="border border-dashed border-[var(--line)] bg-[var(--paper-deep)] px-3 py-2 text-sm">
@@ -116,10 +138,19 @@ export function SettingsContent({ deadlineItems }: { deadlineItems: readonly Dea
             lang={locale === 'zh' ? 'zh-CN' : locale}
             value={local.dueDate ?? ''}
             onChange={(event) => {
-              setDueDate(event.target.value || null);
-              setMessage(
-                event.target.value ? t('content.dueDateSaved') : t('content.dueDateCleared'),
-              );
+              const value = event.target.value;
+              // Soft range check: a date far outside any real pregnancy is
+              // almost always a mistyped year — confirm before saving.
+              if (
+                value &&
+                !isDueDateWithinSoftRange(value) &&
+                !window.confirm(t('content.dueDateRangeConfirm', { date: value }))
+              ) {
+                event.target.value = local.dueDate ?? '';
+                return;
+              }
+              setDueDate(value || null);
+              setMessage(value ? t('content.dueDateSaved') : t('content.dueDateCleared'));
             }}
             className="h-11 rounded-none border border-input bg-background px-3 text-sm"
             aria-label={t('settings.dueDate')}

@@ -24,9 +24,15 @@ function pageDimensions(pathname: string): AccessMeta {
   if (rest[0] === 'months' && rest[1]) {
     return { page_type: 'month', month: rest[1].slice(0, 40) };
   }
+  if (rest[0] === 'topics' && rest.length === 1) return { page_type: 'topics' };
   if (rest[0] === 'topics' && rest[1]) {
     return { page_type: 'topic', topic: rest[1].slice(0, 40) };
   }
+  if (rest[0] === 'articles' && rest.length === 1) return { page_type: 'articles' };
+  if (rest[0] === 'articles' && rest[1]) {
+    return { page_type: 'article', slug: rest[1].slice(0, 64) };
+  }
+  if (rest[0] === 'snapshot') return { page_type: 'snapshot' };
   if (['settings', 'manual', 'privacy', 'terms', 'tokusho'].includes(rest[0])) {
     return { page_type: rest[0] };
   }

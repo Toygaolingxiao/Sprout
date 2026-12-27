@@ -25,12 +25,12 @@ export function ContentPageHeader({ titleKey, intro, introKey, itemCount, badge 
   const { locale, t } = useTranslation();
   const introText = introKey ? t(introKey) : intro?.[locale];
   return (
-    <div className="journal-rule mt-8">
+    <div className="journal-rule mt-5 sm:mt-8">
       <h1 className="min-w-0 text-[clamp(30px,5.5vw,48px)] font-normal leading-[1.28] [word-break:keep-all] [line-break:strict]">{t(titleKey)}</h1>
-      <p className="num mt-4 inline-block border border-[var(--line)] px-2.5 py-1 text-xs font-bold">
+      <p className="num mt-3 inline-block border border-[var(--line)] px-2.5 py-1 text-xs font-bold">
         {badge ? badge[locale] : t('content.itemsCount', { n: itemCount })}
       </p>
-      {introText && <p className="mt-4 max-w-[65ch] text-[15px] leading-[1.9] text-muted-foreground">{introText}</p>}
+      {introText && <p className="mt-3 max-w-[65ch] text-[15px] leading-[1.85] text-muted-foreground">{introText}</p>}
     </div>
   );
 }

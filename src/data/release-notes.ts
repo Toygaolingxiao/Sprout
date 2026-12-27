@@ -1,6 +1,15 @@
-export const APP_VERSION = '1.31.12';
+export const APP_VERSION = '1.31.13';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.31.13',
+    date: '2026-12-27',
+    items: [
+      '全站审核（Issue #5）の自主修正：文字コントラストAA化、危険サイン首屏に119行動区、移動首屏入口',
+      'FAQ 4テーマ追加・薄い記事2本拡充・出典145/181、OG/法務メタ改善',
+      'フィードバック失敗表示・セキュリティヘッダ・CI・ローカル進捗の堅牢化・PWA改善',
+    ],
+  },
   {
     version: '1.31.12',
     date: '2026-12-27',

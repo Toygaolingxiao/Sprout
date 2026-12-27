@@ -4,6 +4,8 @@ import type { TopicSlug } from '@/lib/content-defs';
 /**
  * FAQ (docs/seo-plan.md §5): high-intent topics, 4+ questions each. 2026-12-21: childbirth-cost added and maternal-health-handbook extended from Xiaohongshu comment-section questions (overseas birth grant verified against MHLW/Kyokai Kenpo; NIPT/sex-disclosure answers state facility variance, no invented amounts).
  * Questions use search-word shapes (いつまで / いくら / どこで / 何が必要).
+ * 2026-12-27: danger-signs / morning-sickness / nursery-application /
+ * parental-leave added (12 topics, 50 questions).
  * Answers only restate facts already present in the topic's checklist items
  * and intro — no new medical numbers. The same strings render visibly on the
  * page and in FAQPage JSON-LD, so the two can never drift apart.
@@ -438,6 +440,212 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       },
     },
   ],
+  // 2026-12-27 audit P1-1: four high-intent topics added. Answers restate
+  // only the topics' checklist items/intros (danger-signs: pregnancy-34/65/
+  // 67, childcare-41, postpartum-28; morning-sickness: pregnancy-6/7/33;
+  // nursery-application: pregnancy-73, childcare-11/12; parental-leave:
+  // pregnancy-70/15, postpartum-6/7).
+  'danger-signs': [
+    {
+      question: {
+        ja: 'どんな症状なら様子を見ずに産院へ連絡しますか？',
+        zh: '出现什么症状不要观望，要马上联系准备生产的医院？',
+        en: 'Which symptoms mean calling the hospital right away, not waiting?',
+      },
+      answer: {
+        ja: '大量の出血、鮮血、血の塊、強い腹痛、休んでも続く規則的なお腹の張り、水のようなものが流れ続ける破水の疑い、胎動が明らかに減った・感じられない場合はすぐ連絡してください。激しい頭痛、視界のかすみやチカチカ、急なむくみ、右上腹部の痛みは妊娠高血圧の危険サインです。高熱、寒気、息苦しさ、胸の痛み、けいれん、意識がもうろうとする場合は119を検討してください。本ページは診断ではありません。',
+        zh: '大量出血、鲜血、血块、强烈腹痛、休息也不停的规律宫缩（お腹の張り）、像水一样一直流疑似破水、胎动明显减少或感觉不到——这些马上联系医院。剧烈头痛、看东西模糊或闪光、突然水肿、右上腹痛，是妊娠高血压的危险信号。高烧、发冷、呼吸困难、胸痛、抽搐、意识模糊时，考虑打119。本页不是诊断。',
+        en: 'Call right away for heavy bleeding, fresh blood or clots, severe abdominal pain, regular contractions that continue despite rest, suspected water breaking (fluid that keeps flowing), or clearly reduced or absent fetal movement. Severe headache, blurred or flashing vision, sudden swelling, and upper-right abdominal pain are warning signs of hypertensive disorders of pregnancy. For high fever, chills, breathlessness, chest pain, convulsions, or confusion, consider calling 119. This page is not a diagnosis.',
+      },
+    },
+    {
+      question: {
+        ja: '破水したかもしれません。陣痛がなくても連絡しますか？',
+        zh: '可能破水了。没有阵痛也要联系医院吗？',
+        en: 'I may have broken my waters. Do I call even without contractions?',
+      },
+      answer: {
+        ja: '陣痛がなくても、昼夜を問わず連絡するのが原則です。少量ずつ漏れる場合は尿やおりものと区別が難しいため、疑った時点で産院へ電話してください。感染予防のため入浴・シャワー・ウォシュレット・タンポンは避け、清潔なナプキンを当てます。破れた日時、量、色、においをメモして伝え、自分で運転せず、母子健康手帳と入院バッグを持参してください。37週未満の破水は早産期の管理対象です。',
+        zh: '没有阵痛也要联系，不分昼夜，这是原则。少量慢慢漏时很难和尿、分泌物分清，一怀疑就给医院打电话。为防感染，不要洗澡、淋浴、用智能马桶冲洗或用卫生棉条，垫上干净的卫生巾。记下破水的时间、量、颜色、气味，电话里告诉医院；不要自己开车，带上母子健康手册和住院包。37周前破水属于早产期管理对象。',
+        en: 'Yes — call day or night even without contractions. A slow leak is hard to tell from urine or discharge, so phone your hospital as soon as you suspect it. To prevent infection, avoid baths, showers, bidet washing, and tampons; use a clean pad. Note the time, amount, color, and smell and report them; do not drive yourself, and bring the maternal health handbook and hospital bag. Water breaking before 37 weeks is managed as preterm.',
+      },
+    },
+    {
+      question: {
+        ja: '胎動が減った気がします。カウントしてから連絡しますか？',
+        zh: '感觉胎动变少了。要先数完胎动再联系医院吗？',
+        en: 'Fetal movement feels reduced. Should I count first, then call?',
+      },
+      answer: {
+        ja: '数え終わるのを待たず、「いつもより明らかに弱い・少ない」と感じたらすぐ産院へ連絡してください。胎動カウントはリラックスした姿勢で動きを10回感じるまでの時間を計る方法で、妊娠28週以降に行うことが多く、妊娠末期の平均は約21分程度とされますが、赤ちゃんの睡眠周期で大きく変わります。「何分以上で異常」という統一した基準はないため、自分の産院のやり方を健診で確認してください。',
+        zh: '不要等数完。觉得“明显比平时弱、比平时少”，马上联系准备生产的医院。数胎动的方法是放松躺着或坐着，数宝宝动10次要多久，多从怀孕28周起做；孕晚期平均约21分钟，但受宝宝睡眠周期影响，差别很大。没有“超过几分钟就是异常”的统一标准，产检时问清你医院的做法。',
+        en: 'Do not wait to finish counting — if movement feels clearly weaker or less than usual, call your hospital right away. Fetal movement counting times how long 10 movements take in a relaxed position, often from week 28; the late-pregnancy average is about 21 minutes but varies greatly with the baby\u2019s sleep cycle. There is no single \u201cover X minutes is abnormal\u201d standard, so confirm your hospital\u2019s method at a checkup.',
+      },
+    },
+    {
+      question: {
+        ja: '赤ちゃんが発熱しました。夜間・休日はどこへ相談しますか？',
+        zh: '宝宝发烧了。夜里、休息日去哪里咨询？',
+        en: 'My baby has a fever. Where do I consult at night or on holidays?',
+      },
+      answer: {
+        ja: '生後3か月未満で38℃以上の発熱がある場合は、元気そうでも速やかに受診・相談してください。けいれん、呼吸が苦しそう、反応が弱い、水分が取れずぐったりする場合は119番へ連絡します。夜間・休日は#8000（こども医療でんわ相談）や自治体の救急案内を使えます。受付時間は地域により異なります。受診時は母子健康手帳、マイナ保険証または資格確認書、医療証を持参してください。',
+        zh: '出生后3个月内发烧到38℃以上，就算看起来有精神也要尽快咨询、去看医生。抽搐、呼吸费劲、反应弱、喝不下水没精神时，打119。夜里和休息日可以打#8000（儿童医疗电话咨询，こども医療でんわ相談）或用你住的市/区的急救指引，受理时间各地区不一样。去看医生时带母子健康手册、个人编号保险证或资格确认书、医疗证。',
+        en: 'A fever of 38\u00b0C or higher under 3 months needs prompt consultation or care even if the baby seems well. Call 119 for convulsions, labored breathing, weak responsiveness, or lethargy with poor fluid intake. At night and on holidays, use #8000 (children\u2019s medical phone consultation) or your municipality\u2019s emergency guidance; hours vary by region. Bring the maternal health handbook, My Number insurance card or eligibility certificate, and medical certificate.',
+      },
+    },
+  ],
+  'morning-sickness': [
+    {
+      question: {
+        ja: 'つわりはいつからいつまでですか？軽い・ないのは異常ですか？',
+        zh: '孕吐从什么时候到什么时候？很轻或没有，正常吗？',
+        en: 'When does morning sickness start and end? Is little or none abnormal?',
+      },
+      answer: {
+        ja: 'つわりは妊娠5〜16週頃に多い症状です。つわりが軽い・ないこと自体は異常ではありません。不安なら健診で確認してください。',
+        zh: '孕吐多在怀孕5～16周左右。孕吐很轻、甚至没有，本身不是异常。不放心的话，产检时问一下。',
+        en: 'Morning sickness is common around weeks 5\u201316. Having little or no morning sickness is not in itself abnormal; ask at a checkup if you are worried.',
+      },
+    },
+    {
+      question: {
+        ja: 'つわりのとき、食べ方と水分はどう工夫しますか？',
+        zh: '孕吐时，吃东西和喝水有什么办法？',
+        en: 'How should I eat and drink during morning sickness?',
+      },
+      answer: {
+        ja: '空腹で悪化しやすいため、少量を頻回に食べ、枕元にクラッカーなど食べやすいものを置きます。冷たいもの、酸味のあるもの、炭水化物が通りやすい人もいます。無理に栄養バランスを整えなくてよい時期です。水分は一口ずつこまめに取りましょう。におい対策として換気し、調理や買い物、家事はパートナーが引き受けると休めます。',
+        zh: '空腹时更容易难受，少量多餐，枕边放点饼干等容易吃的东西。有些人吃凉的、酸的、主食类更容易咽下去。这个时期不用硬凑营养均衡。水一小口一小口勤喝。开窗通风避开气味，做饭、买菜、家务让伴侣接手，能多休息。',
+        en: 'An empty stomach often makes it worse, so eat small amounts frequently and keep something easy, like crackers, by the bed. Cold foods, sour foods, and carbohydrates go down more easily for some people; this is not a time to force balanced nutrition. Sip fluids little and often. Ventilate against smells, and let your partner take over cooking, shopping, and housework so you can rest.',
+      },
+    },
+    {
+      question: {
+        ja: 'つわりで受診すべき目安は？薬は飲めますか？',
+        zh: '孕吐到什么程度要去看医生？能吃药吗？',
+        en: 'When should morning sickness be seen by a doctor? Can I take medicine?',
+      },
+      answer: {
+        ja: '24時間以上水分が摂れない、尿が濃い・少ない、立ちくらみ、1週間で2kg以上減る、吐血、腹痛・発熱があれば当日受診してください。妊娠前体重から5%以上減り尿中ケトン体が陽性の場合は妊娠悪阻の目安で、点滴などの治療対象になります。吐き気止めなど使える薬もあるため、我慢せず産院に相談してください。市販薬は自己判断で飲まないでください。',
+        zh: '24小时以上喝不下水、尿颜色深或尿少、站起来头晕、1周瘦2公斤以上、吐血、腹痛或发烧——当天去看医生。比怀孕前体重瘦了5%以上、尿酮体阳性，是妊娠剧吐的参考标准，可能要输液治疗。有能用的止吐药，别硬忍，向准备生产的医院咨询。非处方药不要自己决定吃。',
+        en: 'Seek care the same day if you cannot keep fluids down for over 24 hours, urine is dark or scant, you feel dizzy on standing, lose over 2 kg in a week, vomit blood, or have abdominal pain or fever. Losing over 5% of pre-pregnancy weight with ketones in urine is a guide for hyperemesis and may need treatment such as IV fluids. Anti-nausea medicines exist, so consult your hospital instead of enduring it; do not take over-the-counter medicine on your own judgment.',
+      },
+    },
+    {
+      question: {
+        ja: 'パートナーはつわりをどうサポートできますか？',
+        zh: '伴侣怎么支持孕吐的孕妇？',
+        en: 'How can a partner support someone with morning sickness?',
+      },
+      answer: {
+        ja: '家事と食事の負担を引き受け、休める環境を作ることが一番の支えです。においに敏感になるため強い香りの料理や香水を避け、換気とゴミ出しを担当します。食べられそうなものを少量ずつ用意し、食べられない日があっても責めないでください。水が飲めない、尿が少ない、めまい、急な体重減少があれば、産院への連絡と受診の付き添いを担いましょう。',
+        zh: '接手家务和做饭的负担，创造能休息的环境，就是最大的支持。孕妇对气味敏感，避开味道重的菜和香水，负责通风和倒垃圾。能吃的东西少量准备，吃不下的日子也不要责备。喝不下水、尿少、头晕、体重掉得快时，负责联系医院、陪着去看医生。',
+        en: 'Taking over housework and meals and making rest possible is the biggest support. Sensitivity to smells is common, so avoid strongly scented cooking and perfume, and handle ventilation and taking out trash. Prepare small amounts of whatever might go down, without blame on days nothing does. If fluids won\u2019t stay down, urine is scant, or there is dizziness or rapid weight loss, handle contacting the hospital and accompanying the visit.',
+      },
+    },
+  ],
+  'nursery-application': [
+    {
+      question: {
+        ja: '保活はいつから始めますか？4月入園の申込時期は？',
+        zh: '保活（找保育园）什么时候开始？4月入园什么时候申请？',
+        en: 'When should nursery hunting start? When are April-entry applications?',
+      },
+      answer: {
+        ja: '保活は妊娠中から始めるのが目安です。認可保育園の4月入園申込は前年秋（10〜12月頃、自治体により異なる）が一般的で、結果は1〜2月頃です。4月入園を目指す場合、夏頃から募集要項の確認と見学を始めましょう。出産時期によっては妊娠中の申込や見学が必要になります。',
+        zh: '保活最好怀孕时就开始。认可保育园4月入园一般在前一年秋天申请（约10～12月，各市/区不一样），结果在1～2月左右。想4月入园的话，夏天左右开始看招生说明、参观保育园。看生产时间，有时怀孕时就要申请、参观。',
+        en: 'Start during pregnancy. Applications for April entry to licensed nurseries usually open the previous autumn (around October\u2013December, varying by municipality), with results around January\u2013February. For April entry, start checking enrollment guides and touring around summer. Depending on your due date, applying or touring while pregnant may be necessary.',
+      },
+    },
+    {
+      question: {
+        ja: '認可保育園と認可外保育施設、申込先はどう違いますか？',
+        zh: '认可保育园和认可外保育设施，申请的地方有什么不同？',
+        en: 'How do applications differ for licensed and unlicensed nurseries?',
+      },
+      answer: {
+        ja: '認可保育園は自治体に認可され自治体が入園調整を行う園で、自治体へ申し込みます。保育料は主に世帯の市町村民税所得割額で決まります。認可外保育施設は施設へ直接申し込みます。幼稚園は3歳からが中心で預かり保育の有無を確認し、認定こども園は保育と教育の両方を行います。入所の指数（点数）や希望園の書き方は自治体の「入園のしおり」が基準です。',
+        zh: '认可保育园是市/区认可、由市/区统一调配入园的园，向市/区申请。保育费主要按家庭的市町村民税所得割额（按收入算的部分）定。认可外保育设施直接向设施申请。幼稚园以3岁起为主，要确认有没有延时托管（預かり保育）；认定儿童园（認定こども園）保育和教育都做。入园指数（点数）和希望园怎么写，以你住的市/区的“入园指南”为准。',
+        en: 'Licensed nurseries are approved by the municipality, which coordinates placement; you apply to the municipality, and fees are based mainly on the household\u2019s municipal inhabitant tax income levy. Unlicensed facilities take applications directly. Kindergartens mainly start at age 3 (check extended care), and certified childcare centers provide both care and education. Points (index) and how to list preferred nurseries follow your municipality\u2019s enrollment guide.',
+      },
+    },
+    {
+      question: {
+        ja: '保育園の見学では何を見ますか？何園くらい回りますか？',
+        zh: '参观保育园看什么？大概看几家？',
+        en: 'What should I look at on nursery tours, and how many?',
+      },
+      answer: {
+        ja: '見学は妊娠中期の体調が安定した時期に、2〜3園を回ると比較しやすくなります。送迎の動線と開園時間を実際に確かめ、保育時間、延長保育、給食・アレルギー対応、園庭や通園のしやすさを比べましょう。申込時期、必要書類、指数（優先順位）の考え方は、自治体の保育担当窓口や子育てガイドで先に確認してください。',
+        zh: '参观放在孕中期身体稳定的时候，看2～3家比较容易对比。实际走一遍接送路线，确认开园时间，再比较保育时间、延时保育、伙食和过敏应对、园庭、去园方不方便。申请时间、要交的材料、指数（优先顺序）怎么算，先向你住的市/区保育窗口或育儿指南问清。',
+        en: 'Touring 2\u20133 nurseries in mid-pregnancy, when you feel stable, makes comparison easier. Walk the drop-off route, check opening hours, and compare care hours, extended care, meals and allergy handling, the playground, and commute ease. Confirm application timing, required documents, and how points (priority) work with your municipality\u2019s childcare desk or parenting guide first.',
+      },
+    },
+    {
+      question: {
+        ja: '保育園の申込書類で注意することは？',
+        zh: '保育园申请材料有什么要注意的？',
+        en: 'What should I watch for in nursery application documents?',
+      },
+      answer: {
+        ja: '申込期間と必要書類は自治体ごとに異なります。「入園のしおり」で締切と提出先を確認してください。就労証明書は勤務先の発行に時間がかかるため早めに依頼し、記載漏れがないか点検します。希望園は通える範囲で複数書き、提出前に申込書の全ページの写しを保管してください。育児休業給付金の支給期間延長の確認で必要になる場合があります。2025年4月から延長の確認が厳しくなり、落選を目的とした申込では給付金の延長は認められません。',
+        zh: '申请期间和材料各市/区不一样，看“入园指南”确认截止日期和交到哪里。就劳证明（就労証明書）公司开具要花时间，尽早申请，检查有没有漏填。希望园在能接送的范围内多写几家，提交前把申请书每一页都复印留底——确认育儿假补助延长时可能要用。2025年4月起延长确认变严了，以落选为目的的申请，补助不会延长。',
+        en: 'Periods and documents differ by municipality; check deadlines and where to submit in the enrollment guide. Employment certificates take time for employers to issue, so request early and check for omissions. List several nurseries within commuting range, and keep copies of every page before submitting — they may be needed to confirm extension of the parental leave benefit. Since April 2025 that confirmation is stricter, and applications made in order to be rejected do not qualify for extension.',
+      },
+    },
+  ],
+  'parental-leave': [
+    {
+      question: {
+        ja: '産休（産前・産後休業）はいつから取れますか？',
+        zh: '产假（产前、产后休假）从什么时候开始？',
+        en: 'When does maternity leave start?',
+      },
+      answer: {
+        ja: '産前休業は出産予定日の6週間前（多胎は14週間前）から本人の請求で取得でき、産後休業は原則8週間就業できません（6週経過後は本人の請求と医師の許可で一部可能）。取得方法と給与・手当の扱いは人事に確認してください。',
+        zh: '产前休假从预产期6周前开始（多胎14周前），本人申请就能休；产后休假原则上8周不能上班（满6周后，本人申请并经医生许可，可以部分上班）。怎么申请、工资和补助怎么处理，向人事确认。',
+        en: 'Prenatal leave can be taken on request from 6 weeks before the due date (14 weeks for multiples); postnatal leave is in principle 8 weeks without work (after 6 weeks, partial work is possible on request with a doctor\u2019s permission). Confirm how to take it and how pay and allowances are handled with HR.',
+      },
+    },
+    {
+      question: {
+        ja: '育児休業の申出はいつまでにしますか？産後パパ育休は？',
+        zh: '育儿假最晚什么时候申请？产后爸爸育儿假呢？',
+        en: 'By when do I apply for parental leave? What about post-birth partner leave?',
+      },
+      answer: {
+        ja: '育児休業の申出は開始予定日の1か月前までに会社へ行います。遅れると会社が開始日を指定できるため、早めに出しましょう。出生時育児休業（産後パパ育休）は出生後8週間以内に最大28日まで2回に分けて取得でき、申出期限は原則開始の2週間前までです。会社の規程も確認してください。',
+        zh: '育儿假要在开始前1个月向公司申请。晚了，公司可以指定开始日期，所以尽早交。出生时育儿假（産後パパ育休）在出生后8周内最多休28天，可以分2次，申请期限原则上是开始前2周。公司的规定也确认一下。',
+        en: 'Apply to your employer at least 1 month before parental leave starts; if late, the employer may set the start date, so apply early. Post-birth partner leave can be taken within 8 weeks of birth, up to 28 days split into two periods, with application in principle 2 weeks before it starts. Check your company\u2019s rules too.',
+      },
+    },
+    {
+      question: {
+        ja: '育児休業給付金はいくらですか？上乗せで80％になる条件は？',
+        zh: '育儿假补助有多少钱？加到80%的条件是什么？',
+        en: 'How much is the parental leave benefit? When does the top-up reach 80%?',
+      },
+      answer: {
+        ja: '雇用保険の被保険者が育休を取る場合、休業開始から180日目まで賃金の67％、181日目以降は50％が目安で、上限・下限があります。初回申請の期限は原則、育休開始日から4か月を経過する日の属する月の末日までで、事業主経由でハローワークへ申請し、その後も原則2か月ごとに申請が必要です。2025年4月からは、対象期間（父親は出生後8週間以内、母親は産後休業終了後から出生後16週間以内。起算は出産予定日と出生日の遅い方）に夫婦とも14日以上休むなどの条件で、出生後休業支援給付金として13％が最大28日分上乗せされ、67％と合わせて80％になる場合があります。配偶者が無業・自営・産後休業中などの例外では、配偶者の休業は要件になりません。',
+        zh: '加入雇用保险的人休育儿假，补助在休假开始后180天内约为工资的67%，第181天起50%，有上限和下限。第一次申请的期限原则上是育儿假开始日起满4个月那个月的月末，通过公司向Hello Work（ハローワーク）申请，之后原则上每2个月申请一次。2025年4月起，在规定期间（父亲是出生后8周内，母亲是产后休假结束后到出生后16周内，起算取预产期和出生日较晚的一天）夫妻双方各休14天以上等条件下，出生后休业支援给付金再加13%、最多28天，和67%合计可达80%。配偶没工作、自营或正在休产后假等例外情况，配偶休不休不是条件。',
+        en: 'For employment-insurance members on parental leave, the benefit is about 67% of wages for the first 180 days and 50% from day 181, with caps and floors. The first application is in principle due by the end of the month in which 4 months pass from the leave start, filed via the employer to Hello Work, then in principle every 2 months. Since April 2025, when both parents take at least 14 days of leave in the eligible period (fathers within 8 weeks of birth; mothers from the end of postnatal leave to 16 weeks after birth, counted from the later of the due date and birth date), a post-birth leave support benefit adds 13% for up to 28 days, bringing the total to 80%. Where a spouse is not working, self-employed, or on postnatal leave, the spouse\u2019s leave is not required.',
+      },
+    },
+    {
+      question: {
+        ja: '出産手当金はいくらですか？誰が対象ですか？',
+        zh: '出产手当金（产假工资补助）有多少钱？谁能领？',
+        en: 'How much is the maternity allowance, and who is eligible?',
+      },
+      answer: {
+        ja: '出産手当金は健康保険加入者が産休で休んだ期間の所得補償で、支給額は標準報酬日額の3分の2に休業日数を掛けた額が目安です。対象は勤務先の健康保険に加入し、産前42日（多胎98日）から産後56日までの休業で給与が支払われない場合などです。国民健康保険と被扶養者には原則支給されません。申請は産後に勤務先経由が一般的です。退職後も、退職日まで継続して1年以上加入し、出産が退職後6か月以内などの条件を満たせば受給できる場合があります。',
+        zh: '出产手当金是给加入健康保险的人在产假期间的收入补偿，金额约为标准报酬日额的三分之二乘以休假天数。对象是加入公司健康保险、产前42天（多胎98天）到产后56天的休假期间没有工资等情况。国民健康保险和被扶养者原则上没有。申请一般在产后通过公司办。离职后如果离职前连续加入1年以上、分娩在离职后6个月内等条件满足，也可能能领。',
+        en: 'The maternity allowance compensates income during maternity leave for health-insurance members: about two-thirds of the standard daily remuneration times leave days. It covers cases such as members of employee health insurance unpaid during leave from 42 days before birth (98 for multiples) to 56 days after. National Health Insurance members and dependents are in principle not eligible. Applications usually go through the employer after birth. Even after leaving a job, it may be payable if you were insured continuously for at least a year until leaving and give birth within 6 months of leaving, among other conditions.',
+      },
+    },
+  ],
+
 };
 
 export function faqsForTopic(slug: TopicSlug, lang: Locale): { question: string; answer: string }[] {

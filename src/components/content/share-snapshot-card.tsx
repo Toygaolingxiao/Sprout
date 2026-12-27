@@ -9,6 +9,7 @@ import { encodeSnapshot } from '@/lib/snapshot';
 import { SITE_URL, todayLocalDateString } from '@/lib/item-utils';
 import { useTranslation } from '@/lib/i18n/context';
 import { recordAccess } from '@/lib/analytics/access-client';
+import { PersistWarning } from '@/components/content/persist-warning';
 
 /**
  * Share-card for progress snapshot links. The snapshot code lives in the
@@ -83,6 +84,7 @@ export function ShareSnapshotCard({ allIds }: { allIds: readonly string[] }) {
         {t('share.title')}
       </h2>
       <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">{t('share.desc')}</p>
+      <PersistWarning />
       <p className="num mt-3 text-sm">
         <span className="font-bold">{doneIds.length}</span>
         <span className="text-muted-foreground"> / {allIds.length}</span>

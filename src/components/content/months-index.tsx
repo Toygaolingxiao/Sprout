@@ -29,7 +29,7 @@ export function MonthsIndex({ monthIds }: Pick<ContentIndexProps, 'monthIds'>) {
           </p>
         )}
       </div>
-      <PageIllustration illustration={MONTHS_INDEX_ILLUSTRATION} locale={locale} />
+      <PageIllustration illustration={MONTHS_INDEX_ILLUSTRATION} locale={locale} variant="banner" />
       <ol className="grid gap-8 sm:grid-cols-2">
         {MONTHS.map((month) => {
           const items = monthIds[month.slug] ?? [];
@@ -46,7 +46,7 @@ export function MonthsIndex({ monthIds }: Pick<ContentIndexProps, 'monthIds'>) {
                     alt={illustration.alt[locale]}
                     width={640}
                     height={360}
-                    sizes="(max-width: 640px) 100vw, 50vw"
+                    sizes="(max-width: 640px) calc(100vw - 32px), 540px"
                     className="h-auto w-full"
                   />
                 </span>

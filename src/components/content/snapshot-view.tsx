@@ -87,7 +87,7 @@ export function SnapshotView({ items }: { items: readonly SnapshotItemProp[] }) 
         </p>
         <Link
           href={lp('/checklists')}
-          className="inline-flex min-h-11 items-center bg-primary px-5 text-sm font-bold text-primary-foreground transition-colors hover:bg-primary/90"
+          className="inline-flex min-h-11 items-center bg-primary px-5 text-sm font-bold text-primary-foreground transition-colors hover:underline hover:underline-offset-4"
         >
           {t('snapshot.goChecklists')}
         </Link>

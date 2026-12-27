@@ -92,8 +92,8 @@ export function HomeContent({
     <div className="magazine-wide">
       {/* ── Cover: journal headline + illustration, then stamp deadlines ── */}
       <section className="border-b border-[var(--line)]">
-        <div className="mx-auto grid w-full max-w-6xl items-center gap-8 px-4 py-8 sm:px-6 sm:py-10 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)]">
-          <div className="order-2 lg:order-1">
+        <div className="mx-auto grid w-full max-w-6xl items-center gap-6 px-4 py-6 sm:px-6 sm:py-10 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-8">
+          <div className="order-1">
             <p className="font-heading text-lg text-[var(--brand-deep)]">{t('content.journalScribble')}</p>
             <h1
               className={`mt-2 font-heading font-normal ${
@@ -109,11 +109,11 @@ export function HomeContent({
                 </span>
               ))}
             </h1>
-            <p className="mt-5 max-w-[62ch] text-[16px] leading-[1.9] text-foreground/85">
+            <p className="mt-4 max-w-[62ch] text-[16px] leading-[1.85] text-foreground/85">
               {t('content.coverLead', { n: total })}
             </p>
 
-            <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3">
+            <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2">
               {local.dueDate && currentSlug ? (
                 <Link
                   href={lp(`/months/${currentSlug}`)}
@@ -143,7 +143,7 @@ export function HomeContent({
             </div>
 
             {!local.dueDate && (
-              <div className="mt-7 max-w-md border-t border-dashed border-[var(--line)] pt-5">
+              <div className="mt-5 max-w-md border-t border-dashed border-[var(--line)] pt-4">
                 <DueDateInline />
               </div>
             )}
@@ -166,13 +166,13 @@ export function HomeContent({
             )}
           </div>
 
-          <div className="journal-photo order-1 block lg:order-2">
+          <div className="journal-photo order-2 block">
             <Image
               src="/illustrations/journal-hero.jpg"
               alt={t('content.journalHeroAlt')}
               width={1152}
               height={864}
-              sizes="(max-width: 1024px) 100vw, 520px"
+              sizes="(max-width: 1024px) calc(100vw - 32px), 520px"
               className="h-auto w-full"
               loading="eager"
               fetchPriority="high"
@@ -187,7 +187,7 @@ export function HomeContent({
               alt={t('content.journalStampsAlt')}
               width={1280}
               height={720}
-              sizes="(max-width: 1024px) 100vw, 560px"
+              sizes="(max-width: 1024px) calc(100vw - 32px), 560px"
               className="h-auto w-full"
             />
           </div>
@@ -200,7 +200,7 @@ export function HomeContent({
                   href={lp('/topics/postpartum-deadlines')}
                   className={`group flex items-baseline gap-3 border-b border-dashed border-[var(--line)] py-2 ${i === 0 ? 'rise-once' : i === 1 ? 'rise-once-2' : 'rise-once-3'}`}
                 >
-                  <span className="num shrink-0 whitespace-nowrap text-[52px] font-normal leading-none text-[var(--brand-deep)] sm:text-[64px]">
+                  <span className="num shrink-0 whitespace-nowrap text-[52px] font-normal leading-none text-[var(--brand-decor)] sm:text-[64px]">
                     {d.n}
                     <small className="ml-1 text-lg text-[var(--ink-soft)]">{t('content.dayUnit')}</small>
                   </span>
@@ -223,7 +223,7 @@ export function HomeContent({
               alt={TOPIC_ILLUSTRATIONS['danger-signs'].alt[locale]}
               width={640}
               height={360}
-              sizes="(max-width: 640px) 100vw, 420px"
+              sizes="(max-width: 640px) calc(100vw - 32px), 420px"
               className="h-auto w-full"
             />
           </span>
@@ -290,7 +290,7 @@ export function HomeContent({
               alt={TOPIC_ILLUSTRATIONS['foreign-residents-japan'].alt[locale]}
               width={640}
               height={360}
-              sizes="(max-width: 640px) 100vw, 420px"
+              sizes="(max-width: 640px) calc(100vw - 32px), 420px"
               className="h-auto w-full"
             />
           </span>
@@ -313,7 +313,7 @@ export function HomeContent({
               alt={t('content.journalStagesAlt')}
               width={1280}
               height={720}
-              sizes="(max-width: 1152px) 100vw, 1152px"
+              sizes="(max-width: 1152px) calc(100vw - 32px), 1104px"
               className="h-auto w-full"
             />
           </div>
@@ -359,7 +359,7 @@ export function HomeContent({
               alt={t('content.journalCheckAlt')}
               width={1280}
               height={720}
-              sizes="(max-width: 1024px) 100vw, 560px"
+              sizes="(max-width: 1024px) calc(100vw - 32px), 560px"
               className="h-auto w-full"
             />
           </div>
@@ -398,7 +398,7 @@ export function HomeContent({
               return (
                 <li key={month.slug}>
                   <Link href={lp(`/months/${month.slug}`)} className="lift group grid grid-cols-[88px_minmax(0,1fr)] items-center gap-4">
-                    <span className="journal-photo block">
+                    <span className="journal-photo journal-photo-plain block">
                       <Image
                         src={illustration.src}
                         alt=""
@@ -450,7 +450,7 @@ export function HomeContent({
                       alt={TOPIC_ILLUSTRATIONS[topic.slug].alt[locale]}
                       width={480}
                       height={270}
-                      sizes="(max-width: 768px) 100vw, 33vw"
+                      sizes="(max-width: 768px) calc(100vw - 32px), 352px"
                       className="h-auto w-full"
                     />
                   </span>
@@ -468,23 +468,11 @@ export function HomeContent({
             ))}
           </div>
           <h3 className="journal-rule mt-14 text-xl font-normal">{t('content.topicsIndexTitle')}</h3>
-          <ol className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <ol className="mt-4 grid gap-x-8 sm:grid-cols-2 lg:grid-cols-3">
             {indexTopics.map((topic) => (
-              <li key={topic.slug}>
-                <Link href={lp(`/topics/${topic.slug}`)} className="lift group block">
-                  {TOPIC_ILLUSTRATIONS[topic.slug] && (
-                    <span className="journal-photo block">
-                      <Image
-                        src={TOPIC_ILLUSTRATIONS[topic.slug].src}
-                        alt=""
-                        width={480}
-                        height={270}
-                        sizes="(max-width: 768px) 100vw, 33vw"
-                        className="h-auto w-full"
-                      />
-                    </span>
-                  )}
-                  <span className="mt-3 flex items-baseline gap-3">
+              <li key={topic.slug} className="border-b border-dashed border-[var(--line)]">
+                <Link href={lp(`/topics/${topic.slug}`)} className="group flex min-h-11 items-center py-2">
+                  <span className="flex w-full items-baseline gap-3">
                     <span className="min-w-0 text-[15px] font-bold leading-snug [word-break:keep-all] group-hover:underline group-hover:underline-offset-4">
                       {t(`topic.${topic.slug}` as TranslationKey)}
                     </span>
@@ -511,7 +499,7 @@ export function HomeContent({
                       alt={ARTICLE_ILLUSTRATIONS[leadArticle.slug].alt[locale]}
                       width={800}
                       height={450}
-                      sizes="(max-width: 1024px) 100vw, 640px"
+                      sizes="(max-width: 1024px) calc(100vw - 32px), 640px"
                       className="h-auto w-full"
                     />
                   </span>

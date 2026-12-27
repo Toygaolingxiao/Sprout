@@ -68,7 +68,12 @@ export async function makeOgImage(title: string, subtitle: string, lang: OgLang 
   const fontFamily = font && lang !== 'en' ? FONT_FAMILY[lang] : 'sans-serif';
   // Long localized titles (en/zh topic labels) shrink to stay inside the card.
   const titleSize = shownTitle.length > 42 ? 52 : shownTitle.length > 26 ? 62 : 76;
-  const bg = await illustrationDataUri('og-background.jpg');
+  // Pre-softened background (blur + cream blend, 600x315): the original
+  // paper-grain illustration made satori's PNG ~1.27MB; the soft version
+  // keeps the flower/shadow shapes and lands the card well under 300KB
+  // (simulated composite ~196KB before text). Share cards keep the
+  // original background — they are posting素材, not link previews.
+  const bg = await illustrationDataUri('og-background-soft.jpg');
 
   return new ImageResponse(
     (

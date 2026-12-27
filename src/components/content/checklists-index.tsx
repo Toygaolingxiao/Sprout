@@ -11,7 +11,7 @@ import { PageIllustration } from '@/components/content/page-illustration';
 import { useLocalState } from '@/lib/local-progress';
 import { useTranslation } from '@/lib/i18n/context';
 import type { TranslationKey } from '@/lib/i18n';
-import { CHECKLISTS_INDEX_ILLUSTRATION, STAGE_ILLUSTRATIONS, TOPIC_ILLUSTRATIONS, monthIllustration } from '@/lib/illustrations';
+import { CHECKLISTS_INDEX_ILLUSTRATION, STAGE_ILLUSTRATIONS, monthIllustration } from '@/lib/illustrations';
 
 export function ChecklistsIndex({
   stageIds,
@@ -27,7 +27,7 @@ export function ChecklistsIndex({
         <p className="mt-3 max-w-[65ch] text-[15px] leading-[1.9] text-muted-foreground">{t('content.localNote')}</p>
       </div>
 
-      <PageIllustration illustration={CHECKLISTS_INDEX_ILLUSTRATION} locale={locale} />
+      <PageIllustration illustration={CHECKLISTS_INDEX_ILLUSTRATION} locale={locale} variant="banner" />
 
       <ShareSnapshotCard allIds={Object.values(stageIds).flat()} />
 
@@ -49,7 +49,7 @@ export function ChecklistsIndex({
                       alt={illustration.alt[locale]}
                       width={640}
                       height={360}
-                      sizes="(max-width: 640px) 100vw, 50vw"
+                      sizes="(max-width: 640px) calc(100vw - 32px), 540px"
                       className="h-auto w-full"
                     />
                   </span>
@@ -79,27 +79,27 @@ export function ChecklistsIndex({
       </section>
 
       <section>
-        <h2 className="journal-rule mb-6 text-[28px] font-normal">{t('content.monthsTitle')}</h2>
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
+        <h2 className="journal-rule mb-4 text-[28px] font-normal">{t('content.monthsTitle')}</h2>
+        <div className="grid gap-x-8 sm:grid-cols-2">
           {MONTHS.map((month) => {
             const illustration = monthIllustration(month.slug);
             return (
               <Link
                 key={month.slug}
                 href={lp(`/months/${month.slug}`)}
-                className="lift group block"
+                className="group grid grid-cols-[88px_minmax(0,1fr)] items-center gap-4 border-b border-dashed border-[var(--line)] py-2.5"
               >
-                <span className="journal-photo block">
+                <span className="journal-photo journal-photo-plain block">
                   <Image
                     src={illustration.src}
                     alt=""
-                    width={320}
-                    height={180}
-                    sizes="(max-width: 640px) 50vw, 20vw"
+                    width={176}
+                    height={99}
+                    sizes="88px"
                     className="h-auto w-full"
                   />
                 </span>
-                <span className="mt-2 block text-sm font-semibold group-hover:underline group-hover:underline-offset-4">
+                <span className="block text-sm font-semibold group-hover:underline group-hover:underline-offset-4">
                   {t(`month.${month.slug}` as TranslationKey)}
                 </span>
               </Link>
@@ -109,34 +109,19 @@ export function ChecklistsIndex({
       </section>
 
       <section>
-        <h2 className="journal-rule mb-6 text-[28px] font-normal">{t('content.topicsTitle')}</h2>
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {TOPICS.map((topic) => {
-            const illustration = TOPIC_ILLUSTRATIONS[topic.slug];
-            return (
-              <Link
-                key={topic.slug}
-                href={lp(`/topics/${topic.slug}`)}
-                className="lift group block"
-              >
-                {illustration && (
-                  <span className="journal-photo block">
-                    <Image
-                      src={illustration.src}
-                      alt=""
-                      width={480}
-                      height={270}
-                      sizes="(max-width: 640px) 100vw, 33vw"
-                      className="h-auto w-full"
-                    />
-                  </span>
-                )}
-                <span className="mt-3 block text-sm font-semibold leading-snug group-hover:underline group-hover:underline-offset-4">
-                  {t(`topic.${topic.slug}` as TranslationKey)}
-                </span>
-              </Link>
-            );
-          })}
+        <h2 className="journal-rule mb-4 text-[28px] font-normal">{t('content.topicsTitle')}</h2>
+        <div className="grid gap-x-8 sm:grid-cols-2 lg:grid-cols-3">
+          {TOPICS.map((topic) => (
+            <Link
+              key={topic.slug}
+              href={lp(`/topics/${topic.slug}`)}
+              className="group flex min-h-11 items-center border-b border-dashed border-[var(--line)] py-2"
+            >
+              <span className="block text-sm font-semibold leading-snug group-hover:underline group-hover:underline-offset-4">
+                {t(`topic.${topic.slug}` as TranslationKey)}
+              </span>
+            </Link>
+          ))}
         </div>
       </section>
     </div>

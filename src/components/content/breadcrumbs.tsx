@@ -23,21 +23,21 @@ export function Breadcrumbs({
   return (
     <>
       <BreadcrumbJsonLd lang={lang} trail={trail} />
-      <nav aria-label={ARIA[lang]} className="mt-5">
-        <ol className="flex flex-wrap items-center gap-x-1 gap-y-1 text-[12.5px] leading-relaxed text-muted-foreground">
+      <nav aria-label={ARIA[lang]} className="mt-1">
+        <ol className="flex items-center gap-x-1 text-[12.5px] leading-relaxed text-muted-foreground">
           {trail.map((item, i) => {
             const last = i === trail.length - 1;
             return (
-              <li key={item.path} className="flex min-w-0 items-center gap-1">
+              <li key={item.path} className={`flex min-w-0 items-center gap-1 ${last ? 'flex-1' : 'shrink-0'}`}>
                 {i > 0 && <ChevronRight size={13} className="shrink-0 opacity-60" aria-hidden="true" />}
                 {last ? (
-                  <span aria-current="page" className="font-bold text-foreground">
-                    {item.name}
+                  <span aria-current="page" className="flex min-h-11 min-w-0 items-center font-bold text-foreground">
+                    <span className="truncate">{item.name}</span>
                   </span>
                 ) : (
                   <Link
                     href={localePath(lang, item.path)}
-                    className="inline-flex min-h-6 items-center underline-offset-4 hover:text-foreground hover:underline"
+                    className="inline-flex min-h-11 items-center px-1 underline-offset-4 hover:text-foreground hover:underline"
                   >
                     {item.name}
                   </Link>

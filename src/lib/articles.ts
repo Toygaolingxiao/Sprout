@@ -1155,7 +1155,7 @@ export const ARTICLES: Article[] = [
   {
     slug: 'weaning-when-to-start',
     publishedAt: '2026-12-24',
-    updatedAt: '2026-12-24',
+    updatedAt: '2026-12-27',
     relatedTopics: ['weaning-food', 'vaccination-schedule'],
     locales: {
       ja: {
@@ -1167,16 +1167,44 @@ export const ARTICLES: Article[] = [
           {
             heading: '開始の目安は月齢だけでなく、食べる準備',
             paragraphs: [
-              '離乳食は生後5〜6か月頃、首がすわり支えると座れる、食べ物に興味を示す、スプーンを押し出さない頃が開始の目安です。最初はなめらかな10倍がゆを小さじ1から始めます。',
-              '食物アレルギーを心配して開始を遅らせても、予防効果の科学的根拠はありません。湿疹がある場合は始める前に小児科へ相談します。',
+              '離乳食は生後5〜6か月頃、首がすわり支えると座れる、食べ物に興味を示す、スプーンを口に入れても押し出さない頃が開始の目安です。最初はなめらかな10倍がゆを小さじ1から、機嫌のよい午前中に1日1回で始めます。',
+              '新しい食材は1日1種類を少量ずつ試します。体調の悪い日は無理に進めず、食べた量と様子を記録しておくと、後の相談で伝えやすくなります。',
             ],
-            bullets: ['5〜6か月頃の開始サインを確認する', '最初はなめらかなペーストを少量から', '湿疹がある子は開始前に相談する'],
+            bullets: ['5〜6か月頃の開始サインを確認する', '最初はなめらかなペーストを少量から', '新しい食材は1日1種類を少量ずつ'],
           },
           {
-            heading: '月齢別の固さと、避ける食材',
+            heading: 'アレルギーを心配して開始を遅らせない、卵の進め方',
             paragraphs: [
-              '5〜6か月はなめらかなペースト状を1日1回、7〜8か月は舌でつぶせる固さを1日2回が目安です。9〜11か月は歯ぐきでつぶせる固さを1日3回、12〜18か月は歯ぐきでかめる固さへ進めます。月齢は目安で、進み方は個人差があります。',
-              'はちみつは1歳未満に与えません。丸い食材は切って、のどに詰まらせない形にします。食べない時期は固さ・量・環境を一つずつ見直します。',
+              '食物アレルギーを心配して離乳食の開始を遅らせても、予防効果の科学的根拠はありません。卵はおかゆや野菜、豆腐などに慣れたら、固ゆでした卵黄をごく少量から始め、慣れたら全卵へ進めます。',
+              '湿疹やアトピー性皮膚炎がある場合は、始める前に小児科へ相談して進め方を決めましょう。新しい食材は体調のよい平日の午前中に少量を試し、食後2時間ほど様子を見て記録します。じんましん、嘔吐、呼吸の苦しさなどが出たら受診し、重い症状は迷わず119番へ連絡してください。',
+            ],
+          },
+          {
+            heading: '月齢別の固さと回数',
+            paragraphs: [
+              '5〜6か月はなめらかなペースト状を1日1回、7〜8か月は舌でつぶせる固さを1日2回が目安です。9〜11か月は歯ぐきでつぶせる固さを1日3回、12〜18か月は歯ぐきでかめる固さへ、食べ方を見ながら進めます。',
+              '月齢は目安で、進み方は個人差があります。食べ方と体調に合わせて、無理に段階を上げないことが大切です。',
+            ],
+          },
+          {
+            heading: '避ける食材と味付け',
+            paragraphs: [
+              'はちみつはボツリヌス症予防のため1歳未満に与えません。ミニトマトやぶどうなど丸い食材は切って、のどに詰まらせない形にします。',
+              '塩分・糖分の多い味付けや刺激の強いものは避け、大人の食事からの取り分けは味付け前にします。',
+            ],
+          },
+          {
+            heading: '食べない・進まないときの見直し方',
+            paragraphs: [
+              '食べる量には日ごとの波があり、月齢の目安量に届かない日があっても直ちに問題とは限りません。固さが合っていない、量が多すぎる、眠い・空腹でない時間帯など、条件を一つずつ変えて試します。無理に食べさせたり食事を叱る場にしたりすると食べる意欲が下がるため、短時間で切り上げましょう。',
+              '母乳・ミルクの量と離乳食のバランスは月齢で変わります。体重が増えない、飲み込みにくい、むせが多い、発達の遅れが心配な場合は、小児科や自治体の相談窓口へ相談してください。自治体の離乳食教室や栄養相談では実物を見ながら相談できます。開催と申込は自治体により異なります。',
+            ],
+          },
+          {
+            heading: '健診で進み具合を確認する',
+            paragraphs: [
+              '6〜7か月健診では、お座りの安定や離乳食の進み具合を確認し、量・固さ・進め方や授乳・ミルクとのバランスを相談できます。受診票の有無や費用は自治体により異なります。案内を確認して予約しましょう。',
+              '体重の増え方は健診で確認します。できないことだけでなく、普段できる様子や食べた食材と反応の記録を伝えると、判断しやすくなります。',
             ],
           },
         ],
@@ -1191,16 +1219,44 @@ export const ARTICLES: Article[] = [
           {
             heading: '什么时候开始，不只看月龄，也看宝宝准备好没有',
             paragraphs: [
-              '辅食从出生后5～6个月左右开始：脖子稳、扶着能坐、对食物感兴趣、勺子放进嘴里不往外推，是开始的信号。先从10倍粥（米和水约1∶10）小勺1勺（约5ml）开始。',
-              '因为担心食物过敏就推迟开始，没有能预防过敏的科学依据。有湿疹时，开始前先咨询儿科。',
+              '辅食从出生后5～6个月左右开始：脖子稳、扶着能坐、对食物感兴趣、勺子放进嘴里不往外推，是开始的信号。先从顺滑的10倍粥（米和水约1∶10）小勺1勺开始，选宝宝心情好的上午，每天1次。',
+              '新食材每天试1种、少量。身体不舒服的日子不要硬推进，把吃了多少、反应怎么样记下来，之后咨询时好说明。',
             ],
-            bullets: ['确认5～6个月左右的开始信号', '先从顺滑糊状、少量开始', '有湿疹的孩子，开始前先咨询'],
+            bullets: ['确认5～6个月左右的开始信号', '先从顺滑糊状、少量开始', '新食材每天1种、少量试'],
           },
           {
-            heading: '按月龄的软硬，还有要避开的食材',
+            heading: '不要因为怕过敏推迟开始，鸡蛋怎么加',
             paragraphs: [
-              '5～6个月是顺滑糊状、每天1次；7～8个月是舌头能压碎的软硬、每天2次左右。9～11个月是牙龈能压碎的软硬、每天3次；12～18个月慢慢过渡到牙龈能嚼的软硬。月龄只是参考，每个宝宝进度不一样。',
-              '1岁前不要给蜂蜜。圆形的食材要切开，免得噎住。宝宝不愿吃的阶段，一样一样调整软硬、量和吃饭环境。',
+              '因为担心食物过敏就推迟辅食开始，没有能预防过敏的科学依据。鸡蛋等宝宝习惯了粥、蔬菜、豆腐之后，先从煮熟的蛋黄极少量开始，习惯了再过渡到全蛋。',
+              '有湿疹或特应性皮炎时，开始前先咨询儿科，定好怎么推进。新食材选身体好的平日上午少量试，吃完观察约2小时并记录。出现荨麻疹、呕吐、呼吸费劲要去看医生，症状重时不要犹豫，打119。',
+            ],
+          },
+          {
+            heading: '按月龄的软硬和次数',
+            paragraphs: [
+              '5～6个月是顺滑糊状、每天1次；7～8个月是舌头能压碎的软硬、每天2次左右。9～11个月是牙龈能压碎的软硬、每天3次；12～18个月慢慢过渡到牙龈能嚼的软硬，看宝宝怎么吃再推进。',
+              '月龄只是参考，每个宝宝进度不一样。按吃法和身体状况来，不要硬往上跳阶段。',
+            ],
+          },
+          {
+            heading: '要避开的食材和调味',
+            paragraphs: [
+              '1岁前不要给蜂蜜，是为了预防肉毒杆菌中毒。小番茄、葡萄等圆形的食材要切开，免得噎住。',
+              '盐分、糖分多的调味和刺激强的食物避开；从大人饭菜里分出来给宝宝，要在调味之前分。',
+            ],
+          },
+          {
+            heading: '宝宝不愿吃、推进不顺时怎么调整',
+            paragraphs: [
+              '吃多少每天有波动，某天没达到月龄参考量，不一定马上就是问题。软硬不合适、量太多、时间正好困了或不饿——条件一样一样换着试。硬喂、把吃饭变成挨骂的场合，会降低宝宝吃饭的意愿，短时间吃完就收。',
+              '母乳、奶粉的量和辅食的平衡随月龄变化。体重不长、吞咽困难、经常呛、担心发育慢时，咨询儿科或你住的市/区的咨询窗口。市/区的辅食教室和营养咨询能看着实物问，举办和报名各市/区不一样。',
+            ],
+          },
+          {
+            heading: '在宝宝体检时确认推进情况',
+            paragraphs: [
+              '6～7个月体检会确认坐得稳不稳、辅食推进到哪一步，也能咨询量、软硬、推进方法，还有和母乳、奶粉的平衡。有没有体检券、费用多少，各市/区不一样，看通知预约。',
+              '体重长得怎么样在体检时确认。除了做不到的事，也把平时能做到的样子、吃过的食材和反应记录告诉医生，更容易判断。',
             ],
           },
         ],
@@ -1215,16 +1271,44 @@ export const ARTICLES: Article[] = [
           {
             heading: 'Readiness signs matter as much as age',
             paragraphs: [
-              'Complementary foods (solids) start around 5-6 months: head steady, sits with support, shows interest in food, and does not push the spoon out. Start with a teaspoon of rice porridge made with about ten parts water to one part rice.',
-              'Delaying complementary foods to prevent food allergy is not supported by evidence. If the baby has eczema, consult a pediatrician before starting.',
+              'Complementary foods (solids) start around 5-6 months: head steady, sits with support, shows interest in food, and does not push the spoon out. Start with a teaspoon of smooth rice porridge made with about ten parts water to one part rice, once a day in the morning when the baby is in a good mood.',
+              'Try new foods one kind per day in small amounts. On unwell days, do not push ahead; recording amounts eaten and reactions makes later consultation easier.',
             ],
-            bullets: ['Check readiness signs around 5-6 months', 'Start with a small amount of smooth puree', 'Consult first if the baby has eczema'],
+            bullets: ['Check readiness signs around 5-6 months', 'Start with a small amount of smooth puree', 'New foods: one kind a day, small amounts'],
           },
           {
-            heading: 'Texture by month, and foods to avoid',
+            heading: 'Do not delay for allergy fears; how to introduce egg',
             paragraphs: [
-              'At 5-6 months, smooth puree once a day as a guide; at 7–8 months, a texture soft enough to mash with the tongue, twice a day. At 9–11 months, a texture soft enough to mash with the gums, three times a day; at 12–18 months, toward a texture soft enough to chew with the gums. Age is a guide and pace varies.',
-              'No honey under 12 months. Cut round foods to prevent choking. During refusal phases, change texture, amount, or setting one at a time.',
+              'Delaying complementary foods to prevent food allergy is not supported by evidence. Once the baby is used to porridge, vegetables, and tofu, start egg with a very small amount of hard-boiled yolk, moving to whole egg as tolerated.',
+              'If the baby has eczema or atopic dermatitis, consult a pediatrician before starting and agree on the approach. Try new foods in small amounts on a weekday morning when the baby is well, watch for about two hours after eating, and record reactions. Seek care for hives, vomiting, or labored breathing, and call 119 without hesitation for severe symptoms.',
+            ],
+          },
+          {
+            heading: 'Texture and frequency by month',
+            paragraphs: [
+              'At 5-6 months, smooth puree once a day as a guide; at 7–8 months, a texture soft enough to mash with the tongue, twice a day. At 9–11 months, a texture soft enough to mash with the gums, three times a day; at 12–18 months, toward a texture soft enough to chew with the gums, watching how the baby eats.',
+              'Age is a guide and pace varies. Match texture and condition, and do not force the next stage.',
+            ],
+          },
+          {
+            heading: 'Foods and seasoning to avoid',
+            paragraphs: [
+              'No honey under 12 months, to prevent botulism. Cut round foods such as cherry tomatoes and grapes so they cannot block the throat.',
+              'Avoid salty, sugary, or strongly stimulating seasoning. When sharing adult food, set the baby portion aside before seasoning.',
+            ],
+          },
+          {
+            heading: 'When the baby will not eat or progress stalls',
+            paragraphs: [
+              'Amounts vary day to day, and a day below the age guide is not immediately a problem. Change one condition at a time: texture, amount, or timing when sleepy or not hungry. Forcing food or turning meals into scolding lowers willingness to eat, so keep meals short.',
+              'The balance between breast milk or formula and solids changes with age. Consult a pediatrician or municipal consultation desk if weight is not increasing, swallowing is difficult, choking is frequent, or development is a concern. Municipal weaning classes and nutrition consultations let you ask while looking at real food; schedules and sign-up vary by municipality.',
+            ],
+          },
+          {
+            heading: 'Check progress at health checkups',
+            paragraphs: [
+              'The 6–7 month checkup reviews sitting stability and weaning progress, and you can ask about amounts, texture, pacing, and the balance with breast milk or formula. Vouchers and fees vary by municipality, so check the notice and book.',
+              'Weight gain is checked there too. Sharing what the baby usually can do, plus records of foods tried and reactions, makes assessment easier than reporting only what is not yet possible.',
             ],
           },
         ],
@@ -1235,7 +1319,7 @@ export const ARTICLES: Article[] = [
   {
     slug: 'vaccines-from-two-months',
     publishedAt: '2026-12-24',
-    updatedAt: '2026-12-24',
+    updatedAt: '2026-12-27',
     relatedTopics: ['vaccination-schedule', 'danger-signs'],
     locales: {
       ja: {
@@ -1248,15 +1332,42 @@ export const ARTICLES: Article[] = [
             heading: '期限のある接種から予約する',
             paragraphs: [
               '生後2か月から五種混合、肺炎球菌、B型肝炎、ロタウイルスなどの定期接種が始まります。ロタウイルスワクチンの初回は生後14週6日までで、過ぎると接種できません。期限のあるものから優先して予約します。',
-              '接種券、予診票、母子健康手帳を持参します。費用と予約方法は自治体と医療機関で確認します。',
+              'その後の目安として、BCGは生後5〜8か月が標準、MRと水痘は1歳からです。おたふくかぜ・インフルエンザ（6か月〜）は任意接種です。',
             ],
-            bullets: ['生後2か月から定期接種が始まる', 'ロタウイルス初回は生後14週6日まで', '接種券・予診票・母子手帳を持参する'],
+            bullets: ['生後2か月から定期接種が始まる', 'ロタウイルス初回は生後14週6日まで', 'BCGは生後5〜8か月、MR・水痘は1歳から'],
           },
           {
-            heading: '副反応と、遅れたときの扱い',
+            heading: '予約と持ち物、かかりつけ小児科',
             paragraphs: [
-              '接種部位の赤み・腫れや発熱は副反応として起こり得ます。ぐったりする、けいれん、発熱が続く場合は受診します。生後3か月未満で38℃以上の発熱は、接種後でも速やかに相談・受診します。',
-              '接種が遅れても、すでに受けた分は有効で続きから再開できます。最初からやり直しにはなりません。接種券をなくしたら、交付した自治体へ再交付を相談します。',
+              '自治体から届く接種券と予診票、母子健康手帳を持参します。費用と予約方法は自治体と医療機関で確認します。',
+              '普段の受診先として、自宅から通いやすく予防接種や乳児健診の予約が取りやすい小児科を候補にしましょう。診療時間やWeb予約の可否を確認し、夜間・休日の#8000（小児救急電話相談）や自治体の救急案内も共有しておくと安心です。',
+            ],
+          },
+          {
+            heading: '同時接種は医師の判断で',
+            paragraphs: [
+              '同時接種は、必要な接種を適切な時期に進めやすく、通院回数を減らせます。組み合わせは接種歴と体調を見て医師が判断します。受けたい組み合わせがある場合は、予約時や接種時に相談してください。',
+            ],
+          },
+          {
+            heading: '副反応と受診の目安',
+            paragraphs: [
+              '接種部位の赤み・腫れ・しこりや発熱は副反応として起こり得ます。出やすい時期と続く期間はワクチンにより異なります。元気で水分がとれ、接種時に説明された経過の範囲なら様子を見られます。解熱薬は年齢と処方時の指示に従います。',
+              'ぐったりする、けいれん、発熱が続く、強い発疹、腫れが広がる場合は受診します。生後3か月未満で38℃以上の発熱は、接種後でも速やかに相談・受診してください。接種後の発熱とは限りません。呼吸が苦しい、顔色が悪い、意識がおかしい場合は119番へ連絡します。接種後すぐの重いアレルギー反応に備え、接種後は説明された時間、医療機関の近くで様子を見ましょう。',
+            ],
+          },
+          {
+            heading: '遅れたときは続きから再開できる',
+            paragraphs: [
+              '接種が遅れても、すでに受けた分は有効で続きから再開できます。最初からやり直しにはなりません。',
+              'ただしワクチンごとに接種できる年齢の上限や、公費で受けられる期間が決まっているものがあります。母子健康手帳を持って、早めに小児科・自治体へ相談してください。ロタウイルス初回のように、期限を過ぎると接種できないものから優先します。',
+            ],
+          },
+          {
+            heading: '接種券をなくした・引っ越したとき、記録の確認',
+            paragraphs: [
+              '接種券・予診票をなくしたら、交付した自治体の窓口へ再交付を相談します。扱いは自治体により異なります。引っ越しの場合は転入先の自治体で接種券の交換が必要か確認し、接種記録は母子健康手帳で引き継ぎます。',
+              '乳児健診のときにも、母子健康手帳で打ち忘れがないか一緒に確認しましょう。6〜7か月健診ではBCGなど、1歳6か月児健診ではMR・水痘などの接種状況を確認できます。',
             ],
           },
         ],
@@ -1272,15 +1383,42 @@ export const ARTICLES: Article[] = [
             heading: '先预约有期限的疫苗',
             paragraphs: [
               '出生后2个月起开始打五联、肺炎球菌、乙肝、轮状病毒等定期疫苗。轮状病毒第一剂最晚要在出生后14周6天（含当天）打，过期不能补种，要最优先预约。',
-              '带上接种券、预诊票（予診票）和母子健康手册。费用和怎么预约，向你住的市/区和医院问清。',
+              '之后的参考：卡介苗（BCG）标准在出生后5～8个月，麻疹风疹（MR）和水痘从1岁开始。腮腺炎、流感（6个月起）是自愿接种（任意接種）。',
             ],
-            bullets: ['定期疫苗从出生后2个月开始', '轮状病毒第一剂最晚出生后14周6天（含当天）', '带上接种券、预诊票（予診票）和母子健康手册'],
+            bullets: ['定期疫苗从出生后2个月开始', '轮状病毒第一剂最晚出生后14周6天（含当天）', '卡介苗5～8个月，MR、水痘从1岁开始'],
           },
           {
-            heading: '副反应，还有晚打了怎么办',
+            heading: '预约、要带的东西，还有常去的儿科',
             paragraphs: [
-              '打针的地方发红、肿胀或发烧，可能是副反应。没精神、抽搐、一直发烧时要去看医生。未满3个月发烧到38℃以上，就算刚打完疫苗也要尽快咨询或去看医生。',
-              '晚打了，已经打的剂次还有效，接着往下打就行，不用从头再来。接种券丢了，向发券的市/区问补发。',
+              '带上你住的市/区寄来的接种券、预诊票（予診票）和母子健康手册。费用和怎么预约，向你住的市/区和医院问清。',
+              '平时看病的儿科，选离家方便、疫苗和宝宝体检好预约的。确认诊疗时间、能不能网上预约；夜里和休息日的#8000（儿童急救电话咨询）和市/区的急救指引也先共享好，更安心。',
+            ],
+          },
+          {
+            heading: '同时接种由医生判断',
+            paragraphs: [
+              '同时接种能让需要的疫苗在合适的时间推进，也减少跑医院的次数。怎么组合，医生看接种记录和身体状况判断。想同时打某几种，预约或接种时咨询。',
+            ],
+          },
+          {
+            heading: '副反应和什么时候去看医生',
+            paragraphs: [
+              '打针的地方发红、肿胀、硬结或发烧，可能是副反应。什么时候容易出现、持续多久，看疫苗不同。精神好、能喝水，也在接种时说的正常范围里，可以先观察。退烧药按年龄和开药时的指示用。',
+              '没精神、抽搐、一直发烧、出很重的疹子、肿胀扩大时，要去看医生。未满3个月发烧到38℃以上，就算刚打完疫苗也要尽快咨询或去看医生，不一定是疫苗引起的发烧。呼吸费劲、脸色差、意识不对时，打119。为防接种后马上出现严重过敏，接种后按说明的时间，在医院附近观察。',
+            ],
+          },
+          {
+            heading: '晚打了，接着往下打就行',
+            paragraphs: [
+              '晚打了，已经打的剂次还有效，接着往下打就行，不用从头再来。',
+              '但每种疫苗有能打的年龄上限和公费期间。带上母子健康手册，尽早问儿科和你住的市/区。像轮状病毒第一剂这样过期不能补的，先打。',
+            ],
+          },
+          {
+            heading: '接种券丢了、搬家了，还有记录确认',
+            paragraphs: [
+              '接种券、预诊票丢了，向发券的市/区窗口问补发，做法各市/区不一样。搬家时确认新住处的市/区要不要换接种券，接种记录靠母子健康手册交接。',
+              '宝宝体检时也一起用母子健康手册确认有没有漏打：6～7个月体检确认卡介苗等，1岁6个月体检确认MR、水痘等接种情况。',
             ],
           },
         ],
@@ -1296,15 +1434,42 @@ export const ARTICLES: Article[] = [
             heading: 'Book vaccines with deadlines first',
             paragraphs: [
               'Routine shots from 2 months include the five-in-one vaccine, pneumococcal vaccine, hepatitis B, and rotavirus. Have the first rotavirus dose given by 14 weeks 6 days; after that it cannot be given, so book it first.',
-              'Bring municipal vouchers, the screening form, and the handbook. Check fees and booking with the municipality and clinic.',
+              'Later guides: BCG is standard at 5–8 months, and MR and varicella start at age 1. Mumps and influenza (from 6 months) are voluntary vaccinations.',
             ],
-            bullets: ['Routine shots start at 2 months', 'First rotavirus dose by 14 weeks 6 days', 'Bring vouchers, the screening form, and the handbook'],
+            bullets: ['Routine shots start at 2 months', 'First rotavirus dose by 14 weeks 6 days', 'BCG at 5–8 months; MR and varicella from age 1'],
           },
           {
-            heading: 'Side effects, and what a delay means',
+            heading: 'Booking, what to bring, and a regular pediatrician',
             paragraphs: [
-              'Redness, swelling, and fever can occur after vaccination. Seek care for lethargy, convulsions, or persistent fever. A fever of 38°C or higher under 3 months needs prompt consultation even after vaccination.',
-              'If delayed, doses already given remain valid and the series resumes from there. If vouchers are lost, ask the issuing municipality about reissue.',
+              'Bring the vouchers and pre-vaccination forms from your municipality and the maternal health handbook. Check fees and booking with the municipality and clinic.',
+              'For regular care, shortlist a pediatrician who is easy to reach and easy to book for vaccinations and infant checkups. Check hours and online booking, and share the night/holiday #8000 children\u2019s emergency phone consultation and municipal emergency guidance in advance.',
+            ],
+          },
+          {
+            heading: 'Combined vaccination is the doctor\u2019s call',
+            paragraphs: [
+              'Combined vaccination keeps needed shots on schedule and reduces visits. The combination is decided by the doctor based on vaccination history and condition. If you want a particular combination, ask when booking or at the visit.',
+            ],
+          },
+          {
+            heading: 'Side effects and when to seek care',
+            paragraphs: [
+              'Redness, swelling, lumps at the injection site, and fever can occur as side effects; timing and duration differ by vaccine. If the baby is well, drinking, and within the course explained at vaccination, you can watch and wait. Use fever medicine according to age and the instructions given when prescribed.',
+              'Seek care for lethargy, convulsions, persistent fever, a strong rash, or spreading swelling. A fever of 38\u00b0C or higher under 3 months needs prompt consultation even after vaccination — it is not necessarily caused by the shot. Call 119 for labored breathing, poor color, or altered consciousness. In case of a severe allergic reaction soon after vaccination, stay near the clinic for the time explained.',
+            ],
+          },
+          {
+            heading: 'Delays resume where you left off',
+            paragraphs: [
+              'If delayed, doses already given remain valid and the series resumes from there. You do not start over.',
+              'But each vaccine has age limits and publicly funded periods. Consult your pediatrician or municipality early with the handbook, prioritizing shots that cannot be given after a deadline, such as the first rotavirus dose.',
+            ],
+          },
+          {
+            heading: 'Lost vouchers, moving, and checking records',
+            paragraphs: [
+              'If vouchers or forms are lost, ask the issuing municipality about reissue; handling varies. When moving, check whether the new municipality requires voucher exchange; vaccination records carry over in the maternal health handbook.',
+              'At infant checkups, check the handbook together for missed shots: BCG and others at the 6–7 month checkup, MR and varicella at the 18-month checkup.',
             ],
           },
         ],

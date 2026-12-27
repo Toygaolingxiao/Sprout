@@ -72,7 +72,7 @@ export function ArticleRows({
               className="group flex items-start gap-4 py-4"
             >
               {showThumbnails && illustration && (
-                <span className="journal-photo relative mt-1 hidden w-28 shrink-0 sm:block">
+                <span className="journal-photo journal-photo-plain relative mt-1 hidden w-28 shrink-0 sm:block">
                   <Image
                     src={illustration.src}
                     alt=""

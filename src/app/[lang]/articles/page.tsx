@@ -55,7 +55,7 @@ export default async function ArticlesPage({
           {t(locale, 'content.articlesDesc')}
         </p>
       </div>
-      <PageIllustration illustration={ARTICLES_INDEX_ILLUSTRATION} locale={locale} className="mt-6" />
+      <PageIllustration illustration={ARTICLES_INDEX_ILLUSTRATION} locale={locale} className="mt-6" variant="banner" />
       <div className="mt-8">
         <ArticleRows lang={locale} articles={articles} showThumbnails />
       </div>

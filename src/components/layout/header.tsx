@@ -26,13 +26,13 @@ export function Header() {
     <>
       <header>
         {isHome && (
-          <div className="mx-auto flex w-full max-w-6xl flex-wrap items-end justify-between gap-x-6 gap-y-2 px-4 pb-3 pt-6 sm:px-6 sm:pt-8">
+          <div className="mx-auto hidden w-full max-w-6xl flex-wrap items-end justify-between gap-x-6 gap-y-2 px-4 pb-3 pt-6 sm:flex sm:px-6 sm:pt-8">
             <Link
               href={lp('/')}
               aria-label="Sprout"
               className="font-heading text-[42px] font-normal leading-none sm:text-[56px]"
             >
-              Sprout<span className="text-[var(--brand-deep)]">.</span>
+              Sprout<span className="text-[var(--brand-decor)]">.</span>
             </Link>
             <p className="pb-1 text-left text-sm leading-snug text-muted-foreground [word-break:keep-all] sm:max-w-[36ch] sm:text-right sm:text-base">
               {t('content.coverTopLeft')}

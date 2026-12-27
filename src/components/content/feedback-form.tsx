@@ -22,7 +22,11 @@ export function FeedbackForm() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ body: text, page: window.location.pathname }),
       });
-      if (!res.ok) {
+      // Thanks only when the server confirms the feedback was stored;
+      // any error status (unconfigured storage, failed insert, …) or a
+      // body without ok:true shows the trilingual failure message.
+      const result = (await res.json().catch(() => null)) as { ok?: unknown } | null;
+      if (!res.ok || result?.ok !== true) {
         setFailed(true);
         return;
       }
@@ -43,7 +47,7 @@ export function FeedbackForm() {
       <p className="text-sm font-bold text-foreground">{t('contentFeedback.title')}</p>
       <p>{t('contentFeedback.desc')}</p>
       <p className="text-xs">{t('contentFeedback.privacyNote')}</p>
-      {failed && <p className="text-xs font-semibold text-[var(--shu)]">{t('contentFeedback.fail')}</p>}
+      {failed && <p role="alert" className="text-xs font-semibold text-[var(--shu)]">{t('contentFeedback.fail')}</p>}
       <div className="flex flex-col gap-2 sm:flex-row">
         <textarea
           value={body}
@@ -51,13 +55,13 @@ export function FeedbackForm() {
           placeholder={t('contentFeedback.placeholder')}
           rows={2}
           maxLength={1000}
-          className="min-h-11 flex-1 rounded-none border border-[var(--line)] bg-background px-3 py-2 text-sm text-foreground placeholder:text-muted-foreground focus:border-[var(--brand-deep)] focus:outline-none"
+          className="min-h-11 flex-1 rounded-none border border-input bg-background px-3 py-2 text-sm text-foreground placeholder:text-muted-foreground focus:border-[var(--brand-deep)] focus:outline-none"
         />
         <button
           type="button"
           onClick={submit}
           disabled={!body.trim() || pending}
-          className="min-h-11 shrink-0 rounded-none border border-[var(--brand-deep)] px-4 py-2 text-sm font-bold text-[var(--brand-deep)] enabled:hover:bg-[var(--brand-deep)] enabled:hover:text-[var(--paper-solid)] disabled:opacity-50"
+          className="min-h-11 shrink-0 rounded-none border border-[var(--brand-deep)] px-4 py-2 text-sm font-bold text-[var(--brand-deep)] enabled:hover:bg-[var(--brand-solid)] enabled:hover:text-[var(--paper-solid)] disabled:opacity-50"
         >
           {t('contentFeedback.submit')}
         </button>

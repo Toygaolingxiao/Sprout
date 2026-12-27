@@ -105,7 +105,7 @@ export default async function MonthPage({ params }: Props) {
         itemCount={items.length}
         badge={{ ja: def.weeksJa, zh: def.weeksZh, en: def.weeksEn }}
       />
-      <PageIllustration illustration={monthIllustration(def.slug)} locale={locale} className="mt-6" />
+      <PageIllustration illustration={monthIllustration(def.slug)} locale={locale} className="mt-5" variant="banner" />
       <ChecklistItems
         items={localizeItems(items, locale)}
         showStage
