@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
+import Link from 'next/link';
 import { TOPICS, TOPIC_MAP, RELATED_TOPICS, templatesForTopic, localizeItems, type TopicSlug } from '@/lib/content';
 import { ChecklistItems } from '@/components/content/checklist-items';
 import { ContentPageHeader } from '@/components/content/content-page-header';
@@ -89,9 +90,12 @@ export default async function TopicPage({ params }: Props) {
       )}
       <TopicAudience slug={def.slug} locale={locale} />
       {def.slug === 'postpartum-deadlines' && (
-        <div className="mb-6">
-          <DeadlineCard items={deadlineItemProps(locale)} />
-        </div>
+        <>
+          <YearEndClosureNotice locale={locale} />
+          <div className="mb-6">
+            <DeadlineCard items={deadlineItemProps(locale)} />
+          </div>
+        </>
       )}
       {def.slug === 'omutsu-teikibin-tokyo' && (
         <TokyoProgramCompare locale={locale} />
@@ -196,6 +200,40 @@ function TokyoProgramCompare({ locale }: { locale: Locale }) {
           <li key={item}>{item}</li>
         ))}
       </ol>
+    </section>
+  );
+}
+
+/** Year-end closure rules, surfaced on the deadlines topic itself (they
+ *  previously lived only inside the related article). Evergreen wording:
+ *  no year-specific dates, so it stays correct every December. */
+function YearEndClosureNotice({ locale }: { locale: Locale }) {
+  const copy = {
+    ja: {
+      title: '年末年始に期限が当たったら',
+      body: '多くの市区町村は12月29日〜1月3日が閉庁で、年内最終開庁日は12月28日のことが多いです。出生届は14日目が閉庁日なら翌開庁日まで延びます。児童手当の15日目が延びるかどうかは明確でないので、閉庁前に済ませるか、郵送・電子申請ができるか先に確認してください。',
+      link: '期限が閉庁日に当たる場合の詳しい説明',
+    },
+    zh: {
+      title: '期限赶上年末闭厅时',
+      body: '多数市/区12月29日到1月3日闭厅，年内最后开厅多为12月28日。出生申报第14天赶上闭厅，顺延到下一个开厅日。儿童津贴第15天是否顺延不明确，赶在闭厅前办，或先确认能不能邮寄、网上申请。',
+      link: '看期限赶上闭厅的详细说明',
+    },
+    en: {
+      title: 'If a deadline falls in the year-end closure',
+      body: 'Most municipalities close from 29 December to 3 January, with the last open day of the year often 28 December. Birth registration moves to the next open day if day 14 is a closure day. Whether the Child Allowance day-15 deadline moves is unclear, so apply before the closure or check mail and online options first.',
+      link: 'Read the detailed explanation',
+    },
+  }[locale];
+  return (
+    <section className="mb-6 border-y border-border py-4">
+      <h2 className="text-base font-bold">{copy.title}</h2>
+      <p className="mt-1.5 text-sm leading-relaxed">{copy.body}</p>
+      <p className="mt-2 text-sm">
+        <Link href={`/${locale}/articles/postpartum-three-deadlines`} className="font-semibold underline underline-offset-4">
+          {copy.link}
+        </Link>
+      </p>
     </section>
   );
 }
