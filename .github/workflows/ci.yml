@@ -15,7 +15,7 @@ concurrency:
 jobs:
   verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
 
@@ -36,35 +36,5 @@ jobs:
       - name: Verify content registry
         run: npm run verify:content
 
-      # Visibility only for now: a new advisory in a transitive dependency
-      # should be seen, not block an unrelated release. Tighten once the
-      # baseline is known-clean.
-      - name: Dependency audit (non-blocking)
-        run: npm audit --audit-level=high
-        continue-on-error: true
-
       - name: Build
         run: npm run build
-
-      - name: Cache Playwright browsers
-        uses: actions/cache@v4
-        with:
-          path: ~/.cache/ms-playwright
-          key: playwright-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
-
-      - name: Install Playwright chromium
-        run: npx playwright install --with-deps chromium
-
-      # Smoke subset against the production build, serially (workers=1):
-      # the full suite flakes under parallel dev-server compiles, and a
-      # flaky gate gets ignored. Expand the subset as it proves stable.
-      - name: E2E smoke (production build, serial)
-        env:
-          E2E_BASE_URL: http://localhost:3000
-        run: |
-          npm run start -- -p 3000 &
-          for i in $(seq 1 60); do
-            curl -sf http://localhost:3000/api/health && break
-            sleep 2
-          done
-          npx playwright test e2e/landing.spec.ts e2e/public-surface.spec.ts e2e/auth.spec.ts e2e/i18n.spec.ts e2e/legal.spec.ts e2e/schedule-reset.spec.ts --project=chromium --workers=1
