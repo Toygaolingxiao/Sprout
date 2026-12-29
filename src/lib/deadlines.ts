@@ -127,8 +127,8 @@ export const DEADLINES: readonly DeadlineDef[] = [
   },
   {
     itemId: 'postpartum-24',
-    // 申請開始日=出産予定日の8週間前、申請期限はその日から2年以内
-    dateForDueDate: (due) => addYearsToDate(addDaysToDate(due, -56), 2),
+    // 申請開始日=出産予定日の8週間前、申請期限はその日の2年後の前日まで
+    dateForDueDate: (due) => addDaysToDate(addYearsToDate(addDaysToDate(due, -56), 2), -1),
     reminderLeadDays: [30, 7],
     label: {
       ja: '妊婦支援給付金（出産後・子ども1人5万円）の申請期限',
@@ -143,8 +143,8 @@ export const DEADLINES: readonly DeadlineDef[] = [
   },
   {
     itemId: 'postpartum-5',
-    // 請求期限は出産日の翌日から2年以内（差額がある場合のみ）
-    dateForDueDate: (due) => addYearsToDate(addDaysToDate(due, 1), 2),
+    // 時効は出産日の翌日から起算し2年後の前日に満了＝出産日の2年後の同日（差額がある場合のみ）
+    dateForDueDate: (due) => addYearsToDate(due, 2),
     reminderLeadDays: [30, 7],
     label: {
       ja: '出産育児一時金の差額申請期限（該当する場合のみ）',

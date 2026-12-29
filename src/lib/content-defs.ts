@@ -183,6 +183,7 @@ export const DANGER_SIGN_IDS = [
   'postpartum-28', // 夜間・休日の小児救急（#8000）
   'childcare-41', // 乳児の発熱と受診の目安
   'childcare-28', // 安全な睡眠環境（SIDS・窒息予防）
+  'postpartum-26', // 産後2週間健診（産後の出血・高血圧・血栓の危険サイン）
 ] as const;
 
 export const TOPICS: TopicDef[] = [
@@ -190,9 +191,9 @@ export const TOPICS: TopicDef[] = [
     slug: 'danger-signs',
     labelJa: '妊娠中の危険サイン｜様子を見ずに産院へ連絡する目安',
     introJa:
-      '大量の出血、破水、胎動の減少、激しい頭痛など、様子を見ずに産院へ連絡すべきサイン、産後うつの観察と相談先、赤ちゃんの発熱時の受診目安をまとめました。迷ったらまずかかりつけの産院へ電話、重症の場合は119へ。このページは診断ではありません。',
-    introZh: '大量出血、破水、胎动减少、剧烈头痛——出现这些不要观望，马上联系准备生产的医院。还有产后抑郁怎么观察、去哪求助，宝宝发烧什么时候去看医生。拿不准先给医院打电话，严重时打119。本页不是诊断。',
-    introEn: "Signs to contact your maternity hospital about right away — heavy bleeding, water breaking, reduced fetal movement, severe headache — plus postpartum depression watch-points and infant fever care. When in doubt, call your hospital first; call 119 if severe. This page is not a diagnosis.",
+      '大量の出血（妊娠後期は少量でも、前置胎盤では量にかかわらず）、破水、胎動の減少、激しい頭痛など、様子を見ずに産院へ連絡すべきサイン、産後の体の危険サイン（出血・高血圧・血栓）、産後うつの観察と相談先、赤ちゃんの発熱時の受診目安をまとめました。迷ったらまずかかりつけの産院へ電話、重症の場合は119へ。このページは診断ではありません。',
+    introZh: '大量出血（孕晚期少量也要联系，前置胎盘不管量多少）、破水、胎动减少、剧烈头痛——出现这些不要观望，马上联系准备生产的医院。还有产后身体的危险信号（出血、高血压、血栓）、产后抑郁怎么观察去哪求助，宝宝发烧什么时候去看医生。拿不准先给医院打电话，严重时打119。本页不是诊断。',
+    introEn: "Signs to contact your maternity hospital about right away — heavy bleeding (even a small amount in late pregnancy, and any bleeding with placenta previa), water breaking, reduced fetal movement, severe headache — plus postpartum physical warning signs (bleeding, high blood pressure, blood clots), postpartum depression watch-points, and infant fever care. When in doubt, call your hospital first; call 119 if severe. This page is not a diagnosis.",
     keywordsJa: ['妊娠 危険サイン', '破水 対応', '胎動 減った', '産後うつ サイン', '赤ちゃん 発熱 受診'],
   },
   {
@@ -253,9 +254,9 @@ export const TOPICS: TopicDef[] = [
     slug: 'painless-delivery',
     labelJa: '無痛分娩の費用と予約時期',
     introJa:
-      '無痛分娩の費用は自由診療で通常の分娩費用に加算され、施設公表例では10〜15万円程度です。実施施設は分娩取扱施設の約3割（2023年調査）のため、希望する場合は妊娠初期の施設選びの時点で可否と予約枠を確認しましょう。東京都では最大10万円の助成もあります。',
-    introZh: '无痛分娩是自费的，在普通分娩费用之外另外加，医院公布的例子约10〜15万日元。能做无痛分娩的医院约占能生孩子的医院的3成（2023年调查），想要的话，孕早期选医院时就问清能不能做、有没有预约名额。东京都还有最高10万日元的补助。',
-    introEn: "Epidural anesthesia for labor is charged on top of regular delivery fees as an elective cost — published facility examples run about ¥100,000–150,000. Only about 3 in 10 delivery facilities offer it (2023 survey), so check availability and booking slots when choosing your hospital early in pregnancy. Tokyo also offers a subsidy of up to ¥100,000.",
+      '無痛分娩の費用は自由診療で通常の分娩費用に加算され、10〜15万円ほどが相場の目安です（公式の出典はありません）。実施施設は分娩取扱施設の約3割（2023年9月の調査）のため、希望する場合は妊娠初期の施設選びの時点で可否と予約枠を確認しましょう。東京都では最大10万円の助成もあります。',
+    introZh: '无痛分娩是自费的，在普通分娩费用之外另外加，大概10〜15万日元，只是行情参考、没有官方出处。能做无痛分娩的医院约占能生孩子的医院的3成（2023年9月调查），想要的话，孕早期选医院时就问清能不能做、有没有预约名额。东京都还有最高10万日元的补助。',
+    introEn: "Epidural anesthesia for labor is charged on top of regular delivery fees as an elective cost — about ¥100,000–150,000 is a market guide with no official source. Only about 3 in 10 delivery facilities offer it (September 2023 survey), so check availability and booking slots when choosing your hospital early in pregnancy. Tokyo also offers a subsidy of up to ¥100,000.",
     keywordsJa: ['無痛分娩 費用', '無痛分娩 いくら', '無痛分娩 予約 いつ', '無痛分娩 助成金 東京'],
   },
   {
@@ -271,18 +272,18 @@ export const TOPICS: TopicDef[] = [
     slug: 'childbirth-cost',
     labelJa: '出産費用はいくら？一時金50万円と自己負担',
     introJa:
-      '出産費用の平均は約52万円、室料差額等を含む合計負担額は約59万円（厚生労働省集計・2024年度）で、出産育児一時金は原則50万円です。妊婦支援給付金（妊娠時・出産後各5万円）や高額療養費制度、医療費控除まで、お金の項目を時系列でまとめました。',
-    introZh: '分娩费用平均约52万日元，加上单间差额等一共约59万日元（厚生劳动省2024年度统计），生孩子的一次性补助一般是50万日元。从孕妇支援补助（怀孕时和产后各5万日元）、高额疗养费制度到医疗费扣除，费用项目按时间顺序整理好了。',
-    introEn: "Average childbirth cost is about ¥520,000, and about ¥590,000 including room charges (MHLW FY2024 figures), against a childbirth lump sum of ¥500,000 in principle. Money items in timeline order, from the pregnancy support grants (¥50,000 during pregnancy and ¥50,000 after birth) to the high-cost medical expense system and medical expense deduction.",
+      '出産費用の平均は約52万円、室料差額等を含む合計負担額は約59万円（厚生労働省集計・2024年度）で、出産育児一時金は原則50万円です。妊婦支援給付金（妊娠時・出産後各5万円）や高額療養費制度、医療費控除まで、お金の項目を時系列でまとめました。一時金は2026年6月5日公布の改正法で分娩費＋出産時一時金へ置き換わる予定です（施行は公布後2年以内、政府案2028年初頭、金額未定）。',
+    introZh: '分娩费用平均约52万日元，加上单间差额等一共约59万日元（厚生劳动省2024年度统计），生孩子的一次性补助一般是50万日元。从孕妇支援补助（怀孕时和产后各5万日元）、高额疗养费制度到医疗费扣除，费用项目按时间顺序整理好了。这笔补助按2026年6月5日公布的改正法，将改成分娩费加出产时一次性补助（公布后2年内施行，政府方案2028年初，金额未定）。',
+    introEn: "Average childbirth cost is about ¥520,000, and about ¥590,000 including room charges (MHLW FY2024 figures), against a childbirth lump sum of ¥500,000 in principle. Money items in timeline order, from the pregnancy support grants (¥50,000 during pregnancy and ¥50,000 after birth) to the high-cost medical expense system and medical expense deduction. Under the amendment promulgated June 5, 2026, the lump sum is to become a delivery fee plus a fixed payment (within 2 years; government proposal early 2028; amounts undecided).",
     keywordsJa: ['出産費用 平均', '出産育児一時金 50万円', '出産費用 自己負担', '妊婦支援給付金 5万円'],
   },
   {
     slug: 'nursery-application',
     labelJa: '保活の進め方（見学・申込時期）',
     introJa:
-      '保活は妊娠中から始めるのが目安です。認可保育園の4月入園申込は前年秋（10〜12月頃、自治体により異なる）が一般的で、結果は1〜2月頃。見学・申込・慣らし保育から復職準備までをまとめました。',
-    introZh: '保活（找保育园）最好怀孕时就开始。认可保育园4月入园一般在前一年秋天申请（约10〜12月，各市/区不一样），结果在1〜2月左右。从参观、申请、适应保育到准备回公司上班，都写在这里。',
-    introEn: "Start nursery hunting (hokatsu) during pregnancy. Applications for April entry to licensed nurseries usually open the previous autumn (around October–December, varying by municipality), with results around January–February. Tours, application, settling-in care, and returning to work, in order.",
+      '保活は妊娠中から始めるのが目安です。認可保育園の4月入園申込は前年秋（10〜12月頃、自治体により異なる）が一般的で、結果は1〜2月頃。見学・申込・慣らし保育から復職準備までをまとめました。未就園の0歳6か月〜3歳未満が月10時間まで使える「こども誰でも通園制度」（2026年4月から全国、就労要件なし、市区町村の認定が必要）もFAQで案内しています。',
+    introZh: '保活（找保育园）最好怀孕时就开始。认可保育园4月入园一般在前一年秋天申请（约10〜12月，各市/区不一样），结果在1〜2月左右。从参观、申请、适应保育到准备回公司上班，都写在这里。没入园的6个月到未满3岁宝宝每月能用10小时的“こども誰でも通園制度”（2026年4月起全国实施，不要求家长上班，要先拿市/区认定），FAQ里也写了。',
+    introEn: "Start nursery hunting (hokatsu) during pregnancy. Applications for April entry to licensed nurseries usually open the previous autumn (around October–December, varying by municipality), with results around January–February. Tours, application, settling-in care, and returning to work, in order. The FAQ also covers the nationwide any-child nursery system from April 2026 (6 months to under 3, not enrolled, up to 10 hours a month, no employment requirement, municipal certification needed).",
     keywordsJa: ['保活 いつから', '保育園 申込 時期', '4月入園 申込', '保育園 見学'],
   },
   {
@@ -306,7 +307,7 @@ export const TOPICS: TopicDef[] = [
     slug: 'satogaeri-delivery',
     labelJa: '里帰り出産スケジュール（予約・紹介状・受診票）',
     introJa:
-      '里帰り出産は分娩予約が妊娠8〜12週頃から始まる施設もあり、里帰り先の初診は妊娠32〜34週頃までが目安の施設が多いです。紹介状と母子健康手帳、妊婦健診受診票の償還払いの扱い、児童手当など住民地での申請、里帰りしない場合の産後サポートまでを時系列でまとめました。施設・自治体により異なるため事前確認が前提です。',
+      '里帰り出産は分娩予約が妊娠8〜12週頃から始まる施設もあり、里帰り先の初診は妊娠32〜34週頃までが目安の施設が多いです（施設の運用の目安で、全国共通の決まりではありません）。紹介状と母子健康手帳、妊婦健診受診票の償還払いの扱い、児童手当など住民地での申請、里帰りしない場合の産後サポートまでを時系列でまとめました。施設・自治体により異なるため事前確認が前提です。',
     introZh: '回老家生娃（里帰り）：有些医院怀孕8～12周就开始接分娩预约，老家那边的医院第一次看诊，很多要求在怀孕32～34周前。介绍信、母子健康手册、产检补助券先付后报销怎么处理、儿童津贴等在住民票所在地怎么申请、不回老家时产后能得到什么支持，都按时间顺序整理好了。医院和市/区各不一样，提前问清。',
     introEn: "Satogaeri (returning to family for birth): some facilities take delivery bookings from weeks 8-12, and the first visit at the satogaeri hospital is often by weeks 32-34. Referral letters, the handbook, voucher reimbursement, applying for child allowance at your registered address, and support if you do not return home — in timeline order. Rules vary by facility and municipality, so confirm in advance.",
     keywordsJa: ['里帰り出産 いつから', '里帰り出産 予約', '里帰り 紹介状', '妊婦健診 受診票 償還払い'],
@@ -333,9 +334,9 @@ export const TOPICS: TopicDef[] = [
     slug: 'trying-to-conceive',
     labelJa: '妊活チェックリスト（葉酸・風疹抗体・検査の目安）',
     introJa:
-      '妊活の土台をまとめました。葉酸は食事に加えて400μg/日（妊娠1か月以上前〜妊娠3か月が目安）で、サプリ・強化食品には上限があります。風疹抗体は妊娠前に確認し、接種後は2か月程度の避妊期間が目安です。ブライダルチェック、受診の目安期間、妊娠検査薬の判定時期まで。本ページは一般的な情報であり、診断ではありません。',
-    introZh: '备孕先打好基础：叶酸除了饮食每天再吃400μg（大概从怀孕前1个月以上到怀孕3个月），补充剂和强化食品有上限。风疹抗体要在怀孕前确认，打完疫苗后约2个月避孕。还有婚前检查、什么时候该去看医生、验孕棒什么时候测。本页只是一般信息，不是诊断。',
-    introEn: "Trying-to-conceive basics: folic acid 400µg/day on top of food (from at least 1 month before to month 3 of pregnancy), with an upper limit for supplements and fortified foods. Check rubella antibodies before pregnancy, with about 2 months of contraception after vaccination. Preconception checks, when to seek care, and pregnancy-test timing. This page is general information, not a diagnosis.",
+      '妊活の土台をまとめました。葉酸は食事に加えて400μg/日（妊娠1か月以上前〜妊娠3か月が目安）で、サプリ・強化食品には上限があります。風疹抗体は妊娠前に確認し、妻が接種した場合は接種後2か月程度の避妊が必要です（夫の接種後は不要）。ブライダルチェック、受診の目安期間、妊娠検査薬の判定時期まで。本ページは一般的な情報であり、診断ではありません。',
+    introZh: '备孕先打好基础：叶酸除了饮食每天再吃400μg（大概从怀孕前1个月以上到怀孕3个月），补充剂和强化食品有上限。风疹抗体要在怀孕前确认，妻子打完疫苗后约2个月避孕（丈夫打完后不需要）。还有婚前检查、什么时候该去看医生、验孕棒什么时候测。本页只是一般信息，不是诊断。',
+    introEn: "Trying-to-conceive basics: folic acid 400µg/day on top of food (from at least 1 month before to month 3 of pregnancy), with an upper limit for supplements and fortified foods. Check rubella antibodies before pregnancy, with about 2 months of contraception after the wife is vaccinated (not needed after the husband is vaccinated). Preconception checks, when to seek care, and pregnancy-test timing. This page is general information, not a diagnosis.",
     keywordsJa: ['妊活 チェックリスト', '葉酸 いつから 400μg', '風疹抗体 妊活', 'ブライダルチェック'],
   },
   {
@@ -351,11 +352,11 @@ export const TOPICS: TopicDef[] = [
     slug: 'omutsu-teikibin-tokyo',
     labelJa: 'おむつ定期便と赤ちゃんファースト（東京都・板橋区）',
     introJa:
-      '「おむつ定期便」と東京都の「赤ちゃんファースト」は別制度です。下の対照とチェックリストで、対象・申請・期限を先に確認してください。金額と期限の詳細はFAQにまとめています。',
+      '「おむつ定期便」と東京都の「赤ちゃんファースト」は別制度です。下の対照とチェックリストで、対象・申請・期限を先に確認してください。金額と期限の詳細はFAQにまとめています。なお赤ちゃんファーストのポイント交換サイトは2026年11月17日から一時停止中です（再開日未定）。',
     introZh:
-      '“尿布定期便”和东京都“赤ちゃんファースト”是两套制度。先看下面的对照和申请清单，金额和期限细节见FAQ。',
+      '“尿布定期便”和东京都“赤ちゃんファースト”是两套制度。先看下面的对照和申请清单，金额和期限细节见FAQ。赤ちゃんファースト的积分兑换网站从2026年11月17日起暂时停站（重开未定）。',
     introEn:
-      "Tokyo's diaper home-visit programs and Akachan First are different schemes. Use the comparison and checklist below first; amounts and deadlines are in the FAQ.",
+      "Tokyo's diaper home-visit programs and Akachan First are different schemes. Use the comparison and checklist below first; amounts and deadlines are in the FAQ. The Akachan First points-exchange site has been suspended since November 17, 2026 (reopening undecided).",
     keywordsJa: ['おむつ定期便 赤ちゃんファースト', '東京都 おむつ定期便', '板橋区 おむつ定期便', '赤ちゃんファースト 申請', '赤ちゃんファースト いくら'],
   },
   {

@@ -5,7 +5,7 @@ import type { TopicSlug } from '@/lib/content-defs';
  * FAQ (docs/seo-plan.md §5): high-intent topics, 4+ questions each. 2026-12-21: childbirth-cost added and maternal-health-handbook extended from Xiaohongshu comment-section questions (overseas birth grant verified against MHLW/Kyokai Kenpo; NIPT/sex-disclosure answers state facility variance, no invented amounts).
  * Questions use search-word shapes (いつまで / いくら / どこで / 何が必要).
  * 2026-12-27: danger-signs / morning-sickness / nursery-application /
- * parental-leave added (12 topics, 50 questions).
+ * parental-leave added (12 topics, 50 questions). 2026-12-29: kodomo dare demo tsuen question added (51).
  * Answers only restate facts already present in the topic's checklist items
  * and intro — no new medical numbers. The same strings render visibly on the
  * page and in FAQPage JSON-LD, so the two can never drift apart.
@@ -74,9 +74,9 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
         en: 'When should I book a satogaeri delivery?',
       },
       answer: {
-        ja: '分娩予約は妊娠8〜12週頃から問い合わせる施設もあり、里帰り枠の有無を早めに確認します。里帰り先の初診は妊娠32〜34週頃までが目安の施設が多いですが、施設により異なります。',
-        zh: '有些医院怀孕8～12周就开始接分娩预约，先早点问有没有回老家生娃的名额。回老家那边的医院第一次看诊，很多要求在怀孕32～34周前，具体看医院。',
-        en: 'Some facilities take delivery bookings from around weeks 8\u201312, so check satogaeri slots early. The first visit at the satogaeri hospital is often by weeks 32\u201334, but this varies by facility.',
+        ja: '分娩予約は妊娠8〜12週頃から問い合わせる施設もあり、里帰り枠の有無を早めに確認します。里帰り先の初診は妊娠32〜34週頃までが目安の施設が多いですが、施設により異なります（いずれも施設の運用の目安で、全国共通の決まりや公式の出典はありません）。',
+        zh: '有些医院怀孕8～12周就开始接分娩预约，先早点问有没有回老家生娃的名额。回老家那边的医院第一次看诊，很多要求在怀孕32～34周前，具体看医院（都是医院各自的做法参考，没有全国统一规定、也没有官方出处）。',
+        en: 'Some facilities take delivery bookings from around weeks 8\u201312, so check satogaeri slots early. The first visit at the satogaeri hospital is often by weeks 32\u201334, but this varies by facility (facility-practice guides, with no nationwide rule or official source).',
       },
     },
     {
@@ -310,9 +310,9 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
         en: 'When do I check rubella antibodies, and when can we try after vaccination?',
       },
       answer: {
-        ja: '風疹ワクチンは生ワクチンのため妊娠中は接種できず、抗体確認は妊娠前に済ませる必要があります。抗体が低い場合は妊娠前に接種し、接種後2か月程度は夫婦で避妊期間を確保するのが目安です。夫も同じ時期に検査しましょう。',
-        zh: '风疹疫苗是活疫苗，怀孕时不能打，抗体要在怀孕前确认。抗体低的话孕前打，打完后约2个月内避孕。丈夫也最好在同一时间检查。',
-        en: 'The rubella vaccine is live and cannot be given during pregnancy, so check antibodies beforehand. If low, vaccinate before pregnancy and allow about 2 months of contraception afterward. Partners should be tested at the same time.',
+        ja: '風疹ワクチンは生ワクチンのため妊娠中は接種できず、抗体確認は妊娠前に済ませる必要があります。妻の抗体が低い場合は妊娠前に接種し、妻の接種後2か月程度は避妊が必要です。夫が接種した場合は避妊期間は不要です。夫も同じ時期に検査しましょう。',
+        zh: '风疹疫苗是活疫苗，怀孕时不能打，抗体要在怀孕前确认。妻子抗体低的话孕前打，妻子打完后约2个月内要避孕；丈夫打完后不需要避孕期。丈夫也最好在同一时间检查。',
+        en: 'The rubella vaccine is live and cannot be given during pregnancy, so check antibodies beforehand. If the wife\u2019s antibodies are low, she should be vaccinated before pregnancy, with about 2 months of contraception after her vaccination; no contraception period is needed after the husband is vaccinated. Partners should be tested at the same time.',
       },
     },
     {
@@ -322,9 +322,9 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
         en: 'How much does a preconception (bridal) check cost?',
       },
       answer: {
-        ja: '自費が中心で、女性1〜3万円、男性5,000〜1.5万円程度が目安です。施設と項目で大きく変わります。自治体の妊活・ブライダルチェック助成がある場合もあるため、予約前に市区町村の案内を確認しましょう。',
-        zh: '基本自费，女性约1～3万日元、男性约5,000～1.5万日元，供参考，看医院和项目差别很大。有些市/区有备孕、婚前检查补助，预约前先看你住的市/区役所的说明。',
-        en: 'Mostly self-paid: roughly \u00a510,000\u201330,000 for women and \u00a55,000\u201315,000 for men, varying greatly by facility and test items. Some municipalities subsidize fertility/preconception checks, so check local guidance before booking.',
+        ja: '自費が中心で、女性1〜3万円、男性5,000〜1.5万円ほどが相場の目安です（公式の出典はありません）。施設と項目で大きく変わります。自治体の妊活・ブライダルチェック助成がある場合もあるため、予約前に市区町村の案内を確認しましょう。',
+        zh: '基本自费，女性约1～3万日元、男性约5,000～1.5万日元，只是行情参考、没有官方出处，看医院和项目差别很大。有些市/区有备孕、婚前检查补助，预约前先看你住的市/区役所的说明。',
+        en: 'Mostly self-paid: roughly \u00a510,000\u201330,000 for women and \u00a55,000\u201315,000 for men as a market guide with no official source, varying greatly by facility and test items. Some municipalities subsidize fertility/preconception checks, so check local guidance before booking.',
       },
     },
     {
@@ -348,9 +348,9 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
         en: 'Does the \u00a5500,000 childbirth lump sum cover the cost?',
       },
       answer: {
-        ja: '平均では足りないことが多いです。厚生労働省2024年度集計では平均出産費用は約52万円、室料差額等を含む合計負担額は約59万円で、一時金は原則50万円です。地域・施設差が大きいため、産院の概算を早めに確認してください。',
-        zh: '平均来看多半不够。厚生劳动省2024年度统计：平均分娩费用约52万日元，加上单间差额等，一共要负担约59万日元，补助一般是50万日元。地区和医院差别大，尽早向准备生产的医院问大概要多少钱。',
-        en: 'On average, often not. MHLW FY2024 figures put average childbirth cost at about \u00a5520,000 and about \u00a5590,000 including room charges, against a lump sum of \u00a5500,000 in principle. Regional and facility differences are large, so ask your hospital for an estimate early.',
+        ja: '平均では足りないことが多いです。厚生労働省2024年度集計では平均出産費用は約52万円、室料差額等を含む合計負担額は約59万円で、一時金は原則50万円です。地域・施設差が大きいため、産院の概算を早めに確認してください。なお2026年6月5日公布の改正法で、一時金は分娩費と出産時一時金に置き換わる予定です（施行は公布後2年以内に政令で定める日、政府案は2028年初頭、金額は未定）。当面は現行の50万円で考えてください。',
+        zh: '平均来看多半不够。厚生劳动省2024年度统计：平均分娩费用约52万日元，加上单间差额等，一共要负担约59万日元，补助一般是50万日元。地区和医院差别大，尽早向准备生产的医院问大概要多少钱。另外，2026年6月5日公布的改正法将把这笔补助改成分娩费加出产时一次性补助（施行日期在公布后2年内由政令定，政府方案是2028年初，金额未定），眼下先按现在的50万日元算。',
+        en: 'On average, often not. MHLW FY2024 figures put average childbirth cost at about \u00a5520,000 and about \u00a5590,000 including room charges, against a lump sum of \u00a5500,000 in principle. Regional and facility differences are large, so ask your hospital for an estimate early. Under the amendment promulgated on June 5, 2026, the lump sum is to be replaced by a delivery fee plus a fixed payment (effective on a date set by cabinet order within 2 years; government proposal early 2028; amounts undecided), so plan on the current ¥500,000 for now.',
       },
     },
     {
@@ -384,9 +384,9 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
         en: 'Does insurance cover epidural anesthesia for labor? How much is it?',
       },
       answer: {
-        ja: '無痛分娩の麻酔費用は原則自己負担の加算で、施設の公表例では約10〜15万円が目安です。東京都など自治体の助成がある場合もあります。対応の有無・時間帯・料金は施設により大きく異なるため、予約前に確認してください。',
-        zh: '无痛分娩的麻醉费一般是自费、另外加的，医院公布的例子约10～15万日元，供参考。东京都等有些地方可能有补助。做不做、什么时段做、收多少钱，看医院差别很大，预约前问清。',
-        en: 'Epidural anesthesia for labor is in principle a self-paid add-on, around \u00a5100,000\u2013150,000 in published facility examples. Some municipalities, such as Tokyo, offer subsidies. Availability, hours, and fees vary greatly by facility, so confirm before booking.',
+        ja: '無痛分娩の麻酔費用は原則自己負担の加算で、約10〜15万円が相場の目安です（公式の出典はありません）。東京都など自治体の助成がある場合もあります。対応の有無・時間帯・料金は施設により大きく異なるため、予約前に確認してください。',
+        zh: '无痛分娩的麻醉费一般是自费、另外加的，大概10～15万日元，只是行情参考、没有官方出处。东京都等有些地方可能有补助。做不做、什么时段做、收多少钱，看医院差别很大，预约前问清。',
+        en: 'Epidural anesthesia for labor is in principle a self-paid add-on, around \u00a5100,000\u2013150,000 as a market guide with no official source. Some municipalities, such as Tokyo, offer subsidies. Availability, hours, and fees vary greatly by facility, so confirm before booking.',
       },
     },
   ],
@@ -398,9 +398,9 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
         en: 'Are omutsu teikibin and Akachan First the same program?',
       },
       answer: {
-        ja: '別の制度です。赤ちゃんファーストは東京都の事業で、育児用品や子育てサービスを選べる10万円相当（対象期間の出生は＋3万円で13万円相当）のギフトカードが届き、専用サイトでおむつ等を選べます。おむつ定期便は江戸川区・品川区など一部の区の見守り事業で、月1回程度の訪問でおむつ等を渡すもので、実施の有無は区ごとに異なります。',
-        zh: '不是。赤ちゃんファースト是东京都的项目，会寄一张能换育儿用品和育儿服务的10万日元礼品卡（在这个期间出生的再加3万、合计13万日元），在专用网站上能选尿布等。尿布定期便（おむつ定期便）是江户川区、品川区等部分区的上门探访服务，每月约1次上门送尿布等，做不做看区。',
-        en: 'No. Akachan First is a Tokyo program: a gift card worth ¥100,000 (¥130,000 for births in the eligible period) to choose childcare goods and services, including diapers, on a dedicated site. Omutsu teikibin is a home-visit service run by some wards such as Edogawa and Shinagawa, delivering diapers about monthly; availability differs by ward.',
+        ja: '別の制度です。赤ちゃんファーストは東京都の事業で、育児用品や子育てサービスを選べる10万円相当（対象期間の出生は＋3万円で13万円相当）のギフトカードが届き、専用サイトでおむつ等を選べる制度ですが、ポイント交換サイトは2026年11月17日から一時停止中です（再開日は未定、新規申請は受付中。詳細は下の申請の答えへ）。おむつ定期便は江戸川区・品川区など一部の区の見守り事業で、月1回程度の訪問でおむつ等を渡すもので、実施の有無は区ごとに異なります。品川区は「見守りおむつ定期便」（0歳児と養育者が対象、満1歳になる月まで月1回程度・最大12回、品川区公式ページ2026年10月1日更新で確認）。',
+        zh: '不是。赤ちゃんファースト是东京都的项目，会寄一张能换育儿用品和育儿服务的10万日元礼品卡（在这个期间出生的再加3万、合计13万日元），本来在专用网站上选尿布等，但积分兑换网站从2026年11月17日起暂时停站（重开日期未定，新申请仍可受理，细节见下面申请那一问）。尿布定期便（おむつ定期便）是江户川区、品川区等部分区的上门探访服务，每月约1次上门送尿布等，做不做看区。品川区是“见守りおむつ定期便”（对象为0岁宝宝和养育者，到满1岁那个月为止每月约1次、最多12次，已在品川区官方页面2026年10月1日更新版确认）。',
+        en: 'No. Akachan First is a Tokyo program: a gift card worth ¥100,000 (¥130,000 for births in the eligible period) to choose childcare goods and services, including diapers, on a dedicated site — but the points-exchange site has been suspended since November 17, 2026 (reopening date undecided; new applications are still accepted; see the application answer below). Omutsu teikibin is a home-visit service run by some wards such as Edogawa and Shinagawa, delivering diapers about monthly; availability differs by ward. Shinagawa\u2019s program covers babies under 1 and their caregivers, about monthly up to 12 visits until the month the baby turns 1 (confirmed on Shinagawa Ward\u2019s official page, updated October 1, 2026).',
       },
     },
     {
@@ -410,9 +410,9 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
         en: 'Does Itabashi Ward have a diaper delivery service?',
       },
       answer: {
-        ja: '板橋区公式ページでは、家庭向けのおむつ定期便は確認できませんでした（保育園のおむつサブスクとは別です）。ただし板橋区在住でも、出生日時点で都内に住所があれば東京都の赤ちゃんファーストの対象です。区独自の支援は板橋区公式ページと窓口で最新情報を確認してください。',
-        zh: '板桥区官方页面上没确认到给家庭的尿布定期便（和保育园尿布订阅是两回事）。但住在板桥区、孩子出生时住址在东京都内的话，还是能领东京都的赤ちゃんファースト。区自己的支持政策，看板桥区官方页面和柜台的最新信息。',
-        en: "No home diaper-delivery program could be confirmed on Itabashi Ward's official pages (separate from nursery diaper subscriptions). Itabashi residents are still eligible for Tokyo's Akachan First if the child had a Tokyo address at birth. Check the ward's official pages and desk for ward-specific support.",
+        ja: '板橋区公式ページでは、家庭向けのおむつ定期便は確認できませんでした（2026年12月29日確認。保育園のおむつサブスクとは別です）。ただし板橋区在住でも、出生日時点で都内に住所があれば東京都の赤ちゃんファーストの対象です。区独自の支援は板橋区公式ページと窓口で最新情報を確認してください。',
+        zh: '板桥区官方页面上没确认到给家庭的尿布定期便（2026年12月29日确认；和保育园尿布订阅是两回事）。但住在板桥区、孩子出生时住址在东京都内的话，还是能领东京都的赤ちゃんファースト。区自己的支持政策，看板桥区官方页面和柜台的最新信息。',
+        en: "No home diaper-delivery program could be confirmed on Itabashi Ward's official pages (checked December 29, 2026; separate from nursery diaper subscriptions). Itabashi residents are still eligible for Tokyo's Akachan First if the child had a Tokyo address at birth. Check the ward's official pages and desk for ward-specific support.",
       },
     },
     {
@@ -434,9 +434,9 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
         en: 'How do I apply for Akachan First?',
       },
       answer: {
-        ja: '018サポート（月額5,000円）の申請時に同時申請するのが基本で、同時申請が済んでいれば赤ちゃんファースト側のフォームは不要です。重複申請は審査が遅れる原因になります。審査後おおむね4か月程度でギフトカードが届き、専用サイトで初回登録とアンケートをしてポイントで商品・サービスを申し込みます。里親等や転出入など同時申請の対象外の場合は、それぞれの公式ページから申請してください。',
-        zh: '一般在申请018サポート（每月5,000日元）时一起申请，一起申请办完，就不用再填赤ちゃんファースト的表单。重复申请会拖慢审查。审查后约4个月礼品卡会寄到，在专用网站首次注册、填问卷，用积分订商品和服务。寄养父母（里親）、搬入搬出等不能一起申请的人，分别去各自的官方页面申请。',
-        en: 'Apply together with 018 Support (¥5,000/month); once the joint application is done, no separate Akachan First form is needed. Duplicate applications delay screening. The gift card arrives about 4 months after screening; register on the dedicated site, answer the survey, and order goods and services with points. Cases excluded from joint application, such as foster parents or moving in/out, apply via each official page.',
+        ja: '018サポート（月額5,000円）の申請時に同時申請するのが基本で、同時申請が済んでいれば赤ちゃんファースト側のフォームは不要です。重複申請は審査が遅れる原因になります。審査後おおむね4か月程度でギフトカードが届きます。ただしポイント交換サイトは、委託事業者のサーバーへの不正アクセスのため2026年11月17日から一時停止中で、再開日は未定です。不正に取得されたQUOカードPayは補填（再発行）され、ポイントの有効期限は延長される予定と東京都が案内しています。新規申請自体は受け付けています。登録・注文の手順は再開後に東京都の案内で確認してください（2026年12月29日確認）。里親等や転出入など同時申請の対象外の場合は、それぞれの公式ページから申請してください。',
+        zh: '一般在申请018サポート（每月5,000日元）时一起申请，一起申请办完，就不用再填赤ちゃんファースト的表单。重复申请会拖慢审查。审查后约4个月礼品卡会寄到。但积分兑换网站因承包商服务器遭未授权访问，从2026年11月17日起暂时停站，重开日期未定。被不正取得的QUO Card Pay已补发，积分有效期将延长，东京都已这样公告。新申请本身仍在受理。注册和订货的步骤，等重开后看东京都的说明（2026年12月29日确认）。寄养父母（里親）、搬入搬出等不能一起申请的人，分别去各自的官方页面申请。',
+        en: 'Apply together with 018 Support (¥5,000/month); once the joint application is done, no separate Akachan First form is needed. Duplicate applications delay screening. The gift card arrives about 4 months after screening. However, the points-exchange site has been suspended since November 17, 2026 after unauthorized access to the contractor\u2019s server, and the reopening date is undecided. Tokyo states that QUO Card Pay obtained fraudulently has been reissued and point expiry will be extended. New applications are still being accepted. Check Tokyo\u2019s guidance for registration and ordering steps once the site reopens (checked December 29, 2026). Cases excluded from joint application, such as foster parents or moving in/out, apply via each official page.',
       },
     },
   ],
@@ -453,9 +453,9 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
         en: 'Which symptoms mean calling the hospital right away, not waiting?',
       },
       answer: {
-        ja: '大量の出血、鮮血、血の塊、強い腹痛、休んでも続く規則的なお腹の張り、水のようなものが流れ続ける破水の疑い、胎動が明らかに減った・感じられない場合はすぐ連絡してください。激しい頭痛、視界のかすみやチカチカ、急なむくみ、右上腹部の痛みは妊娠高血圧の危険サインです。高熱、寒気、息苦しさ、胸の痛み、けいれん、意識がもうろうとする場合は119を検討してください。本ページは診断ではありません。',
-        zh: '大量出血、鲜血、血块、强烈腹痛、休息也不停的规律宫缩（お腹の張り）、像水一样一直流疑似破水、胎动明显减少或感觉不到——这些马上联系医院。剧烈头痛、看东西模糊或闪光、突然水肿、右上腹痛，是妊娠高血压的危险信号。高烧、发冷、呼吸困难、胸痛、抽搐、意识模糊时，考虑打119。本页不是诊断。',
-        en: 'Call right away for heavy bleeding, fresh blood or clots, severe abdominal pain, regular contractions that continue despite rest, suspected water breaking (fluid that keeps flowing), or clearly reduced or absent fetal movement. Severe headache, blurred or flashing vision, sudden swelling, and upper-right abdominal pain are warning signs of hypertensive disorders of pregnancy. For high fever, chills, breathlessness, chest pain, convulsions, or confusion, consider calling 119. This page is not a diagnosis.',
+        ja: '大量の出血、鮮血、血の塊、強い腹痛、休んでも続く規則的なお腹の張り、水のようなものが流れ続ける破水の疑い、胎動が明らかに減った・感じられない場合はすぐ連絡してください。妊娠後期は少量の出血でもすぐ連絡し、前置胎盤と言われている場合は量にかかわらず出血があればすぐ連絡します。激しい頭痛、視界のかすみやチカチカ、急なむくみ、右上腹部の痛みは妊娠高血圧の危険サインです。息苦しさ、胸の痛み、けいれん、意識がもうろうとする場合は119へ電話してください。高熱・寒気も産院へすぐ連絡し、重症なら119です。本ページは診断ではありません。',
+        zh: '大量出血、鲜血、血块、强烈腹痛、休息也不停的规律宫缩（お腹の張り）、像水一样一直流疑似破水、胎动明显减少或感觉不到——这些马上联系医院。孕晚期哪怕少量出血也要马上联系；被告知是前置胎盘的，不管量多少，只要出血就马上联系。剧烈头痛、看东西模糊或闪光、突然水肿、右上腹痛，是妊娠高血压的危险信号。呼吸困难、胸痛、抽搐、意识模糊时，直接打119。高烧、发冷也要马上联系医院，严重时打119。本页不是诊断。',
+        en: 'Call right away for heavy bleeding, fresh blood or clots, severe abdominal pain, regular contractions that continue despite rest, suspected water breaking (fluid that keeps flowing), or clearly reduced or absent fetal movement. Severe headache, blurred or flashing vision, sudden swelling, and upper-right abdominal pain are warning signs of hypertensive disorders of pregnancy. In late pregnancy, call right away even for a small amount of bleeding; with placenta previa, call for any bleeding regardless of amount. For breathlessness, chest pain, convulsions, or confusion, call 119. For high fever and chills, contact your hospital immediately, and call 119 if severe. This page is not a diagnosis.',
       },
     },
     {
@@ -527,9 +527,9 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
         en: 'When should morning sickness be seen by a doctor? Can I take medicine?',
       },
       answer: {
-        ja: '24時間以上水分が摂れない、尿が濃い・少ない、立ちくらみ、1週間で2kg以上減る、吐血、腹痛・発熱があれば当日受診してください。妊娠前体重から5%以上減り尿中ケトン体が陽性の場合は妊娠悪阻の目安で、点滴などの治療対象になります。吐き気止めなど使える薬もあるため、我慢せず産院に相談してください。市販薬は自己判断で飲まないでください。',
-        zh: '24小时以上喝不下水、尿颜色深或尿少、站起来头晕、1周瘦2公斤以上、吐血、腹痛或发烧——当天去看医生。比怀孕前体重瘦了5%以上、尿酮体阳性，是妊娠剧吐的参考标准，可能要输液治疗。有能用的止吐药，别硬忍，向准备生产的医院咨询。非处方药不要自己决定吃。',
-        en: 'Seek care the same day if you cannot keep fluids down for over 24 hours, urine is dark or scant, you feel dizzy on standing, lose over 2 kg in a week, vomit blood, or have abdominal pain or fever. Losing over 5% of pre-pregnancy weight with ketones in urine is a guide for hyperemesis and may need treatment such as IV fluids. Anti-nausea medicines exist, so consult your hospital instead of enduring it; do not take over-the-counter medicine on your own judgment.',
+        ja: '24時間以上水分が摂れない、尿が濃い・少ない、立ちくらみ、1週間で2kg以上減る、吐血、腹痛・発熱があれば当日受診してください。妊娠前体重から5%以上減って水分が口から摂れない場合や、尿中ケトン体が強く出続ける場合は、それぞれ妊娠悪阻として点滴などの治療を検討する目安になります（両方そろうまで待たないでください）。吐き気止めなど使える薬もあるため、我慢せず産院に相談してください。市販薬は自己判断で飲まないでください。',
+        zh: '24小时以上喝不下水、尿颜色深或尿少、站起来头晕、1周瘦2公斤以上、吐血、腹痛或发烧——当天去看医生。比怀孕前体重瘦了5%以上、又喝不下水，或者尿酮体持续强阳性，任一情况都是妊娠剧吐要考虑输液等治疗的参考（不要等两样都齐了才去）。有能用的止吐药，别硬忍，向准备生产的医院咨询。非处方药不要自己决定吃。',
+        en: 'Seek care the same day if you cannot keep fluids down for over 24 hours, urine is dark or scant, you feel dizzy on standing, lose over 2 kg in a week, vomit blood, or have abdominal pain or fever. Losing over 5% of pre-pregnancy weight while unable to take fluids by mouth, or persistently strongly positive urine ketones, each on its own is a guide for considering hyperemesis treatment such as IV fluids — do not wait for both. Anti-nausea medicines exist, so consult your hospital instead of enduring it; do not take over-the-counter medicine on your own judgment.',
       },
     },
     {
@@ -594,6 +594,18 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
         en: 'Periods and documents differ by municipality; check deadlines and where to submit in the enrollment guide. Employment certificates take time for employers to issue, so request early and check for omissions. List several nurseries within commuting range, and keep copies of every page before submitting — they may be needed to confirm extension of the parental leave benefit. Since April 2025 that confirmation is stricter, and applications made in order to be rejected do not qualify for extension.',
       },
     },
+    {
+      question: {
+        ja: '保育園に通っていなくても預けられますか？（こども誰でも通園制度）',
+        zh: '没上保育园，也能临时托吗？（こども誰でも通園制度）',
+        en: 'Can I use nursery care without enrolling? (Kodomo Dare demo Tsuen)',
+      },
+      answer: {
+        ja: '2026年4月から全国で「こども誰でも通園制度」が始まりました。対象は生後6か月から3歳未満で、保育園・幼稚園などに通っていない子です。保護者の就労要件はなく、月10時間まで利用できます。利用にはまず市区町村の認定を受ける必要があり、利用できる施設や空き状況は自治体により異なります。',
+        zh: '2026年4月起，全国开始了“こども誰でも通園制度”。对象是出生后6个月到未满3岁、没上保育园或幼儿园的孩子。不要求家长上班，每月最多用10小时。利用前要先拿到你住的市/区的认定，能用的设施和有没有空位，各市/区不一样。',
+        en: 'The nationwide Kodomo Dare demo Tsuen (any-child nursery) system started in April 2026. It covers children from 6 months to under 3 who do not attend nursery or kindergarten. There is no parental employment requirement, and use is capped at 10 hours a month. Municipal certification is needed first, and available facilities and vacancies vary by municipality.',
+      },
+    },
   ],
   'parental-leave': [
     {
@@ -639,9 +651,9 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
         en: 'How much is the maternity allowance, and who is eligible?',
       },
       answer: {
-        ja: '出産手当金は健康保険加入者が産休で休んだ期間の所得補償で、支給額は標準報酬日額の3分の2に休業日数を掛けた額が目安です。対象は勤務先の健康保険に加入し、産前42日（多胎98日）から産後56日までの休業で給与が支払われない場合などです。国民健康保険と被扶養者には原則支給されません。申請は産後に勤務先経由が一般的です。退職後も、退職日まで継続して1年以上加入し、出産が退職後6か月以内などの条件を満たせば受給できる場合があります。',
-        zh: '出产手当金是给加入健康保险的人在产假期间的收入补偿，金额约为标准报酬日额的三分之二乘以休假天数。对象是加入公司健康保险、产前42天（多胎98天）到产后56天的休假期间没有工资等情况。国民健康保险和被扶养者原则上没有。申请一般在产后通过公司办。离职后如果离职前连续加入1年以上、分娩在离职后6个月内等条件满足，也可能能领。',
-        en: 'The maternity allowance compensates income during maternity leave for health-insurance members: about two-thirds of the standard daily remuneration times leave days. It covers cases such as members of employee health insurance unpaid during leave from 42 days before birth (98 for multiples) to 56 days after. National Health Insurance members and dependents are in principle not eligible. Applications usually go through the employer after birth. Even after leaving a job, it may be payable if you were insured continuously for at least a year until leaving and give birth within 6 months of leaving, among other conditions.',
+        ja: '出産手当金は健康保険加入者が産休で休んだ期間の所得補償で、支給額は標準報酬日額の3分の2に休業日数を掛けた額が目安です。対象は勤務先の健康保険に加入し、産前42日（多胎98日）から産後56日までの休業で給与が支払われない場合などです。国民健康保険と被扶養者には原則支給されません。申請は産後に勤務先経由が一般的です。退職後に受けられるのは、退職日まで継続して1年以上加入し（任意継続被保険者期間を除く）、退職時にすでに出産手当金を受給中か受給できる状態で、退職日に出勤していない場合だけです。「退職後6か月以内の出産」は出産育児一時金の条件で、出産手当金にはありません。',
+        zh: '出产手当金是给加入健康保险的人在产假期间的收入补偿，金额约为标准报酬日额的三分之二乘以休假天数。对象是加入公司健康保险、产前42天（多胎98天）到产后56天的休假期间没有工资等情况。国民健康保险和被扶养者原则上没有。申请一般在产后通过公司办。离职后还能领的，只有这一种情况：离职前连续加入1年以上（任意继续保险的期间不算），离职时已经在领出产手当金、或已经达到能领的状态，而且离职当天没有上班。“分娩在离职后6个月内”是生孩子一次性补助的条件，不是出产手当金的。',
+        en: 'The maternity allowance compensates income during maternity leave for health-insurance members: about two-thirds of the standard daily remuneration times leave days. It covers cases such as members of employee health insurance unpaid during leave from 42 days before birth (98 for multiples) to 56 days after. National Health Insurance members and dependents are in principle not eligible. Applications usually go through the employer after birth. After leaving a job, it remains payable only if you were insured continuously for at least a year up to your last day (excluding voluntary continuation coverage), were already receiving it or eligible to receive it when you left, and did not work on your last day. The \u2018birth within 6 months of leaving\u2019 condition belongs to the childbirth lump sum, not this allowance.',
       },
     },
   ],

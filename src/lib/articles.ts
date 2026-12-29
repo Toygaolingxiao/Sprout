@@ -436,7 +436,7 @@ export const ARTICLES: Article[] = [
   {
     slug: 'childbirth-500k-enough',
     publishedAt: '2026-12-21',
-    updatedAt: '2026-12-21',
+    updatedAt: '2026-12-29',
     relatedTopics: ['childbirth-cost', 'procedures-money', 'painless-delivery'],
     locales: {
       zh: {
@@ -487,7 +487,7 @@ export const ARTICLES: Article[] = [
             heading: '另外两笔：孕妇支援补助和无痛分娩另外加的钱',
             paragraphs: [
               '孕妇支援补助（妊婦支援給付金）是另一笔钱：第一次5万日元、第二次按胎儿数每个5万日元（预产期前8周起可申报），单胎一共10万日元，和50万分开算。做总预算时把这10万算进来，但只算一次，别和分娩差额重复抵扣。',
-              '无痛分娩的硬膜外麻醉费一般是自费、另外加的，医院公布的例子约10～15万日元，供参考。东京都另有最高10万日元补助，但条件较严：要在东京都公布的対象医療機関分娩、在都内市/区做妊娠届出并持续住民登録至申请日、2025年10月1日以后分娩，且申请期限是生完第二天起1年内，算预算前先确认自己是否符合。做不做、什么时段做、收多少钱，看医院差别很大，预约前问清，把这笔另外加的钱写进预算。',
+              '无痛分娩的硬膜外麻醉费一般是自费、另外加的，大概10～15万日元，只是行情参考、没有官方出处。东京都另有最高10万日元补助，但条件较严：要在东京都公布的対象医療機関分娩、在都内市/区做妊娠届出并持续住民登録至申请日、2025年10月1日以后分娩，且申请期限是生完第二天起1年内，算预算前先确认自己是否符合。做不做、什么时段做、收多少钱，看医院差别很大，预约前问清，把这笔另外加的钱写进预算。',
             ],
           },
           {
@@ -539,7 +539,7 @@ export const ARTICLES: Article[] = [
             heading: '別の2つ：妊婦支援給付金と無痛分娩の加算',
             paragraphs: [
               '妊婦支援給付金は1回目5万円、2回目は胎児1人につき5万円（出産予定日の8週間前から届出可能）で、単胎では合計10万円です。一時金50万円とは別の給付として、総予算に入れてください。',
-              '無痛分娩の麻酔費用は原則自己負担の加算で、施設の公表例では約10〜15万円が目安です。東京都には最大10万円の助成がありますが、都が公表する対象医療機関での出産、都内自治体での妊娠届出と申請日まで継続した都内住民登録、2025年10月1日以降の出産が条件で、申請期限は出産日の翌日から1年以内です。その他の自治体の助成がある場合もあります。対応の有無、時間帯、料金は施設により大きく異なるため、予約前に確認して予算に加えてください。',
+              '無痛分娩の麻酔費用は原則自己負担の加算で、約10〜15万円が相場の目安です（公式の出典はありません）。東京都には最大10万円の助成がありますが、都が公表する対象医療機関での出産、都内自治体での妊娠届出と申請日まで継続した都内住民登録、2025年10月1日以降の出産が条件で、申請期限は出産日の翌日から1年以内です。その他の自治体の助成がある場合もあります。対応の有無、時間帯、料金は施設により大きく異なるため、予約前に確認して予算に加えてください。',
             ],
           },
           {
@@ -591,7 +591,7 @@ export const ARTICLES: Article[] = [
             heading: 'Two more amounts: support grants and epidural anesthesia',
             paragraphs: [
               'The pregnancy support grant is separate money: ¥50,000 first and then ¥50,000 per fetus (reportable from eight weeks before the due date), ¥100,000 total for a single baby. Include it in your overall budget without double-counting it against the delivery difference.',
-              'Epidural anesthesia for labor is in principle a self-paid add-on, around ¥100,000–150,000 in published facility examples. Tokyo offers a subsidy of up to ¥100,000, but conditions are strict: delivery at a Tokyo-designated facility, pregnancy registration with a Tokyo municipality and continuous Tokyo residence registration through the application date, birth on or after 1 October 2025, and application within one year from the day after birth, so check eligibility before budgeting. Availability, hours, and fees vary greatly by facility, so confirm before booking and add it to your budget.',
+              'Epidural anesthesia for labor is in principle a self-paid add-on, around ¥100,000–150,000 as a market guide with no official source. Tokyo offers a subsidy of up to ¥100,000, but conditions are strict: delivery at a Tokyo-designated facility, pregnancy registration with a Tokyo municipality and continuous Tokyo residence registration through the application date, birth on or after 1 October 2025, and application within one year from the day after birth, so check eligibility before budgeting. Availability, hours, and fees vary greatly by facility, so confirm before booking and add it to your budget.',
             ],
           },
           {
@@ -779,7 +779,7 @@ export const ARTICLES: Article[] = [
   {
     slug: 'hospital-bag-three-bags',
     publishedAt: '2026-12-21',
-    updatedAt: '2026-12-21',
+    updatedAt: '2026-12-29',
     relatedTopics: ['hospital-bag', 'shopping'],
     locales: {
       zh: {
@@ -845,7 +845,7 @@ export const ARTICLES: Article[] = [
             bullets: ['三袋分好并贴上用途', '文件齐全放阵痛包', '医院清单对照完毕', '伴侣知道位置与内容'],
           },
         ],
-        sources: ['こども家庭庁', '日本産科婦人科学会'],
+        sources: [],
       },
       ja: {
         title: '入院バッグは3つに分ける：陣痛・入院・退院バッグの中身',
@@ -910,7 +910,7 @@ export const ARTICLES: Article[] = [
             bullets: ['3つのバッグに用途を表示', '書類は陣痛バッグに一式', '産院リストと照合済み', 'パートナーが場所と中身を把握'],
           },
         ],
-        sources: ['こども家庭庁', '日本産科婦人科学会'],
+        sources: [],
       },
       en: {
         title: 'Hospital bag in Japan: three bags for labor, stay, and going home',
@@ -975,14 +975,14 @@ export const ARTICLES: Article[] = [
             bullets: ['Label each bag by purpose', 'Documents complete in the labor bag', 'Hospital list checked off', 'Partner knows locations and contents'],
           },
         ],
-        sources: ['Children and Families Agency', 'Japan Society of Obstetrics and Gynecology'],
+        sources: [],
       },
     },
   },
   {
     slug: 'foreign-residents-procedures-japan',
     publishedAt: '2026-12-21',
-    updatedAt: '2026-12-21',
+    updatedAt: '2026-12-29',
     relatedTopics: ['foreign-residents-japan', 'postpartum-deadlines'],
     locales: {
       zh: {
@@ -1032,7 +1032,7 @@ export const ARTICLES: Article[] = [
             ],
           },
           {
-            heading: '国籍与护照、各市/区不一样：以官方最新说明为准',
+            heading: '国籍与护照：出生后先办哪一步',
             paragraphs: [
               '宝宝的国籍和护照怎么办理，看父母国籍、出生地等组合。常见情形是：父母一方是日本籍时，宝宝通常出生就取得日本国籍，不用申请在留；父母都是中国籍时，宝宝通常是中国国籍，向使领馆办护照或旅行证（具体证件看父母的在留状态）。其余组合向大使馆、领事馆和你住的市/区分别问清申报和材料，别套用其他家庭的经验。出生申报、在留申请、护照办理是三条不同的线，各有各的柜台和期限。',
               '最后提醒各市/区不一样：手册语言、补助多少、柜台预约、材料要求都可能不同。本文只是一般信息，金额、期限和材料以你住的市/区、入管、大使馆领事馆的最新说明为准。',
@@ -1088,7 +1088,7 @@ export const ARTICLES: Article[] = [
             ],
           },
           {
-            heading: '国籍・パスポートと自治体差は公式案内で確認',
+            heading: '国籍・パスポート：出生後に先にやること',
             paragraphs: [
               '子の国籍とパスポートの手続きは、両親の国籍や出生地などの組み合わせにより異なります。よくあるケースとして、両親のいずれかが日本国籍の場合は子は通常出生により日本国籍を取得し、在留資格の申請は不要です。両親とも外国籍の場合は通常両親の国籍となり、大使館・領事館でパスポート等を申請します。その他の組み合わせは大使館・領事館と自治体へそれぞれ確認し、他の家庭の事例をそのまま当てはめないでください。出生届、在留資格、パスポートは窓口も期限も別の手続きです。',
               '手帳の対応言語、補助額、予約、必要書類は自治体により異なります。本記事は一般的な情報であり、金額・期限・書類はお住まいの自治体、入管、大使館・領事館の最新案内で確認してください。',
@@ -1140,7 +1140,7 @@ export const ARTICLES: Article[] = [
             ],
           },
           {
-            heading: 'Nationality, passport, and municipal differences: check official guidance',
+            heading: 'Nationality and passport: what to do first after birth',
             paragraphs: [
               'The baby’s nationality and passport procedures depend on the parents’ nationalities, place of birth, and similar factors. In the common cases: if one parent is a Japanese national, the baby usually acquires Japanese nationality at birth and needs no residence-status application; if both parents are foreign nationals, the baby usually takes the parents’ nationality and you apply for a passport or travel document at your embassy or consulate. For other combinations, confirm with your embassy or consulate and municipality separately rather than copying another family’s case. Birth registration, residence status, and passport are three separate tracks with different offices and deadlines.',
               'Handbook languages, subsidy amounts, appointments, and document requirements vary by municipality. This article is general information; confirm amounts, deadlines, and documents against the latest guidance from your municipality, immigration, and embassy or consulate.',

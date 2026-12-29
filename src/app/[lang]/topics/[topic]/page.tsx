@@ -38,11 +38,6 @@ const NOTE: Record<Locale, string> = {
   en: 'No sign-up needed to check items off.',
 };
 const ITEMS: Record<Locale, string> = { ja: '項目', zh: '项', en: 'items' };
-const UNIFIED_NOTE: Record<Locale, string> = {
-  ja: '金額・期限・手続きは自治体・施設により異なります。申請・受診の前に最新の公式情報をご確認ください。',
-  zh: '金额、期限与手续因自治体和机构而异。申请或就诊前请确认最新官方信息。',
-  en: 'Amounts, deadlines and procedures vary by municipality and facility. Check the latest official information before applying or seeking care.',
-};
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { lang, topic } = await params;
@@ -142,7 +137,6 @@ export default async function TopicPage({ params }: Props) {
           )}
         </>
       )}
-      <p className="mt-6 text-xs leading-relaxed text-muted-foreground">{UNIFIED_NOTE[locale]}</p>
       <MonthGuideCta />
       <TopicFaq lang={locale} entries={faqsForTopic(def.slug, locale)} />
       <RelatedTopics lang={locale} slugs={RELATED_TOPICS[def.slug]} />

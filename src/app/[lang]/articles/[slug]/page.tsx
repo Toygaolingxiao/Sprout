@@ -143,9 +143,6 @@ export default async function ArticlePage({ params }: Props) {
           </section>
         )}
 
-        <p className="mt-8 text-xs leading-relaxed text-muted-foreground">
-          {t(locale, 'content.disclaimer')}
-        </p>
         <div className="mt-5">
           <ShareButtons path={`/articles/${article.slug}`} title={copy.title} />
         </div>

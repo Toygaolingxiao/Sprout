@@ -150,8 +150,8 @@ test.describe('期限カレンダー書き出し', () => {
     expect(ics).toContain('DTSTART;VALUE=DATE:20270207');
     expect(ics).toContain('DTSTART;VALUE=DATE:20270613');
     expect(ics).toContain('DTSTART;VALUE=DATE:20270331'); // 在留資格取得 due+30
-    expect(ics).toContain('DTSTART;VALUE=DATE:20290104');
-    expect(ics).toContain('DTSTART;VALUE=DATE:20290302');
+    expect(ics).toContain('DTSTART;VALUE=DATE:20290103'); // 妊婦支援給付金2回目: (due-56d)+2y-1d
+    expect(ics).toContain('DTSTART;VALUE=DATE:20290301'); // 一時金差額: due+2y (時効は翌日起算・2年後の前日満了)
     // Reminders: 7 days before at 09:00 local = -P6DT15H from midnight.
     expect(ics).toContain('TRIGGER:-P6DT15H');
     expect(ics).toContain('TRIGGER:PT9H'); // day-of 09:00 (health insurance)

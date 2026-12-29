@@ -1,6 +1,16 @@
-export const APP_VERSION = '1.31.13';
+export const APP_VERSION = '1.31.14';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.31.14',
+    date: '2026-12-29',
+    items: [
+      '内容の誤りと古い情報を修正（出産手当金の退職条件・保育無償化の新上限・赤ちゃんファースト交換サイト停止の案内など）',
+      '危険サインを明確化（緊急避孕72時間・119・産後の体のサイン）',
+      'こども誰でも通園制度と出産費用の制度見直しを追加',
+      'ページ内の免責表示の重複を整理',
+    ],
+  },
   {
     version: '1.31.13',
     date: '2026-12-27',

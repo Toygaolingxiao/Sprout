@@ -32,6 +32,7 @@ const ORGS = {
   embassy: { ja: '各国の大使館・領事館の案内', zh: '各国大使馆、领事馆的说明', en: 'your embassy’s or consulate’s guidance' },
   fluoride4: { ja: '日本口腔衛生学会・日本小児歯科学会・日本歯科保存学会・日本老年歯科医学会', zh: '日本口腔卫生学会、日本小儿齿科学会、日本齿科保存学会、日本老年齿科医学会', en: 'four Japanese dental societies (oral health, pediatric dentistry, conservative dentistry, gerodontology)' },
   fsa: { ja: '金融庁', zh: '金融厅', en: 'Financial Services Agency' },
+  pmda: { ja: '医薬品医療機器総合機構（PMDA）添付文書', zh: '医药品医疗器械综合机构（PMDA）说明书', en: 'PMDA package inserts' },
 } as const;
 
 type OrgKey = keyof typeof ORGS;
@@ -157,6 +158,13 @@ const ITEM_SOURCES: Record<string, OrgKey[]> = {
   'postpartum-22': ['mhlw'],
   'postpartum-23': ['mhlw'],
   'childcare-15': ['fsa'],
+  // 2026-12-29 content-truth audit D: high-risk unsourced items.
+  // prenatal_care-27 PMDA package inserts (standard vs early test timing);
+  // pregnancy-60 JSOG (episiotomy wording softened to facility practice);
+  // childcare-21 same source as childcare-1 (MR/varicella from age 1).
+  'prenatal_care-27': ['pmda'],
+  'pregnancy-60': ['jsog'],
+  'childcare-21': ['mhlw', 'jpa'],
 };
 
 /** Localized source line for an item, or null when it has none here. */
