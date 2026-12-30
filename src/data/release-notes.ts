@@ -1,6 +1,16 @@
-export const APP_VERSION = '1.31.18';
+export const APP_VERSION = '1.31.19';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.31.19',
+    date: '2026-12-30',
+    items: [
+      'MR疫苗改为麻疹风疹，不再写成麻腮风',
+      '儿童津贴的收入限制改为所有孩子都不设',
+      '国籍说明补上未婚日本籍父亲出生前认领的例外',
+      '中文退院包、肌着改为出院包、内衣',
+    ],
+  },
   {
     version: '1.31.18',
     date: '2026-12-30',

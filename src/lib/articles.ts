@@ -72,7 +72,7 @@ export const ARTICLES: Article[] = [
             heading: '30天内：外国籍宝宝的在留资格，别把60天理解错',
             paragraphs: [
               '外国籍宝宝如果要在日本住超过60天，从出生那天起30天内，要向住址所在地管辖的地方出入国在留管理官署（入管）申请在留资格取得许可。最常见的误解是把「60天内无在留资格可停留」读成「60天内申请即可」——能待的宽限和申请期限是两回事，申请期限是30天。',
-              '顺序是先办出生申报，再备齐材料去入管。父母一方是日本籍时，宝宝通常出生就取得日本国籍，不用申请在留；父母都是外国籍时，宝宝能拿到的资格和要交的材料看父母的在留资格，怀孕时就向入管或专业人士问清，比生完再一项项核对从容。',
+              '顺序是先办出生申报，再备齐材料去入管。父母一方是日本籍时，宝宝一般出生就取得日本国籍，不用申请在留；未婚的日本籍父亲若未在出生前认领，并不自动取得，向市/区役所确认。父母都是外国籍时，宝宝能拿到的资格和要交的材料看父母的在留资格，怀孕时就向入管问清，比生完再一项项核对从容。',
             ],
           },
           {
@@ -783,7 +783,7 @@ export const ARTICLES: Article[] = [
     relatedTopics: ['hospital-bag', 'shopping'],
     locales: {
       zh: {
-        title: '日本入院包三袋分装：阵痛包、住院包、退院包清单，还有别急着买的',
+        title: '日本住院包三袋分装：阵痛包、住院包、出院包清单，还有别急着买的',
         description:
           '日本准备生产的医院（産院）习惯把入院包分三袋：阵痛时马上用的、住院期间用的、退院用的。怀孕8个月（28～31周）左右备好，先对照医院给的清单再买，免得产褥用品买重复。',
         keywords: ['日本入院包', '待产包清单', '阵痛包', '入院バッグ', '日本生娃准备'],
@@ -823,9 +823,9 @@ export const ARTICLES: Article[] = [
             ],
           },
           {
-            heading: '③ 退院包：宝宝和自己回家的行头',
+            heading: '③ 出院包：宝宝和自己回家的行头',
             paragraphs: [
-              '退院包放宝宝的肌着、婴儿服、包被、回家用的尿布和湿巾，还有你自己的退院衣服。这一袋可以让家人之后送来，不用和阵痛包一起拎去医院。',
+              '出院包放宝宝的内衣、婴儿服、包被、回家用的尿布和湿巾，还有你自己出院穿的衣服。这一袋可以让家人之后送来，不用和阵痛包一起拎去医院。',
               '宝宝衣服按预产期的季节选，包被厚薄也一样。自己的退院衣服选宽松、好穿脱的，产后身材和伤口情况都和孕前不一样。',
             ],
           },
@@ -1020,7 +1020,7 @@ export const ARTICLES: Article[] = [
           {
             heading: '生完14天和15天：出生申报与儿童津贴',
             paragraphs: [
-              '出生申报含出生日一共14天内办：父母一方是日本籍时，交到本籍地、申报人住的地方、出生地任意一处的市/区役所柜台；父母都是外国籍时，交住所地或出生地的市/区役所。带医院的出生证明书和母子健康手册，名字读音一起报，交晚了可能会被罚钱（过料）。',
+              '出生申报含出生日一共14天内办：父母一方是日本籍时，交到本籍地、申报人住的地方、出生地任意一处的市/区役所柜台；父母都是外国籍时，交住所地或出生地的市/区役所。带医院的出生证明书和母子健康手册，名字读音一起报，交晚了可能会被处以过料（行政罚款）。',
               '儿童津贴出生第二天起15天内申请最稳妥，尤其是月末出生时，超过15天可能少领一个月，晚交的月份一般不补发；金额是第1、2个孩子3岁前每月15,000日元，3岁到高中生年龄每月10,000日元，第3个起每月30,000日元。公务员向工作单位申请，其他人向住民票所在的市/区役所申请。宝宝健康保险也别漏：协会健保、健康保险组合的被扶养者申报一般出生后5天内，国民健康保险一般14天内申报。',
             ],
           },
@@ -1028,13 +1028,13 @@ export const ARTICLES: Article[] = [
             heading: '生完30天：宝宝在留资格，别误读60天',
             paragraphs: [
               '外国籍宝宝要在日本住超过60天，从出生那天起30天内，要向住址所在地管辖的入管申请在留资格取得许可。「60天内没有在留资格也能待」不等于60天内申请就行，申请期限是30天。顺序是先办出生申报，再备材料去入管。',
-              '父母一方是日本籍时，宝宝通常出生就取得日本国籍，不用申请在留；父母都是外国籍时，宝宝能拿到的资格和要交的材料看父母的在留资格。怀孕时就向入管问清要什么材料、去哪个柜台，生完照清单办就行。',
+              '父母一方是日本籍时，宝宝一般出生就取得日本国籍，不用申请在留；未婚的日本籍父亲若未在出生前认领，并不自动取得，向市/区役所确认。父母都是外国籍时，宝宝能拿到的资格和要交的材料看父母的在留资格。怀孕时就向入管问清要什么材料、去哪个柜台，生完照清单办就行。',
             ],
           },
           {
             heading: '国籍与护照：出生后先办哪一步',
             paragraphs: [
-              '宝宝的国籍和护照怎么办理，看父母国籍、出生地等组合。常见情形是：父母一方是日本籍时，宝宝通常出生就取得日本国籍，不用申请在留；父母都是中国籍时，宝宝通常是中国国籍，向使领馆办护照或旅行证（具体证件看父母的在留状态）。其余组合向大使馆、领事馆和你住的市/区分别问清申报和材料，别套用其他家庭的经验。出生申报、在留申请、护照办理是三条不同的线，各有各的柜台和期限。',
+              '宝宝的国籍和护照怎么办理，看父母国籍、出生地等组合。常见情形是：父母一方是日本籍时，宝宝一般出生就取得日本国籍，不用申请在留，但未婚的日本籍父亲若未在出生前认领，并不自动取得。父母都是外国籍时，国籍和证件看父母国籍、婚姻和在留状态，向使领馆确认，别套用其他家庭的做法。其余组合向大使馆、领事馆和你住的市/区分别问清申报和材料。出生申报、在留申请、护照办理是三条不同的线，各有各的柜台和期限。',
               '最后提醒各市/区不一样：手册语言、补助多少、柜台预约、材料要求都可能不同。本文只是一般信息，金额、期限和材料以你住的市/区、入管、大使馆领事馆的最新说明为准。',
             ],
             bullets: [
@@ -1090,7 +1090,7 @@ export const ARTICLES: Article[] = [
           {
             heading: '国籍・パスポート：出生後に先にやること',
             paragraphs: [
-              '子の国籍とパスポートの手続きは、両親の国籍や出生地などの組み合わせにより異なります。よくあるケースとして、両親のいずれかが日本国籍の場合は子は通常出生により日本国籍を取得し、在留資格の申請は不要です。両親とも外国籍の場合は通常両親の国籍となり、大使館・領事館でパスポート等を申請します。その他の組み合わせは大使館・領事館と自治体へそれぞれ確認し、他の家庭の事例をそのまま当てはめないでください。出生届、在留資格、パスポートは窓口も期限も別の手続きです。',
+              '子の国籍とパスポートの手続きは、両親の国籍や出生地などの組み合わせにより異なります。よくあるケースとして、両親のいずれかが日本国籍の場合、子は通常出生により日本国籍を取得し、在留資格の申請は不要です。ただし、婚姻していない日本人の父が出生前に認知していない場合などは自動では取得しないため、市区町村に確認してください。両親とも外国籍の場合は通常両親の国籍となり、大使館・領事館でパスポート等を申請します。その他の組み合わせは大使館・領事館と自治体へそれぞれ確認し、他の家庭の事例をそのまま当てはめないでください。出生届、在留資格、パスポートは窓口も期限も別の手続きです。',
               '手帳の対応言語、補助額、予約、必要書類は自治体により異なります。本記事は一般的な情報であり、金額・期限・書類はお住まいの自治体、入管、大使館・領事館の最新案内で確認してください。',
             ],
             bullets: ['国籍・パスポートは大使館・領事館と自治体へ確認', '出生届・在留資格・パスポートは別の手続き', '自治体差は言語・補助・予約・書類ごとに確認'],
@@ -1142,7 +1142,7 @@ export const ARTICLES: Article[] = [
           {
             heading: 'Nationality and passport: what to do first after birth',
             paragraphs: [
-              'The baby’s nationality and passport procedures depend on the parents’ nationalities, place of birth, and similar factors. In the common cases: if one parent is a Japanese national, the baby usually acquires Japanese nationality at birth and needs no status-of-residence application; if both parents are foreign nationals, the baby usually takes the parents’ nationality and you apply for a passport or travel document at your embassy or consulate. For other combinations, confirm with your embassy or consulate and municipality separately rather than copying another family’s case. Birth registration, status of residence, and passport are three separate tracks with different offices and deadlines.',
+              'The baby’s nationality and passport procedures depend on the parents’ nationalities, place of birth, and similar factors. In the common cases: if one parent is a Japanese national, the baby usually acquires Japanese nationality at birth and needs no status-of-residence application, unless an unmarried Japanese father has not acknowledged the child before birth — confirm that with your municipality; if both parents are foreign nationals, the baby usually takes the parents’ nationality and you apply for a passport or travel document at your embassy or consulate. For other combinations, confirm with your embassy or consulate and municipality separately rather than copying another family’s case. Birth registration, status of residence, and passport are three separate tracks with different offices and deadlines.',
               'Handbook languages, subsidy amounts, appointments, and document requirements vary by municipality. This article is general information; confirm amounts, deadlines, and documents against the latest guidance from your municipality, immigration, and embassy or consulate.',
             ],
             bullets: ['Confirm nationality and passport with embassy/consulate and municipality', 'Registration, status of residence, and passport are separate tracks', 'Check municipal differences item by item'],

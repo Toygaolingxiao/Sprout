@@ -40,7 +40,7 @@ export const TOPIC_AUDIENCE: Record<TopicSlug, Record<Locale, [string, string, s
   },
   'hospital-bag': {
     ja: ['妊娠7ヶ月を過ぎ、入院バッグをそろえ始めたい', '陣痛・入院・退院の三袋に何を分けるか知りたい', '産院の持ち物リストと照らして買い足しを決めたい'],
-    zh: ['怀孕7个月了，想开始备住院包', '想知道阵痛包、住院包、退院包各装什么', '想对照医院的携带清单决定补买什么'],
+    zh: ['怀孕7个月了，想开始备住院包', '想知道阵痛包、住院包、出院包各装什么', '想对照医院的携带清单决定补买什么'],
     en: ['You are past month 7 and want to start the hospital bag', 'You want to know what goes in the labor, stay, and going-home bags', 'You want to check the hospital packing list before buying more'],
   },
   'painless-delivery': {
@@ -50,7 +50,7 @@ export const TOPIC_AUDIENCE: Record<TopicSlug, Record<Locale, [string, string, s
   },
   'parental-leave': {
     ja: ['職場への報告と産休・育休の申請時期を整理したい', '育児休業給付金がいくらになるか知りたい', '夫婦で休む場合の上乗せ給付を確認したい'],
-    zh: ['想理清告诉公司、申请产假育儿假的时间', '想知道育儿假补助能拿多少', '夫妻都休假，想确认加发的补助'],
+    zh: ['想理清告诉公司、申请产假育儿假的时间', '想知道育儿休业给付金能拿多少', '夫妻都休假，想确认加发的补助'],
     en: ['You want reporting and leave-application timing in order', 'You want to know how much the parental leave benefit pays', 'Both parents will take leave and you want the extra benefit rules'],
   },
   'childbirth-cost': {

@@ -246,7 +246,7 @@ export const TOPICS: TopicDef[] = [
     labelJa: '入院バッグの中身リスト',
     introJa:
       '入院バッグの中身を、妊娠7ヶ月から臨月の最終確認まで時系列でまとめました。完成の目安は妊娠8ヶ月（28〜31週）頃まで。中身は陣痛バッグ・入院バッグ・退院用の三袋に分け、産院の持ち物リストで要否を確認してから買いましょう。',
-    introZh: '住院包要装什么，按时间顺序整理：从怀孕7个月到临产前最后确认。争取怀孕8个月（28〜31周）左右备好，分成阵痛包、住院包、退院包三袋。先对照准备生产的医院的携带清单，确认要不要再买。',
+    introZh: '住院包要装什么，按时间顺序整理：从怀孕7个月到临产前最后确认。争取怀孕8个月（28〜31周）左右备好，分成阵痛包、住院包、出院包三袋。先对照准备生产的医院的携带清单，确认要不要再买。',
     introEn: "What's in the hospital bag, in timeline order from month 7 to the final check before birth. Aim to finish by around month 8 (weeks 28–31), split into three bags — labor, hospital stay, and going home — and check your hospital's packing list before buying.",
     keywordsJa: ['入院バッグ 中身', '入院準備 リスト', '陣痛バッグ', '入院バッグ いつまでに', '出産 入院 持ち物'],
   },
@@ -254,9 +254,9 @@ export const TOPICS: TopicDef[] = [
     slug: 'painless-delivery',
     labelJa: '無痛分娩の費用と予約時期',
     introJa:
-      '無痛分娩の費用は自由診療で通常の分娩費用に加算され、10〜15万円ほどが相場の目安です（公式の出典はありません）。実施施設は分娩取扱施設の約3割（2023年9月の調査）のため、希望する場合は妊娠初期の施設選びの時点で可否と予約枠を確認しましょう。東京都では最大10万円の助成もあります。',
-    introZh: '无痛分娩是自费的，在普通分娩费用之外另外加，大概10〜15万日元，只是行情参考、没有官方出处。能做无痛分娩的医院约占能生孩子的医院的3成（2023年9月调查），想要的话，孕早期选医院时就问清能不能做、有没有预约名额。东京都还有最高10万日元的补助。',
-    introEn: "Epidural anesthesia for labor is charged on top of regular delivery fees as an elective cost — about ¥100,000–150,000 is a market guide with no official source. Only about 3 in 10 delivery facilities offer it (September 2023 survey), so check availability and booking slots when choosing your hospital early in pregnancy. Tokyo also offers a subsidy of up to ¥100,000.",
+      '無痛分娩の費用は自由診療で通常の分娩費用に加算され、10〜15万円ほどが相場の目安です（公式の出典はありません）。実施施設は分娩取扱施設の約3割（2023年9月の調査）のため、希望する場合は妊娠初期の施設選びの時点で可否と予約枠を確認しましょう。東京都では、対象医療機関での出産、都内での妊娠届出と申請日までの都内住民登録、2025年10月1日以降の出産が条件で、最大10万円です。申請期限は出産日の翌日から1年以内です。',
+    introZh: '无痛分娩是自费的，在普通分娩费用之外另外加，大概10〜15万日元，只是行情参考、没有官方出处。能做无痛分娩的医院约占能生孩子的医院的3成（2023年9月调查），想要的话，孕早期选医院时就问清能不能做、有没有预约名额。东京都对符合条件的人最高补助10万日元：指定医院分娩、在都内做怀孕申报并一直保持都内住民登记、2025年10月1日以后分娩，申请期限是出生日第二天起1年内。',
+    introEn: "Epidural anesthesia for labor is charged on top of regular delivery fees as an elective cost — about ¥100,000–150,000 is a market guide with no official source. Only about 3 in 10 delivery facilities offer it (September 2023 survey), so check availability and booking slots when choosing your hospital early in pregnancy. Tokyo offers up to ¥100,000 if you give birth at a listed hospital, filed the pregnancy notification in Tokyo and kept a Tokyo address until you apply, and the birth is on or after 1 October 2025. Apply within one year from the day after birth.",
     keywordsJa: ['無痛分娩 費用', '無痛分娩 いくら', '無痛分娩 予約 いつ', '無痛分娩 助成金 東京'],
   },
   {
@@ -264,7 +264,7 @@ export const TOPICS: TopicDef[] = [
     labelJa: '産休・育休の手続きと給付金',
     introJa:
       '産休・育休の手続きを、職場への報告から復職準備までまとめました。産前休業は出産予定日の6週間前から、育児休業の申出は開始予定日の1か月前までが目安。育児休業給付金は休業開始から180日目まで賃金の67％、以降50％が目安です。2025年4月からは、夫婦とも対象期間に14日以上休むなどの条件で出生後休業支援給付金として13％が最大28日分上乗せされ、合計80％になる場合があります。',
-    introZh: '产假、育儿假的手续，从告诉公司到准备回公司上班，都整理在这里。产前休假从预产期6周前开始，育儿假争取在开始前1个月申请。育儿假补助在休假开始后180天内约为工资的67%，之后50%。2025年4月起，夫妻双方在规定期间各休14天以上等条件下，出生后休业支援给付金再加13%、最多28天，合计可达80%。',
+    introZh: '产假、育儿假的手续，从告诉公司到准备回公司上班，都整理在这里。产前休假从预产期6周前开始，育儿假争取在开始前1个月申请。育儿休业给付金（育児休業給付金）在休假开始后180天内约为工资的67%，之后50%。2025年4月起，夫妻双方在规定期间各休14天以上等条件下，出生后休业支援给付金再加13%、最多28天，合计可达80%。',
     introEn: "Maternity and parental leave procedures, from telling your workplace to preparing to return. Maternity leave starts 6 weeks before the due date; apply for parental leave at least 1 month before it starts. The parental leave benefit is about 67% of wages for the first 180 days, then 50%. Since April 2025, when both parents take at least 14 days of leave in the eligible period, a post-birth leave support benefit adds 13% for up to 28 days, bringing the total to 80%.",
     keywordsJa: ['産休 手続き', '育休 手続き', '育児休業給付金 67%', '出産手当金', '産後パパ育休'],
   },

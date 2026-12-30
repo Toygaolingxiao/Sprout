@@ -111,7 +111,7 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       },
       answer: {
         ja: '自治体の産後ケア事業（宿泊型・通所型・訪問型）で休息と授乳・育児相談を受けられます。対象時期・回数・自己負担・予約方法は自治体により異なるため、妊娠中に申請方法を確認しておきましょう。',
-        zh: '你住的市/区有产后护理服务（住宿型、通所型、访问型），可以休息，也能咨询哺乳和育儿。什么时候能用、能用几次、自付多少、怎么预约，各市/区不一样，怀孕时先问清怎么申请。',
+        zh: '你住的市/区有产后护理服务（住宿型、日间往返型、上门型），可以休息，也能咨询哺乳和育儿。什么时候能用、能用几次、自付多少、怎么预约，各市/区不一样，怀孕时先问清怎么申请。',
         en: 'Municipal postpartum care programs (overnight, day-visit, and home-visit types) offer rest and feeding/childcare consultation. Eligibility periods, session counts, costs, and booking vary by municipality, so check how to apply during pregnancy.',
       },
     },
@@ -148,9 +148,9 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
         en: 'Where do I confirm the child\u2019s nationality and passport?',
       },
       answer: {
-        ja: '国籍は親の国籍国の法律で決まります。日本で生まれただけでは日本国籍にはなりません（父母のどちらかが日本国籍の場合を除く）。出生登録の期限と必要書類は国籍国の大使館・領事館で出産前に確認してください。',
-        zh: '国籍看父母国籍国的法律。光在日本出生，不会自动有日本国籍（父母一方是日本国籍的除外）。出生登记的期限和材料，生之前先向国籍国的大使馆、领事馆问清。',
-        en: 'Nationality is determined by the law of the parents\u2019 country; being born in Japan alone does not confer Japanese nationality (unless a parent is Japanese). Check birth-registration deadlines and documents with your embassy or consulate before delivery.',
+        ja: '国籍は親の国籍国の法律で決まります。日本で生まれただけでは日本国籍にはなりません。父母のどちらかが日本国籍でも、婚姻していない日本人の父が出生前に認知していない場合などは自動では取得しないため、市区町村に確認してください。出生登録の期限と必要書類は、国籍国の大使館・領事館で出産前に確認してください。',
+        zh: '国籍看父母国籍国的法律。光在日本出生，不会自动有日本国籍。父母一方是日本籍时，一般出生就取得日本国籍；未婚的日本籍父亲若未在出生前认领，并不自动取得，向市/区役所确认。出生登记的期限和材料，生之前先向国籍国的大使馆、领事馆问清。',
+        en: 'Nationality follows the parents’ countries’ laws. Birth in Japan alone does not confer Japanese nationality. A child with one Japanese parent usually acquires it at birth, but not if an unmarried Japanese father has not acknowledged the child before birth — confirm with your municipality. Check birth-registration deadlines and documents with your embassy or consulate before delivery.',
       },
     },
     {
@@ -590,7 +590,7 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       },
       answer: {
         ja: '申込期間と必要書類は自治体ごとに異なります。「入園のしおり」で締切と提出先を確認してください。就労証明書は勤務先の発行に時間がかかるため早めに依頼し、記載漏れがないか点検します。希望園は通える範囲で複数書き、提出前に申込書の全ページの写しを保管してください。育児休業給付金の支給期間延長の確認で必要になる場合があります。2025年4月から延長の確認が厳しくなり、落選を目的とした申込では給付金の延長は認められません。',
-        zh: '申请期间和材料各市/区不一样，看“入园指南”确认截止日期和交到哪里。就劳证明（就労証明書）公司开具要花时间，尽早申请，检查有没有漏填。希望园在能接送的范围内多写几家，提交前把申请书每一页都复印留底——确认育儿假补助延长时可能要用。2025年4月起延长确认变严了，以落选为目的的申请，补助不会延长。',
+        zh: '申请期间和材料各市/区不一样，看“入园指南”确认截止日期和交到哪里。就劳证明（就労証明書）公司开具要花时间，尽早申请，检查有没有漏填。希望园在能接送的范围内多写几家，提交前把申请书每一页都复印留底——确认育儿休业给付金延长时可能要用。2025年4月起延长确认变严了，以落选为目的的申请，补助不会延长。',
         en: 'Periods and documents differ by municipality; check deadlines and where to submit in the enrollment guide. Employment certificates take time for employers to issue, so request early and check for omissions. List several nurseries within commuting range, and keep copies of every page before submitting — they may be needed to confirm extension of the parental leave benefit. Since April 2025 that confirmation is stricter, and applications made in order to be rejected do not qualify for extension.',
       },
     },
@@ -635,7 +635,7 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
     {
       question: {
         ja: '育児休業給付金はいくらですか？上乗せで80％になる条件は？',
-        zh: '育儿假补助有多少钱？加到80%的条件是什么？',
+        zh: '育儿休业给付金（育児休業給付金）有多少钱？加到80%的条件是什么？',
         en: 'How much is the parental leave benefit? When does the top-up reach 80%?',
       },
       answer: {
