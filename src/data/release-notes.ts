@@ -1,6 +1,15 @@
-export const APP_VERSION = '1.31.14';
+export const APP_VERSION = '1.31.15';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.31.15',
+    date: '2026-12-30',
+    items: [
+      'フッターのフィードバック欄を広げた',
+      '入力欄と送信ボタンを縦並びにした',
+      'プレースホルダーが折り返さないようにした',
+    ],
+  },
   {
     version: '1.31.14',
     date: '2026-12-29',

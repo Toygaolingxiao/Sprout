@@ -32,16 +32,16 @@ export function SiteFooter() {
             </p>
             <p className="num mt-4 text-xs text-muted-foreground">Sprout v{APP_VERSION}</p>
           </div>
-          <div className="space-y-3 text-xs leading-relaxed text-muted-foreground lg:col-span-4">
+          <div className="space-y-3 text-xs leading-relaxed text-muted-foreground lg:col-span-7">
             <p className="flex gap-1.5">
               <TriangleAlert size={14} className="mt-0.5 shrink-0 text-[var(--shu)]" aria-hidden="true" />
               <span>{t('content.disclaimer')}</span>
             </p>
             <p>{t('content.sources')}</p>
           </div>
-          <div className="text-xs leading-relaxed text-muted-foreground lg:col-span-3">
-            <FeedbackForm />
-          </div>
+        </div>
+        <div className="mt-10 border-t border-dashed border-[var(--line)] pt-8">
+          <FeedbackForm />
         </div>
         <div className="mt-10 flex flex-wrap items-center gap-x-5 gap-y-1 border-t border-dashed border-[var(--line)] pt-2 text-[13px]">
           {legal.map((item) => (
