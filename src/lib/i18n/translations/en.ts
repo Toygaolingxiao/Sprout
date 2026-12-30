@@ -194,7 +194,7 @@ export const en: Record<TranslationKey, string> = {
   'content.deadline15': 'Child allowance',
   'content.deadline30': "Baby’s status of residence (foreign nationals)",
   'content.dayUnit': 'days',
-  'content.deadlineBlockNote': 'Counting differs by procedure: birth registration within 14 days including the birth day, and child allowance within 15 days from the day after birth. If a foreign-national baby will stay in Japan more than 60 days, apply for status of residence within 30 days of birth.',
+  'content.deadlineBlockNote': 'Counting differs by procedure: birth registration within 14 days including the birth day, child allowance within 15 days from the day after birth, and, if a foreign-national baby will stay in Japan more than 60 days, status of residence within 30 days including the birth day.',
   'content.stagesMagTitle': 'By stage',
   'content.topicsMagTitle': 'Three topics people use most',
   'content.topicsIndexTitle': 'All topics',

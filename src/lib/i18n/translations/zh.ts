@@ -194,7 +194,7 @@ export const zh: Record<TranslationKey, string> = {
   'content.deadline15': '儿童津贴（児童手当）',
   'content.deadline30': '宝宝的在留资格（外国籍时）',
   'content.dayUnit': '天',
-  'content.deadlineBlockNote': '三个期限算法不一样：出生申报含出生日一共14天内，儿童津贴从出生日的第二天起15天内。外国籍宝宝出生后在日本停留超过60天时，要在出生日起30天内申请在留资格。',
+  'content.deadlineBlockNote': '三个期限算法不一样：出生申报含出生日一共14天内，儿童津贴从出生日的第二天起15天内。外国籍宝宝出生后在日本停留超过60天时，要在含出生日在内的30天内申请在留资格。',
   'content.stagesMagTitle': '按阶段看',
   'content.topicsMagTitle': '先看这三个专题',
   'content.topicsIndexTitle': '全部专题',

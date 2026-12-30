@@ -26,7 +26,7 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       answer: {
         ja: '出生日を含めて14日以内に提出します。両親のいずれかが日本国籍の場合は本籍地・届出人の所在地・出生地のいずれかの市区町村へ、両親とも外国籍の場合は住所地または出生地の市区町村へ提出してください。病院で記入された出生証明書と母子健康手帳を持参してください。遅れると過料の対象になる場合があります。',
         zh: '含出生日一共14天内办：父母一方是日本籍时，交到本籍地、申报人住的地方、出生地这三处里任意一处的市/区役所柜台；父母都是外国籍时，交住所地或出生地的市/区役所。带上医院填好的出生证明书和母子健康手册。交晚了可能会被罚钱（过料）。',
-        en: 'Within 14 days including the birth day: at the municipal office of the registered domicile, the filer\u2019s address, or the place of birth if one parent is a Japanese national, or at the municipality of your address or of the place of birth if both parents are foreign nationals. Bring the birth certificate completed by the hospital and the Maternal and Child Health Handbook. Filing late can result in a fine.',
+        en: 'Within 14 days including the birth day: at the municipal office of the registered domicile, the filer\u2019s address, or the place of birth if one parent is a Japanese national, or at the municipality of your address or of the place of birth if both parents are foreign nationals. Bring the birth certificate completed by the hospital and the Maternal and Child Health Handbook. Late filing can lead to an administrative fine (karyo).',
       },
     },
     {
@@ -71,7 +71,7 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       question: {
         ja: '里帰り出産の予約はいつから必要ですか？',
         zh: '回老家生娃（里帰り）的预约什么时候开始？',
-        en: 'When should I book a satogaeri delivery?',
+        en: 'When should I book a satogaeri delivery (birth at the family home)?',
       },
       answer: {
         ja: '分娩予約は妊娠8〜12週頃から問い合わせる施設もあり、里帰り枠の有無を早めに確認します。里帰り先の初診は妊娠32〜34週頃までが目安の施設が多いですが、施設により異なります（いずれも施設の運用の目安で、全国共通の決まりや公式の出典はありません）。',
@@ -395,7 +395,7 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       question: {
         ja: 'おむつ定期便と赤ちゃんファーストは同じ制度ですか？',
         zh: '尿布定期便和赤ちゃんファースト是同一个制度吗？',
-        en: 'Are omutsu teikibin and Akachan First the same program?',
+        en: 'Are diaper home visits (omutsu teikibin) and Akachan First the same program?',
       },
       answer: {
         ja: '別の制度です。赤ちゃんファーストは東京都の事業で、育児用品や子育てサービスを選べる10万円相当（対象期間の出生は＋3万円で13万円相当）のギフトカードが届き、専用サイトでおむつ等を選べる制度ですが、ポイント交換サイトは2026年11月17日から一時停止中です（再開日は未定、新規申請は受付中。詳細は下の申請の答えへ）。おむつ定期便は江戸川区・品川区など一部の区の見守り事業で、月1回程度の訪問でおむつ等を渡すもので、実施の有無は区ごとに異なります。品川区は「見守りおむつ定期便」（0歳児と養育者が対象、満1歳になる月まで月1回程度・最大12回、品川区公式ページ2026年10月1日更新で確認）。',

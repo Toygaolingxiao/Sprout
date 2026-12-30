@@ -74,7 +74,7 @@ export const DEADLINES: readonly DeadlineDef[] = [
     basis: {
       ja: '出生届は出生日を含めて14日以内が期限で、遅れると過料の対象になる場合があります。',
       zh: '出生申报的期限为含出生日在内14天内，逾期可能被处以罚款。',
-      en: 'The birth registration must be filed within 14 days including the day of birth; late filing can incur a fine.',
+      en: 'The birth registration must be filed within 14 days including the day of birth; late filing can incur an administrative fine (karyo).',
     },
   },
   {
@@ -95,18 +95,18 @@ export const DEADLINES: readonly DeadlineDef[] = [
   },
   {
     itemId: 'postpartum-31',
-    // 外国籍の子が60日を超えて滞在する場合、出生日から30日以内
-    dateForDueDate: (due) => addDaysToDate(due, 30),
+    // 出生日を含めて30日以内 → 出生日+29日（例: 3月1日生まれなら3月30日）
+    dateForDueDate: (due) => addDaysToDate(due, 29),
     reminderLeadDays: [14, 3],
     label: {
-      ja: '赤ちゃんの在留資格取得申請期限（外国籍・出生から30日以内）',
-      zh: '宝宝在留资格取得申请期限（外国籍·出生后30天内）',
-      en: "Baby's status of residence application deadline (foreign nationals, within 30 days of birth)",
+      ja: '赤ちゃんの在留資格取得申請期限（外国籍・出生日を含めて30日以内）',
+      zh: '宝宝在留资格取得申请期限（外国籍·含出生日在内30天内）',
+      en: "Baby's status of residence application deadline (foreign nationals, within 30 days including the birth day)",
     },
     basis: {
-      ja: '外国籍の子が出生後60日を超えて日本に滞在する場合は、出生日から30日以内に在留資格取得許可申請が必要です。該当しない家庭は対象外です。',
-      zh: '外国籍宝宝出生后在日本停留超过60天时，须在出生日起30天内申请在留资格取得许可。不适用的家庭无需此项。',
-      en: 'A foreign-national child staying in Japan beyond 60 days after birth needs the status-of-residence application within 30 days of birth. Not applicable to other families.',
+      ja: '外国籍の子が出生後60日を超えて日本に滞在する場合は、出生日を含めて30日以内に在留資格取得許可申請が必要です。該当しない家庭は対象外です。',
+      zh: '外国籍宝宝出生后在日本停留超过60天时，须在含出生日在内的30天内申请在留资格取得许可。不适用的家庭无需此项。',
+      en: 'A foreign-national child staying in Japan beyond 60 days after birth needs the status-of-residence application within 30 days including the birth day. Not applicable to other families.',
     },
   },
   {

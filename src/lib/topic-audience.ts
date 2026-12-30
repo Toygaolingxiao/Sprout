@@ -71,12 +71,12 @@ export const TOPIC_AUDIENCE: Record<TopicSlug, Record<Locale, [string, string, s
   'postpartum-deadlines': {
     ja: ['出産が近く、産後の期限を先にカレンダーへ入れたい', '出生届14日・児童手当15日の起算日を確認したい', '外国籍の子で在留資格30日も加わる家庭'],
     zh: ['快生了，想提前把产后期限写进日历', '想确认出生申报14天、儿童津贴15天从哪天算', '宝宝是外国籍，还要办30天内的在留资格'],
-    en: ['Birth is near and you want postpartum deadlines in the calendar', 'You want the start dates for the 14- and 15-day deadlines', 'Your baby is a foreign national, adding the 30-day residence filing'],
+    en: ['Birth is near and you want postpartum deadlines in the calendar', 'You want the start dates for the 14- and 15-day deadlines', 'Your baby is a foreign national, adding the 30-day status-of-residence application'],
   },
   'satogaeri-delivery': {
     ja: ['里帰り出産を考えていて予約時期を知りたい', '紹介状と受診票の償還払いの扱いを確認したい', '里帰りしない場合の産後サポートも比較したい'],
     zh: ['考虑回老家生娃，想知道什么时候预约', '想确认介绍信和产检补助券（受診票）先付后报销怎么处理', '也想比较不回老家时产后能得到什么支持'],
-    en: ['You are considering satogaeri and want booking timing', 'You want referral-letter and voucher-reimbursement rules', 'You also want to compare support if you do not return home'],
+    en: ['You are considering satogaeri (birth at the family home) and want booking timing', 'You want referral-letter and voucher-reimbursement rules', 'You also want to compare support if you do not return home'],
   },
   'foreign-residents-japan': {
     ja: ['在日外国人・国際カップルで妊娠から出産後の手続きを通して知りたい', '外国語版母子健康手帳と給付金の申請を確認したい', '子の在留資格・国籍・パスポートの順序を押さえたい'],

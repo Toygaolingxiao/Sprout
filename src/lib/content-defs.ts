@@ -116,7 +116,7 @@ export const MONTHS: MonthDef[] = [
     weeksEn: 'Birth to day 30',
     introJa: '出生届（14日以内）・児童手当（15日以内）など期限のある手続きが集中する時期。母体の回復と授乳リズムの確立も最優先です。',
     introZh: '出生申报含出生日一共14天内，儿童津贴从出生日第二天起15天内。妈妈身体恢复、把哺乳节奏定下来，同样重要。',
-    introEn: "Deadline paperwork clusters here: birth registration (14 days) and child allowance (15 days). Recovery and establishing feeding rhythm come first too.",
+    introEn: "Deadline paperwork clusters here: birth registration within 14 days including the birth day, and child allowance within 15 days from the day after birth. Recovery and feeding also come first.",
   },
 ];
 
@@ -202,7 +202,7 @@ export const TOPICS: TopicDef[] = [
     introJa:
       '母子健康手帳、出生届（出生日を含めて14日以内）、児童手当（出生日の翌日から15日以内）、出産育児一時金など、妊活から育児までの手続きと給付金を時系列でまとめました。金額・期限は自治体により異なる場合があります。',
     introZh: '母子健康手册、出生申报（含出生日14天内）、儿童津贴（児童手当，从出生日第二天起15天内）、出産育児一時金等，从备孕到育儿的手续和补助，按时间顺序整理好了。金额和期限各市/区可能不一样。',
-    introEn: "Paperwork and benefits from trying to conceive through childcare in timeline order: the Maternal and Child Health Handbook, birth registration (14 days including the birth day), child allowance (15 days from the day after birth), and the childbirth lump sum. Amounts and deadlines vary by municipality.",
+    introEn: "Paperwork and benefits from trying to conceive through childcare in timeline order: the Maternal and Child Health Handbook, birth registration (14 days including the birth day), child allowance (15 days from the day after birth), and the childbirth lump-sum allowance. Amounts and deadlines vary by municipality.",
     keywordsJa: ['出生届 14日', '児童手当 15日以内', '出産育児一時金', '妊婦支援給付金'],
   },
   {
@@ -292,7 +292,7 @@ export const TOPICS: TopicDef[] = [
     introJa:
       '認可保育園の4月入園申込は前年秋（10〜12月頃）が一般的で、結果は1〜2月頃。途中入園は空きが出た場合のみで、申込締切は自治体ごとに決まっています。0歳児クラスか1歳児クラスか、出生前申込の可否も含め、正確な時期は自治体により大きく異なるため「入園のしおり」と窓口で確認してください。見学から復職までの全体の進め方は保活ガイドにまとめています。',
     introZh: '认可保育园4月入园一般在前一年秋天申请（约10〜12月），结果在1〜2月左右。途中入园只有有空位时才行，申请截止各市/区自己定。进0岁班还是1岁班、能不能出生前申请，准确时间各市/区差别很大，看“入园指南”，也去柜台问。从参观到回公司上班的整体流程，见保活指南。',
-    introEn: "Applications for April entry to licensed nurseries usually open the previous autumn (around October–December), with results around January–February. Mid-year entry depends on vacancies, and deadlines are set by each municipality. Exact timing — including age-0 vs age-1 class and whether you can apply before birth — varies greatly by municipality, so check the enrollment guide and the childcare desk. The full process from tours to returning to work is in the hokatsu guide.",
+    introEn: "Applications for April entry to licensed nurseries usually open the previous autumn (around October–December), with results around January–February. Mid-year entry depends on vacancies, and deadlines are set by each municipality. Exact timing, including age-0 versus age-1 class and applying before birth, varies greatly by municipality, so check the enrollment guide and the childcare desk. The full process from tours to returning to work is in the nursery-hunting (hokatsu) guide.",
     keywordsJa: ['保育園 申込 いつ', '保育園 途中入園 申込', '0歳 1歳 保育園 どちら', '保育園 出生前申込'],
   },  {
     slug: 'postpartum-deadlines',
@@ -318,7 +318,7 @@ export const TOPICS: TopicDef[] = [
     introJa:
       '在日外国人・国際カップルの妊娠から出産後の手続きをまとめました。妊娠届出と外国語版母子健康手帳、妊婦のための支援給付（胎児心拍確認後5万円、出産予定日の8週間前から胎児1人あたり5万円）、出生届14日以内、外国籍の子が60日を超えて日本にいる場合の在留資格取得30日以内、国籍・パスポートの確認まで。金額・期限・必要書類は自治体と入管、大使館・領事館の最新案内で確認してください。',
     introZh: '在日外国人、国际夫妻从怀孕到产后的手续：怀孕申报（妊娠届出）和中文版母子健康手册、孕妇支援给付（确认胎心后5万日元，预产期前8周起每个胎儿5万日元）、出生申报14天内。外国籍宝宝出生后在日本停留超过60天时，要在30天内申请在留资格。国籍和护照怎么确认，也写在这里。金额、期限和材料，以你住的市/区、入管、大使馆领事馆的最新说明为准。',
-    introEn: "Pregnancy and birth procedures for foreign residents and international couples in Japan: pregnancy notification and a foreign-language Maternal and Child Health Handbook, pregnancy support payments (¥50,000 after a heartbeat is confirmed, then ¥50,000 per fetus from 8 weeks before the due date), birth registration within 14 days, and nationality and passport checks. If a foreign-national baby will stay more than 60 days, apply for status of residence within 30 days of birth. Confirm amounts, deadlines and documents with your municipality, immigration, and embassy or consulate.",
+    introEn: "Pregnancy and birth procedures for foreign residents and international couples in Japan: pregnancy notification and a foreign-language Maternal and Child Health Handbook, pregnancy support payments (¥50,000 after a heartbeat is confirmed, then ¥50,000 per fetus from 8 weeks before the due date), birth registration within 14 days including the birth day, and nationality and passport checks. If a foreign-national baby will stay more than 60 days, apply for status of residence within 30 days of birth. Confirm amounts, deadlines and documents with your municipality, immigration, and embassy or consulate.",
     keywordsJa: ['外国人 出産 手続き 日本', '赤ちゃん 在留資格 30日', '外国語版 母子健康手帳', '国際結婚 出生届'],
   },
   {

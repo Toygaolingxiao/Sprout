@@ -196,7 +196,7 @@ export const ARTICLES: Article[] = [
           {
             heading: 'The short version: work in deadline order, not after one month',
             paragraphs: [
-              'Postpartum paperwork in Japan runs on three deadlines often grouped as 14, 15, and 30: birth registration within 14 days including the birth day, and child allowance best applied for within 15 days from the day after birth. If a foreign-national baby will stay in Japan more than 60 days, apply for status of residence within 30 days of birth. Health-insurance enrollment for the baby comes on top of these, so decide who goes to which office with what before discharge.',
+              'Postpartum paperwork in Japan runs on three deadlines often grouped as 14, 15, and 30: birth registration within 14 days including the birth day, and child allowance within 15 days from the day after birth. If a foreign-national baby will stay in Japan more than 60 days, apply for status of residence within 30 days of birth. Health-insurance enrollment for the baby comes on top of these, so decide who goes to which office with what before discharge.',
               'Each deadline counts from a different starting point, which is where mistakes happen: the 14 days include the birth day, the 15 days start the day after, and the 30 days run from the birth day. Put each cutoff in your calendar separately rather than remembering a single one-month window. Amounts and documents vary by municipality and insurer.',
             ],
           },
@@ -1101,13 +1101,13 @@ export const ARTICLES: Article[] = [
       en: {
         title: 'Having a baby in Japan as a foreign resident: registration to baby’s status of residence',
         description:
-          'Pregnancy notification, support payments, 14-day birth registration, and, if a foreign-national baby will stay more than 60 days, status of residence within 30 days.',
+          'Pregnancy notification, support payments, birth registration within 14 days including the birth day, and, if a foreign-national baby will stay more than 60 days, status of residence within 30 days.',
         keywords: ['foreign residents pregnancy Japan procedures', 'baby status of residence Japan 30 days', 'foreign language handbook Japan', 'international couple birth Japan'],
         sections: [
           {
-            heading: 'The whole path: registration during pregnancy, deadlines after birth',
+            heading: 'The whole path: notification during pregnancy, deadlines after birth',
             paragraphs: [
-              'Procedures split into two phases. During pregnancy, file a pregnancy notification with your municipality, receive the Maternal and Child Health Handbook and checkup vouchers, and confirm the pregnancy support payments. After birth, work through birth registration within 14 days and child allowance within 15 days. If a foreign-national baby will stay more than 60 days, apply for status of residence within 30 days of birth.',
+              'Procedures split into two phases. During pregnancy, file a pregnancy notification with your municipality, receive the Maternal and Child Health Handbook and checkup vouchers, and confirm the pregnancy support payments. After birth, work through birth registration within 14 days including the birth day and child allowance within 15 days from the day after birth. If a foreign-national baby will stay more than 60 days, apply for status of residence within 30 days of birth.',
               'Three items need extra confirmation compared with Japanese-national families: the foreign-language handbook, the baby’s status of residence, and the baby’s nationality and passport. Amounts, deadlines, and documents vary by municipality, immigration, and embassy or consulate, so confirm each item during pregnancy and the postpartum steps will already be decided.',
             ],
           },

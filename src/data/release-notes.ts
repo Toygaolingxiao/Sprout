@@ -1,6 +1,17 @@
-export const APP_VERSION = '1.31.20';
+export const APP_VERSION = '1.31.21';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.31.21',
+    date: '2026-12-30',
+    items: [
+      'English copy: counting rules',
+      'handbook name',
+      'and glosses',
+      'Status-of-residence calendar now counts 30 days including the birth day',
+      'Late birth registration described as an administrative fine',
+    ],
+  },
   {
     version: '1.31.20',
     date: '2026-12-30',
