@@ -39,7 +39,7 @@ export const ARTICLES: Article[] = [
         title: '产后14/15/30天期限：出生申报、儿童津贴与宝宝在留资格',
         description:
           '产后手续有法定期限：出生申报含出生日14天内、儿童津贴从出生日第二天起15天内。外国籍宝宝出生后在日本停留超过60天时，要在出生日起30天内申请在留资格。另有健康保险5天和14天。按顺序写清去哪个柜台、带什么、交晚了会怎样。',
-        keywords: ['日本生娃手续', '出生申报14天', '儿童津贴15天', '宝宝在留30天', '児童手当'],
+        keywords: ['日本产后手续', '出生申报14天', '儿童津贴15天', '宝宝在留30天', '児童手当'],
         sections: [
           {
             heading: '先说结论：不是满月再办，而是按期限短的顺序办',
@@ -64,7 +64,7 @@ export const ARTICLES: Article[] = [
           {
             heading: '15天内申请最稳妥：儿童津贴（児童手当），晚交的月份不补发',
             paragraphs: [
-              '儿童津贴要在出生第二天起15天内申请最稳妥，尤其是月末出生、申请滑到次月时，15天内申请才能从申请月起支给；超过15天可能少领一个月，晚交的月份一般不补发——三个期限里，只有这一项拖了就直接少拿钱。金额为：第1、2个孩子3岁前每月15,000日元，3岁到高中生年龄每月10,000日元，第3个起每月30,000日元。公务员向工作单位申请，其他人向住民票所在的市/区役所申请。',
+              '儿童津贴要在出生第二天起15天内申请最稳妥，尤其是月末出生、申请滑到次月时，15天内申请才能从申请月起支给；超过15天可能少领一个月，晚交的月份一般不补发——三个期限里，只有这一项拖了就直接少拿钱。金额为：第1、2个孩子3岁前每月15,000日元，3岁到高中生年龄每月10,000日元，第3个起每月30,000日元。2024年10月起不再看收入，第几个孩子都算；第几个孩子，按有监护和负担生活费关系、到满22岁那个年度末为止的孩子数来算。公务员向工作单位申请，其他人向住民票所在的市/区役所申请。',
               '回父母家分娩（里帰り出産）也要在住民票所在地申请，出发前先确认能不能邮寄、让配偶代办或在线申请，别等回到住的地方再办，免得错过15天。去哪个柜台、要什么材料，各市/区不一样，怀孕时就可以先问清自己该走哪条申请渠道。',
             ],
           },
@@ -142,7 +142,7 @@ export const ARTICLES: Article[] = [
           {
             heading: '15日以内：児童手当',
             paragraphs: [
-              '児童手当は出生翌日から15日以内に申請します。特に月末の出生で申請が翌月になる場合、15日以内に申請すれば申請月分から支給されますが、過ぎると1か月分少なくなり、原則として後から請求できません。金額は第1子・第2子が3歳未満で月15,000円、3歳から高校生年代で月10,000円、第3子以降は月30,000円です。公務員は勤務先、それ以外は住民票のある市区町村へ申請します。',
+              '児童手当は出生翌日から15日以内に申請します。特に月末の出生で申請が翌月になる場合、15日以内に申請すれば申請月分から支給されますが、過ぎると1か月分少なくなり、原則として後から請求できません。金額は第1子・第2子が3歳未満で月15,000円、3歳から高校生年代で月10,000円、第3子以降は月30,000円です。2024年10月から所得制限はなく、何人目の子でも対象です。何人目かは、監護相当・生計費の負担関係がある22歳年度末までの子の数で数えます。公務員は勤務先、それ以外は住民票のある市区町村へ申請します。',
               '里帰り出産の場合も、申請先は住民票のある市区町村です。戻ってから申請すると15日を過ぎてしまうことがあるため、里帰り先からでも手続きできるよう事前に確認しておきましょう。',
             ],
           },
@@ -211,7 +211,7 @@ export const ARTICLES: Article[] = [
           {
             heading: 'Apply within 15 days to be safe: child allowance',
             paragraphs: [
-              'Apply for the child allowance within 15 days from the day after birth. In particular, for a birth near month-end where filing slips into the next month, filing within 15 days keeps payment starting from the filing month; filing later can mean one month less, with no retroactive payment in principle. Amounts are ¥15,000 per month for the first and second child under age 3, ¥10,000 from age 3 through high-school age, and ¥30,000 for the third child onward. Public servants apply through their employer; others apply to the municipality of their registered address.',
+              'Apply for the child allowance within 15 days from the day after birth. In particular, for a birth near month-end where filing slips into the next month, filing within 15 days keeps payment starting from the filing month; filing later can mean one month less, with no retroactive payment in principle. Amounts are ¥15,000 per month for the first and second child under age 3, ¥10,000 from age 3 through high-school age, and ¥30,000 for the third child onward. Since October 2024 there is no income limit, for any child. The count includes children through the fiscal year they turn 22 whom you care for or support. Public servants apply through their employer; others apply to the municipality of their registered address.',
               'Even if you give birth near your parents (satogaeri shussan), the application goes to your registered-address municipality. Before you leave, confirm whether you can file by post, through your spouse, or online, so waiting until you return does not push you past the 15 days.',
             ],
           },
@@ -314,7 +314,7 @@ export const ARTICLES: Article[] = [
             heading: '这段时间别漏：孕妇支援补助5万加5万',
             paragraphs: [
               '申报时通常会一起说明孕妇支援给付（妊婦のための支援給付）：第一次5万日元在确认胎心后申请认定，期限是胎心确认日起2年内；第二次按胎儿数每个5万日元，预产期前8周起可申报胎儿数，期限是预产期前8周之日起2年内（提前分娩等情形起算不同，向市/区役所确认），单胎一共10万日元。向住民票所在的市/区役所申请，申报面谈时常会一起说怎么申请。',
-              '这笔钱和分娩时的出産育児一時金（原则上50万日元）是两笔，别混。申请期限和要什么材料，申报当天记下来，生完就不用再回头查。',
+              '这笔钱和分娩时的生育育儿一次性补助（出産育児一時金，原则上50万日元）是两笔，别混。申请期限和要什么材料，申报当天记下来，生完就不用再回头查。',
             ],
           },
           {
@@ -440,23 +440,24 @@ export const ARTICLES: Article[] = [
     relatedTopics: ['childbirth-cost', 'procedures-money', 'painless-delivery'],
     locales: {
       zh: {
-        title: '日本生孩子费用：50万补助够不够？回国生娃与无痛另外加多少钱',
+        title: '日本分娩费用：50万补助够不够？回国分娩与无痛另外加多少钱',
         description:
-          '生孩子的一次性补助一般50万日元，平均分娩费用约52万、含单间约59万，平均自付约9万。回国生娃48.8万、孕妇支援补助和无痛分娩另外加的钱，一并算清。',
-        keywords: ['日本生孩子费用', '出産育児一時金50万', '回国生娃补助', '无痛分娩费用日本', '孕妇支援补助'],
+          '生育育儿一次性补助一般50万日元，平均分娩费用约52万、含单间约59万，平均自付约9万。回国分娩48.8万、孕妇支援补助和无痛分娩另外加的钱，一并算清。',
+        keywords: ['日本生孩子费用', '出産育児一時金50万', '回国分娩补助', '无痛分娩费用日本', '孕妇支援补助'],
         sections: [
           {
             heading: '结论：平均不够，先留出约9万日元差额',
             paragraphs: [
-              '生孩子的一次性补助（出産育児一時金）一般是50万日元。厚生劳动省2024年度统计：平均分娩费用约52万日元，加上单间差额等，一共要负担约59万日元。也就是说平均下来，补助之外还要自付约9万日元，而且地区和医院差别很大。',
-              '这组数字是全国平均，不是你的报价。选医院时先问大概要多少钱、单间费多少，把「平均约9万」当预算下限，再换成医院给你的估算，出院时才不会被差额打个措手不及。',
+              '生育育儿一次性补助（出産育児一時金）一般是50万日元。厚生劳动省2024年度统计：平均分娩费用约52万日元，加上单间差额等，一共要负担约59万日元。也就是说平均下来，补助之外还要自付约9万日元，而且地区和医院差别很大。',
+              '这组数字是全国平均，不是你的报价。选医院时先问大概要多少钱、单间费多少，把「平均约9万」当预算下限，再换成医院给你的估算。',
             ],
           },
           {
             heading: '50万怎么算：85天以上、双胎按胎儿数、什么时候是48.8万',
             paragraphs: [
               '这笔补助给的是怀孕4个月（85天）以上的分娩，双胞胎按胎儿数给。没加入产科医疗补偿制度的医院分娩，或者怀孕22周未满分娩，补助是48.8万日元，不是50万。选医院时问清它加没加入这个制度。',
-              '付法主要是直接支付：补助直接付给准备生产的医院，出院时主要只付差额。用哪种付法由医院定，不是自己随便选；不用直接支付时，也可以先全额付清再向你加入的健康保险申请（另有受取代理制度）。预约金、预付金怎么安排也一并问清。',
+              '付款方式主要是直接支付：补助直接付给准备生产的医院，出院时主要只付差额。用哪种付款方式由医院定，不是自己随便选；不用直接支付时，也可以先全额付清再向你加入的健康保险申请（另有受取代理制度）。预约金、预付金怎么安排也一并问清。',
+              '2026年6月5日公布的改正法将把这笔补助改成分娩费加出产时一次性补助。2026年12月24日医疗保险部会整理：计划2028年2月开始，医院等医疗机构基本单价55万日元，助产所53万日元，出产时一次性补助以2万日元为底、最高10万日元。金额还要等告示和政令。现在分娩，先按现行的原则上50万日元算。',
             ],
             bullets: [
               '谁能领：怀孕85天以上的分娩，双胎按胎儿数',
@@ -472,10 +473,10 @@ export const ARTICLES: Article[] = [
             ],
           },
           {
-            heading: '回国生娃也能领：海外48.8万，先付清再申请',
+            heading: '回国分娩也能领：海外48.8万，先付清再申请',
             paragraphs: [
               '生的时候还保留日本公共医疗保险资格（含被扶养者；退职后6个月内生另有资格丧失后给付，要满足在职满1年等条件）的话，在海外生也能向你加入的健康保险申请。海外的医院不在产科医疗补偿制度范围内，金额是48.8万日元；不能用直接支付，要先全额付清再申请。',
-              '期限是生完第二天起2年内，材料包括海外医院的证明、能确认出境的文件、外语文件的日文翻译（要有译者签名等）。打算回国生娃的，出发前先向你加入的健康保险问清材料清单，免得回日本后补材料来回折腾。',
+              '期限是生完第二天起2年内，材料包括海外医院的证明、能确认出境的文件、外语文件的日文翻译（要有译者签名等）。打算回国分娩的，出发前先向你加入的健康保险问清材料清单。',
             ],
             bullets: [
               '前提：生的时候还保留日本医保资格（含被扶养者；退职后6个月内另有给付）',
@@ -487,7 +488,7 @@ export const ARTICLES: Article[] = [
             heading: '另外两笔：孕妇支援补助和无痛分娩另外加的钱',
             paragraphs: [
               '孕妇支援补助（妊婦支援給付金）是另一笔钱：第一次5万日元、第二次按胎儿数每个5万日元（预产期前8周起可申报），单胎一共10万日元，和50万分开算。做总预算时把这10万算进来，但只算一次，别和分娩差额重复抵扣。',
-              '无痛分娩的硬膜外麻醉费一般是自费、另外加的，大概10～15万日元，只是行情参考、没有官方出处。东京都另有最高10万日元补助，但条件较严：要在东京都公布的対象医療機関分娩、在都内市/区做妊娠届出并持续住民登録至申请日、2025年10月1日以后分娩，且申请期限是生完第二天起1年内，算预算前先确认自己是否符合。做不做、什么时段做、收多少钱，看医院差别很大，预约前问清，把这笔另外加的钱写进预算。',
+              '无痛分娩的硬膜外麻醉费一般是自费、另外加的，大概10～15万日元，只是行情参考、没有官方出处。东京都另有最高10万日元补助，但条件较严：要在东京都公布的对象医疗机构分娩、在都内市/区做怀孕申报（妊娠届出）并一直保持都内住民登记到申请日、2025年10月1日以后分娩，且申请期限是生完第二天起1年内，算预算前先确认自己是否符合。做不做、什么时段做、收多少钱，看医院差别很大，预约前问清，把这笔另外加的钱写进预算。',
             ],
           },
           {
@@ -518,6 +519,7 @@ export const ARTICLES: Article[] = [
             paragraphs: [
               '対象は妊娠4か月（85日）以上の出産で、双胎の場合は胎児数分が支給されます。産科医療補償制度に未加入の施設での出産、または妊娠22週未満の出産は48.8万円です。施設が制度に加入しているかどうかで金額が変わるため、予約時に確認しましょう。',
               '支払いは直接支払制度が中心で、一時金が産院へ直接払われ、退院時は差額の支払いが主になります。直接支払制度を採用するかどうかは施設で決まりますが、直接支払を使わず全額支払ってから保険者へ申請することもできます（受取代理制度もあります）。予約金や前払金の扱いもあわせて確認してください。',
+              '2026年6月5日公布の改正法で、一時金は分娩費と出産時一時金に置き換わる予定です。2026年12月24日の医療保険部会で、開始は2028年2月、医療機関の基本単価55万円、助産所53万円、出産時一時金は2万円を基本に最大10万円とする議論の整理が了承されています。金額は告示と政令で決まります。いま出産する場合は、現行の原則50万円で考えてください。',
             ],
             bullets: ['対象：妊娠85日以上の出産、双胎は胎児数分', '原則50万円。未加入施設、または妊娠22週未満の出産は48.8万円', '直接支払では退院時に差額を支払う'],
           },
@@ -570,6 +572,7 @@ export const ARTICLES: Article[] = [
             paragraphs: [
               'The grant covers births at four months (85 days) of pregnancy or later, and twins are paid per baby. If the facility is not in the obstetric compensation scheme, or the birth is before 22 weeks, the amount is ¥488,000 instead of ¥500,000, so confirm your facility’s enrollment when booking.',
               'Payment is mainly by direct payment: the grant goes straight to the hospital and you mainly pay the difference at discharge. Whether a facility offers direct payment is up to the facility, but you can also pay in full yourself and claim from your insurer afterward (a proxy-receipt arrangement also exists), so also confirm booking deposits and prepayments.',
+              'Under the amendment promulgated on June 5, 2026, the lump sum is to be replaced by a delivery fee plus a cash payment. On 24 December 2026 the Medical Insurance Subcommittee approved a plan to start in February 2028, with a hospital base rate of ¥550,000, ¥530,000 at midwifery homes, and a cash payment of ¥20,000 rising to at most ¥100,000. The amounts still need a notice and a cabinet order. For a birth now, plan on the current ¥500,000.',
             ],
             bullets: ['Covers births at 85 days or later; twins paid per baby', '¥500,000 in principle; ¥488,000 if the facility is not enrolled, or the birth is before 22 weeks', 'Direct payment: you pay the difference at discharge'],
           },
@@ -785,13 +788,13 @@ export const ARTICLES: Article[] = [
       zh: {
         title: '日本住院包三袋分装：阵痛包、住院包、出院包清单，还有别急着买的',
         description:
-          '日本准备生产的医院（産院）习惯把入院包分三袋：阵痛时马上用的、住院期间用的、退院用的。怀孕8个月（28～31周）左右备好，先对照医院给的清单再买，免得产褥用品买重复。',
-        keywords: ['日本入院包', '待产包清单', '阵痛包', '入院バッグ', '日本生娃准备'],
+          '日本准备生产的医院（産院）习惯把入院包分三袋：阵痛时马上用的、住院期间用的、出院用的。怀孕8个月（28～31周）左右备好，先对照医院给的清单再买，免得产褥用品买重复。',
+        keywords: ['日本入院包', '待产包清单', '阵痛包', '入院バッグ', '日本待产准备'],
         sections: [
           {
             heading: '为什么分三袋：阵痛时不用翻箱子',
             paragraphs: [
-              '国内待产包常是一大箱，日本医院更习惯分三袋：阵痛时马上用的、住院期间用的、退院用的。分开装的好处是阵痛时不用翻箱子，家人也能按袋拿；退院袋甚至可以之后再送来，不用一开始就全带去。',
+              '国内待产包常是一大箱，日本医院更习惯分三袋：阵痛时马上用的、住院期间用的、出院用的。分开装的好处是阵痛时不用翻箱子，家人也能按袋拿；出院袋甚至可以之后再送来，不用一开始就全带去。',
               '争取怀孕8个月（28～31周）左右备好。先对照医院给的清单再买——很多产褥用品医院会给，买重复最浪费。清单看医院，医院的清单优先于任何通用清单，包括本文。',
             ],
           },
@@ -826,7 +829,7 @@ export const ARTICLES: Article[] = [
             heading: '③ 出院包：宝宝和自己回家的行头',
             paragraphs: [
               '出院包放宝宝的内衣、婴儿服、包被、回家用的尿布和湿巾，还有你自己出院穿的衣服。这一袋可以让家人之后送来，不用和阵痛包一起拎去医院。',
-              '宝宝衣服按预产期的季节选，包被厚薄也一样。自己的退院衣服选宽松、好穿脱的，产后身材和伤口情况都和孕前不一样。',
+              '宝宝衣服按预产期的季节选，包被厚薄也一样。自己的出院衣服选宽松、好穿脱的，产后身材和伤口情况都和孕前不一样。',
             ],
           },
           {
@@ -1014,14 +1017,14 @@ export const ARTICLES: Article[] = [
             heading: '孕妇支援补助5万加5万：第二次预产期前8周起',
             paragraphs: [
               '孕妇支援给付（妊婦のための支援給付）第一次5万日元在确认胎心后申请认定，期限是胎心确认日起2年内；第二次按胎儿数每个5万日元，预产期前8周起可申报胎儿数，期限是预产期前8周之日起2年内（提前分娩等情形起算不同，向市/区役所确认），单胎一共10万日元。向住民票所在的市/区役所申请，申报面谈时常会一起说明。',
-              '生孩子的一次性补助一般50万日元，是另一笔；如果打算回国生娃、且生的时候还保留日本医保资格（含被扶养者；退职后6个月内生另有资格丧失后给付），海外生是48.8万日元、先全额付清再申请、期限是生完第二天起2年内、材料要有日文翻译，出发前向你加入的健康保险问清。',
+              '生育育儿一次性补助一般50万日元，是另一笔；如果打算回国分娩、且生的时候还保留日本医保资格（含被扶养者；退职后6个月内生另有资格丧失后给付），海外生是48.8万日元、先全额付清再申请、期限是生完第二天起2年内、材料要有日文翻译，出发前向你加入的健康保险问清。',
             ],
           },
           {
             heading: '生完14天和15天：出生申报与儿童津贴',
             paragraphs: [
               '出生申报含出生日一共14天内办：父母一方是日本籍时，交到本籍地、申报人住的地方、出生地任意一处的市/区役所柜台；父母都是外国籍时，交住所地或出生地的市/区役所。带医院的出生证明书和母子健康手册，名字读音一起报，没有正当理由而交晚了，可能会被处以5万日元以下的过料（非刑事处罚）。逾期后申报仍会被受理。',
-              '儿童津贴出生第二天起15天内申请最稳妥，尤其是月末出生时，超过15天可能少领一个月，晚交的月份一般不补发；金额是第1、2个孩子3岁前每月15,000日元，3岁到高中生年龄每月10,000日元，第3个起每月30,000日元。公务员向工作单位申请，其他人向住民票所在的市/区役所申请。宝宝健康保险也别漏：协会健保、健康保险组合的被扶养者申报一般出生后5天内，国民健康保险一般14天内申报。',
+              '儿童津贴出生第二天起15天内申请最稳妥，尤其是月末出生时，超过15天可能少领一个月，晚交的月份一般不补发；金额是第1、2个孩子3岁前每月15,000日元，3岁到高中生年龄每月10,000日元，第3个起每月30,000日元。2024年10月起不再看收入，第几个孩子都算；第几个孩子，按有监护和负担生活费关系、到满22岁那个年度末为止的孩子数来算。公务员向工作单位申请，其他人向住民票所在的市/区役所申请。宝宝健康保险也别漏：协会健保、健康保险组合的被扶养者申报一般出生后5天内，国民健康保险一般14天内申报。',
             ],
           },
           {
@@ -1077,7 +1080,7 @@ export const ARTICLES: Article[] = [
             heading: '出産後14日と15日：出生届と児童手当',
             paragraphs: [
               '出生届は出生日を含めて14日以内に提出します。両親のいずれかが日本国籍の場合は本籍地・届出人の所在地・出生地のいずれかの市区町村へ、両親とも外国籍の場合は住所地または出生地の市区町村へ提出してください。出生証明書と母子健康手帳を持参し、名前のフリガナも届け出ます。正当な理由なく遅れると、5万円以下の過料の対象になる場合があります。期限を過ぎても届出は受理されます。',
-              '児童手当は出生翌日から15日以内に申請します。特に月末の出生では、15日を過ぎると1か月分少なくなり原則として後から請求できません。金額は第1子・第2子が3歳未満で月15,000円、3歳から高校生年代で月10,000円、第3子以降は月30,000円です。公務員は勤務先、それ以外は住民票のある市区町村へ申請します。赤ちゃんの健康保険も忘れずに、協会けんぽ・健康保険組合の被扶養者届は出生から5日以内が原則、国民健康保険は原則14日以内の届出です。',
+              '児童手当は出生翌日から15日以内に申請します。特に月末の出生では、15日を過ぎると1か月分少なくなり原則として後から請求できません。金額は第1子・第2子が3歳未満で月15,000円、3歳から高校生年代で月10,000円、第3子以降は月30,000円です。2024年10月から所得制限はなく、何人目の子でも対象です。何人目かは、監護相当・生計費の負担関係がある22歳年度末までの子の数で数えます。公務員は勤務先、それ以外は住民票のある市区町村へ申請します。赤ちゃんの健康保険も忘れずに、協会けんぽ・健康保険組合の被扶養者届は出生から5日以内が原則、国民健康保険は原則14日以内の届出です。',
             ],
           },
           {
@@ -1129,7 +1132,7 @@ export const ARTICLES: Article[] = [
             heading: 'After birth, 14 and 15 days: registration and child allowance',
             paragraphs: [
               'File birth registration within 14 days including the birth day: at the municipality of domicile, filer’s location, or birthplace if one parent is a Japanese national, or at the municipality of your address or of the birthplace if both parents are foreign nationals. Bring the hospital birth certificate and handbook, registering the name reading as well. Filing late without a valid reason can lead to a non-criminal penalty of up to ¥50,000. A late filing is still accepted.',
-              'Apply for child allowance within 15 days from the day after birth; for a birth near month-end, filing later can mean one month less with no back-payment in principle. Amounts are ¥15,000 monthly for the first and second child under 3, ¥10,000 from age 3 through high-school age, and ¥30,000 for the third child onward. Public servants apply through their employer; others apply to the municipality of their registered address. Do not miss baby health insurance either: dependent filing within 5 days in principle for Kyokai Kenpo and health-insurance societies, enrollment within 14 days in principle for National Health Insurance.',
+              'Apply for child allowance within 15 days from the day after birth; for a birth near month-end, filing later can mean one month less with no back-payment in principle. Amounts are ¥15,000 monthly for the first and second child under 3, ¥10,000 from age 3 through high-school age, and ¥30,000 for the third child onward. Since October 2024 there is no income limit, for any child. The count includes children through the fiscal year they turn 22 whom you care for or support. Public servants apply through their employer; others apply to the municipality of their registered address. Do not miss baby health insurance either: dependent filing within 5 days in principle for Kyokai Kenpo and health-insurance societies, enrollment within 14 days in principle for National Health Insurance.',
             ],
           },
           {
@@ -1391,7 +1394,7 @@ export const ARTICLES: Article[] = [
             heading: '预约、要带的东西，还有常去的儿科',
             paragraphs: [
               '带上你住的市/区寄来的接种券、预诊票（予診票）和母子健康手册。费用和怎么预约，向你住的市/区和医院问清。',
-              '平时看病的儿科，选离家方便、疫苗和宝宝体检好预约的。确认诊疗时间、能不能网上预约；夜里和休息日的#8000（儿童急救电话咨询）和市/区的急救指引也先共享好，更安心。',
+              '平时看病的儿科，选离家方便、疫苗和宝宝体检好预约的。确认诊疗时间、能不能网上预约；夜里和休息日的#8000（儿童医疗电话咨询）和市/区的急救指引也先共享好，更安心。',
             ],
           },
           {
@@ -1442,7 +1445,7 @@ export const ARTICLES: Article[] = [
             heading: 'Booking, what to bring, and a regular pediatrician',
             paragraphs: [
               'Bring the vouchers and pre-vaccination forms from your municipality and the Maternal and Child Health Handbook. Check fees and booking with the municipality and clinic.',
-              'For regular care, shortlist a pediatrician who is easy to reach and easy to book for vaccinations and infant checkups. Check hours and online booking, and share the night/holiday #8000 children\u2019s emergency phone consultation and municipal emergency guidance in advance.',
+              'For regular care, shortlist a pediatrician who is easy to reach and easy to book for vaccinations and infant checkups. Check hours and online booking, and share the night/holiday #8000 children\u2019s medical phone consultation and municipal emergency guidance in advance.',
             ],
           },
           {

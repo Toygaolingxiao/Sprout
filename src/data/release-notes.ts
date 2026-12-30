@@ -1,6 +1,16 @@
-export const APP_VERSION = '1.31.23';
+export const APP_VERSION = '1.31.24';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.31.24',
+    date: '2026-12-30',
+    items: [
+      '中文补助名称统一为生育育儿一次性补助',
+      '回国分娩与回老家分娩用语改顺',
+      '儿童津贴补上无收入限制与计数规则',
+      '分娩费用文章补上2026-12-24部会整理',
+    ],
+  },
   {
     version: '1.31.23',
     date: '2026-12-30',

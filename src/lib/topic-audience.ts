@@ -75,7 +75,7 @@ export const TOPIC_AUDIENCE: Record<TopicSlug, Record<Locale, [string, string, s
   },
   'satogaeri-delivery': {
     ja: ['里帰り出産を考えていて予約時期を知りたい', '紹介状と受診票の償還払いの扱いを確認したい', '里帰りしない場合の産後サポートも比較したい'],
-    zh: ['考虑回老家生娃，想知道什么时候预约', '想确认介绍信和产检补助券（受診票）先付后报销怎么处理', '也想比较不回老家时产后能得到什么支持'],
+    zh: ['考虑回老家分娩，想知道什么时候预约', '想确认介绍信和产检补助券（受診票）先付后报销怎么处理', '也想比较不回老家时产后能得到什么支持'],
     en: ['You are considering satogaeri (giving birth near your parents) and want booking timing', 'You want referral-letter and voucher-reimbursement rules', 'You also want to compare support if you do not return home'],
   },
   'foreign-residents-japan': {

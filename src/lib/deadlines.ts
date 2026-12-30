@@ -40,7 +40,7 @@ export const DEADLINES: readonly DeadlineDef[] = [
     },
     basis: {
       ja: '定期接種の対象は妊娠28週0日から36週6日まで。36週6日を過ぎると接種できません。',
-      zh: '定期接种对象为妊娠28周0天至36周6天，超过36周6天便不能接种。',
+      zh: '定期接种对象是怀孕28周0天到36周6天，过了36周6天就不能打。',
       en: 'Routine vaccination covers 28w0d to 36w6d of pregnancy; after 36w6d it is no longer available.',
     },
   },
@@ -57,7 +57,7 @@ export const DEADLINES: readonly DeadlineDef[] = [
     },
     basis: {
       ja: '健康保険の被扶養者（異動）届は、協会けんぽも健康保険組合も原則、出生から5日以内。国民健康保険の加入届は14日以内です。早い方の日付で登録しています。',
-      zh: '健康保险的被扶养者（异动）申报，协会健保和健康保险组合原则上都是出生后5天内；国民健康保险的加入申报为14天内。此处按较早的日期登记。',
+      zh: '健康保险的被扶养者（异动）申报，协会健保和健康保险组合原则上都是出生后5天内；国民健康保险的加入申报是14天内。这里按较早的日期登记。',
       en: 'The health-insurance dependent filing is due within 5 days of birth for both Kyokai Kenpo and health-insurance societies; National Health Insurance allows 14 days. This uses the earlier date.',
     },
   },
@@ -73,7 +73,7 @@ export const DEADLINES: readonly DeadlineDef[] = [
     },
     basis: {
       ja: '出生届は出生日を含めて14日以内が期限で、正当な理由なく遅れると、5万円以下の過料の対象になる場合があります。期限を過ぎても届出は受理されます。',
-      zh: '出生申报的期限为含出生日在内14天内。没有正当理由而逾期，可能被处以5万日元以下的过料（非刑事处罚）。逾期后申报仍会被受理。',
+      zh: '出生申报要在含出生日一共14天内办。没有正当理由而交晚了，可能会被处以5万日元以下的过料（非刑事处罚）。逾期后申报仍会被受理。',
       en: 'The birth registration must be filed within 14 days including the day of birth; filing late without a valid reason can lead to a non-criminal penalty of up to ¥50,000. A late filing is still accepted.',
     },
   },
@@ -89,7 +89,7 @@ export const DEADLINES: readonly DeadlineDef[] = [
     },
     basis: {
       ja: '児童手当は出生翌日から15日以内の申請が原則です（月末出生には特例があります）。遅れた月の分は原則受け取れません。',
-      zh: '儿童津贴原则上须在出生次日起15天内申请（月末出生有特例）。逾期月份的津贴原则上无法领取。',
+      zh: '儿童津贴一般要在出生第二天起15天内申请（月末出生有特例）。晚交的月份一般不补发。',
       en: 'Apply within 15 days from the day after birth (a month-end exception exists). Months claimed late are generally not paid.',
     },
   },
@@ -105,7 +105,7 @@ export const DEADLINES: readonly DeadlineDef[] = [
     },
     basis: {
       ja: '外国籍の子が出生後60日を超えて日本に滞在する場合は、出生日を含めて30日以内に在留資格取得許可申請が必要です。該当しない家庭は対象外です。',
-      zh: '外国籍宝宝出生后在日本停留超过60天时，须在含出生日在内的30天内申请在留资格取得许可。不适用的家庭无需此项。',
+      zh: '外国籍宝宝出生后在日本停留超过60天时，要在含出生日在内的30天内申请在留资格取得许可。不适用的家庭不用办这项。',
       en: 'A foreign-national child staying in Japan beyond 60 days after birth needs the status-of-residence application within 30 days including the birth day. Not applicable to other families.',
     },
   },
@@ -121,7 +121,7 @@ export const DEADLINES: readonly DeadlineDef[] = [
     },
     basis: {
       ja: 'ロタウイルスワクチンの初回は生後14週6日まで。過ぎると接種できないため最優先で予約してください。',
-      zh: '轮状病毒疫苗首次接种须在不晚于出生后14周6天（含当日）完成，逾期便不能接种，请优先预约。',
+      zh: '轮状病毒第一剂最晚要在出生后14周6天（含当天）打完，过期就不能补种，要优先预约。',
       en: 'The first rotavirus dose must be given by 14 weeks 6 days of age; after that it cannot be given at all.',
     },
   },
@@ -137,7 +137,7 @@ export const DEADLINES: readonly DeadlineDef[] = [
     },
     basis: {
       ja: '2回目は出産予定日の8週間前から申請でき、申請期限は出産予定日の8週間前の日から2年以内です。',
-      zh: '第二次可在预产期前8周起申请，申请期限为预产期前8周之日起2年内。',
+      zh: '第二次可以从预产期前8周起申请，期限是预产期前8周之日起2年内。',
       en: 'The second payment can be claimed from 8 weeks before the due date, within 2 years of that start date.',
     },
   },
@@ -148,12 +148,12 @@ export const DEADLINES: readonly DeadlineDef[] = [
     reminderLeadDays: [30, 7],
     label: {
       ja: '出産育児一時金の差額申請期限（該当する場合のみ）',
-      zh: '生育育儿一次性补助金差额申请期限（仅限符合条件者）',
-      en: 'Childbirth lump-sum difference claim deadline (only if applicable)',
+      zh: '生育育儿一次性补助（出産育児一時金）差额申请期限（仅限符合条件者）',
+      en: 'Childbirth and childcare lump-sum difference claim deadline (only if applicable)',
     },
     basis: {
       ja: '出産費用が一時金より少なかった場合だけ差額を請求できます。期限は出産日の翌日から2年以内です。',
-      zh: '仅当分娩费用低于一次性补助金时才可申请差额，期限为分娩次日起2年内。',
+      zh: '只有分娩费用低于生育育儿一次性补助时，才能申请差额，期限是生完第二天起2年内。',
       en: 'Only claimable if birth costs were below the lump sum. The deadline is 2 years from the day after birth.',
     },
   },

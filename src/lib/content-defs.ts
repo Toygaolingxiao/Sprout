@@ -75,7 +75,7 @@ export const MONTHS: MonthDef[] = [
     weeksZh: '24〜27周',
     weeksEn: 'Weeks 24–27',
     introJa: '妊娠糖尿病スクリーニング（24〜28週頃）の時期。新生児用品は少量ずつ、出産育児一時金などの制度確認も。',
-    introZh: '要做妊娠糖尿病筛查（约24〜28周）。新生儿用品少量先备，也确认生孩子的一次性补助等制度。',
+    introZh: '要做妊娠糖尿病筛查（约24〜28周）。新生儿用品少量先备，也确认生育育儿一次性补助（出産育児一時金）等制度。',
     introEn: "Gestational diabetes screening time (around weeks 24–28). Buy newborn items in small amounts and confirm benefits like the childbirth and childcare lump-sum allowance.",
   },
   {
@@ -201,7 +201,7 @@ export const TOPICS: TopicDef[] = [
     labelJa: '妊娠・出産の手続きとお金｜期限と金額を時系列で',
     introJa:
       '母子健康手帳、出生届（出生日を含めて14日以内）、児童手当（出生日の翌日から15日以内）、出産育児一時金など、妊活から育児までの手続きと給付金を時系列でまとめました。金額・期限は自治体により異なる場合があります。',
-    introZh: '母子健康手册、出生申报（含出生日14天内）、儿童津贴（児童手当，从出生日第二天起15天内）、出産育児一時金等，从备孕到育儿的手续和补助，按时间顺序整理好了。金额和期限各市/区可能不一样。',
+    introZh: '母子健康手册、出生申报（含出生日14天内）、儿童津贴（児童手当，从出生日第二天起15天内）、生育育儿一次性补助（出産育児一時金）等，从备孕到育儿的手续和补助，按时间顺序整理好了。金额和期限各市/区可能不一样。',
     introEn: "Paperwork and benefits from trying to conceive through childcare in timeline order: the Maternal and Child Health Handbook, birth registration (14 days including the birth day), child allowance (15 days from the day after birth), and the childbirth and childcare lump-sum allowance. Amounts and deadlines vary by municipality.",
     keywordsJa: ['出生届 14日', '児童手当 15日以内', '出産育児一時金', '妊婦支援給付金'],
   },
@@ -273,7 +273,7 @@ export const TOPICS: TopicDef[] = [
     labelJa: '出産費用はいくら？一時金50万円と自己負担',
     introJa:
       '出産費用の平均は約52万円、室料差額等を含む合計負担額は約59万円（厚生労働省集計・2024年度）で、出産育児一時金は原則50万円です。妊婦のための支援給付（胎児心拍確認後5万円、出産予定日の8週間前から胎児1人あたり5万円）や高額療養費制度、医療費控除まで、お金の項目を時系列でまとめました。2026年6月5日公布の改正法で、一時金は分娩費と出産時一時金に置き換わる予定です。2026年12月24日の医療保険部会で、開始は2028年2月、医療機関の基本単価55万円、助産所53万円、出産時一時金は2万円を基本に最大10万円とする議論の整理が了承されています。金額は告示と政令で決まります。いま出産する場合は、現行の原則50万円で考えてください。',
-    introZh: '分娩费用平均约52万日元，加上单间差额等一共约59万日元（厚生劳动省2024年度统计），出産育児一時金原则上是50万日元。孕妇支援给付（确认胎心后5万日元，预产期前8周起每个胎儿5万日元）、高额疗养费制度、医疗费扣除，按时间顺序整理好了。2026年6月5日公布的改正法将把这笔补助改成分娩费加出产时一次性补助。2026年12月24日医疗保险部会整理：计划2028年2月开始，医院等医疗机构基本单价55万日元，助产所53万日元，出产时一次性补助以2万日元为底、最高10万日元。金额还要等告示和政令。现在分娩，先按现行的原则上50万日元算。',
+    introZh: '分娩费用平均约52万日元，加上单间差额等一共约59万日元（厚生劳动省2024年度统计），生育育儿一次性补助（出産育児一時金）原则上是50万日元。孕妇支援给付（确认胎心后5万日元，预产期前8周起每个胎儿5万日元）、高额疗养费制度、医疗费扣除，按时间顺序整理好了。2026年6月5日公布的改正法将把这笔补助改成分娩费加出产时一次性补助。2026年12月24日医疗保险部会整理：计划2028年2月开始，医院等医疗机构基本单价55万日元，助产所53万日元，出产时一次性补助以2万日元为底、最高10万日元。金额还要等告示和政令。现在分娩，先按现行的原则上50万日元算。',
     introEn: "Average childbirth cost is about ¥520,000, and about ¥590,000 including room charges (MHLW FY2024 figures), against a childbirth and childcare lump-sum allowance of ¥500,000 in principle. Money items in timeline order, from the pregnancy support payments (¥50,000 after a heartbeat is confirmed, then ¥50,000 per fetus from 8 weeks before the due date) to the high-cost medical expense system and medical expense deduction. Under the amendment promulgated on June 5, 2026, the lump sum is to become a delivery fee plus a cash payment. On 24 December 2026 the Medical Insurance Subcommittee approved a plan to start in February 2028, with a hospital base rate of ¥550,000, ¥530,000 at midwifery homes, and a cash payment of ¥20,000 rising to at most ¥100,000. The amounts still need a notice and a cabinet order. For a birth now, plan on the current ¥500,000.",
     keywordsJa: ['出産費用 平均', '出産育児一時金 50万円', '出産費用 自己負担', '妊婦支援給付金 5万円'],
   },
@@ -308,7 +308,7 @@ export const TOPICS: TopicDef[] = [
     labelJa: '里帰り出産スケジュール（予約・紹介状・受診票）',
     introJa:
       '里帰り出産は分娩予約が妊娠8〜12週頃から始まる施設もあり、里帰り先の初診は妊娠32〜34週頃までが目安の施設が多いです（施設の運用の目安で、全国共通の決まりではありません）。紹介状と母子健康手帳、妊婦健診受診票の償還払いの扱い、児童手当など住民地での申請、里帰りしない場合の産後サポートまでを時系列でまとめました。施設・自治体により異なるため事前確認が前提です。',
-    introZh: '回老家生娃（里帰り）：有些医院怀孕8～12周就开始接分娩预约，老家那边的医院第一次看诊，很多要求在怀孕32～34周前。介绍信、母子健康手册、产检补助券先付后报销怎么处理、儿童津贴等在住民票所在地怎么申请、不回老家时产后能得到什么支持，都按时间顺序整理好了。医院和市/区各不一样，提前问清。',
+    introZh: '回老家分娩（里帰り出産）：有些医院怀孕8～12周就开始接分娩预约，老家那边的医院第一次看诊，很多要求在怀孕32～34周前。介绍信、母子健康手册、产检补助券先付后报销怎么处理、儿童津贴等在住民票所在地怎么申请、不回老家时产后能得到什么支持，都按时间顺序整理好了。医院和市/区各不一样，提前问清。',
     introEn: "Satogaeri (returning to family for birth): some facilities take delivery bookings from weeks 8-12, and the first visit at the satogaeri hospital is often by weeks 32-34. Referral letters, the handbook, voucher reimbursement, applying for child allowance at your registered address, and support if you do not return home — in timeline order. Rules vary by facility and municipality, so confirm in advance.",
     keywordsJa: ['里帰り出産 いつから', '里帰り出産 予約', '里帰り 紹介状', '妊婦健診 受診票 償還払い'],
   },

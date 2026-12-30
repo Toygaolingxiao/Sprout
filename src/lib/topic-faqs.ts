@@ -36,9 +36,9 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
         en: 'By when do I apply for child allowance, and how much is it?',
       },
       answer: {
-        ja: '出生翌日から15日以内の申請が原則で、遅れた月の分は原則受け取れません。金額は第1子・第2子で3歳未満が月15,000円、3歳から高校生年代までが月10,000円、第3子以降は月30,000円です。公務員は勤務先、それ以外は住民票のある市区町村へ申請します。',
-        zh: '一般要在出生第二天起15天内申请，晚交的月份一般不补发。金额：第1、2个孩子3岁前每月15,000日元，3岁到高中生年龄每月10,000日元，第3个起每月30,000日元。公务员向工作单位申请，其他人向住民票所在的市/区役所申请。',
-        en: 'In principle within 15 days from the day after birth; months applied for late are generally not paid. For the first and second child it is \u00a515,000/month under age 3 and \u00a510,000/month from age 3 through high-school age; \u00a530,000/month from the third child onward. Public servants apply at work, others at their municipality of residence.',
+        ja: '出生翌日から15日以内の申請が原則で、遅れた月の分は原則受け取れません。金額は第1子・第2子で3歳未満が月15,000円、3歳から高校生年代までが月10,000円、第3子以降は月30,000円です。2024年10月から所得制限はなく、何人目の子でも対象です。何人目かは、監護相当・生計費の負担関係がある22歳年度末までの子の数で数えます。公務員は勤務先、それ以外は住民票のある市区町村へ申請します。',
+        zh: '一般要在出生第二天起15天内申请，晚交的月份一般不补发。金额：第1、2个孩子3岁前每月15,000日元，3岁到高中生年龄每月10,000日元，第3个起每月30,000日元。2024年10月起不再看收入，第几个孩子都算。第几个孩子，按有监护和负担生活费关系、到满22岁那个年度末为止的孩子数来算。公务员向工作单位申请，其他人向住民票所在的市/区役所申请。',
+        en: 'In principle within 15 days from the day after birth; months applied for late are generally not paid. For the first and second child it is \u00a515,000/month under age 3 and \u00a510,000/month from age 3 through high-school age; \u00a530,000/month from the third child onward. Since October 2024 there is no income limit, for any child. The count includes children through the fiscal year they turn 22 whom you care for or support. Public servants apply at work, others at their municipality of residence.',
       },
     },
     {
@@ -70,12 +70,12 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
     {
       question: {
         ja: '里帰り出産の予約はいつから必要ですか？',
-        zh: '回老家生娃（里帰り）的预约什么时候开始？',
+        zh: '回老家分娩（里帰り）的预约什么时候开始？',
         en: 'When should I book a satogaeri delivery (giving birth near your parents)?',
       },
       answer: {
         ja: '分娩予約は妊娠8〜12週頃から問い合わせる施設もあり、里帰り枠の有無を早めに確認します。里帰り先の初診は妊娠32〜34週頃までが目安の施設が多いですが、施設により異なります（いずれも施設の運用の目安で、全国共通の決まりや公式の出典はありません）。',
-        zh: '有些医院怀孕8～12周就开始接分娩预约，先早点问有没有回老家生娃的名额。回老家那边的医院第一次看诊，很多要求在怀孕32～34周前，具体看医院（都是医院各自的做法参考，没有全国统一规定、也没有官方出处）。',
+        zh: '有些医院怀孕8～12周就开始接分娩预约，先早点问有没有回老家分娩的名额。回老家那边的医院第一次看诊，很多要求在怀孕32～34周前，具体看医院（都是医院各自的做法参考，没有全国统一规定、也没有官方出处）。',
         en: 'Some facilities take delivery bookings from around weeks 8\u201312, so check satogaeri slots early. The first visit at the satogaeri hospital is often by weeks 32\u201334, but this varies by facility (facility-practice guides, with no nationwide rule or official source).',
       },
     },
@@ -344,19 +344,19 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
     {
       question: {
         ja: '出産育児一時金50万円で出産費用は足りますか？',
-        zh: '50万生孩子补助够付分娩费用吗？',
+        zh: '50万生育育儿一次性补助够付分娩费用吗？',
         en: 'Does the \u00a5500,000 childbirth and childcare lump-sum allowance cover the cost?',
       },
       answer: {
         ja: '平均では足りないことが多いです。厚生労働省2024年度集計では平均出産費用は約52万円、室料差額等を含む合計負担額は約59万円で、一時金は原則50万円です。地域・施設差が大きいため、産院の概算を早めに確認してください。2026年6月5日公布の改正法で、一時金は分娩費と出産時一時金に置き換わる予定です。2026年12月24日の医療保険部会で、開始は2028年2月、医療機関の基本単価55万円、助産所53万円、出産時一時金は2万円を基本に最大10万円とする議論の整理が了承されています。金額は告示と政令で決まります。いま出産する場合は、現行の原則50万円で考えてください。',
-        zh: '平均来看多半不够。厚生劳动省2024年度统计：平均分娩费用约52万日元，加上单间差额等，一共要负担约59万日元，出産育児一時金原则上是50万日元。地区和医院差别大，尽早向准备生产的医院问大概要多少钱。2026年6月5日公布的改正法将把这笔补助改成分娩费加出产时一次性补助。2026年12月24日医疗保险部会整理：计划2028年2月开始，医院等医疗机构基本单价55万日元，助产所53万日元，出产时一次性补助以2万日元为底、最高10万日元。金额还要等告示和政令。现在分娩，先按现行的原则上50万日元算。',
+        zh: '平均来看多半不够。厚生劳动省2024年度统计：平均分娩费用约52万日元，加上单间差额等，一共要负担约59万日元，生育育儿一次性补助（出産育児一時金）原则上是50万日元。地区和医院差别大，尽早向准备生产的医院问大概要多少钱。2026年6月5日公布的改正法将把这笔补助改成分娩费加出产时一次性补助。2026年12月24日医疗保险部会整理：计划2028年2月开始，医院等医疗机构基本单价55万日元，助产所53万日元，出产时一次性补助以2万日元为底、最高10万日元。金额还要等告示和政令。现在分娩，先按现行的原则上50万日元算。',
         en: 'On average, often not. MHLW FY2024 figures put average childbirth cost at about ¥520,000 and about ¥590,000 including room charges, against a lump sum of ¥500,000 in principle. Regional and facility differences are large, so ask your hospital for an estimate early. Under the amendment promulgated on June 5, 2026, the lump sum is to be replaced by a delivery fee plus a cash payment. On 24 December 2026 the Medical Insurance Subcommittee approved a plan to start in February 2028, with a hospital base rate of ¥550,000, ¥530,000 at midwifery homes, and a cash payment of ¥20,000 rising to at most ¥100,000. The amounts still need a notice and a cabinet order. For a birth now, plan on the current ¥500,000.',
       },
     },
     {
       question: {
         ja: '海外（里帰り先の国）で出産しても一時金はもらえますか？',
-        zh: '回国生娃，还能领日本的生孩子补助吗？',
+        zh: '回国分娩，还能领日本的生育育儿一次性补助吗？',
         en: 'Can I claim the lump sum if I give birth overseas?',
       },
       answer: {
@@ -373,7 +373,7 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       },
       answer: {
         ja: '直接支払制度では一時金が産院へ直接払われ、退院時は差額のみの支払いが中心です。支払い方式は施設で決まり、本人が自由に選べるわけではありません。費用が一時金より少なければ差額を保険者へ申請できます（期限は出産日の翌日から2年以内）。領収書と明細を保管してください。',
-        zh: '用直接支付的话，补助直接付给准备生产的医院，出院时主要只付差额。用哪种付法由医院定，不是自己随便选。费用比补助低时，差额可以向你加入的健康保险申请（期限是生完第二天起2年内），收据和明细留好。',
+        zh: '用直接支付的话，补助直接付给准备生产的医院，出院时主要只付差额。用哪种付款方式由医院定，不是自己随便选。费用比补助低时，差额可以向你加入的健康保险申请（期限是生完第二天起2年内），收据和明细留好。',
         en: 'Under direct payment, the lump sum goes straight to the hospital and you mainly pay the difference at discharge. The payment method is set by the facility, not freely chosen. If costs are below the lump sum, you can claim the difference from your insurer within two years from the day after birth; keep receipts and itemized statements.',
       },
     },
@@ -399,7 +399,7 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       },
       answer: {
         ja: '別の制度です。赤ちゃんファーストは東京都の事業で、育児用品や子育てサービスを選べる10万円相当（対象期間の出生は＋3万円で13万円相当）のギフトカードが届き、専用サイトでおむつ等を選べる制度ですが、ポイント交換サイトは2026年11月17日から一時停止中です（再開日は未定、新規申請は受付中。詳細は下の申請の答えへ）。おむつ定期便は江戸川区・品川区など一部の区の見守り事業で、月1回程度の訪問でおむつ等を渡すもので、実施の有無は区ごとに異なります。品川区は「見守りおむつ定期便」（0歳児と養育者が対象、満1歳になる月まで月1回程度・最大12回、品川区公式ページ2026年10月1日更新で確認）。',
-        zh: '不是。赤ちゃんファースト是东京都的项目，会寄一张能换育儿用品和育儿服务的10万日元礼品卡（在这个期间出生的再加3万、合计13万日元），本来在专用网站上选尿布等，但积分兑换网站从2026年11月17日起暂时停站（重开日期未定，新申请仍可受理，细节见下面申请那一问）。尿布定期便（おむつ定期便）是江户川区、品川区等部分区的上门探访服务，每月约1次上门送尿布等，做不做看区。品川区是“见守りおむつ定期便”（对象为0岁宝宝和养育者，到满1岁那个月为止每月约1次、最多12次，已在品川区官方页面2026年10月1日更新版确认）。',
+        zh: '不是。赤ちゃんファースト是东京都的项目，会寄一张能换育儿用品和育儿服务的10万日元礼品卡（在这个期间出生的再加3万、合计13万日元），本来在专用网站上选尿布等，但积分兑换网站从2026年11月17日起暂时停站（重开日期未定，新申请仍可受理，细节见下面申请那一问）。尿布定期便（おむつ定期便）是江户川区、品川区等部分区的上门探访服务，每月约1次上门送尿布等，做不做看区。品川区是“守护尿布定期便（見守りおむつ定期便）”（对象为0岁宝宝和养育者，到满1岁那个月为止每月约1次、最多12次，已在品川区官方页面2026年10月1日更新版确认）。',
         en: 'No. Akachan First is a Tokyo program: a gift card worth ¥100,000 (¥130,000 for births in the eligible period) to choose childcare goods and services, including diapers, on a dedicated site — but the points-exchange site has been suspended since November 17, 2026 (reopening date undecided; new applications are still accepted; see the application answer below). Omutsu teikibin is a home-visit service run by some wards such as Edogawa and Shinagawa, delivering diapers about monthly; availability differs by ward. Shinagawa\u2019s program covers babies under 1 and their caregivers, about monthly up to 12 visits until the month the baby turns 1 (confirmed on Shinagawa Ward\u2019s official page, updated October 1, 2026).',
       },
     },
@@ -435,7 +435,7 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       },
       answer: {
         ja: '018サポート（月額5,000円）の申請時に同時申請するのが基本で、同時申請が済んでいれば赤ちゃんファースト側のフォームは不要です。重複申請は審査が遅れる原因になります。審査後おおむね4か月程度でギフトカードが届きます。ただしポイント交換サイトは、委託事業者のサーバーへの不正アクセスのため2026年11月17日から一時停止中で、再開日は未定です。不正に取得されたQUOカードPayは補填（再発行）され、ポイントの有効期限は延長される予定と東京都が案内しています。新規申請自体は受け付けています。登録・注文の手順は再開後に東京都の案内で確認してください（2026年12月30日確認）。令和8年12月28日17時から令和9年1月4日9時までは、新規申請の受付も一時休止します。里親等や転出入など同時申請の対象外の場合は、それぞれの公式ページから申請してください。',
-        zh: '一般在申请018サポート（每月5,000日元）时一起申请，一起申请办完，就不用再填赤ちゃんファースト的表单。重复申请会拖慢审查。审查后约4个月礼品卡会寄到。但积分兑换网站因承包商服务器遭未授权访问，从2026年11月17日起暂时停站，重开日期未定。被不正取得的QUO Card Pay已补发，积分有效期将延长，东京都已这样公告。新申请本身仍在受理。注册和订货的步骤，等重开后看东京都的说明（2026年12月30日确认）。2026年12月28日17时到2027年1月4日9时，新申请也暂停受理。寄养父母（里親）、搬入搬出等不能一起申请的人，分别去各自的官方页面申请。',
+        zh: '一般在申请018サポート（每月5,000日元）时一起申请，一起申请办完，就不用再填赤ちゃんファースト的表单。重复申请会拖慢审查。审查后约4个月礼品卡会寄到。但积分兑换网站因承包商服务器遭未授权访问，从2026年11月17日起暂时停站，重开日期未定。被非法获取的QUO Card Pay已补发，积分有效期将延长，东京都已这样公告。新申请本身仍在受理。注册和订货的步骤，等重开后看东京都的说明（2026年12月30日确认）。2026年12月28日17时到2027年1月4日9时，新申请也暂停受理。寄养父母（里親）、搬入搬出等不能一起申请的人，分别去各自的官方页面申请。',
         en: 'Apply together with 018 Support (¥5,000/month); once the joint application is done, no separate Akachan First form is needed. Duplicate applications delay screening. The gift card arrives about 4 months after screening. However, the points-exchange site has been suspended since November 17, 2026 after unauthorized access to the contractor\u2019s server, and the reopening date is undecided. Tokyo states that QUO Card Pay obtained fraudulently has been reissued and point expiry will be extended. New applications are still being accepted. Check Tokyo\u2019s guidance for registration and ordering steps once the site reopens (checked December 30, 2026). New applications are also paused from 17:00 on December 28, 2026 until 09:00 on January 4, 2027. Cases excluded from joint application, such as foster parents or moving in/out, apply via each official page.',
       },
     },
@@ -652,7 +652,7 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       },
       answer: {
         ja: '出産手当金は健康保険加入者が産休で休んだ期間の所得補償で、支給額は標準報酬日額の3分の2に休業日数を掛けた額が目安です。対象は勤務先の健康保険に加入し、産前42日（多胎98日）から産後56日までの休業で給与が支払われない場合などです。国民健康保険と被扶養者には原則支給されません。申請は産後に勤務先経由が一般的です。退職後に受けられるのは、退職日まで継続して1年以上加入し（任意継続被保険者期間を除く）、退職時にすでに出産手当金を受給中か受給できる状態で、退職日に出勤していない場合だけです。「退職後6か月以内の出産」は出産育児一時金の条件で、出産手当金にはありません。',
-        zh: '出产手当金是给加入健康保险的人在产假期间的收入补偿，金额约为标准报酬日额的三分之二乘以休假天数。对象是加入公司健康保险、产前42天（多胎98天）到产后56天的休假期间没有工资等情况。国民健康保险和被扶养者原则上没有。申请一般在产后通过公司办。离职后还能领的，只有这一种情况：离职前连续加入1年以上（任意继续保险的期间不算），离职时已经在领出产手当金、或已经达到能领的状态，而且离职当天没有上班。“分娩在离职后6个月内”是生孩子一次性补助的条件，不是出产手当金的。',
+        zh: '出产手当金是给加入健康保险的人在产假期间的收入补偿，金额约为标准报酬日额的三分之二乘以休假天数。对象是加入公司健康保险、产前42天（多胎98天）到产后56天的休假期间没有工资等情况。国民健康保险和被扶养者原则上没有。申请一般在产后通过公司办。离职后还能领的，只有这一种情况：离职前连续加入1年以上（任意继续保险的期间不算），离职时已经在领出产手当金、或已经达到能领的状态，而且离职当天没有上班。“分娩在离职后6个月内”是生育育儿一次性补助（出産育児一時金）的条件，不是出产手当金的。',
         en: 'The maternity allowance compensates income during maternity leave for health-insurance members: about two-thirds of the standard daily remuneration times leave days. It covers cases such as members of employee health insurance unpaid during leave from 42 days before birth (98 for multiples) to 56 days after. National Health Insurance members and dependents are in principle not eligible. Applications usually go through the employer after birth. After leaving a job, it remains payable only if you were insured continuously for at least a year up to your last day (excluding voluntary continuation coverage), were already receiving it or eligible to receive it when you left, and did not work on your last day. The \u2018birth within 6 months of leaving\u2019 condition belongs to the childbirth and childcare lump-sum allowance, not this allowance.',
       },
     },

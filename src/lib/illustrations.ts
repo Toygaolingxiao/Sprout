@@ -26,7 +26,7 @@ export const TOPIC_ILLUSTRATIONS: Record<string, PageIllustration> = {
     'Illustration of folded baby clothes and socks in a woven basket'),
   'early-pregnancy-symptoms': ill('topic-early-pregnancy-symptoms',
     '朝の窓辺に温かいお茶と毛布、手帳が置かれたイラスト',
-    '清晨窗边放着热茶、毛毯和手帐的插图',
+    '清晨窗边放着热茶、毛毯和记录本的插图',
     'Illustration of warm tea, a blanket and a journal by a morning window'),
   'morning-sickness': ill('topic-morning-sickness',
     '生姜湯とレモン、クラッカーが窓辺に置かれたイラスト',
@@ -74,7 +74,7 @@ export const TOPIC_ILLUSTRATIONS: Record<string, PageIllustration> = {
     'Illustration of a passport, a map and a cherry blossom branch'),
   'vaccination-schedule': ill('topic-vaccination-schedule',
     '開いた手帳に丸いシールと星印の絆創膏が並ぶイラスト',
-    '打开的手帐上摆着圆形贴纸和带星星的创可贴的插图',
+    '打开的记录本上摆着圆形贴纸和带星星的创可贴的插图',
     'Illustration of round stickers and star bandages on an open journal'),
   'trying-to-conceive': ill('topic-trying-to-conceive',
     '朝日に照らされる鉢植えの芽とじょうろのイラスト',
@@ -113,7 +113,7 @@ export const ARTICLE_ILLUSTRATIONS: Record<string, PageIllustration> = {
     'Illustration of an envelope, a calculator and a house plant'),
   'tangshai-dapaiji-japan-checks': ill('article-tangshai-dapaiji-japan-checks',
     '手帳に貼られたエコー写真とドライフラワーのイラスト',
-    '贴在手帐上的超声照片和干花的插图',
+    '贴在记录本上的超声照片和干花的插图',
     'Illustration of an ultrasound photo taped into a journal with dried flowers'),
   'hospital-bag-three-bags': ill('article-hospital-bag-three-bags',
     '窓辺に三つのバッグが並ぶイラスト',
@@ -137,7 +137,7 @@ export const STAGE_ILLUSTRATIONS: Record<string, PageIllustration> = {
   prenatal_care: TOPIC_ILLUSTRATIONS['trying-to-conceive'],
   pregnancy: ill('stage-pregnancy',
     '花瓶の中で育つ芽と手帳、ドライフラワーのイラスト',
-    '玻璃瓶里生长的小芽、手帐和干花的插图',
+    '玻璃瓶里生长的小芽、记录本和干花的插图',
     'Illustration of a growing sprout in a vase beside a journal and dried flowers'),
   postpartum: ill('stage-postpartum',
     '新生児のブランケットと温かいお茶、ランプのイラスト',
@@ -169,11 +169,11 @@ export function monthIllustration(slug: string): PageIllustration {
 
 export const EMPTY_DONE_ILLUSTRATION = ill('empty-all-done',
   'チェックのついた手帳ページと花びらのイラスト',
-  '勾满的手帐页和花瓣的插图',
+  '勾满的记录本页和花瓣的插图',
   'Illustration of a completed checklist page with flower petals');
 export const EMPTY_SEARCH_ILLUSTRATION = ill('empty-search',
   '空白の手帳ページと虫眼鏡、小さな芽のイラスト',
-  '空白手帐页、放大镜和小芽的插图',
+  '空白记录本页、放大镜和小芽的插图',
   'Illustration of a magnifying glass over a blank journal page with a tiny sprout');
 export const NOT_FOUND_ILLUSTRATION = ill('not-found',
   '分かれ道の道しるべと小さな芽のイラスト',
@@ -181,22 +181,22 @@ export const NOT_FOUND_ILLUSTRATION = ill('not-found',
   'Illustration of a small sprout beside a wooden signpost on a winding path');
 export const MONTHS_INDEX_ILLUSTRATION = ill('index-months',
   '付箋タブの付いた開いた手帳、鉢植えの芽、編んだ靴下と木の箱のイラスト',
-  '带标签页的打开手帐、盆栽小芽、毛线袜和木盒的插图',
+  '带标签页的打开记录本、盆栽小芽、毛线袜和木盒的插图',
   'Illustration of an open journal with index tabs, a potted sprout, knitted socks and a wooden box');
 export const ARTICLES_INDEX_ILLUSTRATION = ill('index-articles',
   '開いた手帳の上に編んだ靴下と木のがらがら、リボンと万年筆、茶碗のイラスト',
-  '打开的手帐上放着毛线袜和木拨浪鼓，旁边有丝带、钢笔和茶杯的插图',
+  '打开的记录本上放着毛线袜和木拨浪鼓，旁边有丝带、钢笔和茶杯的插图',
   'Illustration of knitted socks and a wooden rattle on an open journal, with a ribbon, fountain pen and tea cup');
 export const SETTINGS_ILLUSTRATION = ill('page-settings',
   '開いた手帳と万年筆、鉢植えの芽のイラスト',
-  '打开的手帐、钢笔和盆栽小芽的插图',
+  '打开的记录本、钢笔和盆栽小芽的插图',
   'Illustration of an open journal, a fountain pen and a potted sprout');
 export const SNAPSHOT_ILLUSTRATION = ill('page-snapshot',
   '並んだ二冊の手帳と鉢植えの芽のイラスト',
-  '并排两本手帐和盆栽小芽的插图',
+  '并排两本记录本和盆栽小芽的插图',
   'Illustration of two journals side by side with a potted sprout');
 export const CHECKLISTS_INDEX_ILLUSTRATION = ill('journal-check',
   '手帳のチェックリスト。四角いチェック欄と植物の飾り',
-  '手帐清单页，方框勾选与植物边饰',
+  '记录本清单页，方框勾选与植物边饰',
   'A journal checklist page with square boxes and botanical borders');
 export const MANUAL_ILLUSTRATION = SETTINGS_ILLUSTRATION;
