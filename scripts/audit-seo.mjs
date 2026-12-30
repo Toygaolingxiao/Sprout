@@ -39,8 +39,8 @@ const sitemap = await get('/sitemap.xml');
 check('sitemap 200', sitemap.status === 200, `HTTP ${sitemap.status}`);
 const locs = [...sitemap.text.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim());
 console.log(`sitemap URLs: ${locs.length}`);
-// 51 paths × 3 locales: 21 topics + article list + 8 articles, plus core pages.
-check('sitemap has 153 URLs', locs.length === 153, `got ${locs.length}`);
+// 52 paths × 3 locales: topic index + 21 topics + article list + 8 articles, plus core pages.
+check('sitemap has 156 URLs', locs.length === 156, `got ${locs.length}`);
 check('sitemap has no lastmod (deliberate, see docs/seo-plan.md §5)', !sitemap.text.includes('<lastmod>'));
 const canonicalHosts = new Set(locs.map((u) => new URL(u).host));
 console.log(`sitemap host(s): ${[...canonicalHosts].join(', ')}`);
@@ -113,6 +113,7 @@ function jsonLdBlocks(html) {
   });
 }
 const samples = [
+  { path: '/ja/topics', faq: false },
   { path: '/ja/topics/postpartum-deadlines', faq: true },
   { path: '/zh/topics/foreign-residents-japan', faq: true },
   { path: '/en/topics/vaccination-schedule', faq: true },

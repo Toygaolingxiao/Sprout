@@ -1,6 +1,13 @@
-export const APP_VERSION = '1.31.16';
+export const APP_VERSION = '1.31.17';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.31.17',
+    date: '2026-12-30',
+    items: [
+      'SEO审计脚本跟上专题目录的156个sitemap地址',
+    ],
+  },
   {
     version: '1.31.16',
     date: '2026-12-30',
