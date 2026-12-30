@@ -72,9 +72,9 @@ export const DEADLINES: readonly DeadlineDef[] = [
       en: 'Birth registration deadline (within 14 days including birth day)',
     },
     basis: {
-      ja: '出生届は出生日を含めて14日以内が期限で、遅れると過料の対象になる場合があります。',
-      zh: '出生申报的期限为含出生日在内14天内，逾期可能被处以罚款。',
-      en: 'The birth registration must be filed within 14 days including the day of birth; late filing can incur an administrative fine (karyo).',
+      ja: '出生届は出生日を含めて14日以内が期限で、正当な理由なく遅れると、5万円以下の過料の対象になる場合があります。期限を過ぎても届出は受理されます。',
+      zh: '出生申报的期限为含出生日在内14天内。没有正当理由而逾期，可能被处以5万日元以下的过料（非刑事处罚）。逾期后申报仍会被受理。',
+      en: 'The birth registration must be filed within 14 days including the day of birth; filing late without a valid reason can lead to a non-criminal penalty of up to ¥50,000. A late filing is still accepted.',
     },
   },
   {

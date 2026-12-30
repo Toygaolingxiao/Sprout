@@ -1,6 +1,6 @@
 {
   "name": "sprout",
-  "version": "1.31.22",
+  "version": "1.31.23",
   "private": true,
   "scripts": {
     "dev": "next dev",

@@ -24,9 +24,9 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
         en: 'By when, and where, do I file the birth registration?',
       },
       answer: {
-        ja: '出生日を含めて14日以内に提出します。両親のいずれかが日本国籍の場合は本籍地・届出人の所在地・出生地のいずれかの市区町村へ、両親とも外国籍の場合は住所地または出生地の市区町村へ提出してください。病院で記入された出生証明書と母子健康手帳を持参してください。遅れると過料の対象になる場合があります。',
-        zh: '含出生日一共14天内办：父母一方是日本籍时，交到本籍地、申报人住的地方、出生地这三处里任意一处的市/区役所柜台；父母都是外国籍时，交住所地或出生地的市/区役所。带上医院填好的出生证明书和母子健康手册。交晚了可能会被罚钱（过料）。',
-        en: 'Within 14 days including the birth day: at the municipal office of the registered domicile, the filer\u2019s address, or the place of birth if one parent is a Japanese national, or at the municipality of your address or of the place of birth if both parents are foreign nationals. Bring the birth certificate completed by the hospital and the Maternal and Child Health Handbook. Late filing can lead to an administrative fine (karyo).',
+        ja: '出生日を含めて14日以内に提出します。両親のいずれかが日本国籍の場合は本籍地・届出人の所在地・出生地のいずれかの市区町村へ、両親とも外国籍の場合は住所地または出生地の市区町村へ提出してください。病院で記入された出生証明書と母子健康手帳を持参してください。正当な理由なく遅れると、5万円以下の過料の対象になる場合があります。期限を過ぎても届出は受理されます。',
+        zh: '含出生日一共14天内办：父母一方是日本籍时，交到本籍地、申报人住的地方、出生地这三处里任意一处的市/区役所柜台；父母都是外国籍时，交住所地或出生地的市/区役所。带上医院填好的出生证明书和母子健康手册。没有正当理由而交晚了，可能会被处以5万日元以下的过料（非刑事处罚）。逾期后申报仍会被受理。',
+        en: 'Within 14 days including the birth day: at the municipal office of the registered domicile, the filer\u2019s address, or the place of birth if one parent is a Japanese national, or at the municipality of your address or of the place of birth if both parents are foreign nationals. Bring the birth certificate completed by the hospital and the Maternal and Child Health Handbook. Filing late without a valid reason can lead to a non-criminal penalty of up to ¥50,000. A late filing is still accepted.',
       },
     },
     {
@@ -71,7 +71,7 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       question: {
         ja: '里帰り出産の予約はいつから必要ですか？',
         zh: '回老家生娃（里帰り）的预约什么时候开始？',
-        en: 'When should I book a satogaeri delivery (birth at the family home)?',
+        en: 'When should I book a satogaeri delivery (giving birth near your parents)?',
       },
       answer: {
         ja: '分娩予約は妊娠8〜12週頃から問い合わせる施設もあり、里帰り枠の有無を早めに確認します。里帰り先の初診は妊娠32〜34週頃までが目安の施設が多いですが、施設により異なります（いずれも施設の運用の目安で、全国共通の決まりや公式の出典はありません）。',
@@ -345,7 +345,7 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       question: {
         ja: '出産育児一時金50万円で出産費用は足りますか？',
         zh: '50万生孩子补助够付分娩费用吗？',
-        en: 'Does the \u00a5500,000 childbirth lump sum cover the cost?',
+        en: 'Does the \u00a5500,000 childbirth and childcare lump-sum allowance cover the cost?',
       },
       answer: {
         ja: '平均では足りないことが多いです。厚生労働省2024年度集計では平均出産費用は約52万円、室料差額等を含む合計負担額は約59万円で、一時金は原則50万円です。地域・施設差が大きいため、産院の概算を早めに確認してください。2026年6月5日公布の改正法で、一時金は分娩費と出産時一時金に置き換わる予定です。2026年12月24日の医療保険部会で、開始は2028年2月、医療機関の基本単価55万円、助産所53万円、出産時一時金は2万円を基本に最大10万円とする議論の整理が了承されています。金額は告示と政令で決まります。いま出産する場合は、現行の原則50万円で考えてください。',
@@ -491,7 +491,7 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       answer: {
         ja: '生後3か月未満で38℃以上の発熱がある場合は、元気そうでも速やかに受診・相談してください。けいれん、呼吸が苦しそう、反応が弱い、水分が取れずぐったりする場合は119番へ連絡します。夜間・休日は#8000（こども医療電話相談）や自治体の救急案内を使えます。受付時間は地域により異なります。受診時は母子健康手帳、マイナ保険証または資格確認書、医療証を持参してください。',
         zh: '出生后3个月内发烧到38℃以上，就算看起来有精神也要尽快咨询、去看医生。抽搐、呼吸费劲、反应弱、喝不下水没精神时，打119。夜里和休息日可以打#8000（儿童医疗电话咨询，こども医療電話相談）或用你住的市/区的急救指引，受理时间各地区不一样。去看医生时带母子健康手册、个人编号保险证或资格确认书、医疗证。',
-        en: 'A fever of 38\u00b0C or higher under 3 months needs prompt consultation or care even if the baby seems well. Call 119 for convulsions, labored breathing, weak responsiveness, or lethargy with poor fluid intake. At night and on holidays, use #8000 (children\u2019s medical phone consultation) or your municipality\u2019s emergency guidance; hours vary by region. Bring the Maternal and Child Health Handbook, My Number insurance card or eligibility certificate, and medical certificate.',
+        en: 'A fever of 38\u00b0C or higher under 3 months needs prompt consultation or care even if the baby seems well. Call 119 for convulsions, labored breathing, weak responsiveness, or lethargy with poor fluid intake. At night and on holidays, use #8000 (children\u2019s medical phone consultation) or your municipality\u2019s emergency guidance; hours vary by region. Bring the Maternal and Child Health Handbook, My Number insurance card or eligibility certificate, and municipal child medical card.',
       },
     },
   ],
@@ -598,7 +598,7 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       question: {
         ja: '保育園に通っていなくても預けられますか？（こども誰でも通園制度）',
         zh: '没上保育园，也能临时托吗？（こども誰でも通園制度）',
-        en: 'Can I use nursery care without enrolling? (Kodomo Dare demo Tsuen)',
+        en: 'Can a child who is not enrolled use a nursery for a few hours a month?',
       },
       answer: {
         ja: '2026年4月から全国で「こども誰でも通園制度」が始まりました。対象は生後6か月から3歳未満で、保育園・幼稚園などに通っていない子です。保護者の就労要件はなく、月10時間まで利用できます。令和8・9年度は、条例で月3時間以上10時間未満にしている市区町村もあります。利用にはまず市区町村の認定を受ける必要があり、利用できる施設や空き状況は自治体により異なります。',
@@ -653,7 +653,7 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       answer: {
         ja: '出産手当金は健康保険加入者が産休で休んだ期間の所得補償で、支給額は標準報酬日額の3分の2に休業日数を掛けた額が目安です。対象は勤務先の健康保険に加入し、産前42日（多胎98日）から産後56日までの休業で給与が支払われない場合などです。国民健康保険と被扶養者には原則支給されません。申請は産後に勤務先経由が一般的です。退職後に受けられるのは、退職日まで継続して1年以上加入し（任意継続被保険者期間を除く）、退職時にすでに出産手当金を受給中か受給できる状態で、退職日に出勤していない場合だけです。「退職後6か月以内の出産」は出産育児一時金の条件で、出産手当金にはありません。',
         zh: '出产手当金是给加入健康保险的人在产假期间的收入补偿，金额约为标准报酬日额的三分之二乘以休假天数。对象是加入公司健康保险、产前42天（多胎98天）到产后56天的休假期间没有工资等情况。国民健康保险和被扶养者原则上没有。申请一般在产后通过公司办。离职后还能领的，只有这一种情况：离职前连续加入1年以上（任意继续保险的期间不算），离职时已经在领出产手当金、或已经达到能领的状态，而且离职当天没有上班。“分娩在离职后6个月内”是生孩子一次性补助的条件，不是出产手当金的。',
-        en: 'The maternity allowance compensates income during maternity leave for health-insurance members: about two-thirds of the standard daily remuneration times leave days. It covers cases such as members of employee health insurance unpaid during leave from 42 days before birth (98 for multiples) to 56 days after. National Health Insurance members and dependents are in principle not eligible. Applications usually go through the employer after birth. After leaving a job, it remains payable only if you were insured continuously for at least a year up to your last day (excluding voluntary continuation coverage), were already receiving it or eligible to receive it when you left, and did not work on your last day. The \u2018birth within 6 months of leaving\u2019 condition belongs to the childbirth lump sum, not this allowance.',
+        en: 'The maternity allowance compensates income during maternity leave for health-insurance members: about two-thirds of the standard daily remuneration times leave days. It covers cases such as members of employee health insurance unpaid during leave from 42 days before birth (98 for multiples) to 56 days after. National Health Insurance members and dependents are in principle not eligible. Applications usually go through the employer after birth. After leaving a job, it remains payable only if you were insured continuously for at least a year up to your last day (excluding voluntary continuation coverage), were already receiving it or eligible to receive it when you left, and did not work on your last day. The \u2018birth within 6 months of leaving\u2019 condition belongs to the childbirth and childcare lump-sum allowance, not this allowance.',
       },
     },
   ],

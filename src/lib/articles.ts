@@ -52,7 +52,7 @@ export const ARTICLES: Article[] = [
             heading: '14天内：出生申报（出生届）',
             paragraphs: [
               '出生申报要在含出生日一共14天内办：父母一方是日本籍时，交到本籍地、申报人住的地方、出生地这三处里任意一处的市/区役所柜台；父母都是外国籍时，交住所地或出生地的市/区役所。申报时带上医院填好的出生证明书和母子健康手册；宝宝名字的读音（フリガナ）也要一起报，提前把汉字和读音定下来，能少跑一趟。',
-              '交晚了可能会被处过料（罚款性质的金钱处罚），所以这一项不要拖到最后一天。外国籍家庭同样要办出生申报，之后向入管申请宝宝在留资格也要先有它，先办完这一步再准备入管材料。',
+              '没有正当理由而交晚了，可能会被处以5万日元以下的过料（非刑事处罚）。逾期后申报仍会被受理，所以不要拖到最后一天。外国籍家庭同样要办出生申报，之后向入管申请宝宝在留资格也要先有它，先办完这一步再准备入管材料。',
             ],
             bullets: [
               '期限：含出生日一共14天内',
@@ -135,7 +135,7 @@ export const ARTICLES: Article[] = [
             heading: '14日以内：出生届',
             paragraphs: [
               '出生届は、出生日を含めて14日以内に提出します。両親のいずれかが日本国籍の場合は本籍地・届出人の所在地・出生地のいずれかの市区町村へ、両親とも外国籍の場合は住所地または出生地の市区町村へ提出してください。病院が記入した出生証明書と母子健康手帳を持参し、名前のフリガナもあわせて届け出ます。',
-              '期限を過ぎると過料の対象になる場合があります。外国籍の家庭でも出生届は必要で、在留資格の申請の前提にもなるため、まずこの手続きを済ませましょう。',
+              '正当な理由なく期限を過ぎると、5万円以下の過料の対象になる場合があります。期限後でも届出は受理されます。外国籍の家庭でも出生届は必要で、在留資格の申請の前提にもなるため、まずこの手続きを済ませましょう。',
             ],
             bullets: ['期限：出生日を含めて14日以内', '窓口：一方日本国籍は本籍地も可、両親とも外国籍は住所地・出生地', '持ち物：出生証明書、母子健康手帳'],
           },
@@ -204,7 +204,7 @@ export const ARTICLES: Article[] = [
             heading: 'Within 14 days: birth registration (shussei todoke)',
             paragraphs: [
               'File the birth registration within 14 days including the birth day. If one parent is a Japanese national, the municipal office of the registered domicile, the filer’s location, or the place of birth can be used; if both parents are foreign nationals, use the municipality of your address or of the place of birth. Bring the birth certificate completed by the hospital and the Maternal and Child Health Handbook, and register the reading (furigana) of the baby’s name at the same time.',
-              'Late filing can lead to a monetary penalty (karyo). Foreign-national families file this too, and it is the prerequisite for the baby’s status-of-residence application, so complete it first.',
+              'Filing late without a valid reason can lead to a non-criminal penalty of up to ¥50,000. A late filing is still accepted. Foreign-national families file this too, and it is the prerequisite for the baby’s status-of-residence application, so complete it first.',
             ],
             bullets: ['Deadline: 14 days including the birth day', 'Office: domicile, filer’s address, or place of birth if a parent is Japanese; otherwise address or birthplace municipality', 'Bring: hospital birth certificate, Maternal and Child Health Handbook'],
           },
@@ -212,7 +212,7 @@ export const ARTICLES: Article[] = [
             heading: 'Apply within 15 days to be safe: child allowance',
             paragraphs: [
               'Apply for the child allowance within 15 days from the day after birth. In particular, for a birth near month-end where filing slips into the next month, filing within 15 days keeps payment starting from the filing month; filing later can mean one month less, with no retroactive payment in principle. Amounts are ¥15,000 per month for the first and second child under age 3, ¥10,000 from age 3 through high-school age, and ¥30,000 for the third child onward. Public servants apply through their employer; others apply to the municipality of their registered address.',
-              'Even if you give birth near your family home (satogaeri shussan), the application goes to your registered-address municipality. Before you leave, confirm whether you can file by post, through your spouse, or online, so waiting until you return does not push you past the 15 days.',
+              'Even if you give birth near your parents (satogaeri shussan), the application goes to your registered-address municipality. Before you leave, confirm whether you can file by post, through your spouse, or online, so waiting until you return does not push you past the 15 days.',
             ],
           },
           {
@@ -418,7 +418,7 @@ export const ARTICLES: Article[] = [
             heading: 'At the same time: pregnancy support grants of ¥50,000 plus ¥50,000',
             paragraphs: [
               'The pregnancy support payment pays ¥50,000 first, after certification once a heartbeat is confirmed, with a deadline of two years from that day; then ¥50,000 per fetus, with the fetal count reported from eight weeks before the due date and a deadline of two years from that date (the starting point differs for an early birth, so confirm with your municipality). That is ¥100,000 in total for a single baby. Apply to the municipality of your registered address; the pregnancy-notification interview often explains the process.',
-              'This is separate money from the ¥500,000 childbirth lump sum. Note the deadline and required documents on registration day so nothing needs re-checking after birth.',
+              'This is separate money from the ¥500,000 childbirth and childcare lump-sum allowance. Note the deadline and required documents on registration day so nothing needs re-checking after birth.',
             ],
           },
           {
@@ -553,15 +553,15 @@ export const ARTICLES: Article[] = [
         sources: ['厚生労働省', '協会けんぽ', 'こども家庭庁'],
       },
       en: {
-        title: 'Does Japan’s ¥500,000 childbirth lump-sum allowance cover average birth costs?',
+        title: 'Does Japan’s ¥500,000 childbirth and childcare lump-sum allowance cover average birth costs?',
         description:
           'The 500,000 yen lump sum versus average costs of 520,000-590,000 yen, plus overseas birth and epidural anesthesia extras.',
-        keywords: ['childbirth cost Japan average', 'childbirth lump sum 500000 yen', 'overseas birth grant Japan', 'painless delivery cost Japan'],
+        keywords: ['childbirth cost Japan average', 'childbirth and childcare lump-sum allowance 500000 yen', 'overseas birth grant Japan', 'painless delivery cost Japan'],
         sections: [
           {
             heading: 'The short answer: on average, no — budget about ¥90,000 more',
             paragraphs: [
-              'The childbirth lump sum (shussan ikuji ichijikin) is ¥500,000 in principle. MHLW FY2024 figures put average childbirth cost at about ¥520,000, and about ¥590,000 including room charges and similar items. On average that leaves roughly ¥90,000 to pay yourself, with large regional and facility differences.',
+              'The childbirth and childcare lump-sum allowance (shussan ikuji ichijikin) is ¥500,000 in principle. MHLW FY2024 figures put average childbirth cost at about ¥520,000, and about ¥590,000 including room charges and similar items. On average that leaves roughly ¥90,000 to pay yourself, with large regional and facility differences.',
               'These are national averages, not your quote. Ask for an estimate and room charges when choosing a hospital, treat the average ¥90,000 as a budgeting floor, and replace it with your facility’s own estimate.',
             ],
           },
@@ -1020,7 +1020,7 @@ export const ARTICLES: Article[] = [
           {
             heading: '生完14天和15天：出生申报与儿童津贴',
             paragraphs: [
-              '出生申报含出生日一共14天内办：父母一方是日本籍时，交到本籍地、申报人住的地方、出生地任意一处的市/区役所柜台；父母都是外国籍时，交住所地或出生地的市/区役所。带医院的出生证明书和母子健康手册，名字读音一起报，交晚了可能会被处以过料（行政罚款）。',
+              '出生申报含出生日一共14天内办：父母一方是日本籍时，交到本籍地、申报人住的地方、出生地任意一处的市/区役所柜台；父母都是外国籍时，交住所地或出生地的市/区役所。带医院的出生证明书和母子健康手册，名字读音一起报，没有正当理由而交晚了，可能会被处以5万日元以下的过料（非刑事处罚）。逾期后申报仍会被受理。',
               '儿童津贴出生第二天起15天内申请最稳妥，尤其是月末出生时，超过15天可能少领一个月，晚交的月份一般不补发；金额是第1、2个孩子3岁前每月15,000日元，3岁到高中生年龄每月10,000日元，第3个起每月30,000日元。公务员向工作单位申请，其他人向住民票所在的市/区役所申请。宝宝健康保险也别漏：协会健保、健康保险组合的被扶养者申报一般出生后5天内，国民健康保险一般14天内申报。',
             ],
           },
@@ -1076,7 +1076,7 @@ export const ARTICLES: Article[] = [
           {
             heading: '出産後14日と15日：出生届と児童手当',
             paragraphs: [
-              '出生届は出生日を含めて14日以内に提出します。両親のいずれかが日本国籍の場合は本籍地・届出人の所在地・出生地のいずれかの市区町村へ、両親とも外国籍の場合は住所地または出生地の市区町村へ提出してください。出生証明書と母子健康手帳を持参し、名前のフリガナも届け出ます。遅れると過料の対象になる場合があります。',
+              '出生届は出生日を含めて14日以内に提出します。両親のいずれかが日本国籍の場合は本籍地・届出人の所在地・出生地のいずれかの市区町村へ、両親とも外国籍の場合は住所地または出生地の市区町村へ提出してください。出生証明書と母子健康手帳を持参し、名前のフリガナも届け出ます。正当な理由なく遅れると、5万円以下の過料の対象になる場合があります。期限を過ぎても届出は受理されます。',
               '児童手当は出生翌日から15日以内に申請します。特に月末の出生では、15日を過ぎると1か月分少なくなり原則として後から請求できません。金額は第1子・第2子が3歳未満で月15,000円、3歳から高校生年代で月10,000円、第3子以降は月30,000円です。公務員は勤務先、それ以外は住民票のある市区町村へ申請します。赤ちゃんの健康保険も忘れずに、協会けんぽ・健康保険組合の被扶養者届は出生から5日以内が原則、国民健康保険は原則14日以内の届出です。',
             ],
           },
@@ -1119,16 +1119,16 @@ export const ARTICLES: Article[] = [
             ],
           },
           {
-            heading: 'Support grants and the childbirth lump sum are separate money',
+            heading: 'Support grants and the childbirth and childcare lump-sum allowance are separate money',
             paragraphs: [
               'The pregnancy support payment pays ¥50,000 first, after certification once a heartbeat is confirmed, with a deadline of two years from that day; then ¥50,000 per fetus, with the fetal count reported from eight weeks before the due date and a deadline of two years from that date (the starting point differs for an early birth, so confirm with your municipality). That is ¥100,000 total for a single baby, applied for at your registered-address municipality.',
-              'The childbirth lump sum of ¥500,000 in principle is separate. Even for an overseas birth, you can claim if you hold Japanese public health insurance eligibility at birth (including as a dependent; a post-eligibility benefit can also apply within six months of leaving a job): the amount is ¥488,000, direct payment is unavailable, the deadline is two years from the day after birth, and Japanese translations of foreign-language documents are required. Confirm with your insurer before departure.',
+              'The childbirth and childcare lump-sum allowance of ¥500,000 in principle is separate. Even for an overseas birth, you can claim if you hold Japanese public health insurance eligibility at birth (including as a dependent; a post-eligibility benefit can also apply within six months of leaving a job): the amount is ¥488,000, direct payment is unavailable, the deadline is two years from the day after birth, and Japanese translations of foreign-language documents are required. Confirm with your insurer before departure.',
             ],
           },
           {
             heading: 'After birth, 14 and 15 days: registration and child allowance',
             paragraphs: [
-              'File birth registration within 14 days including the birth day: at the municipality of domicile, filer’s location, or birthplace if one parent is a Japanese national, or at the municipality of your address or of the birthplace if both parents are foreign nationals. Bring the hospital birth certificate and handbook, registering the name reading as well. Late filing can lead to a monetary penalty.',
+              'File birth registration within 14 days including the birth day: at the municipality of domicile, filer’s location, or birthplace if one parent is a Japanese national, or at the municipality of your address or of the birthplace if both parents are foreign nationals. Bring the hospital birth certificate and handbook, registering the name reading as well. Filing late without a valid reason can lead to a non-criminal penalty of up to ¥50,000. A late filing is still accepted.',
               'Apply for child allowance within 15 days from the day after birth; for a birth near month-end, filing later can mean one month less with no back-payment in principle. Amounts are ¥15,000 monthly for the first and second child under 3, ¥10,000 from age 3 through high-school age, and ¥30,000 for the third child onward. Public servants apply through their employer; others apply to the municipality of their registered address. Do not miss baby health insurance either: dependent filing within 5 days in principle for Kyokai Kenpo and health-insurance societies, enrollment within 14 days in principle for National Health Insurance.',
             ],
           },

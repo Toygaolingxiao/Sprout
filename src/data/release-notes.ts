@@ -1,6 +1,19 @@
-export const APP_VERSION = '1.31.22';
+export const APP_VERSION = '1.31.23';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.31.23',
+    date: '2026-12-30',
+    items: [
+      'English terms: medical card',
+      'satogaeri',
+      'solid food',
+      'lump-sum name',
+      'Late birth registration: non-criminal penalty up to 50',
+      '000 yen',
+      'Removed the claim that leave pay equals full take-home pay',
+    ],
+  },
   {
     version: '1.31.22',
     date: '2026-12-30',
