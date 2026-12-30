@@ -1,6 +1,15 @@
-export const APP_VERSION = '1.31.19';
+export const APP_VERSION = '1.31.20';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.31.20',
+    date: '2026-12-30',
+    items: [
+      '#8000の名称をこども医療電話相談に統一',
+      '低体重児の届出を低出生体重児の届出に修正',
+      '中国語由来の主線・対照を直し、児童手当は15日以内に申請すると書いた',
+    ],
+  },
   {
     version: '1.31.19',
     date: '2026-12-30',

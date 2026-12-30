@@ -489,8 +489,8 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
         en: 'My baby has a fever. Where do I consult at night or on holidays?',
       },
       answer: {
-        ja: '生後3か月未満で38℃以上の発熱がある場合は、元気そうでも速やかに受診・相談してください。けいれん、呼吸が苦しそう、反応が弱い、水分が取れずぐったりする場合は119番へ連絡します。夜間・休日は#8000（こども医療でんわ相談）や自治体の救急案内を使えます。受付時間は地域により異なります。受診時は母子健康手帳、マイナ保険証または資格確認書、医療証を持参してください。',
-        zh: '出生后3个月内发烧到38℃以上，就算看起来有精神也要尽快咨询、去看医生。抽搐、呼吸费劲、反应弱、喝不下水没精神时，打119。夜里和休息日可以打#8000（儿童医疗电话咨询，こども医療でんわ相談）或用你住的市/区的急救指引，受理时间各地区不一样。去看医生时带母子健康手册、个人编号保险证或资格确认书、医疗证。',
+        ja: '生後3か月未満で38℃以上の発熱がある場合は、元気そうでも速やかに受診・相談してください。けいれん、呼吸が苦しそう、反応が弱い、水分が取れずぐったりする場合は119番へ連絡します。夜間・休日は#8000（こども医療電話相談）や自治体の救急案内を使えます。受付時間は地域により異なります。受診時は母子健康手帳、マイナ保険証または資格確認書、医療証を持参してください。',
+        zh: '出生后3个月内发烧到38℃以上，就算看起来有精神也要尽快咨询、去看医生。抽搐、呼吸费劲、反应弱、喝不下水没精神时，打119。夜里和休息日可以打#8000（儿童医疗电话咨询，こども医療電話相談）或用你住的市/区的急救指引，受理时间各地区不一样。去看医生时带母子健康手册、个人编号保险证或资格确认书、医疗证。',
         en: 'A fever of 38\u00b0C or higher under 3 months needs prompt consultation or care even if the baby seems well. Call 119 for convulsions, labored breathing, weak responsiveness, or lethargy with poor fluid intake. At night and on holidays, use #8000 (children\u2019s medical phone consultation) or your municipality\u2019s emergency guidance; hours vary by region. Bring the Maternal and Child Health Handbook, My Number insurance card or eligibility certificate, and medical certificate.',
       },
     },

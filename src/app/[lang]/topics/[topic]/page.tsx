@@ -212,7 +212,7 @@ function TopicAudience({ slug, locale }: { slug: TopicSlug; locale: Locale }) {
 function TokyoProgramCompare({ locale }: { locale: Locale }) {
   const copy = {
     ja: {
-      title: '制度の対照',
+      title: '制度の違い',
       rows: [
         ['赤ちゃんファースト', '東京都の事業。出生日時点で都内住所の子どもを養育する家庭が対象。ギフトカードで育児用品等を選ぶ。'],
         ['おむつ定期便', '江戸川区・品川区など一部の区の見守り事業。実施の有無は区ごとに異なる。'],

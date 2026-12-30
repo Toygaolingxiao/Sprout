@@ -180,7 +180,7 @@ export const DANGER_SIGN_IDS = [
   'postpartum-10', // 産後の体の回復（異常な出血は受診）
   'postpartum-11', // 授乳・ミルク（乳腺炎の発熱）
   'pregnancy-56', // 切迫早産のサイン
-  'postpartum-28', // 夜間・休日の小児救急（#8000）
+  'postpartum-28', // 夜間・休日のこども医療電話相談（#8000）
   'childcare-41', // 乳児の発熱と受診の目安
   'childcare-28', // 安全な睡眠環境（SIDS・窒息予防）
   'postpartum-26', // 産後2週間健診（産後の出血・高血圧・血栓の危険サイン）
@@ -361,10 +361,10 @@ export const TOPICS: TopicDef[] = [
   },
   {
     slug: 'preterm-follow-up',
-    labelJa: '早産・低出生体重児の届出と養育医療・退院後のフォロー',
+    labelJa: '早産・低出生体重児の届出と未熟児養育医療・退院後のフォロー',
     introJa:
-      '早産や低出生体重で生まれた場合の、低体重児の届出、未熟児養育医療、退院後の健診と自治体の訪問指導をまとめました。診断や治療方針は扱いません。手続きの前に産院と市区町村の案内を確認してください。',
-    introZh: '早产或低出生体重时，低体重儿申报、未熟儿养育医疗、出院后的宝宝体检和你住的市/区上门访视，都整理在这里。不谈诊断和治疗方案。办之前先看准备生产的医院和市/区役所的说明。',
+      '早産や低出生体重で生まれた場合の、低出生体重児の届出、未熟児養育医療、退院後の健診と自治体の訪問指導をまとめました。診断や治療方針は扱いません。手続きの前に産院と市区町村の案内を確認してください。',
+    introZh: '早产或低出生体重时，低出生体重儿申报、未熟儿养育医疗、出院后的宝宝体检和你住的市/区上门访视，都整理在这里。不谈诊断和治疗方案。办之前先看准备生产的医院和市/区役所的说明。',
     introEn: 'Filing for a low-birth-weight baby, medical aid for immature infants, and follow-up checkups and municipal home visits after discharge. This page does not diagnose or set treatment. Check hospital and municipal guidance before applying.',
     keywordsJa: ['低出生体重児 届出', '未熟児養育医療', '早産 退院後'],
   },
