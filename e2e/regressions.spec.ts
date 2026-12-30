@@ -85,7 +85,7 @@ test.describe('テーマ別ページの順序と首屏', () => {
 
     // フィルターと自ページへのCTAは出さない
     await expect(page.locator('input[type="search"]')).toHaveCount(0);
-    await expect(page.getByText('危険サイン・受診の目安を先に確認')).toHaveCount(0);
+    await expect(page.getByText('危険サインを先に確認する')).toHaveCount(0);
 
     await expect(page.locator('figure.journal-photo img').first()).toBeVisible();
     await articles.first().scrollIntoViewIfNeeded();

@@ -163,7 +163,7 @@ export function ChecklistItems({
     // pushed up under the fixed header when scrolled to the page bottom.
     <div className="contents">
       {!hideProgress && (
-        <div className="mt-4 border-y border-border py-3">
+        <div className="mt-4 border-y border-border py-3 max-[22.5rem]:mt-2 max-[22.5rem]:py-2">
           <ProgressOverview items={progressItems} compact />
           <p className="mt-2 hidden reading-note text-muted-foreground sm:block">{t('content.localNote')}</p>
         </div>
@@ -186,7 +186,7 @@ export function ChecklistItems({
       {hasDangerItem && !isDangerPage && (
         <Link
           href={lpDanger}
-          className="mt-5 flex min-h-11 items-center gap-2 border-l-2 border-[var(--warm)] py-1 pl-4 text-sm font-bold text-[#A03A1E] hover:underline hover:underline-offset-4 dark:text-orange-200"
+          className="mt-5 flex min-h-11 items-center gap-2 border-l-2 border-[var(--warm)] py-1 pl-4 text-sm font-bold text-[#A03A1E] hover:underline hover:underline-offset-4 dark:text-orange-200 max-[22.5rem]:mt-2"
         >
           <TriangleAlert size={17} className="flex-shrink-0 text-[#C23B22]" aria-hidden="true" /> {t('content.dangerCta')} ›
         </Link>
@@ -224,7 +224,7 @@ export function ChecklistItems({
         </div>
       ) : groupPostpartum ? (
         postpartumGroups(filtered, t).map(({ key, title, groupItems }) => (
-          <section key={key} className="mt-6">
+          <section key={key} className="mt-6 max-[22.5rem]:mt-3">
             <h2 className="flex items-baseline gap-3 border-t border-foreground/70 pt-3 section-title font-extrabold">
               {title}
               <span className="num ml-auto text-sm font-bold text-muted-foreground">{groupItems.length}</span>
@@ -244,7 +244,7 @@ export function ChecklistItems({
         ))
       ) : (
         grouped.map(({ cat, groupItems }) => (
-          <section key={cat.id} className="mt-6">
+          <section key={cat.id} className="mt-6 max-[22.5rem]:mt-3">
             <h2 className="flex items-baseline gap-3 border-t border-foreground/70 pt-3 section-title">
               <span aria-hidden className="size-2 shrink-0 translate-y-[-1px]" style={{ backgroundColor: cat.color }} />
               {t(`category.${cat.id}` as TranslationKey)}
@@ -347,7 +347,7 @@ function ChecklistItemCard({
           <div className="flex flex-wrap items-center gap-1.5">
             <h3
               onClick={handleToggle}
-              className={`cursor-pointer py-1 text-base font-bold leading-snug ${completed ? 'text-muted-foreground line-through' : ''}`}
+              className={`cursor-pointer py-1 text-[15px] font-bold leading-snug ${completed ? 'text-muted-foreground line-through' : ''}`}
             >
               {title}
             </h3>

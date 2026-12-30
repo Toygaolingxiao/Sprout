@@ -10,7 +10,7 @@ const COPY: Record<Locale, { title: string; description: string }> = {
   ja: {
     title: 'Sprout - 日本で出産する人の手続きチェックリスト',
     description:
-      '妊活から育児まで181項目のチェックリストをステージ別・妊娠月数別に公開。登録不要でそのままチェックでき、進捗は端末に保存。出産予定日を設定すると「今週やること」がホームに表示されます。妊娠初期の症状・つわり対策・母子手帳のもらい方・保育園申込の時期・危険サインなどのガイド付き。',
+      '妊活から育児まで181項目のチェックリストをステージ別・妊娠月数別に公開。登録不要でそのままチェックでき、進捗は端末に保存。出産予定日を設定すると「今週やること」がホームに表示されます。妊娠初期の症状・つわり対策・母子健康手帳のもらい方・保育園申込の時期・危険サインなどのガイド付き。',
   },
   zh: {
     title: 'Sprout - 在日本生孩子，要办的事按月份排好了',
@@ -18,9 +18,9 @@ const COPY: Record<Locale, { title: string; description: string }> = {
       '从备孕到育儿的181项清单，按阶段与怀孕月份公开。无需注册即可勾选，进度保存在本机；设置预产期后首页会显示“本周要做的事”。附孕初期症状、孕吐对策、母子健康手册领取、保育园申请时机、危险信号等指南。',
   },
   en: {
-    title: 'Sprout - Having a baby in Japan? Everything to file, by month',
+    title: 'Sprout - Pregnancy and birth paperwork in Japan, by month',
     description:
-      '181 checklist items from trying to conceive through childcare, by stage and pregnancy month. No sign-up: check items off and keep progress on your device. Set a due date to see “This week” on the home page. Guides include early pregnancy symptoms, morning sickness, the maternal health handbook, nursery application timing, and warning signs.',
+      '181 checklist items from trying to conceive through childcare, by stage and pregnancy month. No sign-up: check items off and keep progress on your device. Set a due date to see “This week” on the home page. Guides include early pregnancy symptoms, morning sickness, the Maternal and Child Health Handbook, nursery application timing, and warning signs.',
   },
 };
 

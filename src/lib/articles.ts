@@ -36,15 +36,15 @@ export const ARTICLES: Article[] = [
     relatedTopics: ['postpartum-deadlines', 'procedures-money', 'foreign-residents-japan'],
     locales: {
       zh: {
-        title: '日本生娃后14/15/30三期限：出生申报、儿童津贴与宝宝在留别漏办',
+        title: '产后14/15/30天期限：出生申报、儿童津贴与宝宝在留资格',
         description:
-          '在日本生娃后手续有硬期限：出生申报14天内、儿童津贴15天内、外国籍宝宝在留30天内，另加健康保险5天和14天。按顺序说清去哪个柜台、带什么、交晚了会怎样。',
+          '产后手续有法定期限：出生申报含出生日14天内、儿童津贴从出生日第二天起15天内。外国籍宝宝出生后在日本停留超过60天时，要在出生日起30天内申请在留资格。另有健康保险5天和14天。按顺序写清去哪个柜台、带什么、交晚了会怎样。',
         keywords: ['日本生娃手续', '出生申报14天', '儿童津贴15天', '宝宝在留30天', '児童手当'],
         sections: [
           {
             heading: '先说结论：不是满月再办，而是按期限短的顺序办',
             paragraphs: [
-              '在日本生完宝宝，产后手续有三个常被并称为「14 / 15 / 30」的硬期限：出生申报（含出生日一共14天内）、儿童津贴（出生第二天起15天内申请最稳妥）、外国籍宝宝的在留资格取得（出生那天起30天内）。再加上宝宝健康保险的申报，出院前就该把「谁去哪个柜台、带什么」定好，别等身体恢复了再慢慢办。',
+              '在日本生完宝宝，产后手续有三个常被并称为「14 / 15 / 30」的法定期限：出生申报（含出生日一共14天内）、儿童津贴（児童手当，从出生日第二天起15天内申请最稳妥）。外国籍宝宝出生后在日本停留超过60天时，要在出生日起30天内申请在留资格。再加上宝宝健康保险的申报，出院前就该把「谁去哪个柜台、带什么」定好，别等身体恢复了再慢慢办。',
               '三个期限算法不一样，这是最容易算错的地方：14天含出生日当天，15天从出生第二天算，30天从出生那天算。把三个截止日分别写进日历，并把柜台休息日和补材料的时间也算进去，比只记一个「一个月内」稳妥得多。金额和材料各市/区、保险不一样，以柜台的最新说明为准。',
             ],
           },
@@ -71,18 +71,18 @@ export const ARTICLES: Article[] = [
           {
             heading: '30天内：外国籍宝宝的在留资格，别把60天理解错',
             paragraphs: [
-              '外国籍宝宝如果要在日本住超过60天，从出生那天起30天内，要向住址所在地管辖的出入国在留管理厅（入管）申请在留资格取得许可。最常见的误解是把「60天内无在留资格可停留」读成「60天内申请即可」——能待的宽限和申请期限是两回事，申请期限是30天。',
+              '外国籍宝宝如果要在日本住超过60天，从出生那天起30天内，要向住址所在地管辖的地方出入国在留管理官署（入管）申请在留资格取得许可。最常见的误解是把「60天内无在留资格可停留」读成「60天内申请即可」——能待的宽限和申请期限是两回事，申请期限是30天。',
               '顺序是先办出生申报，再备齐材料去入管。父母一方是日本籍时，宝宝通常出生就取得日本国籍，不用申请在留；父母都是外国籍时，宝宝能拿到的资格和要交的材料看父母的在留资格，怀孕时就向入管或专业人士问清，比生完再一项项核对从容。',
             ],
           },
           {
             heading: '别漏：宝宝健康保险的5天和14天',
             paragraphs: [
-              '健康保险分两条线：社会保险（公司保险）这边，扶养申报一般要在出生后5天内，尽快向公司交被扶养者届；国民健康保险这边，一般14天内向市/区役所申报。父母保险不一样时，先定宝宝跟哪一边，再按那一边的期限走。',
-              '满月检查本身多为自费或地方政府公费，不会因为证件没到就变成先全额自付、之后再报销；但如果检查时同时有保险诊疗（如开药），而个人编号保险证或资格确认书还没到，可能要先全额垫付，事后凭新证件退款。把保险申报和出生申报排在同一周办完，出院后的第一次满月检查就不会被证件卡住。',
+              '健康保险分两条线：协会健保和健康保险组合这边，被扶养者届原则上都要在出生后5天内经公司提交。交到哪里、附什么材料，问工作单位。国民健康保险这边，一般14天内向市/区役所申报。父母保险不一样时，先定宝宝跟哪一边，再按那一边的期限走。',
+              '满月检查本身多为自费或市/区公费，不会因为证件没到就变成先全额自付、之后再报销；但如果检查时同时有保险诊疗（如开药），而个人编号保险证或资格确认书还没到，可能要先全额垫付，事后凭新证件退款。把保险申报和出生申报排在同一周办完，出院后的第一次满月检查就不会被证件卡住。',
             ],
             bullets: [
-              '社会保险：扶养申报一般出生后5天内，向公司交',
+              '协会健保、健康保险组合：被扶养者届一般出生后5天内，经公司提交',
               '国民健康保险：一般14天内向市/区役所申报',
               '保险诊疗时没有个人编号保险证或资格确认书：可能先全额垫付',
             ],
@@ -93,7 +93,7 @@ export const ARTICLES: Article[] = [
               '出生申报有一条明确规则：第14天赶上周六日、节假日或年末年始闭厅，期限顺延到下一个开厅日（依据地方自治法）。举个年末的例子：2026年12月16–22日出生，第14天落在12月29日–1月4日；如果住的市/区12月29日–1月3日闭厅，期限统一到1月4日（周一）。多数市区町村年末闭厅是12月29日–1月3日，年内最后开厅多为12月28日（周一），但各市/区规定不一样，以官网说明为准。',
               '夜间和休息日窗口只是先收下材料：很多市/区夜间或休息日能交出生申报，但不当场审查，下一个开厅日审查无误后才按提交日受理；母子健康手册的届出済証明（申报完成证明）和儿童津贴当场办不了，要开厅日再跑一趟。',
               '儿童津贴的15天不要卡最后一天：第15天赶上闭厅时是否顺延，条文上不明确，不能指望顺延。第15天落在闭厅期的，赶在闭厅前最后一个开厅日办，或年始第一个开厅日，并提前确认住的市/区能不能邮寄或网上申请。例子：2026年12月14–19日出生，第15天落在12月29日–1月3日，年内能办就12月28日办；12月20日出生，第15天是1月4日。',
-              '在留资格30天、健康保险5天和14天，期限落在闭厅期时怎么算没有统一口径，提前向入管、公司或市/区役所确认，别等最后一天。',
+              '在留资格30天、健康保险5天和14天，期限最后一天赶上闭厅时怎么算，没有统一规定。提前向入管、公司或市/区役所确认，别等最后一天。',
             ],
             bullets: [
               '出生申报第14天闭厅：顺延到下一个开厅日',
@@ -121,13 +121,13 @@ export const ARTICLES: Article[] = [
       ja: {
         title: '産後の14日・15日・30日：出生届・児童手当・在留資格の期限まとめ',
         description:
-          '出産後の手続きは出生届14日以内、児童手当15日以内、外国籍の子の在留資格30日以内が目安。健康保険の5日・14日とあわせ、窓口と持ち物を順にまとめました。',
+          '出産後の手続きは、出生届が出生日を含めて14日以内、児童手当が出生日の翌日から15日以内です。外国籍の子が出生後60日を超えて日本にいる場合は、出生日から30日以内に在留資格を申請します。健康保険の5日・14日とあわせ、窓口と持ち物を順にまとめました。',
         keywords: ['産後 手続き 期限', '出生届 14日以内', '児童手当 15日以内', '赤ちゃん 在留資格 30日', '健康保険 扶養届 5日'],
         sections: [
           {
             heading: '結論：1か月後ではなく、期限の短い順に進める',
             paragraphs: [
-              '出産後の手続きには「14日・15日・30日」という3つの期限があります。出生届は出生日を含めて14日以内、児童手当は出生翌日から15日以内の申請が安心、外国籍の子の在留資格取得は出生日から30日以内です。赤ちゃんの健康保険の届出も加わるため、退院前に「誰が・どの窓口へ・何を持って」行くかを決めておくのが安全です。',
+              '出産後の手続きには「14日・15日・30日」という3つの期限があります。出生届は出生日を含めて14日以内、児童手当は出生日の翌日から15日以内の申請が安心です。外国籍の子が出生後60日を超えて日本にいる場合は、出生日から30日以内に在留資格を申請します。赤ちゃんの健康保険の届出も加わるため、退院前に「誰が・どの窓口へ・何を持って」行くかを決めておくのが安全です。',
               '起算日がそれぞれ違う点に注意してください。14日は出生日を含み、15日は出生翌日から、30日は出生日から数えます。締切日を別々にカレンダーへ入れておくと、数え間違いを防げます。金額や必要書類は自治体・加入保険により異なります。',
             ],
           },
@@ -142,24 +142,24 @@ export const ARTICLES: Article[] = [
           {
             heading: '15日以内の申請が安心：児童手当',
             paragraphs: [
-              '児童手当は出生翌日から15日以内に申請するのが安心です。特に月末の出生で申請が翌月になる場合、15日以内に申請すれば申請月分から支給されますが、過ぎると1か月分少なくなり、原則として後から請求できません。金額は第1子・第2子が3歳未満で月15,000円、3歳から高校生年代で月10,000円、第3子以降は月30,000円です。公務員は勤務先、それ以外は住民票のある市区町村へ申請します。',
+              '児童手当は出生翌日から15日以内に申請します。特に月末の出生で申請が翌月になる場合、15日以内に申請すれば申請月分から支給されますが、過ぎると1か月分少なくなり、原則として後から請求できません。金額は第1子・第2子が3歳未満で月15,000円、3歳から高校生年代で月10,000円、第3子以降は月30,000円です。公務員は勤務先、それ以外は住民票のある市区町村へ申請します。',
               '里帰り出産の場合も、申請先は住民票のある市区町村です。戻ってから申請すると15日を過ぎてしまうことがあるため、里帰り先からでも手続きできるよう事前に確認しておきましょう。',
             ],
           },
           {
             heading: '30日以内：外国籍の子の在留資格と「60日」の誤解',
             paragraphs: [
-              '外国籍の子が日本に60日を超えて滞在する場合は、出生日から30日以内に、住所地を管轄する出入国在留管理庁へ在留資格取得許可を申請します。「60日間は在留資格なしで滞在できる」ことと申請期限は別で、申請は30日以内です。',
+              '外国籍の子が日本に60日を超えて滞在する場合は、出生日から30日以内に、住居地を管轄する地方出入国在留管理官署へ在留資格取得許可を申請します。「60日間は在留資格なしで滞在できる」ことと申請期限は別で、申請は30日以内です。',
               '順番は出生届を先に済ませ、それから入管の書類をそろえます。両親の在留資格によって子の資格や必要書類が変わる場合があるため、妊娠中に入管へ確認しておくと安心です。',
             ],
           },
           {
-            heading: '忘れやすい健康保険：社会保険5日・国民健康保険14日',
+            heading: '忘れやすい健康保険：被用者保険5日・国民健康保険14日',
             paragraphs: [
-              '社会保険では扶養届を出生から5日以内に出すのが原則で、勤務先へ被扶養者届を提出します。国民健康保険では原則14日以内に市区町村へ届け出ます。両親の保険が異なる場合は、子がどちらの保険に入るかを先に決め、その期限に合わせてください。',
-              '1か月健診自体は自己負担または自治体の公費負担が中心で、資格確認書類がないために全額自己負担後に払い戻し、という扱いにはなりません。ただし健診とあわせて保険診療（処方など）を受ける場合、資格確認ができるものが手元にないといったん全額自己負担し、後日新しい資格確認書類で払い戻しを受けることがあります。出生届と同じ週に保険の届出まで済ませておくと、退院後の受診がスムーズです。',
+              '協会けんぽも健康保険組合も、被扶養者届は出生から5日以内が原則で、勤務先経由で提出します。提出先と添付書類は勤務先に確認してください。国民健康保険では原則14日以内に市区町村へ届け出ます。両親の保険が異なる場合は、子がどちらの保険に入るかを先に決め、その期限に合わせてください。',
+              '1か月健診自体は自己負担または自治体の公費負担が中心で、資格確認書類がないために全額自己負担後に払い戻し、という扱いにはなりません。ただし健診とあわせて保険診療（処方など）を受ける場合、資格確認ができるものが手元にないといったん全額自己負担し、後日新しい資格確認書類で払い戻しを受けることがあります。出生届と同じ週に保険の届出まで済ませておくと、退院後の受診で資格確認がしやすくなります。',
             ],
-            bullets: ['社会保険：扶養届は出生から5日以内が原則', '国民健康保険：原則14日以内に市区町村へ', '保険診療で資格確認ができない場合は全額自己負担になる場合あり'],
+            bullets: ['協会けんぽ・健康保険組合：被扶養者届は出生から5日以内が原則', '国民健康保険：原則14日以内に市区町村へ', '保険診療で資格確認ができない場合は全額自己負担になる場合あり'],
           },
           {
             heading: '期限の最終日が役所の休みなら',
@@ -167,7 +167,7 @@ export const ARTICLES: Article[] = [
               '出生届には明確なルールがあります。14日目が土日・祝日・年末年始の閉庁日に当たる場合、期限は翌開庁日まで延びます（地方自治法）。年末の例では、2026年12月16日〜22日生まれは14日目が12月29日〜1月4日に当たり、お住まいの市区町村が12月29日〜1月3日閉庁なら期限は1月4日（月）です。多くの市区町村は12月29日〜1月3日が閉庁で、年内最終開庁日は12月28日（月）のことが多いですが、条例により異なるため公式案内で確認してください。',
               '夜間・休日受付は預かりのみです。夜間や休日に出生届を受け付ける市区町村でも、その場では審査せず、翌開庁日に審査して問題がなければ提出日で受理されます。母子健康手帳の届出済証明や児童手当はその場では手続きできず、開庁日に改めて行く必要があります。',
               '児童手当の15日目は待たないでください。15日目が閉庁日の場合に期限が延びるかどうかは条文上明確でないため、延びる前提で待つのは危険です。15日目が閉庁期間に当たる場合は、閉庁前の最終開庁日か年始最初の開庁日に申請し、郵送やマイナポータルでの電子申請ができるか事前に確認してください。例えば2026年12月14日〜19日生まれは15日目が12月29日〜1月3日に当たるため、年内に済ませるなら12月28日です。12月20日生まれの15日目は1月4日です。',
-              '在留資格の30日、健康保険の5日・14日については、最終日が閉庁期間に当たる場合の扱いに統一した口径を確認できていません。期限が近づく前に、入管・勤務先・市区町村へ確認してください。',
+              '在留資格の30日、健康保険の5日・14日については、最終日が閉庁期間に当たる場合の扱いに、全国で同じ決まりを確認できていません。期限が近づく前に、入管・勤務先・市区町村へ確認してください。',
             ],
             bullets: [
               '出生届14日目が閉庁日：翌開庁日まで延長',
@@ -190,33 +190,33 @@ export const ARTICLES: Article[] = [
       en: {
         title: 'After birth in Japan: the 14-, 15-, and 30-day deadlines, in order',
         description:
-          'Birth registration in 14 days, child allowance in 15, baby residence status in 30, plus health insurance deadlines.',
-        keywords: ['birth registration Japan 14 days', 'child allowance Japan 15 days', 'baby residence status 30 days', 'postpartum procedures Japan'],
+          'Birth registration within 14 days including the birth day, child allowance within 15 days from the day after birth. If a foreign-national baby will stay more than 60 days, apply for status of residence within 30 days of birth. Health insurance deadlines are included.',
+        keywords: ['birth registration Japan 14 days', 'child allowance Japan 15 days', 'baby status of residence 30 days', 'postpartum procedures Japan'],
         sections: [
           {
             heading: 'The short version: work in deadline order, not after one month',
             paragraphs: [
-              'Postpartum paperwork in Japan runs on three deadlines often grouped as 14, 15, and 30: birth registration within 14 days including the birth day, child allowance best applied for within 15 days from the day after birth, and, for a foreign-national baby, an application for status of residence within 30 days of birth. Health-insurance enrollment for the baby comes on top of these, so decide who goes to which office with what before discharge.',
+              'Postpartum paperwork in Japan runs on three deadlines often grouped as 14, 15, and 30: birth registration within 14 days including the birth day, and child allowance best applied for within 15 days from the day after birth. If a foreign-national baby will stay in Japan more than 60 days, apply for status of residence within 30 days of birth. Health-insurance enrollment for the baby comes on top of these, so decide who goes to which office with what before discharge.',
               'Each deadline counts from a different starting point, which is where mistakes happen: the 14 days include the birth day, the 15 days start the day after, and the 30 days run from the birth day. Put each cutoff in your calendar separately rather than remembering a single one-month window. Amounts and documents vary by municipality and insurer.',
             ],
           },
           {
             heading: 'Within 14 days: birth registration (shussei todoke)',
             paragraphs: [
-              'File the birth registration within 14 days including the birth day. If one parent is a Japanese national, the municipal office of the registered domicile, the filer’s location, or the place of birth can be used; if both parents are foreign nationals, use the municipality of your address or of the place of birth. Bring the birth certificate completed by the hospital and the maternal and child health handbook, and register the reading (furigana) of the baby’s name at the same time.',
-              'Late filing can lead to a monetary penalty (karyo). Foreign-national families file this too, and it is the prerequisite for the baby’s residence-status application, so complete it first.',
+              'File the birth registration within 14 days including the birth day. If one parent is a Japanese national, the municipal office of the registered domicile, the filer’s location, or the place of birth can be used; if both parents are foreign nationals, use the municipality of your address or of the place of birth. Bring the birth certificate completed by the hospital and the Maternal and Child Health Handbook, and register the reading (furigana) of the baby’s name at the same time.',
+              'Late filing can lead to a monetary penalty (karyo). Foreign-national families file this too, and it is the prerequisite for the baby’s status-of-residence application, so complete it first.',
             ],
-            bullets: ['Deadline: 14 days including the birth day', 'Office: domicile only if a parent is Japanese; otherwise address or birthplace municipality', 'Bring: hospital birth certificate, health handbook'],
+            bullets: ['Deadline: 14 days including the birth day', 'Office: domicile, filer’s address, or place of birth if a parent is Japanese; otherwise address or birthplace municipality', 'Bring: hospital birth certificate, Maternal and Child Health Handbook'],
           },
           {
             heading: 'Apply within 15 days to be safe: child allowance',
             paragraphs: [
-              'Applying for the child allowance within 15 days from the day after birth is the safe course. In particular, for a birth near month-end where filing slips into the next month, filing within 15 days keeps payment starting from the filing month; filing later can mean one month less, with no retroactive payment in principle. Amounts are ¥15,000 per month for the first and second child under age 3, ¥10,000 from age 3 through high-school age, and ¥30,000 for the third child onward. Public servants apply through their employer; others apply to the municipality of their registered address.',
+              'Apply for the child allowance within 15 days from the day after birth. In particular, for a birth near month-end where filing slips into the next month, filing within 15 days keeps payment starting from the filing month; filing later can mean one month less, with no retroactive payment in principle. Amounts are ¥15,000 per month for the first and second child under age 3, ¥10,000 from age 3 through high-school age, and ¥30,000 for the third child onward. Public servants apply through their employer; others apply to the municipality of their registered address.',
               'Even if you give birth near your family home (satogaeri shussan), the application goes to your registered-address municipality. Before you leave, confirm whether you can file by post, through your spouse, or online, so waiting until you return does not push you past the 15 days.',
             ],
           },
           {
-            heading: 'Within 30 days: residence status, and the 60-day misunderstanding',
+            heading: 'Within 30 days: status of residence, and the 60-day misunderstanding',
             paragraphs: [
               'A foreign-national baby who will stay in Japan for more than 60 days needs an application for permission to acquire status of residence within 30 days of birth, filed with the immigration office for your address. Being allowed to stay without a status for 60 days is not the same as having 60 days to apply — the application deadline is 30 days.',
               'File the birth registration first, then prepare the immigration documents. Depending on the parents’ statuses, the baby’s status and required documents can differ, so checking with immigration during pregnancy is worthwhile.',
@@ -225,18 +225,18 @@ export const ARTICLES: Article[] = [
           {
             heading: 'Do not miss health insurance: 5 days or 14 days',
             paragraphs: [
-              'With employee health insurance, the dependent filing is in principle within 5 days of birth, submitted to the employer. With National Health Insurance, enrollment is in principle within 14 days at the municipality. If the parents are on different schemes, first decide which one the baby joins and follow that deadline.',
+              'For both Kyokai Kenpo and health-insurance societies, the dependent filing is in principle within 5 days of birth, submitted through the employer. Confirm the office and attachments with the employer. With National Health Insurance, enrollment is in principle within 14 days at the municipality. If the parents are on different schemes, first decide which one the baby joins and follow that deadline.',
               'The one-month checkup itself is usually self-paid or covered by the municipality, so a missing card does not turn it into a pay-in-full-and-claim-later visit. But if insured treatment (such as a prescription) is provided at the same visit and no My Number insurance card or eligibility certificate is available yet, you may have to pay in full upfront and be refunded later with the new documents. Finishing insurance enrollment in the same week as birth registration keeps the first checkups simple.',
             ],
-            bullets: ['Employee insurance: dependent filing within 5 days in principle', 'National Health Insurance: within 14 days in principle', 'Insured treatment without a card can mean paying in full upfront'],
+            bullets: ['Kyokai Kenpo and health-insurance societies: dependent filing within 5 days in principle', 'National Health Insurance: within 14 days in principle', 'Insured treatment without a card can mean paying in full upfront'],
           },
           {
             heading: 'If a deadline falls on a day the office is closed',
             paragraphs: [
               'Birth registration has a clear rule: if day 14 falls on a weekend, a public holiday, or the year-end closure, the deadline moves to the next open day (under the Local Autonomy Act). A year-end example: for a baby born on 16–22 December 2026, day 14 falls between 29 December and 4 January; if your municipality is closed from 29 December to 3 January, the deadline is 4 January (Monday) in each case. Most municipalities close from 29 December to 3 January, with the last open day of the year often 28 December (Monday), but this is set by local ordinance, so check your municipality’s official notice.',
-              'Night and holiday desks only hold the form. Many municipalities accept the birth registration at night or on holidays, but they do not review it on the spot; it is reviewed on the next open day and, if in order, accepted as of the submission date. The registration stamp in the maternal and child health handbook and the child allowance cannot be done then — both need a trip on an open day.',
+              'Night and holiday desks only hold the form. Many municipalities accept the birth registration at night or on holidays, but they do not review it on the spot; it is reviewed on the next open day and, if in order, accepted as of the submission date. The registration stamp in the Maternal and Child Health Handbook and the child allowance cannot be done then — both need a trip on an open day.',
               'Do not wait until day 15 for the child allowance. Whether the deadline moves when day 15 falls during a closure is not clear in the rules, so do not count on an extension. If day 15 falls in the closure period, apply on the last open day before it or the first open day after, and check in advance whether your municipality accepts filing by post or online. For example, for a baby born on 14–19 December 2026, day 15 falls between 29 December and 3 January, so 28 December is the day to aim for within the year; for a baby born on 20 December, day 15 is 4 January.',
-              'For the 30-day residence-status deadline and the 5- and 14-day health-insurance deadlines, we could not confirm a uniform rule for deadlines falling in a closure period. Ask immigration, your employer, or your municipality in advance rather than waiting until the last day.',
+              'For the 30-day status-of-residence deadline and the 5- and 14-day health-insurance deadlines, we could not confirm a uniform rule for deadlines falling in a closure period. Ask immigration, your employer, or your municipality in advance rather than waiting until the last day.',
             ],
             bullets: [
               'Birth registration day 14 closed: moves to the next open day',
@@ -265,29 +265,29 @@ export const ARTICLES: Article[] = [
     relatedTopics: ['maternal-health-handbook', 'procedures-money'],
     locales: {
       zh: {
-        title: '日本建档全流程：母子健康手册中文版怎么申请、带什么、几周去',
+        title: '日本怀孕申报全流程：母子健康手册中文版怎么申请、带什么、几周去',
         description:
-          '日本建档就是去市/区役所办妊娠届出：确认胎心后，怀孕6～10周左右去办，领母子健康手册和产检补助券（受診票）。母子健康手册中文版不是每个市/区都备有，建档前先向柜台确认本地有没有。',
-        keywords: ['日本建档', '母子手帐中文版怎么申请', '妊娠届出', '日本产检受诊票', '母子健康手册'],
+          '国内常说的建档，在日本是去市/区役所办怀孕申报（妊娠届出）：确认胎心后，怀孕6～10周左右去办，领母子健康手册和产检补助券（受診票）。母子健康手册中文版不是每个市/区都备有，申报前先向柜台确认本地有没有。',
+        keywords: ['日本建档', '母子健康手册中文版怎么申请', '妊娠届出', '日本产检补助券', '母子健康手册'],
         sections: [
           {
-            heading: '先分清：日本的「建档」不在医院办，在市/区役所办',
+            heading: '先分清：日本的怀孕申报不在医院办，在市/区役所办',
             paragraphs: [
-              '国内说的「建档」，在日本对应的是妊娠届出：不是在医院建一本档案，而是去住的地方的市/区役所申报怀孕，领母子健康手册（母子手帳）和产检补助券（受診票）。医院管确认怀孕和后面的产检，市/区役所管发手册、补助券和说明相关补助，两条线别混。',
-              '有些市/区备有中文版等外语版母子健康手册，由你住的市/区发放，不用自己找翻译；但备有哪些语言各市/区不一样，不少市/区没有中文版库存。建档前先向柜台确认本地有没有中文版，再提出想要。',
+              '国内说的「建档」，在日本对应的是怀孕申报（妊娠届出）：不是在医院建一本档案，而是去住的地方的市/区役所申报怀孕，领母子健康手册（母子健康手帳）和产检补助券（受診票）。医院管确认怀孕和后面的产检，市/区役所管发手册、补助券和说明相关补助，两条线别混。',
+              '有些市/区备有中文版等外语版母子健康手册，由你住的市/区发放，不用自己找翻译；但备有哪些语言各市/区不一样，不少市/区没有中文版库存。申报前先向柜台确认本地有没有中文版，再提出想要。',
             ],
           },
           {
             heading: '第1步：验孕阳性后预约妇产科，先确认胎心',
             paragraphs: [
               '月经规律、没有腹痛出血的话，大概在预计来月经的日期过1～2周后去看医生；有强烈腹痛、出血、头晕、肩痛，或者月经不规律，别等这个时间，尽早去。第一次看诊确认是不是宫内孕、有没有胎心、怀孕几周，费用大多自费。',
-              '多数市/区建议确认胎心后再去建档，孕妇支援补助的认定也以胎心确认为准。有些市/区需要准备生产的医院（産院）的妊娠届出书、有些在柜台填写就行，第一次看诊时就确认本地要带什么，并把下次产检怎么安排问清楚。',
+              '多数市/区建议确认胎心后再去申报，孕妇支援给付的认定也以胎心确认为准。有些市/区需要准备生产的医院（産院）的妊娠届出书、有些在柜台填写就行，第一次看诊时就确认本地要带什么，并把下次产检怎么安排问清楚。',
             ],
           },
           {
-            heading: '第2步：怀孕6～10周左右去市/区役所建档',
+            heading: '第2步：怀孕6～10周左右去市/区役所办怀孕申报',
             paragraphs: [
-              '怀孕6～10周左右，带上妊娠届出书（如本地要求）、本人身份证件、能确认个人编号（マイナンバー）的材料，去住的地方的市/区役所办建档（妊娠届出）。柜台会发母子健康手册和产检补助券（约14次份）。',
+              '怀孕6～10周左右，带上妊娠届出书（如本地要求）、本人身份证件、能确认个人编号（マイナンバー）的材料，去住的地方的市/区役所办怀孕申报（妊娠届出）。柜台会发母子健康手册和产检补助券（约14次份）。',
               '注意补助券不是全免费：超出补助的部分要自付，能补多少各市/区不一样。能不能代办、要不要预约和面谈，也各市/区不一样，出发前先看你住的市/区的页面或打电话问清，免得白跑。',
             ],
             bullets: [
@@ -298,9 +298,9 @@ export const ARTICLES: Article[] = [
             ],
           },
           {
-            heading: '母子手帐中文版怎么申请：先确认本地有没有',
+            heading: '母子健康手册中文版怎么申请：先确认本地有没有',
             paragraphs: [
-              '先向建档柜台确认本地有没有中文版（外国語版母子健康手帳），有库存时再说想要，由你住的市/区发放。已经领了普通版也不用慌：有些市/区能再补发一本中文版，去母子保健柜台问。',
+              '先向申报柜台确认本地有没有中文版（外国語版母子健康手帳），有库存时再说想要，由你住的市/区发放。已经领了普通版也不用慌：有些市/区能再补发一本中文版，去母子保健柜台问。',
               '两个细节要问清：一是产检记录写在哪一本上，医院和你住的市/区都问一下，去产检时两本都带最稳妥；二是产检补助券是另外发的，有中文版手册不影响用补助券。手册丢了，去发手册的市/区役所柜台问能不能补发，各市/区做法不一样。',
             ],
             bullets: [
@@ -313,8 +313,8 @@ export const ARTICLES: Article[] = [
           {
             heading: '这段时间别漏：孕妇支援补助5万加5万',
             paragraphs: [
-              '建档时通常会一起说明孕妇支援补助（妊婦支援給付金）：第一次5万日元在建档时申请认定，期限是胎心确认日起2年内；第二次按胎儿数每个5万日元，预产期前8周起可申报胎儿数，期限是预产期前8周之日起2年内（提前分娩等情形起算不同，向市/区役所确认），单胎一共10万日元。向住民票所在的市/区役所申请，建档面谈时常会一起说怎么申请。',
-              '这笔钱和生孩子时的50万补助是两笔，别混。申请期限和要什么材料，建档当天记下来，生完就不用再回头查。',
+              '申报时通常会一起说明孕妇支援给付（妊婦のための支援給付）：第一次5万日元在确认胎心后申请认定，期限是胎心确认日起2年内；第二次按胎儿数每个5万日元，预产期前8周起可申报胎儿数，期限是预产期前8周之日起2年内（提前分娩等情形起算不同，向市/区役所确认），单胎一共10万日元。向住民票所在的市/区役所申请，申报面谈时常会一起说怎么申请。',
+              '这笔钱和分娩时的出産育児一時金（原则上50万日元）是两笔，别混。申请期限和要什么材料，申报当天记下来，生完就不用再回头查。',
             ],
           },
           {
@@ -365,7 +365,7 @@ export const ARTICLES: Article[] = [
           {
             heading: 'あわせて確認：妊婦支援給付金は1回目5万円・2回目胎児1人につき5万円',
             paragraphs: [
-              '妊婦支援給付金は、1回目が妊娠届出時の認定で5万円（期限は心拍確認日から2年以内）、2回目が胎児1人につき5万円で、出産予定日の8週間前から胎児の数を届け出られます（期限は出産予定日の8週間前の日から2年以内。予定日より前の出産等では起算が異なるため自治体へ確認）。単胎では合計10万円で、住民票のある市区町村へ申請します。妊娠届出の面談で案内されることが多いため、その場で申請方法を確認しておきましょう。',
+              '妊婦のための支援給付は、1回目が胎児心拍の確認後の認定で5万円（期限は心拍確認日から2年以内）、2回目が胎児1人につき5万円で、出産予定日の8週間前から胎児の数を届け出られます（期限は出産予定日の8週間前の日から2年以内。予定日より前の出産等では起算が異なるため自治体へ確認）。単胎では合計10万円で、住民票のある市区町村へ申請します。妊娠届出の面談で案内されることが多いため、その場で申請方法を確認しておきましょう。',
               '出産育児一時金50万円とは別の給付です。申請期限と必要書類を届出の日にメモしておくと、産後に慌てずに済みます。',
             ],
           },
@@ -380,15 +380,15 @@ export const ARTICLES: Article[] = [
         sources: ['こども家庭庁', '日本産科婦人科学会', '厚生労働省'],
       },
       en: {
-        title: 'Pregnancy Registration in Japan and How to Get a Foreign-Language Handbook',
+        title: 'Pregnancy Notification in Japan and How to Get a Foreign-Language Maternal and Child Health Handbook',
         description:
           'Register pregnancy at your municipal office around weeks 6-10, get handbook and vouchers, and check whether a foreign-language edition is stocked.',
-        keywords: ['pregnancy registration Japan', 'maternal health handbook Japan', 'foreign language handbook Japan', 'prenatal checkup vouchers Japan'],
+        keywords: ['pregnancy notification Japan', 'Maternal and Child Health Handbook Japan', 'foreign language handbook Japan', 'prenatal checkup vouchers Japan'],
         sections: [
           {
             heading: 'Registration happens at the municipal office, not at the hospital',
             paragraphs: [
-              'Pregnancy registration (ninshin todokede) means notifying your municipality of residence and receiving the maternal and child health handbook plus prenatal checkup vouchers. The clinic confirms the pregnancy and provides checkups; the municipality issues the handbook, vouchers, and information about support. Keeping those two roles separate avoids most confusion.',
+              'Pregnancy notification (ninshin todokede) means notifying your municipality of residence and receiving the Maternal and Child Health Handbook plus prenatal checkup vouchers. The clinic confirms the pregnancy and provides checkups; the municipality issues the handbook, vouchers, and information about support. Keeping those two roles separate avoids most confusion.',
               'Some municipalities stock foreign-language editions of the handbook, so there is no need to arrange your own translation, but available languages vary and your language may not be in stock. Ask the municipal office whether your language edition is available before you register.',
             ],
           },
@@ -417,7 +417,7 @@ export const ARTICLES: Article[] = [
           {
             heading: 'At the same time: pregnancy support grants of ¥50,000 plus ¥50,000',
             paragraphs: [
-              'The pregnancy support grant pays ¥50,000 first, certified at pregnancy registration with a deadline of two years from the day the heartbeat was confirmed, and then ¥50,000 per fetus, with the fetal count reported from eight weeks before the due date and a deadline of two years from that date (the starting point differs for an early birth, so confirm with your municipality), ¥100,000 in total for a single baby. Apply to the municipality of your registered address; the registration interview often explains the process.',
+              'The pregnancy support payment pays ¥50,000 first, after certification once a heartbeat is confirmed, with a deadline of two years from that day; then ¥50,000 per fetus, with the fetal count reported from eight weeks before the due date and a deadline of two years from that date (the starting point differs for an early birth, so confirm with your municipality). That is ¥100,000 in total for a single baby. Apply to the municipality of your registered address; the pregnancy-notification interview often explains the process.',
               'This is separate money from the ¥500,000 childbirth lump sum. Note the deadline and required documents on registration day so nothing needs re-checking after birth.',
             ],
           },
@@ -455,12 +455,12 @@ export const ARTICLES: Article[] = [
           {
             heading: '50万怎么算：85天以上、双胎按胎儿数、什么时候是48.8万',
             paragraphs: [
-              '这笔补助给的是怀孕4个月（85天）以上的分娩，双胞胎按胎儿数给。在没加入产科医疗补偿制度的医院等情况下，补助是48.8万日元，不是50万——选医院时问清它加没加入这个制度，金额就清楚了。',
+              '这笔补助给的是怀孕4个月（85天）以上的分娩，双胞胎按胎儿数给。没加入产科医疗补偿制度的医院分娩，或者怀孕22周未满分娩，补助是48.8万日元，不是50万。选医院时问清它加没加入这个制度。',
               '付法主要是直接支付：补助直接付给准备生产的医院，出院时主要只付差额。用哪种付法由医院定，不是自己随便选；不用直接支付时，也可以先全额付清再向你加入的健康保险申请（另有受取代理制度）。预约金、预付金怎么安排也一并问清。',
             ],
             bullets: [
               '谁能领：怀孕85天以上的分娩，双胎按胎儿数',
-              '一般50万日元；没加入产科医疗补偿制度等情况是48.8万日元',
+              '一般50万日元；没加入产科医疗补偿制度，或怀孕22周未满分娩，是48.8万日元',
               '直接支付：补助付给医院，出院付差额；不用直接支付可先付清再申请',
             ],
           },
@@ -516,10 +516,10 @@ export const ARTICLES: Article[] = [
           {
             heading: '50万円の条件：85日以上、双胎は胎児数分、48.8万円の場合',
             paragraphs: [
-              '対象は妊娠4か月（85日）以上の出産で、双胎の場合は胎児数分が支給されます。産科医療補償制度に未加入の施設などでは48.8万円になります。施設が制度に加入しているかどうかで金額が変わるため、予約時に確認しましょう。',
+              '対象は妊娠4か月（85日）以上の出産で、双胎の場合は胎児数分が支給されます。産科医療補償制度に未加入の施設での出産、または妊娠22週未満の出産は48.8万円です。施設が制度に加入しているかどうかで金額が変わるため、予約時に確認しましょう。',
               '支払いは直接支払制度が中心で、一時金が産院へ直接払われ、退院時は差額の支払いが主になります。直接支払制度を採用するかどうかは施設で決まりますが、直接支払を使わず全額支払ってから保険者へ申請することもできます（受取代理制度もあります）。予約金や前払金の扱いもあわせて確認してください。',
             ],
-            bullets: ['対象：妊娠85日以上の出産、双胎は胎児数分', '原則50万円、未加入施設などは48.8万円', '直接支払では退院時に差額を支払う'],
+            bullets: ['対象：妊娠85日以上の出産、双胎は胎児数分', '原則50万円。未加入施設、または妊娠22週未満の出産は48.8万円', '直接支払では退院時に差額を支払う'],
           },
           {
             heading: '費用が一時金より安い場合：差額申請は2年以内',
@@ -553,7 +553,7 @@ export const ARTICLES: Article[] = [
         sources: ['厚生労働省', '協会けんぽ', 'こども家庭庁'],
       },
       en: {
-        title: 'Is Japan’s ¥500,000 Childbirth Grant Enough? Average Costs and Extras',
+        title: 'Does Japan’s ¥500,000 childbirth lump-sum allowance cover average birth costs?',
         description:
           'The 500,000 yen lump sum versus average costs of 520,000-590,000 yen, plus overseas birth and epidural anesthesia extras.',
         keywords: ['childbirth cost Japan average', 'childbirth lump sum 500000 yen', 'overseas birth grant Japan', 'painless delivery cost Japan'],
@@ -568,10 +568,10 @@ export const ARTICLES: Article[] = [
           {
             heading: 'The ¥500,000 rules: 85 days, per baby for twins, and the ¥488,000 case',
             paragraphs: [
-              'The grant covers births at four months (85 days) of pregnancy or later, and twins are paid per baby. At facilities not enrolled in the obstetric compensation scheme and similar cases, the amount is ¥488,000 instead of ¥500,000, so confirm your facility’s enrollment when booking.',
+              'The grant covers births at four months (85 days) of pregnancy or later, and twins are paid per baby. If the facility is not in the obstetric compensation scheme, or the birth is before 22 weeks, the amount is ¥488,000 instead of ¥500,000, so confirm your facility’s enrollment when booking.',
               'Payment is mainly by direct payment: the grant goes straight to the hospital and you mainly pay the difference at discharge. Whether a facility offers direct payment is up to the facility, but you can also pay in full yourself and claim from your insurer afterward (a proxy-receipt arrangement also exists), so also confirm booking deposits and prepayments.',
             ],
-            bullets: ['Covers births at 85 days or later; twins paid per baby', '¥500,000 in principle; ¥488,000 in non-enrolled and similar cases', 'Direct payment: you pay the difference at discharge'],
+            bullets: ['Covers births at 85 days or later; twins paid per baby', '¥500,000 in principle; ¥488,000 if the facility is not enrolled, or the birth is before 22 weeks', 'Direct payment: you pay the difference at discharge'],
           },
           {
             heading: 'If costs are lower: claim the difference within two years',
@@ -591,7 +591,7 @@ export const ARTICLES: Article[] = [
             heading: 'Two more amounts: support grants and epidural anesthesia',
             paragraphs: [
               'The pregnancy support grant is separate money: ¥50,000 first and then ¥50,000 per fetus (reportable from eight weeks before the due date), ¥100,000 total for a single baby. Include it in your overall budget without double-counting it against the delivery difference.',
-              'Epidural anesthesia for labor is in principle a self-paid add-on, around ¥100,000–150,000 as a market guide with no official source. Tokyo offers a subsidy of up to ¥100,000, but conditions are strict: delivery at a Tokyo-designated facility, pregnancy registration with a Tokyo municipality and continuous Tokyo residence registration through the application date, birth on or after 1 October 2025, and application within one year from the day after birth, so check eligibility before budgeting. Availability, hours, and fees vary greatly by facility, so confirm before booking and add it to your budget.',
+              'Epidural anesthesia for labor is in principle a self-paid add-on, around ¥100,000–150,000 as a market guide with no official source. Tokyo offers a subsidy of up to ¥100,000, but conditions are strict: delivery at a Tokyo-designated facility, pregnancy notification with a Tokyo municipality and continuous Tokyo residence registration through the application date, birth on or after 1 October 2025, and application within one year from the day after birth, so check eligibility before budgeting. Availability, hours, and fees vary greatly by facility, so confirm before booking and add it to your budget.',
             ],
           },
           {
@@ -656,7 +656,7 @@ export const ARTICLES: Article[] = [
           {
             heading: '日本产检的骨架：约14次定期产检',
             paragraphs: [
-              '日本产检的骨架是定期产检：23周前约4周1次、24～35周约2周1次、36周后约1周1次，全程约14次，查血压、尿、体重、超声、血液等。建档时领的补助券覆盖其中一部分，不覆盖的检查可能要自费，收据留好。',
+              '日本产检以定期产检为主：23周前约4周1次、24～35周约2周1次、36周后约1周1次，全程约14次，查血压、尿、体重、超声、血液等。怀孕申报时领的补助券覆盖其中一部分，不覆盖的检查可能要自费，收据留好。',
               '把NT、NIPT、中期超声放在这条骨架上看：定期产检是人人走的主线，出生前检查是支线，要单独问清时间、费用和你想不想做。第一次产检前列好问题清单，是最省事的准备。',
             ],
             bullets: ['至23周为止约4周1次', '24～35周约2周1次', '36周后约1周1次，全程约14次', '补助券覆盖一部分，不覆盖的可能自费'],
@@ -731,7 +731,7 @@ export const ARTICLES: Article[] = [
           {
             heading: 'The overall picture: regular checkups plus separately confirmed testing',
             paragraphs: [
-              'Prenatal checkups in Japan run about every 4 weeks until week 23, every 2 weeks from weeks 24–35, and weekly from week 36 — about 14 visits in total, covering blood pressure, urine, weight, ultrasound, and blood tests. Vouchers from pregnancy registration cover part of this.',
+              'Prenatal checkups in Japan run about every 4 weeks until week 23, every 2 weeks from weeks 24–35, and weekly from week 36 — about 14 visits in total, covering blood pressure, urine, weight, ultrasound, and blood tests. Vouchers from the pregnancy notification cover part of this.',
               'NT measurement and prenatal testing such as NIPT sit outside that main line: timing, cost, and whether to test at all need separate confirmation. Some tests cannot be done once their window passes, so raise your wishes at the first checkup.',
             ],
           },
@@ -986,26 +986,26 @@ export const ARTICLES: Article[] = [
     relatedTopics: ['foreign-residents-japan', 'postpartum-deadlines'],
     locales: {
       zh: {
-        title: '在日外国人、国际夫妻怀孕生娃手续全程：建档到宝宝在留与护照',
+        title: '在日外国人、国际夫妻的怀孕生育手续：从怀孕申报到宝宝在留资格与护照',
         description:
-          '在日外国人与国际夫妻从怀孕到产后的手续全程：建档与母子手帐中文版、孕妇支援补助、出生申报14天、宝宝在留30天、国籍护照怎么确认、各市/区有什么不一样。',
-        keywords: ['在日外国人生娃手续', '国际夫妻日本生娃', '宝宝在留资格30天', '母子手帐中文版', '日本建档'],
+          '在日外国人与国际夫妻从怀孕到产后的手续全程：怀孕申报与母子健康手册中文版、孕妇支援给付、出生申报14天。外国籍宝宝停留超过60天时，要在30天内申请在留资格。国籍护照怎么确认、各市/区有什么不一样。',
+        keywords: ['在日外国人生育手续', '国际夫妻日本生育', '宝宝在留资格30天', '母子健康手册中文版', '日本建档'],
         sections: [
           {
-            heading: '全程一条线：怀孕时建档，生完按期限办',
+            heading: '全程一条线：怀孕时申报，生完按期限办',
             paragraphs: [
-              '在日外国人、国际夫妻怀孕生娃的手续，分怀孕时和生完后两段：怀孕时去住的地方的市/区役所建档（妊娠届出），领母子健康手册和产检补助券（受診票），问清孕妇支援补助；生完按出生申报14天、儿童津贴15天、外国籍宝宝在留30天的期限办。',
+              '在日外国人、国际夫妻怀孕生育的手续，分怀孕时和生完后两段：怀孕时去住的地方的市/区役所办怀孕申报（妊娠届出），领母子健康手册和产检补助券（受診票），问清孕妇支援给付；生完按出生申报14天、儿童津贴15天办。外国籍宝宝停留超过60天时，还要在出生日起30天内申请在留资格。',
               '和日本籍家庭比，多要问清三件事：外语版手册、宝宝的在留资格、宝宝的国籍和护照。金额、期限和材料看你住的市/区、入管和大使馆领事馆怎么说，怀孕时一项项问清，生完只管照着办。',
             ],
           },
           {
-            heading: '怀孕时：建档时说想要中文版手册',
+            heading: '怀孕时：申报时说想要中文版手册',
             paragraphs: [
-              '准备生产的医院（産院）确认胎心后，怀孕6～10周左右去住的地方的市/区役所办建档（妊娠届出），带妊娠届出书（如本地要求）、本人身份证件和个人编号材料。有些市/区备有母子健康手册中文版，先确认本地有没有，再向柜台说想要；已领普通版的，有些市/区能再补发一本，记录写哪本，医院和市/区都问一下，去产检两本都带。',
+              '准备生产的医院（産院）确认胎心后，怀孕6～10周左右去住的地方的市/区役所办怀孕申报（妊娠届出），带妊娠届出书（如本地要求）、本人身份证件和个人编号材料。有些市/区备有母子健康手册中文版，先确认本地有没有，再向柜台说想要；已领普通版的，有些市/区能再补发一本，记录写哪本，医院和市/区都问一下，去产检两本都带。',
               '产检补助券另外发，约14次份，超出补助的部分自付，能补多少各市/区不一样。能不能代办、预约和面谈也各市/区不一样，出发前问清。',
             ],
             bullets: [
-              '建档：确认胎心后6～10周左右，去市/区役所办',
+              '怀孕申报：确认胎心后6～10周左右，去市/区役所办',
               '中文版手册：先确认本地有没有，再说想要',
               '补助券约14次份，超出补助的部分自付',
             ],
@@ -1013,7 +1013,7 @@ export const ARTICLES: Article[] = [
           {
             heading: '孕妇支援补助5万加5万：第二次预产期前8周起',
             paragraphs: [
-              '孕妇支援补助（妊婦支援給付金）第一次5万日元在建档时申请认定，期限是胎心确认日起2年内；第二次按胎儿数每个5万日元，预产期前8周起可申报胎儿数，期限是预产期前8周之日起2年内（提前分娩等情形起算不同，向市/区役所确认），单胎一共10万日元。向住民票所在的市/区役所申请，建档面谈时常会一起说明。',
+              '孕妇支援给付（妊婦のための支援給付）第一次5万日元在确认胎心后申请认定，期限是胎心确认日起2年内；第二次按胎儿数每个5万日元，预产期前8周起可申报胎儿数，期限是预产期前8周之日起2年内（提前分娩等情形起算不同，向市/区役所确认），单胎一共10万日元。向住民票所在的市/区役所申请，申报面谈时常会一起说明。',
               '生孩子的一次性补助一般50万日元，是另一笔；如果打算回国生娃、且生的时候还保留日本医保资格（含被扶养者；退职后6个月内生另有资格丧失后给付），海外生是48.8万日元、先全额付清再申请、期限是生完第二天起2年内、材料要有日文翻译，出发前向你加入的健康保险问清。',
             ],
           },
@@ -1021,7 +1021,7 @@ export const ARTICLES: Article[] = [
             heading: '生完14天和15天：出生申报与儿童津贴',
             paragraphs: [
               '出生申报含出生日一共14天内办：父母一方是日本籍时，交到本籍地、申报人住的地方、出生地任意一处的市/区役所柜台；父母都是外国籍时，交住所地或出生地的市/区役所。带医院的出生证明书和母子健康手册，名字读音一起报，交晚了可能会被罚钱（过料）。',
-              '儿童津贴出生第二天起15天内申请最稳妥，尤其是月末出生时，超过15天可能少领一个月，晚交的月份一般不补发；金额是第1、2个孩子3岁前每月15,000日元，3岁到高中生年龄每月10,000日元，第3个起每月30,000日元。公务员向工作单位申请，其他人向住民票所在的市/区役所申请。宝宝健康保险也别漏：社会保险扶养申报一般出生后5天内，国民健康保险一般14天内申报。',
+              '儿童津贴出生第二天起15天内申请最稳妥，尤其是月末出生时，超过15天可能少领一个月，晚交的月份一般不补发；金额是第1、2个孩子3岁前每月15,000日元，3岁到高中生年龄每月10,000日元，第3个起每月30,000日元。公务员向工作单位申请，其他人向住民票所在的市/区役所申请。宝宝健康保险也别漏：协会健保、健康保险组合的被扶养者申报一般出生后5天内，国民健康保险一般14天内申报。',
             ],
           },
           {
@@ -1049,13 +1049,13 @@ export const ARTICLES: Article[] = [
       ja: {
         title: '在日外国人・国際カップルの妊娠・出産手続き：妊娠届出から在留資格まで',
         description:
-          '妊娠届出と外国語版母子健康手帳、妊婦支援給付金、出生届14日以内、子の在留資格30日以内、国籍・パスポートの確認までを時系列でまとめました。',
+          '妊娠届出と外国語版母子健康手帳、妊婦のための支援給付、出生届14日以内、外国籍の子が60日を超えて日本にいる場合の在留資格30日以内、国籍・パスポートの確認までを時系列でまとめました。',
         keywords: ['外国人 出産 手続き 日本', '赤ちゃん 在留資格 30日', '外国語版 母子健康手帳', '国際結婚 出生届'],
         sections: [
           {
             heading: '全体像：妊娠中は届出、出産後は期限順',
             paragraphs: [
-              '在日外国人・国際カップルの手続きは、妊娠中と出産後に分かれます。妊娠中は住所地の市区町村へ妊娠届出をして母子健康手帳と受診票を受け取り、妊婦支援給付金を確認します。出産後は出生届14日以内、児童手当15日以内、外国籍の子の在留資格30日以内の順に進めます。',
+              '在日外国人・国際カップルの手続きは、妊娠中と出産後に分かれます。妊娠中は住所地の市区町村へ妊娠届出をして母子健康手帳と受診票を受け取り、妊婦のための支援給付を確認します。出産後は出生届14日以内、児童手当15日以内の順に進めます。外国籍の子が出生後60日を超えて日本にいる場合は、出生日から30日以内に在留資格を申請します。',
               '追加で確認が必要なのは、外国語版手帳、子の在留資格、子の国籍とパスポートの3点です。金額・期限・必要書類は自治体、入管、大使館・領事館により異なるため、妊娠中に確認を済ませておきましょう。',
             ],
           },
@@ -1069,7 +1069,7 @@ export const ARTICLES: Article[] = [
           {
             heading: '妊婦支援給付金と出産育児一時金は別の給付',
             paragraphs: [
-              '妊婦支援給付金は1回目が妊娠届出時の認定で5万円（期限は心拍確認日から2年以内）、2回目が胎児1人につき5万円で、出産予定日の8週間前から胎児の数を届け出られます（期限は出産予定日の8週間前の日から2年以内。予定日より前の出産等では起算が異なるため自治体へ確認）。単胎では合計10万円で、住民票のある市区町村へ申請します。',
+              '妊婦のための支援給付は1回目が胎児心拍の確認後の認定で5万円（期限は心拍確認日から2年以内）、2回目が胎児1人につき5万円で、出産予定日の8週間前から胎児の数を届け出られます（期限は出産予定日の8週間前の日から2年以内。予定日より前の出産等では起算が異なるため自治体へ確認）。単胎では合計10万円で、住民票のある市区町村へ申請します。',
               '出産育児一時金は原則50万円で、別の給付です。海外出産でも、出産時点で日本の公的医療保険の資格があれば（被扶養者も含みます。退職後6か月以内の出産には資格喪失後の給付もあります）申請でき、金額は48.8万円、直接支払は使えず支払い後の申請、期限は出産日の翌日から2年以内で、外国語書類の日本語訳などが必要です。出発前に保険者へ確認してください。',
             ],
           },
@@ -1077,13 +1077,13 @@ export const ARTICLES: Article[] = [
             heading: '出産後14日と15日：出生届と児童手当',
             paragraphs: [
               '出生届は出生日を含めて14日以内に提出します。両親のいずれかが日本国籍の場合は本籍地・届出人の所在地・出生地のいずれかの市区町村へ、両親とも外国籍の場合は住所地または出生地の市区町村へ提出してください。出生証明書と母子健康手帳を持参し、名前のフリガナも届け出ます。遅れると過料の対象になる場合があります。',
-              '児童手当は出生翌日から15日以内に申請するのが安心です。特に月末の出生では、15日を過ぎると1か月分少なくなり原則として後から請求できません。金額は第1子・第2子が3歳未満で月15,000円、3歳から高校生年代で月10,000円、第3子以降は月30,000円です。公務員は勤務先、それ以外は住民票のある市区町村へ申請します。赤ちゃんの健康保険も忘れずに、社会保険の扶養届は出生から5日以内が原則、国民健康保険は原則14日以内の届出です。',
+              '児童手当は出生翌日から15日以内に申請します。特に月末の出生では、15日を過ぎると1か月分少なくなり原則として後から請求できません。金額は第1子・第2子が3歳未満で月15,000円、3歳から高校生年代で月10,000円、第3子以降は月30,000円です。公務員は勤務先、それ以外は住民票のある市区町村へ申請します。赤ちゃんの健康保険も忘れずに、協会けんぽ・健康保険組合の被扶養者届は出生から5日以内が原則、国民健康保険は原則14日以内の届出です。',
             ],
           },
           {
             heading: '出産後30日：子の在留資格と「60日」の誤解',
             paragraphs: [
-              '外国籍の子が日本に60日を超えて滞在する場合は、出生日から30日以内に住所地を管轄する入管へ在留資格取得許可を申請します。60日間滞在できることと申請期限は別で、申請は30日以内です。出生届を先に済ませてから入管の書類をそろえてください。',
+              '外国籍の子が日本に60日を超えて滞在する場合は、出生日から30日以内に住所地を管轄する地方出入国在留管理官署へ在留資格取得許可を申請します。60日間滞在できることと申請期限は別で、申請は30日以内です。出生届を先に済ませてから入管の書類をそろえてください。',
               '両親の在留資格の組み合わせによって、子の資格や必要書類が変わる場合があります。妊娠中に入管へ確認しておくと、出産後はリストどおりに進められます。',
             ],
           },
@@ -1099,16 +1099,16 @@ export const ARTICLES: Article[] = [
         sources: ['こども家庭庁', '法務省', '出入国在留管理庁', '厚生労働省'],
       },
       en: {
-        title: 'Having a baby in Japan as a foreign resident: registration to baby’s residence status',
+        title: 'Having a baby in Japan as a foreign resident: registration to baby’s status of residence',
         description:
-          'Pregnancy registration, support grants, 14-day birth registration, and 30-day baby residence status in Japan.',
-        keywords: ['foreign residents pregnancy Japan procedures', 'baby residence status Japan 30 days', 'foreign language handbook Japan', 'international couple birth Japan'],
+          'Pregnancy notification, support payments, 14-day birth registration, and, if a foreign-national baby will stay more than 60 days, status of residence within 30 days.',
+        keywords: ['foreign residents pregnancy Japan procedures', 'baby status of residence Japan 30 days', 'foreign language handbook Japan', 'international couple birth Japan'],
         sections: [
           {
             heading: 'The whole path: registration during pregnancy, deadlines after birth',
             paragraphs: [
-              'Procedures split into two phases. During pregnancy, register with your municipality, receive the health handbook and checkup vouchers, and confirm the pregnancy support grants. After birth, work through birth registration within 14 days, child allowance within 15 days, and, for a foreign-national baby, status of residence within 30 days.',
-              'Three items need extra confirmation compared with Japanese-national families: the foreign-language handbook, the baby’s residence status, and the baby’s nationality and passport. Amounts, deadlines, and documents vary by municipality, immigration, and embassy or consulate, so confirm each item during pregnancy and the postpartum steps will already be decided.',
+              'Procedures split into two phases. During pregnancy, file a pregnancy notification with your municipality, receive the Maternal and Child Health Handbook and checkup vouchers, and confirm the pregnancy support payments. After birth, work through birth registration within 14 days and child allowance within 15 days. If a foreign-national baby will stay more than 60 days, apply for status of residence within 30 days of birth.',
+              'Three items need extra confirmation compared with Japanese-national families: the foreign-language handbook, the baby’s status of residence, and the baby’s nationality and passport. Amounts, deadlines, and documents vary by municipality, immigration, and embassy or consulate, so confirm each item during pregnancy and the postpartum steps will already be decided.',
             ],
           },
           {
@@ -1121,7 +1121,7 @@ export const ARTICLES: Article[] = [
           {
             heading: 'Support grants and the childbirth lump sum are separate money',
             paragraphs: [
-              'The pregnancy support grant pays ¥50,000 first, certified at pregnancy registration with a deadline of two years from the day the heartbeat was confirmed, and then ¥50,000 per fetus, with the fetal count reported from eight weeks before the due date and a deadline of two years from that date (the starting point differs for an early birth, so confirm with your municipality), ¥100,000 total for a single baby, applied for at your registered-address municipality.',
+              'The pregnancy support payment pays ¥50,000 first, after certification once a heartbeat is confirmed, with a deadline of two years from that day; then ¥50,000 per fetus, with the fetal count reported from eight weeks before the due date and a deadline of two years from that date (the starting point differs for an early birth, so confirm with your municipality). That is ¥100,000 total for a single baby, applied for at your registered-address municipality.',
               'The childbirth lump sum of ¥500,000 in principle is separate. Even for an overseas birth, you can claim if you hold Japanese public health insurance eligibility at birth (including as a dependent; a post-eligibility benefit can also apply within six months of leaving a job): the amount is ¥488,000, direct payment is unavailable, the deadline is two years from the day after birth, and Japanese translations of foreign-language documents are required. Confirm with your insurer before departure.',
             ],
           },
@@ -1129,11 +1129,11 @@ export const ARTICLES: Article[] = [
             heading: 'After birth, 14 and 15 days: registration and child allowance',
             paragraphs: [
               'File birth registration within 14 days including the birth day: at the municipality of domicile, filer’s location, or birthplace if one parent is a Japanese national, or at the municipality of your address or of the birthplace if both parents are foreign nationals. Bring the hospital birth certificate and handbook, registering the name reading as well. Late filing can lead to a monetary penalty.',
-              'Applying for child allowance within 15 days from the day after birth is the safe course; for a birth near month-end, filing later can mean one month less with no back-payment in principle. Amounts are ¥15,000 monthly for the first and second child under 3, ¥10,000 from age 3 through high-school age, and ¥30,000 for the third child onward. Public servants apply through their employer; others apply to the municipality of their registered address. Do not miss baby health insurance either: dependent filing within 5 days in principle for employee insurance, enrollment within 14 days in principle for National Health Insurance.',
+              'Apply for child allowance within 15 days from the day after birth; for a birth near month-end, filing later can mean one month less with no back-payment in principle. Amounts are ¥15,000 monthly for the first and second child under 3, ¥10,000 from age 3 through high-school age, and ¥30,000 for the third child onward. Public servants apply through their employer; others apply to the municipality of their registered address. Do not miss baby health insurance either: dependent filing within 5 days in principle for Kyokai Kenpo and health-insurance societies, enrollment within 14 days in principle for National Health Insurance.',
             ],
           },
           {
-            heading: 'After birth, 30 days: residence status and the 60-day misunderstanding',
+            heading: 'After birth, 30 days: status of residence and the 60-day misunderstanding',
             paragraphs: [
               'A foreign-national baby staying in Japan more than 60 days needs an application for permission to acquire status of residence within 30 days of birth at the immigration office for your address. Permission to stay 60 days without a status is not a 60-day application window. File birth registration first, then prepare immigration documents.',
               'Depending on the parents’ status combination, the baby’s status and required documents can differ. Checking with immigration during pregnancy turns the postpartum step into following a list.',
@@ -1142,10 +1142,10 @@ export const ARTICLES: Article[] = [
           {
             heading: 'Nationality and passport: what to do first after birth',
             paragraphs: [
-              'The baby’s nationality and passport procedures depend on the parents’ nationalities, place of birth, and similar factors. In the common cases: if one parent is a Japanese national, the baby usually acquires Japanese nationality at birth and needs no residence-status application; if both parents are foreign nationals, the baby usually takes the parents’ nationality and you apply for a passport or travel document at your embassy or consulate. For other combinations, confirm with your embassy or consulate and municipality separately rather than copying another family’s case. Birth registration, residence status, and passport are three separate tracks with different offices and deadlines.',
+              'The baby’s nationality and passport procedures depend on the parents’ nationalities, place of birth, and similar factors. In the common cases: if one parent is a Japanese national, the baby usually acquires Japanese nationality at birth and needs no status-of-residence application; if both parents are foreign nationals, the baby usually takes the parents’ nationality and you apply for a passport or travel document at your embassy or consulate. For other combinations, confirm with your embassy or consulate and municipality separately rather than copying another family’s case. Birth registration, status of residence, and passport are three separate tracks with different offices and deadlines.',
               'Handbook languages, subsidy amounts, appointments, and document requirements vary by municipality. This article is general information; confirm amounts, deadlines, and documents against the latest guidance from your municipality, immigration, and embassy or consulate.',
             ],
-            bullets: ['Confirm nationality and passport with embassy/consulate and municipality', 'Registration, residence status, and passport are separate tracks', 'Check municipal differences item by item'],
+            bullets: ['Confirm nationality and passport with embassy/consulate and municipality', 'Registration, status of residence, and passport are separate tracks', 'Check municipal differences item by item'],
           },
         ],
         sources: ['Children and Families Agency', 'Ministry of Justice', 'Immigration Services Agency', 'Ministry of Health, Labour and Welfare'],
@@ -1441,7 +1441,7 @@ export const ARTICLES: Article[] = [
           {
             heading: 'Booking, what to bring, and a regular pediatrician',
             paragraphs: [
-              'Bring the vouchers and pre-vaccination forms from your municipality and the maternal health handbook. Check fees and booking with the municipality and clinic.',
+              'Bring the vouchers and pre-vaccination forms from your municipality and the Maternal and Child Health Handbook. Check fees and booking with the municipality and clinic.',
               'For regular care, shortlist a pediatrician who is easy to reach and easy to book for vaccinations and infant checkups. Check hours and online booking, and share the night/holiday #8000 children\u2019s emergency phone consultation and municipal emergency guidance in advance.',
             ],
           },
@@ -1468,7 +1468,7 @@ export const ARTICLES: Article[] = [
           {
             heading: 'Lost vouchers, moving, and checking records',
             paragraphs: [
-              'If vouchers or forms are lost, ask the issuing municipality about reissue; handling varies. When moving, check whether the new municipality requires voucher exchange; vaccination records carry over in the maternal health handbook.',
+              'If vouchers or forms are lost, ask the issuing municipality about reissue; handling varies. When moving, check whether the new municipality requires voucher exchange; vaccination records carry over in the Maternal and Child Health Handbook.',
               'At infant checkups, check the handbook together for missed shots: BCG and others at the 6–7 month checkup, MR and varicella at the 18-month checkup.',
             ],
           },

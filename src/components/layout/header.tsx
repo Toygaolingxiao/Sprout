@@ -30,7 +30,7 @@ export function Header() {
             <Link
               href={lp('/')}
               aria-label="Sprout"
-              className="font-heading text-[42px] font-normal leading-none sm:text-[56px]"
+              className="font-heading text-[32px] font-normal leading-none sm:text-[40px]"
             >
               Sprout<span className="text-[var(--brand-decor)]">.</span>
             </Link>
@@ -61,7 +61,7 @@ export function Header() {
                   key={item.href}
                   href={lp(item.href)}
                   aria-current={isActive ? 'page' : undefined}
-                  className={`${item.hideMobile ? 'hidden sm:inline-flex' : 'inline-flex'} min-h-11 min-w-11 shrink-0 items-center justify-center whitespace-nowrap px-1 text-[13px] font-bold transition-colors sm:px-2 sm:text-[15px] ${
+                  className={`${item.hideMobile ? 'hidden sm:inline-flex' : 'inline-flex'} min-h-11 min-w-11 shrink-0 items-center justify-center whitespace-nowrap px-1 text-sm font-bold transition-colors sm:px-2 sm:text-base ${
                     item.danger
                       ? 'text-[var(--shu)] hover:underline hover:underline-offset-4'
                       : isActive

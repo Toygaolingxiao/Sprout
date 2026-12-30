@@ -51,7 +51,7 @@ export function MonthsIndex({ monthIds }: Pick<ContentIndexProps, 'monthIds'>) {
                   />
                 </span>
                 <span className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                  <span className={`font-heading text-xl leading-snug group-hover:underline group-hover:underline-offset-4 ${isCurrent ? 'text-[var(--brand-deep)]' : ''}`}>
+                  <span className={`section-title group-hover:underline group-hover:underline-offset-4 ${isCurrent ? 'text-[var(--brand-deep)]' : ''}`}>
                     {t(`month.${month.slug}` as TranslationKey)}
                   </span>
                   <span className="num text-xs text-muted-foreground">{locale === 'zh' ? month.weeksZh : locale === 'en' ? month.weeksEn : month.weeksJa}</span>

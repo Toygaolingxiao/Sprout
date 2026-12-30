@@ -8,7 +8,7 @@ import { test, expect, type Page } from '@playwright/test';
 const NEW_TOPICS: { slug: string; count: number; jaTitle: RegExp }[] = [
   { slug: 'early-pregnancy-symptoms', count: 9, jaTitle: /妊娠初期の症状/ },
   { slug: 'morning-sickness', count: 7, jaTitle: /つわり対策/ },
-  { slug: 'maternal-health-handbook', count: 9, jaTitle: /母子手帳のもらい方/ },
+  { slug: 'maternal-health-handbook', count: 9, jaTitle: /母子健康手帳のもらい方/ },
   { slug: 'nursery-application-timing', count: 6, jaTitle: /保育園申込の時期/ },
   { slug: 'postpartum-deadlines', count: 8, jaTitle: /産後手続き期限カレンダー/ },
   { slug: 'satogaeri-delivery', count: 11, jaTitle: /里帰り出産スケジュール/ },
@@ -63,7 +63,7 @@ test.describe('新しい検索テーマページ', () => {
   test('症状ページは危険サイン導線と免責が首屏にある', async ({ page }) => {
     await page.goto('/ja/topics/early-pregnancy-symptoms');
     await expect(page.getByText(/診断ではありません/).first()).toBeVisible();
-    await expect(page.getByText('危険サイン・受診の目安を先に確認')).toBeVisible();
+    await expect(page.getByText('危険サインを先に確認する')).toBeVisible();
     const ids = await page
       .locator('article[id^="item-"]')
       .evaluateAll((els) => els.map((el) => el.id));
@@ -92,7 +92,7 @@ test.describe('ホーム「今週やること」', () => {
     await page.goto('/ja');
     await expect(page.getByRole('heading', { name: '今週やること' })).toHaveCount(0);
     await expect(page.getByLabel('出産予定日')).toBeVisible();
-    await expect(page.getByRole('link', { name: /月別ガイド/ }).first()).toBeVisible();
+    await expect(page.getByRole('link', { name: /妊娠月から見る/ })).toBeVisible();
   });
 
   test('ホームで予定日を入れると次の期限が出る', async ({ page }) => {
@@ -106,7 +106,7 @@ test.describe('ホーム「今週やること」', () => {
       await expect(saveDue).toBeEnabled();
     }).toPass({ timeout: 15_000 });
     await saveDue.click();
-    await expect(page.getByText('次の硬い期限')).toBeVisible();
+    await expect(page.getByText('次の期限')).toBeVisible();
     await expect(page.getByRole('link', { name: '期限をすべて見る' })).toBeVisible();
   });
 

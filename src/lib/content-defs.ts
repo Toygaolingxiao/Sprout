@@ -34,9 +34,9 @@ export const MONTHS: MonthDef[] = [
     weeksJa: '8〜11週',
     weeksZh: '8〜11周',
     weeksEn: 'Weeks 8–11',
-    introJa: '母子手帳の受け取りと妊婦健診の開始が中心。つわりのピークとも重なるので、無理のない過ごし方を二人で決めましょう。',
+    introJa: '母子健康手帳の受け取りと妊婦健診の開始が中心。つわりのピークとも重なるので、無理のない過ごし方を二人で決めましょう。',
     introZh: '这段时间主要是领母子健康手册、开始产检。也正赶上孕吐最厉害的时候，和伴侣商量好，别硬撑。',
-    introEn: "Centered on getting the maternal health handbook and starting prenatal checkups. Morning sickness peaks now, so agree on a pace that doesn't overdo it.",
+    introEn: "Centered on getting the Maternal and Child Health Handbook and starting prenatal checkups. Morning sickness peaks now, so agree on a pace that doesn't overdo it.",
   },
   {
     slug: 'pregnancy-4',
@@ -115,7 +115,7 @@ export const MONTHS: MonthDef[] = [
     weeksZh: '分娩〜出生后30天',
     weeksEn: 'Birth to day 30',
     introJa: '出生届（14日以内）・児童手当（15日以内）など期限のある手続きが集中する時期。母体の回復と授乳リズムの確立も最優先です。',
-    introZh: '出生申报（14天内）、儿童津贴（15天内）这些有期限的手续都挤在这段时间。妈妈身体恢复、把哺乳节奏定下来，同样重要。',
+    introZh: '出生申报含出生日一共14天内，儿童津贴从出生日第二天起15天内。妈妈身体恢复、把哺乳节奏定下来，同样重要。',
     introEn: "Deadline paperwork clusters here: birth registration (14 days) and child allowance (15 days). Recovery and establishing feeding rhythm come first too.",
   },
 ];
@@ -200,9 +200,9 @@ export const TOPICS: TopicDef[] = [
     slug: 'procedures-money',
     labelJa: '妊娠・出産の手続きとお金｜期限と金額を時系列で',
     introJa:
-      '母子手帳、出生届（14日以内）、児童手当（15日以内）、出産育児一時金など、妊活から育児までの手続きと給付金を時系列でまとめました。金額・期限は自治体により異なる場合があります。',
-    introZh: '母子健康手册、出生申报（14天内）、儿童津贴（15天内）、生孩子的一次性补助等，从备孕到育儿的手续和补助，按时间顺序整理好了。金额和期限各市/区可能不一样。',
-    introEn: "Paperwork and benefits from trying to conceive through childcare in timeline order: maternal handbook, birth registration (14 days), child allowance (15 days), childbirth lump sum. Amounts and deadlines vary by municipality.",
+      '母子健康手帳、出生届（出生日を含めて14日以内）、児童手当（出生日の翌日から15日以内）、出産育児一時金など、妊活から育児までの手続きと給付金を時系列でまとめました。金額・期限は自治体により異なる場合があります。',
+    introZh: '母子健康手册、出生申报（含出生日14天内）、儿童津贴（児童手当，从出生日第二天起15天内）、出産育児一時金等，从备孕到育儿的手续和补助，按时间顺序整理好了。金额和期限各市/区可能不一样。',
+    introEn: "Paperwork and benefits from trying to conceive through childcare in timeline order: the Maternal and Child Health Handbook, birth registration (14 days including the birth day), child allowance (15 days from the day after birth), and the childbirth lump sum. Amounts and deadlines vary by municipality.",
     keywordsJa: ['出生届 14日', '児童手当 15日以内', '出産育児一時金', '妊婦支援給付金'],
   },
   {
@@ -234,11 +234,11 @@ export const TOPICS: TopicDef[] = [
   },
   {
     slug: 'maternal-health-handbook',
-    labelJa: '母子手帳のもらい方（妊娠届出・受診票・外国語版・紛失時）',
+    labelJa: '母子健康手帳のもらい方（妊娠届出・受診票・外国語版・紛失時）',
     introJa:
       '産院で妊娠を確認し心拍が確認できたら、住所地の市区町村へ妊娠届出をして母子健康手帳と妊婦健診の受診票を受け取ります。時期は妊娠6〜10週頃が目安です。窓口・予約・面談の有無、代理申請の可否、受診票の助成額は自治体により異なるため、事前に確認しましょう。',
-    introZh: '在日本“建档”对应的手续是妊娠届出：在准备生产的医院确认怀孕、看到胎心后，去住的地方的市/区役所办，领母子健康手册和产检补助券（受診票），时间大概在怀孕6～10周。中文版母子健康手册由你住的市/区发放，建档时说一声想要就行，有哪些语言、怎么发，各市/区不一样。国内说的“唐筛、大排畸、四维”在日本没有同名项目，接近的是NT测量、出生前检查（NIPT等）和中期超声，具体项目和时间向医院问清，本页不做诊断。柜台、预约、面谈、能不能代办、补助券能补多少，也各市/区不一样。',
-    introEn: "Once a heartbeat is confirmed at your clinic, file a pregnancy notification with your municipality to receive the maternal health handbook and prenatal checkup vouchers, around weeks 6–10. Offices, appointments, interviews, proxy applications, and voucher amounts vary by municipality, so check in advance.",
+    introZh: '国内常说的“建档”，在日本对应的是怀孕申报（妊娠届出）：在医院确认怀孕、看到胎心后，去住的地方的市/区役所办，领母子健康手册和产检补助券（受診票），时间大概在怀孕6～10周。中文版母子健康手册由你住的市/区发放，申报时说一声想要就行，有哪些语言、怎么发，各市/区不一样。国内说的“唐筛、大排畸、四维”在日本没有同名项目，接近的是NT测量、出生前检查（NIPT等）和中期超声，具体项目和时间向医院问清，本页不做诊断。柜台、预约、面谈、能不能代办、补助券能补多少，也各市/区不一样。',
+    introEn: "Once a heartbeat is confirmed at your clinic, file a pregnancy notification with your municipality to receive the Maternal and Child Health Handbook and prenatal checkup vouchers, around weeks 6–10. Offices, appointments, interviews, proxy applications, and voucher amounts vary by municipality, so check in advance.",
     keywordsJa: ['母子手帳 もらい方', '母子手帳 いつもらう', '妊娠届出書', '母子手帳 紛失', '外国語版 母子健康手帳'],
   },
   {
@@ -272,18 +272,18 @@ export const TOPICS: TopicDef[] = [
     slug: 'childbirth-cost',
     labelJa: '出産費用はいくら？一時金50万円と自己負担',
     introJa:
-      '出産費用の平均は約52万円、室料差額等を含む合計負担額は約59万円（厚生労働省集計・2024年度）で、出産育児一時金は原則50万円です。妊婦支援給付金（妊娠時・出産後各5万円）や高額療養費制度、医療費控除まで、お金の項目を時系列でまとめました。一時金は2026年6月5日公布の改正法で分娩費＋出産時一時金へ置き換わる予定です（施行は公布後2年以内、政府案2028年初頭、金額未定）。',
-    introZh: '分娩费用平均约52万日元，加上单间差额等一共约59万日元（厚生劳动省2024年度统计），生孩子的一次性补助一般是50万日元。从孕妇支援补助（怀孕时和产后各5万日元）、高额疗养费制度到医疗费扣除，费用项目按时间顺序整理好了。这笔补助按2026年6月5日公布的改正法，将改成分娩费加出产时一次性补助（公布后2年内施行，政府方案2028年初，金额未定）。',
-    introEn: "Average childbirth cost is about ¥520,000, and about ¥590,000 including room charges (MHLW FY2024 figures), against a childbirth lump sum of ¥500,000 in principle. Money items in timeline order, from the pregnancy support grants (¥50,000 during pregnancy and ¥50,000 after birth) to the high-cost medical expense system and medical expense deduction. Under the amendment promulgated June 5, 2026, the lump sum is to become a delivery fee plus a fixed payment (within 2 years; government proposal early 2028; amounts undecided).",
+      '出産費用の平均は約52万円、室料差額等を含む合計負担額は約59万円（厚生労働省集計・2024年度）で、出産育児一時金は原則50万円です。妊婦のための支援給付（胎児心拍確認後5万円、出産予定日の8週間前から胎児1人あたり5万円）や高額療養費制度、医療費控除まで、お金の項目を時系列でまとめました。2026年6月5日公布の改正法で、一時金は分娩費と出産時一時金に置き換わる予定です。2026年12月24日の医療保険部会で、開始は2028年2月、医療機関の基本単価55万円、助産所53万円、出産時一時金は2万円を基本に最大10万円とする議論の整理が了承されています。金額は告示と政令で決まります。いま出産する場合は、現行の原則50万円で考えてください。',
+    introZh: '分娩费用平均约52万日元，加上单间差额等一共约59万日元（厚生劳动省2024年度统计），出産育児一時金原则上是50万日元。孕妇支援给付（确认胎心后5万日元，预产期前8周起每个胎儿5万日元）、高额疗养费制度、医疗费扣除，按时间顺序整理好了。2026年6月5日公布的改正法将把这笔补助改成分娩费加出产时一次性补助。2026年12月24日医疗保险部会整理：计划2028年2月开始，医院等医疗机构基本单价55万日元，助产所53万日元，出产时一次性补助以2万日元为底、最高10万日元。金额还要等告示和政令。现在分娩，先按现行的原则上50万日元算。',
+    introEn: "Average childbirth cost is about ¥520,000, and about ¥590,000 including room charges (MHLW FY2024 figures), against a childbirth lump sum of ¥500,000 in principle. Money items in timeline order, from the pregnancy support payments (¥50,000 after a heartbeat is confirmed, then ¥50,000 per fetus from 8 weeks before the due date) to the high-cost medical expense system and medical expense deduction. Under the amendment promulgated on June 5, 2026, the lump sum is to become a delivery fee plus a cash payment. On 24 December 2026 the Medical Insurance Subcommittee approved a plan to start in February 2028, with a hospital base rate of ¥550,000, ¥530,000 at midwifery homes, and a cash payment of ¥20,000 rising to at most ¥100,000. The amounts still need a notice and a cabinet order. For a birth now, plan on the current ¥500,000.",
     keywordsJa: ['出産費用 平均', '出産育児一時金 50万円', '出産費用 自己負担', '妊婦支援給付金 5万円'],
   },
   {
     slug: 'nursery-application',
     labelJa: '保活の進め方（見学・申込時期）',
     introJa:
-      '保活は妊娠中から始めるのが目安です。認可保育園の4月入園申込は前年秋（10〜12月頃、自治体により異なる）が一般的で、結果は1〜2月頃。見学・申込・慣らし保育から復職準備までをまとめました。未就園の0歳6か月〜3歳未満が月10時間まで使える「こども誰でも通園制度」（2026年4月から全国、就労要件なし、市区町村の認定が必要）もFAQで案内しています。',
-    introZh: '保活（找保育园）最好怀孕时就开始。认可保育园4月入园一般在前一年秋天申请（约10〜12月，各市/区不一样），结果在1〜2月左右。从参观、申请、适应保育到准备回公司上班，都写在这里。没入园的6个月到未满3岁宝宝每月能用10小时的“こども誰でも通園制度”（2026年4月起全国实施，不要求家长上班，要先拿市/区认定），FAQ里也写了。',
-    introEn: "Start nursery hunting (hokatsu) during pregnancy. Applications for April entry to licensed nurseries usually open the previous autumn (around October–December, varying by municipality), with results around January–February. Tours, application, settling-in care, and returning to work, in order. The FAQ also covers the nationwide any-child nursery system from April 2026 (6 months to under 3, not enrolled, up to 10 hours a month, no employment requirement, municipal certification needed).",
+      '保活は妊娠中から始めるのが目安です。認可保育園の4月入園申込は前年秋（10〜12月頃、自治体により異なる）が一般的で、結果は1〜2月頃。見学・申込・慣らし保育から復職準備までをまとめました。未就園の0歳6か月〜3歳未満が月10時間まで使える「こども誰でも通園制度」（2026年4月から全国、就労要件なし、市区町村の認定が必要。令和8・9年度は条例で月3時間以上10時間未満の市区町村もある）もFAQで案内しています。',
+    introZh: '保活（找保育园）最好怀孕时就开始。认可保育园4月入园一般在前一年秋天申请（约10〜12月，各市/区不一样），结果在1〜2月左右。从参观、申请、适应保育到准备回公司上班，都写在这里。没入园的6个月到未满3岁宝宝每月能用10小时的“こども誰でも通園制度”（2026年4月起全国实施，不要求家长上班，要先拿市/区认定；2026、2027年度有的市/区用条例把上限定在3小时以上、10小时以下），FAQ里也写了。',
+    introEn: "Start nursery hunting (hokatsu) during pregnancy. Applications for April entry to licensed nurseries usually open the previous autumn (around October–December, varying by municipality), with results around January–February. Tours, application, settling-in care, and returning to work, in order. The FAQ also covers the nationwide any-child nursery system from April 2026 (6 months to under 3, not enrolled, up to 10 hours a month, no employment requirement, municipal certification needed; in FY2026 and FY2027 some municipalities may set 3 to under 10 hours by ordinance).",
     keywordsJa: ['保活 いつから', '保育園 申込 時期', '4月入園 申込', '保育園 見学'],
   },
   {
@@ -298,9 +298,9 @@ export const TOPICS: TopicDef[] = [
     slug: 'postpartum-deadlines',
     labelJa: '産後手続き期限カレンダー（出生届14日・児童手当15日）',
     introJa:
-      '出産後の手続きは期限の短い順に進めます。健康保険の扶養届は出生から5日以内（社会保険）、出生届は出生日を含めて14日以内、児童手当は出生翌日から15日以内が原則です。外国籍の子は在留資格取得の30日以内も加わります。金額・必要書類は自治体・加入保険により異なるため、退院前に担当と窓口を決めておきましょう。',
-    introZh: '生完孩子的手续按期限短的先办：健康保险扶养申报出生后5天内（社会保险）、出生申报含出生日14天内、儿童津贴一般出生第二天起15天内。外国籍宝宝还要在30天内办在留资格取得。金额和材料看你住的市/区和保险，出院前先定好谁去哪个柜台。',
-    introEn: "Postpartum paperwork in deadline order: health-insurance dependent filing within 5 days of birth (employee insurance), birth registration within 14 days including the birth day, and child allowance within 15 days from the day after birth. Foreign-national babies add the 30-day status-of-residence application. Amounts and documents vary by municipality and insurer, so assign owners and offices before discharge.",
+      '出産後の手続きは期限の短い順に進めます。健康保険の被扶養者届は出生から5日以内（協会けんぽ・健康保険組合）、出生届は出生日を含めて14日以内、児童手当は出生翌日から15日以内が原則です。外国籍の子が出生後60日を超えて日本にいる場合は、出生日から30日以内に在留資格を申請します。金額・必要書類は自治体・加入保険により異なるため、退院前に担当と窓口を決めておきましょう。',
+    introZh: '生完孩子的手续按期限短的先办：健康保险被扶养者申报出生后5天内（协会健保、健康保险组合）、出生申报含出生日14天内、儿童津贴（児童手当）一般从出生日的第二天起15天内。外国籍宝宝出生后在日本停留超过60天时，要在出生日起30天内申请在留资格。金额和材料看你住的市/区和保险，出院前先定好谁去哪个柜台。',
+    introEn: "Postpartum paperwork in deadline order: health-insurance dependent filing within 5 days of birth (Kyokai Kenpo and health-insurance societies), birth registration within 14 days including the birth day, and child allowance within 15 days from the day after birth. If a foreign-national baby will stay in Japan more than 60 days, apply for status of residence within 30 days of birth. Amounts and documents vary by municipality and insurer, so assign owners and offices before discharge.",
     keywordsJa: ['産後 手続き 期限', '出生届 14日以内', '児童手当 15日以内', '赤ちゃん 健康保険 5日'],
   },
   {
@@ -316,9 +316,9 @@ export const TOPICS: TopicDef[] = [
     slug: 'foreign-residents-japan',
     labelJa: '在日外国人・国際カップルの妊娠・出産手続き',
     introJa:
-      '在日外国人・国際カップルの妊娠から出産後の手続きをまとめました。妊娠届出と外国語版母子健康手帳、妊婦支援給付金（妊娠時・出産後各5万円）、出生届14日以内、外国籍の子の在留資格取得30日以内、国籍・パスポートの確認まで。金額・期限・必要書類は自治体と入管、大使館・領事館の最新案内で確認してください。',
-    introZh: '在日华人、国际夫妻从怀孕到产后的手续：建档（妊娠届出）和中文版母子健康手册、孕妇支援补助（怀孕时和产后各5万日元）、出生申报14天内、外国籍宝宝在留资格取得30天内、国籍和护照怎么确认。金额、期限和材料，以你住的市/区、入管、大使馆领事馆的最新说明为准。',
-    introEn: "Pregnancy and birth procedures for foreign residents and international couples in Japan: pregnancy registration and foreign-language handbook, pregnancy support grants (¥50,000 during pregnancy and ¥50,000 after birth), birth registration within 14 days, the baby's status of residence within 30 days, and nationality/passport checks. Confirm amounts, deadlines and documents with your municipality, immigration, and embassy or consulate.",
+      '在日外国人・国際カップルの妊娠から出産後の手続きをまとめました。妊娠届出と外国語版母子健康手帳、妊婦のための支援給付（胎児心拍確認後5万円、出産予定日の8週間前から胎児1人あたり5万円）、出生届14日以内、外国籍の子が60日を超えて日本にいる場合の在留資格取得30日以内、国籍・パスポートの確認まで。金額・期限・必要書類は自治体と入管、大使館・領事館の最新案内で確認してください。',
+    introZh: '在日外国人、国际夫妻从怀孕到产后的手续：怀孕申报（妊娠届出）和中文版母子健康手册、孕妇支援给付（确认胎心后5万日元，预产期前8周起每个胎儿5万日元）、出生申报14天内。外国籍宝宝出生后在日本停留超过60天时，要在30天内申请在留资格。国籍和护照怎么确认，也写在这里。金额、期限和材料，以你住的市/区、入管、大使馆领事馆的最新说明为准。',
+    introEn: "Pregnancy and birth procedures for foreign residents and international couples in Japan: pregnancy notification and a foreign-language Maternal and Child Health Handbook, pregnancy support payments (¥50,000 after a heartbeat is confirmed, then ¥50,000 per fetus from 8 weeks before the due date), birth registration within 14 days, and nationality and passport checks. If a foreign-national baby will stay more than 60 days, apply for status of residence within 30 days of birth. Confirm amounts, deadlines and documents with your municipality, immigration, and embassy or consulate.",
     keywordsJa: ['外国人 出産 手続き 日本', '赤ちゃん 在留資格 30日', '外国語版 母子健康手帳', '国際結婚 出生届'],
   },
   {
@@ -326,7 +326,7 @@ export const TOPICS: TopicDef[] = [
     labelJa: '予防接種スケジュール（生後2か月から・副反応・遅れた場合）',
     introJa:
       '定期接種は生後2か月から五種混合・肺炎球菌・B型肝炎・ロタウイルスが始まります。ロタウイルス初回は生後14週6日までで、過ぎると接種できません。副反応と受診の目安、遅れた場合・同時接種・接種券をなくした場合、健診の時期までまとめました。接種券・費用・予約方法は自治体により異なります。',
-    introZh: '定期疫苗从出生后2个月开始：五联、肺炎球菌、乙肝、轮状病毒。轮状病毒第一剂要在出生后14周6天前打，过期不能补种。副反应和什么时候去看医生、晚打怎么办、能不能同时打、接种券丢了怎么办，还有宝宝体检的时间，都写在这里。接种券、费用和怎么预约，各市/区不一样。',
+    introZh: '定期疫苗从出生后2个月开始：五联、肺炎球菌、乙肝、轮状病毒。轮状病毒第一剂最晚在出生后14周6天当天打完（含当天），过了就不能补种。副反应和什么时候去看医生、晚打怎么办、能不能同时打、接种券丢了怎么办，还有宝宝体检的时间，都写在这里。接种券、费用和怎么预约，各市/区不一样。',
     introEn: "Routine vaccination starts at 2 months: 5-in-1, pneumococcal, hepatitis B, and rotavirus. The first rotavirus dose is due by 14 weeks 6 days and cannot be given after. Side effects and when to seek care, delays, combined vaccination, lost vouchers, and health-check timing. Vouchers, costs, and booking vary by municipality.",
     keywordsJa: ['予防接種 スケジュール 生後2か月', 'ロタウイルス 14週6日', '予防接種 副反応 発熱', '予防接種 遅れた'],
   },

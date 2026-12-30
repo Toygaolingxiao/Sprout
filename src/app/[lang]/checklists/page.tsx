@@ -12,7 +12,7 @@ const COPY: Record<Locale, { title: string; description: string }> = {
   },
   zh: {
     title: '清单一览（备孕·怀孕·产后·育儿）| Sprout',
-    description: '备孕、怀孕、产后、育儿共181项清单。附按怀孕月份的指南，以及危险信号、手续与费用、购物时间线、住院包、无痛分娩、产假育儿假、分娩费用、保活专题。无需注册。',
+    description: '备孕、怀孕、产后、育儿共181项清单。附按怀孕月份的指南，以及危险信号、手续与费用、购物时间线、住院包、无痛分娩、产假育儿假、分娩费用、找保育园（保活）专题。无需注册。',
   },
   en: {
     title: 'All checklists (fertility, pregnancy, postpartum, childcare) | Sprout',

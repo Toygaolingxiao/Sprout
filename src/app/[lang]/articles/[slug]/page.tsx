@@ -92,7 +92,7 @@ export default async function ArticlePage({ params }: Props) {
             </span>
           )}
         </p>
-        <p className="sticky-note mt-8 max-w-[65ch] px-5 py-4 text-[16px] leading-[1.9]">
+        <p className="sticky-note reading-copy mt-6 px-5 py-4">
           {copy.description}
         </p>
         {ARTICLE_ILLUSTRATIONS[article.slug] && (
@@ -122,7 +122,7 @@ export default async function ArticlePage({ params }: Props) {
             <h2 className="journal-rule section-title">
               {t(locale, 'content.articleSources')}
             </h2>
-            <ul className="mt-3 space-y-1.5 text-[13px] leading-relaxed text-muted-foreground">
+            <ul className="reading-note mt-4 space-y-2 text-muted-foreground">
               {copy.sources.map((source, i) => (
                 <li key={i}>
                   {/^https?:\/\//.test(source) ? (

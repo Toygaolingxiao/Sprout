@@ -28,13 +28,13 @@ export function TopicFaq({
       <div>
         {entries.map((e) => (
           <div key={e.question} className="border-b border-border py-4">
-            <h3 className="flex gap-2 text-[15px] font-bold leading-relaxed tracking-tight">
+            <h3 className="flex gap-2 text-base font-bold leading-relaxed tracking-tight">
               <span className="num shrink-0 text-primary" aria-hidden="true">
                 Q
               </span>
               {e.question}
             </h3>
-            <p className="mt-1.5 pl-6 text-[14px] leading-[1.85] text-muted-foreground">{e.answer}</p>
+            <p className="reading-note mt-1.5 pl-6 text-muted-foreground">{e.answer}</p>
           </div>
         ))}
       </div>

@@ -1,6 +1,15 @@
-export const APP_VERSION = '1.31.17';
+export const APP_VERSION = '1.31.18';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.31.18',
+    date: '2026-12-30',
+    items: [
+      '320pxの月別ページで最初の項目が下バーより上に出るようにした',
+      '三言語の文言を人が読む言い方に直し、用語・期限・金額を公式資料に合わせた',
+      '健康保険の被扶養者届は協会けんぽも組合も原則5日以内と明記した',
+    ],
+  },
   {
     version: '1.31.17',
     date: '2026-12-30',

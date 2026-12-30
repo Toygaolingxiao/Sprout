@@ -105,6 +105,7 @@ export default async function MonthPage({ params }: Props) {
         }}
         itemCount={items.length}
         badge={{ ja: def.weeksJa, zh: def.weeksZh, en: def.weeksEn }}
+        compactIntro
       />
       <PageIllustration illustration={monthIllustration(def.slug)} locale={locale} className="hidden md:block" variant="banner" />
       </div>

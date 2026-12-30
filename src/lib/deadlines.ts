@@ -56,9 +56,9 @@ export const DEADLINES: readonly DeadlineDef[] = [
       en: "Add baby to health insurance (dependent filing, within 5 days of birth)",
     },
     basis: {
-      ja: '社会保険の被扶養者（異動）届は原則、出生から5日以内。国民健康保険の加入届は14日以内です。早い方の日付で登録しています。',
-      zh: '社会保险的被扶养者（异动）申报原则上为出生后5天内；国民健康保险的加入申报为14天内。此处按较早的日期登记。',
-      en: 'The employee-insurance dependent filing is due within 5 days of birth; National Health Insurance allows 14 days. This uses the earlier date.',
+      ja: '健康保険の被扶養者（異動）届は、協会けんぽも健康保険組合も原則、出生から5日以内。国民健康保険の加入届は14日以内です。早い方の日付で登録しています。',
+      zh: '健康保险的被扶养者（异动）申报，协会健保和健康保险组合原则上都是出生后5天内；国民健康保险的加入申报为14天内。此处按较早的日期登记。',
+      en: 'The health-insurance dependent filing is due within 5 days of birth for both Kyokai Kenpo and health-insurance societies; National Health Insurance allows 14 days. This uses the earlier date.',
     },
   },
   {
@@ -131,9 +131,9 @@ export const DEADLINES: readonly DeadlineDef[] = [
     dateForDueDate: (due) => addDaysToDate(addYearsToDate(addDaysToDate(due, -56), 2), -1),
     reminderLeadDays: [30, 7],
     label: {
-      ja: '妊婦支援給付金（出産後・子ども1人5万円）の申請期限',
-      zh: '孕妇支援给付金（产后·每孩5万日元）申请期限',
-      en: 'Pregnancy support grant (post-birth, ¥50,000 per child) deadline',
+      ja: '妊婦のための支援給付（2回目・胎児1人5万円）の申請期限',
+      zh: '孕妇支援给付（第2次·每个胎儿5万日元）申请期限',
+      en: 'Second pregnancy support payment (¥50,000 per fetus) deadline',
     },
     basis: {
       ja: '2回目は出産予定日の8週間前から申請でき、申請期限は出産予定日の8週間前の日から2年以内です。',

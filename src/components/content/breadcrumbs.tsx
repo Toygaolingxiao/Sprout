@@ -24,7 +24,7 @@ export function Breadcrumbs({
     <>
       <BreadcrumbJsonLd lang={lang} trail={trail} />
       <nav aria-label={ARIA[lang]} className="mt-1">
-        <ol className="flex items-center gap-x-1 text-[12.5px] leading-relaxed text-muted-foreground">
+        <ol className="flex flex-wrap items-center gap-x-1 text-xs leading-relaxed text-muted-foreground">
           {trail.map((item, i) => {
             const last = i === trail.length - 1;
             return (
@@ -32,7 +32,7 @@ export function Breadcrumbs({
                 {i > 0 && <ChevronRight size={13} className="shrink-0 opacity-60" aria-hidden="true" />}
                 {last ? (
                   <span aria-current="page" className="flex min-h-11 min-w-0 items-center font-bold text-foreground">
-                    <span className="truncate">{item.name}</span>
+                    <span className="break-words">{item.name}</span>
                   </span>
                 ) : (
                   <Link

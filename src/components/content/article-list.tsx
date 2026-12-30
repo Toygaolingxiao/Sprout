@@ -90,7 +90,7 @@ export function ArticleRows({
                 >
                   {formatArticleDate(lang, article.publishedAt)}
                 </time>
-                <span className="mt-1.5 block font-heading text-[19px] font-normal leading-snug group-hover:underline group-hover:underline-offset-4">
+                <span className="mt-1.5 block font-heading text-xl font-normal leading-snug group-hover:underline group-hover:underline-offset-4">
                   {article.title}
                 </span>
                 <span className="mt-1.5 block max-w-[65ch] text-sm leading-relaxed text-muted-foreground">

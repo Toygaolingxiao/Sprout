@@ -24,7 +24,7 @@ export function SiteFooter() {
       <div className="mx-auto w-full max-w-6xl px-4 pb-24 pt-10 sm:px-6 sm:pb-10">
         <div className="grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-5">
-            <p className="font-heading text-[40px] font-normal leading-none">
+            <p className="font-heading text-[32px] font-normal leading-none">
               Sprout<span className="text-[var(--brand-decor)]">.</span>
             </p>
             <p className="mt-3 max-w-[42ch] text-sm leading-relaxed text-muted-foreground">
@@ -43,7 +43,7 @@ export function SiteFooter() {
         <div className="mt-10 border-t border-dashed border-[var(--line)] pt-8">
           <FeedbackForm />
         </div>
-        <div className="mt-10 flex flex-wrap items-center gap-x-5 gap-y-1 border-t border-dashed border-[var(--line)] pt-2 text-[13px]">
+        <div className="mt-10 flex flex-wrap items-center gap-x-5 gap-y-1 border-t border-dashed border-[var(--line)] pt-2 text-sm">
           {legal.map((item) => (
             <Link
               key={item.href}

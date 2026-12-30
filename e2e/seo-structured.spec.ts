@@ -56,7 +56,7 @@ test.describe('パンくずと構造化データ', () => {
     const nav = page.getByRole('navigation', { name: '関連するテーマ別ガイド' });
     await expect(nav.getByRole('link')).toHaveCount(5);
     await expect(nav.getByRole('link', { name: /妊娠初期の症状/ })).toBeVisible();
-    await expect(nav.getByRole('link', { name: /母子手帳のもらい方/ })).toBeVisible();
+    await expect(nav.getByRole('link', { name: /母子健康手帳のもらい方/ })).toBeVisible();
   });
 
   test('月別・ステージページにもパンくずと関連テーマがある', async ({ page }) => {

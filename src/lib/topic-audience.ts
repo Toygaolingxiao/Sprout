@@ -34,9 +34,9 @@ export const TOPIC_AUDIENCE: Record<TopicSlug, Record<Locale, [string, string, s
     en: ['Nausea makes eating and drinking hard', 'As the partner, you want to know what to take over', 'You cannot keep fluids down or are losing weight and want the care line'],
   },
   'maternal-health-handbook': {
-    ja: ['産院で妊娠を確認し、母子手帳のもらい方を知りたい', '外国語版の母子健康手帳がほしい', '手帳をなくした・引っ越しで手続きが変わるか確認したい'],
-    zh: ['在医院确认怀孕了，想知道母子手帐怎么领', '想要中文版母子健康手册', '手册丢了或要搬家，想确认手续怎么办'],
-    en: ['Pregnancy is confirmed and you want to know how to get the handbook', 'You want a foreign-language maternal health handbook', 'You lost the handbook or are moving and need the procedure'],
+    ja: ['産院で妊娠を確認し、母子健康手帳のもらい方を知りたい', '外国語版の母子健康手帳がほしい', '手帳をなくした・引っ越しで手続きが変わるか確認したい'],
+    zh: ['在医院确认怀孕了，想知道母子健康手册怎么领', '想要中文版母子健康手册', '手册丢了或要搬家，想确认手续怎么办'],
+    en: ['Pregnancy is confirmed and you want to know how to get the handbook', 'You want a foreign-language Maternal and Child Health Handbook', 'You lost the handbook or are moving and need the procedure'],
   },
   'hospital-bag': {
     ja: ['妊娠7ヶ月を過ぎ、入院バッグをそろえ始めたい', '陣痛・入院・退院の三袋に何を分けるか知りたい', '産院の持ち物リストと照らして買い足しを決めたい'],
@@ -75,13 +75,13 @@ export const TOPIC_AUDIENCE: Record<TopicSlug, Record<Locale, [string, string, s
   },
   'satogaeri-delivery': {
     ja: ['里帰り出産を考えていて予約時期を知りたい', '紹介状と受診票の償還払いの扱いを確認したい', '里帰りしない場合の産後サポートも比較したい'],
-    zh: ['考虑回老家生娃，想知道什么时候预约', '想确认介绍信和产检票先付后报销怎么处理', '也想比较不回老家时产后能得到什么支持'],
+    zh: ['考虑回老家生娃，想知道什么时候预约', '想确认介绍信和产检补助券（受診票）先付后报销怎么处理', '也想比较不回老家时产后能得到什么支持'],
     en: ['You are considering satogaeri and want booking timing', 'You want referral-letter and voucher-reimbursement rules', 'You also want to compare support if you do not return home'],
   },
   'foreign-residents-japan': {
     ja: ['在日外国人・国際カップルで妊娠から出産後の手続きを通して知りたい', '外国語版母子健康手帳と給付金の申請を確認したい', '子の在留資格・国籍・パスポートの順序を押さえたい'],
-    zh: ['在日华人或国际夫妻，想看清从怀孕到产后的全部手续', '想确认中文版手册和补助怎么申请', '想理清宝宝在留资格、国籍、护照的办理顺序'],
-    en: ['You are a foreign resident or international couple wanting the full procedure', 'You want the foreign-language handbook and grant applications', 'You want the order for baby’s residence status, nationality, and passport'],
+    zh: ['在日外国人或国际夫妻，想看清从怀孕到产后的全部手续', '想确认中文版手册和补助怎么申请', '想理清宝宝在留资格、国籍、护照的办理顺序'],
+    en: ['You are a foreign resident or international couple wanting the full procedure', 'You want the foreign-language handbook and grant applications', 'You want the order for baby’s status of residence, nationality, and passport'],
   },
   'vaccination-schedule': {
     ja: ['生後2か月からの定期接種の順序を知りたい', 'ロタウイルスなど期限のあるワクチンを漏らしたくない', '副反応・遅れた場合・接種券紛失時の対応を確認したい'],

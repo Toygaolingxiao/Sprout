@@ -26,7 +26,7 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       answer: {
         ja: '出生日を含めて14日以内に提出します。両親のいずれかが日本国籍の場合は本籍地・届出人の所在地・出生地のいずれかの市区町村へ、両親とも外国籍の場合は住所地または出生地の市区町村へ提出してください。病院で記入された出生証明書と母子健康手帳を持参してください。遅れると過料の対象になる場合があります。',
         zh: '含出生日一共14天内办：父母一方是日本籍时，交到本籍地、申报人住的地方、出生地这三处里任意一处的市/区役所柜台；父母都是外国籍时，交住所地或出生地的市/区役所。带上医院填好的出生证明书和母子健康手册。交晚了可能会被罚钱（过料）。',
-        en: 'Within 14 days including the birth day: at the municipal office of the registered domicile, the filer\u2019s address, or the place of birth if one parent is a Japanese national, or at the municipality of your address or of the place of birth if both parents are foreign nationals. Bring the birth certificate completed by the hospital and the maternal health handbook. Filing late can result in a fine.',
+        en: 'Within 14 days including the birth day: at the municipal office of the registered domicile, the filer\u2019s address, or the place of birth if one parent is a Japanese national, or at the municipality of your address or of the place of birth if both parents are foreign nationals. Bring the birth certificate completed by the hospital and the Maternal and Child Health Handbook. Filing late can result in a fine.',
       },
     },
     {
@@ -38,7 +38,7 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       answer: {
         ja: '出生翌日から15日以内の申請が原則で、遅れた月の分は原則受け取れません。金額は第1子・第2子で3歳未満が月15,000円、3歳から高校生年代までが月10,000円、第3子以降は月30,000円です。公務員は勤務先、それ以外は住民票のある市区町村へ申請します。',
         zh: '一般要在出生第二天起15天内申请，晚交的月份一般不补发。金额：第1、2个孩子3岁前每月15,000日元，3岁到高中生年龄每月10,000日元，第3个起每月30,000日元。公务员向工作单位申请，其他人向住民票所在的市/区役所申请。',
-        en: 'In principle within 15 days from the day after birth; months applied for late are generally not paid. For the first and second child it is \u00a515,000/month under age 3 and \u00a510,000/month from age 3 through high-school age; \u00a530,000/month from the third child. Public servants apply at work, others at their municipality of residence.',
+        en: 'In principle within 15 days from the day after birth; months applied for late are generally not paid. For the first and second child it is \u00a515,000/month under age 3 and \u00a510,000/month from age 3 through high-school age; \u00a530,000/month from the third child onward. Public servants apply at work, others at their municipality of residence.',
       },
     },
     {
@@ -48,9 +48,9 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
         en: 'By when must the baby join health insurance?',
       },
       answer: {
-        ja: '国民健康保険の届出は原則14日以内、社会保険は出生後速やかに勤務先へ被扶養者（異動）届を出します。1か月健診自体は自費または自治体の公費が中心です。健診と同時に保険診療（処方など）があり、マイナ保険証・資格確認書が未着の場合はいったん全額支払い、後日新しい資格確認書類で返金を受ける場合があります。',
-        zh: '国民健康保险一般14天内申报；社会保险要在出生后尽快向公司交被扶养者（异动）届。满月检查本身多为自费或地方政府公费；如果检查时同时有保险诊疗（如开药），而个人编号保险证或资格确认书还没到，可能要先全额垫付，事后凭新证件退款。',
-        en: 'National Health Insurance notification is in principle within 14 days; for employee insurance, file the dependent change form with your employer promptly after birth. The 1-month checkup itself is usually self-paid or covered by the municipality; if insured care (such as a prescription) is given at the same visit before the My Number insurance card or eligibility certificate arrives, you may pay in full upfront and be refunded later with the new documents.',
+        ja: '国民健康保険の届出は原則14日以内です。協会けんぽも健康保険組合も、被扶養者（異動）届は原則として出生から5日以内です。提出先と添付書類は勤務先に確認してください。1か月健診自体は自費または自治体の公費が中心です。健診と同時に保険診療（処方など）があり、マイナ保険証・資格確認書が未着の場合はいったん全額支払い、後日新しい資格確認書類で返金を受ける場合があります。',
+        zh: '国民健康保险一般14天内申报。协会健保和健康保险组合，被扶养者（异动）届原则上都要在出生后5天内提交。交到哪里、要附什么材料，问工作单位。满月检查本身多为自费或市/区公费；如果检查时同时有保险诊疗（如开药），而个人编号保险证或资格确认书还没到，可能要先全额垫付，事后凭新证件退款。',
+        en: 'National Health Insurance notification is in principle within 14 days. For both Kyokai Kenpo and health-insurance societies, the dependent filing is in principle within 5 days of birth; confirm the office and attachments with your employer. The 1-month checkup itself is usually self-paid or covered by the municipality; if insured care (such as a prescription) is given at the same visit before the My Number insurance card or eligibility certificate arrives, you may pay in full upfront and be refunded later with the new documents.',
       },
     },
     {
@@ -88,7 +88,7 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       answer: {
         ja: '紹介状（診療情報提供書）と母子健康手帳、検査結果を持参し、重複検査を避けます。健診記録を一か所にまとめておくと、里帰り先でも経過を正確に伝えられます。',
         zh: '带介绍信（诊疗信息提供书）、母子健康手册和检查结果，免得重复做检查。产检记录都记在一处，到了老家那边的医院也能说清之前的经过。',
-        en: 'Bring the referral letter (clinical information sheet), the maternal health handbook, and test results to avoid duplicate tests. Keeping checkup records in one place helps you explain your course accurately.',
+        en: 'Bring the referral letter (clinical information sheet), the Maternal and Child Health Handbook, and test results to avoid duplicate tests. Keeping checkup records in one place helps you explain your course accurately.',
       },
     },
     {
@@ -121,11 +121,11 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       question: {
         ja: '外国語版の母子健康手帳はどこでもらえますか？',
         zh: '中文版母子健康手册在哪里领？',
-        en: 'Where do I get a foreign-language maternal health handbook?',
+        en: 'Where do I get a foreign-language Maternal and Child Health Handbook?',
       },
       answer: {
         ja: '中国語・英語などの外国語版母子健康手帳は自治体が交付します。妊娠届出のときに希望を伝えてください。対応言語や、通常の手帳と併せて交付されるかどうかは自治体により異なります。',
-        zh: '中文、英文等外语版母子健康手册由你住的市/区发放，建档（妊娠届出）时说一声想要就行。有哪些语言、会不会和普通版一起发，各市/区不一样。',
+        zh: '中文、英文等外语版母子健康手册由你住的市/区发放，怀孕申报（妊娠届出）时说一声想要就行。有哪些语言、会不会和普通版一起发，各市/区不一样。',
         en: 'Municipalities issue foreign-language editions (Chinese, English, and others). Ask when you file the pregnancy notification. Available languages and whether it is issued alongside the standard handbook vary by municipality.',
       },
     },
@@ -155,14 +155,14 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
     },
     {
       question: {
-        ja: '妊婦支援給付金はいくらですか？',
-        zh: '孕妇支援补助（妊婦支援給付金）有多少钱？',
+        ja: '妊婦のための支援給付はいくらですか？',
+        zh: '孕妇支援给付（妊婦のための支援給付）有多少钱？',
         en: 'How much is the pregnancy support grant?',
       },
       answer: {
-        ja: '1回目は妊娠届出時の認定で5万円（期限は心拍確認日から2年以内）、2回目は胎児1人につき5万円で、出産予定日の8週間前から胎児の数を届け出られます（期限は出産予定日の8週間前の日から2年以内。予定日より前の出産等では起算が異なるため自治体へ確認）。単胎なら合計10万円で、申請先は住民票のある市区町村です。',
-        zh: '第一次5万日元在建档时申请认定，期限是胎心确认日起2年内；第二次按胎儿数每个5万日元，预产期前8周起可申报胎儿数，期限是预产期前8周之日起2年内（提前分娩等情形起算不同，向市/区役所确认），单胎一共10万日元。向住民票所在的市/区役所申请。',
-        en: '\u00a550,000 first, certified at pregnancy registration with a deadline of two years from the day the heartbeat was confirmed, and then \u00a550,000 per fetus, with the fetal count reported from eight weeks before the due date and a deadline of two years from that date (the starting point differs for an early birth, so confirm with your municipality) \u2014 \u00a5100,000 total for a single baby. Apply at your municipality of residence.',
+        ja: '1回目は胎児心拍の確認後に認定を受けて5万円（期限は心拍確認日から2年以内）、2回目は胎児1人につき5万円で、出産予定日の8週間前から胎児の数を届け出られます（期限は出産予定日の8週間前の日から2年以内。予定日より前の出産等では起算が異なるため自治体へ確認）。単胎なら合計10万円で、申請先は住民票のある市区町村です。',
+        zh: '第一次5万日元在确认胎心后申请认定，期限是胎心确认日起2年内；第二次按胎儿数每个5万日元，预产期前8周起可申报胎儿数，期限是预产期前8周之日起2年内（提前分娩等情形起算不同，向市/区役所确认），单胎一共10万日元。向住民票所在的市/区役所申请。',
+        en: '¥50,000 first, after certification once a heartbeat is confirmed, with a deadline of two years from that day; then ¥50,000 per fetus, with the fetal count reported from eight weeks before the due date and a deadline of two years from that date (the starting point differs for an early birth, so confirm with your municipality). That is ¥100,000 total for a single baby. Apply at your municipality of residence.',
       },
     },
   ],
@@ -176,7 +176,7 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       answer: {
         ja: '生後2か月から五種混合・肺炎球菌・B型肝炎・ロタウイルスの定期接種が始まります。自治体から届く接種券と予診票、母子健康手帳を持参してください。費用や予約方法は自治体・医療機関で確認しましょう。',
         zh: '出生后2个月开始打定期疫苗：五联、肺炎球菌、乙肝、轮状病毒。带上你住的市/区寄来的接种券、预诊票和母子健康手册。费用和怎么预约，向你住的市/区和医院问清。',
-        en: 'Routine vaccination starts at 2 months: 5-in-1, pneumococcal, hepatitis B, and rotavirus. Bring the vouchers and pre-vaccination forms from your municipality and the maternal health handbook. Check costs and booking with your municipality and clinic.',
+        en: 'Routine vaccination starts at 2 months: 5-in-1, pneumococcal, hepatitis B, and rotavirus. Bring the vouchers and pre-vaccination forms from your municipality and the Maternal and Child Health Handbook. Check costs and booking with your municipality and clinic.',
       },
     },
     {
@@ -187,7 +187,7 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       },
       answer: {
         ja: 'ロタウイルス初回は生後14週6日までで、過ぎると接種できません。期限のあるものから最優先で予約してください。',
-        zh: '轮状病毒第一剂要在出生后14周6天前打，过期就不能补种了。有期限的疫苗先预约。',
+        zh: '轮状病毒第一剂最晚在出生后14周6天当天打完（含当天），过了就不能补种。有期限的疫苗先预约。',
         en: 'The first rotavirus dose is due by 14 weeks 6 days of age and cannot be given after that. Book deadline vaccines first.',
       },
     },
@@ -219,20 +219,20 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
   'maternal-health-handbook': [
     {
       question: {
-        ja: '母子手帳はいつ、どこでもらえますか？',
-        zh: '母子手帐（建档）什么时候领？在哪里领？',
-        en: 'When and where do I get the maternal health handbook?',
+        ja: '母子健康手帳はいつ、どこでもらえますか？',
+        zh: '母子健康手册什么时候领？在哪里领？',
+        en: 'When and where do I get the Maternal and Child Health Handbook?',
       },
       answer: {
         ja: '産院で妊娠を確認し心拍が確認できたら、住所地の市区町村へ妊娠届出をして母子健康手帳と妊婦健診の受診票を受け取ります。時期は妊娠6〜10週頃が目安です。窓口・予約・面談の有無は自治体により異なるため事前に確認しましょう。',
-        zh: '在准备生产的医院确认怀孕、看到胎心后，去住的地方的市/区役所办建档（妊娠届出），领母子健康手册和产检补助券（受診票），时间大概在怀孕6～10周。柜台、预约、面谈各市/区不一样，提前问清。',
+        zh: '在准备生产的医院确认怀孕、看到胎心后，去住的地方的市/区役所办怀孕申报（妊娠届出），领母子健康手册和产检补助券（受診票），时间大概在怀孕6～10周。柜台、预约、面谈各市/区不一样，提前问清。',
         en: 'Once a heartbeat is confirmed at your clinic, file a pregnancy notification with your municipality to receive the handbook and prenatal checkup vouchers, around weeks 6\u201310. Offices, appointments, and interviews vary by municipality, so check in advance.',
       },
     },
     {
       question: {
-        ja: '母子手帳の申請には何が必要ですか？',
-        zh: '领母子手帐要带什么？',
+        ja: '母子健康手帳の申請には何が必要ですか？',
+        zh: '领母子健康手册要带什么？',
         en: 'What do I need to apply for the handbook?',
       },
       answer: {
@@ -243,20 +243,20 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
     },
     {
       question: {
-        ja: '外国語版（中国語版）の母子手帳はどう申請しますか？',
-        zh: '母子手帐中文版怎么申请？',
+        ja: '外国語版（中国語版）の母子健康手帳はどう申請しますか？',
+        zh: '母子健康手册中文版怎么申请？',
         en: 'How do I apply for a foreign-language handbook?',
       },
       answer: {
         ja: '外国語版母子健康手帳は自治体が交付します。妊娠届出のときに希望を伝えてください。すでに通常版を受け取った後でも、自治体によっては追加で交付できる場合があります。健診の記録をどちらの手帳に書くかは産院と自治体の両方で確認し、受診時は両方を持参すると確実です。',
-        zh: '外语版母子健康手册由你住的市/区发放，建档时说一声想要就行。已经领了普通版，有些市/区也能再补发一本。产检记录写在哪本上，准备生产的医院和你住的市/区都问一下，去产检时两本都带最稳妥。',
+        zh: '外语版母子健康手册由你住的市/区发放，怀孕申报时说一声想要就行。已经领了普通版，有些市/区也能再补发一本。产检记录写在哪本上，准备生产的医院和你住的市/区都问一下，去产检时两本都带最稳妥。',
         en: 'Municipalities issue foreign-language editions; ask when filing the pregnancy notification. Some municipalities can issue one later even after the standard edition. Confirm with both your clinic and municipality which handbook records go in, and bring both to visits.',
       },
     },
     {
       question: {
-        ja: '母子手帳をなくしたらどうしますか？',
-        zh: '母子手帐丢了怎么办？',
+        ja: '母子健康手帳をなくしたらどうしますか？',
+        zh: '母子健康手册丢了怎么办？',
         en: 'What if I lose the handbook?',
       },
       answer: {
@@ -348,9 +348,9 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
         en: 'Does the \u00a5500,000 childbirth lump sum cover the cost?',
       },
       answer: {
-        ja: '平均では足りないことが多いです。厚生労働省2024年度集計では平均出産費用は約52万円、室料差額等を含む合計負担額は約59万円で、一時金は原則50万円です。地域・施設差が大きいため、産院の概算を早めに確認してください。なお2026年6月5日公布の改正法で、一時金は分娩費と出産時一時金に置き換わる予定です（施行は公布後2年以内に政令で定める日、政府案は2028年初頭、金額は未定）。当面は現行の50万円で考えてください。',
-        zh: '平均来看多半不够。厚生劳动省2024年度统计：平均分娩费用约52万日元，加上单间差额等，一共要负担约59万日元，补助一般是50万日元。地区和医院差别大，尽早向准备生产的医院问大概要多少钱。另外，2026年6月5日公布的改正法将把这笔补助改成分娩费加出产时一次性补助（施行日期在公布后2年内由政令定，政府方案是2028年初，金额未定），眼下先按现在的50万日元算。',
-        en: 'On average, often not. MHLW FY2024 figures put average childbirth cost at about \u00a5520,000 and about \u00a5590,000 including room charges, against a lump sum of \u00a5500,000 in principle. Regional and facility differences are large, so ask your hospital for an estimate early. Under the amendment promulgated on June 5, 2026, the lump sum is to be replaced by a delivery fee plus a fixed payment (effective on a date set by cabinet order within 2 years; government proposal early 2028; amounts undecided), so plan on the current ¥500,000 for now.',
+        ja: '平均では足りないことが多いです。厚生労働省2024年度集計では平均出産費用は約52万円、室料差額等を含む合計負担額は約59万円で、一時金は原則50万円です。地域・施設差が大きいため、産院の概算を早めに確認してください。2026年6月5日公布の改正法で、一時金は分娩費と出産時一時金に置き換わる予定です。2026年12月24日の医療保険部会で、開始は2028年2月、医療機関の基本単価55万円、助産所53万円、出産時一時金は2万円を基本に最大10万円とする議論の整理が了承されています。金額は告示と政令で決まります。いま出産する場合は、現行の原則50万円で考えてください。',
+        zh: '平均来看多半不够。厚生劳动省2024年度统计：平均分娩费用约52万日元，加上单间差额等，一共要负担约59万日元，出産育児一時金原则上是50万日元。地区和医院差别大，尽早向准备生产的医院问大概要多少钱。2026年6月5日公布的改正法将把这笔补助改成分娩费加出产时一次性补助。2026年12月24日医疗保险部会整理：计划2028年2月开始，医院等医疗机构基本单价55万日元，助产所53万日元，出产时一次性补助以2万日元为底、最高10万日元。金额还要等告示和政令。现在分娩，先按现行的原则上50万日元算。',
+        en: 'On average, often not. MHLW FY2024 figures put average childbirth cost at about ¥520,000 and about ¥590,000 including room charges, against a lump sum of ¥500,000 in principle. Regional and facility differences are large, so ask your hospital for an estimate early. Under the amendment promulgated on June 5, 2026, the lump sum is to be replaced by a delivery fee plus a cash payment. On 24 December 2026 the Medical Insurance Subcommittee approved a plan to start in February 2028, with a hospital base rate of ¥550,000, ¥530,000 at midwifery homes, and a cash payment of ¥20,000 rising to at most ¥100,000. The amounts still need a notice and a cabinet order. For a birth now, plan on the current ¥500,000.',
       },
     },
     {
@@ -434,9 +434,9 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
         en: 'How do I apply for Akachan First?',
       },
       answer: {
-        ja: '018サポート（月額5,000円）の申請時に同時申請するのが基本で、同時申請が済んでいれば赤ちゃんファースト側のフォームは不要です。重複申請は審査が遅れる原因になります。審査後おおむね4か月程度でギフトカードが届きます。ただしポイント交換サイトは、委託事業者のサーバーへの不正アクセスのため2026年11月17日から一時停止中で、再開日は未定です。不正に取得されたQUOカードPayは補填（再発行）され、ポイントの有効期限は延長される予定と東京都が案内しています。新規申請自体は受け付けています。登録・注文の手順は再開後に東京都の案内で確認してください（2026年12月29日確認）。里親等や転出入など同時申請の対象外の場合は、それぞれの公式ページから申請してください。',
-        zh: '一般在申请018サポート（每月5,000日元）时一起申请，一起申请办完，就不用再填赤ちゃんファースト的表单。重复申请会拖慢审查。审查后约4个月礼品卡会寄到。但积分兑换网站因承包商服务器遭未授权访问，从2026年11月17日起暂时停站，重开日期未定。被不正取得的QUO Card Pay已补发，积分有效期将延长，东京都已这样公告。新申请本身仍在受理。注册和订货的步骤，等重开后看东京都的说明（2026年12月29日确认）。寄养父母（里親）、搬入搬出等不能一起申请的人，分别去各自的官方页面申请。',
-        en: 'Apply together with 018 Support (¥5,000/month); once the joint application is done, no separate Akachan First form is needed. Duplicate applications delay screening. The gift card arrives about 4 months after screening. However, the points-exchange site has been suspended since November 17, 2026 after unauthorized access to the contractor\u2019s server, and the reopening date is undecided. Tokyo states that QUO Card Pay obtained fraudulently has been reissued and point expiry will be extended. New applications are still being accepted. Check Tokyo\u2019s guidance for registration and ordering steps once the site reopens (checked December 29, 2026). Cases excluded from joint application, such as foster parents or moving in/out, apply via each official page.',
+        ja: '018サポート（月額5,000円）の申請時に同時申請するのが基本で、同時申請が済んでいれば赤ちゃんファースト側のフォームは不要です。重複申請は審査が遅れる原因になります。審査後おおむね4か月程度でギフトカードが届きます。ただしポイント交換サイトは、委託事業者のサーバーへの不正アクセスのため2026年11月17日から一時停止中で、再開日は未定です。不正に取得されたQUOカードPayは補填（再発行）され、ポイントの有効期限は延長される予定と東京都が案内しています。新規申請自体は受け付けています。登録・注文の手順は再開後に東京都の案内で確認してください（2026年12月30日確認）。令和8年12月28日17時から令和9年1月4日9時までは、新規申請の受付も一時休止します。里親等や転出入など同時申請の対象外の場合は、それぞれの公式ページから申請してください。',
+        zh: '一般在申请018サポート（每月5,000日元）时一起申请，一起申请办完，就不用再填赤ちゃんファースト的表单。重复申请会拖慢审查。审查后约4个月礼品卡会寄到。但积分兑换网站因承包商服务器遭未授权访问，从2026年11月17日起暂时停站，重开日期未定。被不正取得的QUO Card Pay已补发，积分有效期将延长，东京都已这样公告。新申请本身仍在受理。注册和订货的步骤，等重开后看东京都的说明（2026年12月30日确认）。2026年12月28日17时到2027年1月4日9时，新申请也暂停受理。寄养父母（里親）、搬入搬出等不能一起申请的人，分别去各自的官方页面申请。',
+        en: 'Apply together with 018 Support (¥5,000/month); once the joint application is done, no separate Akachan First form is needed. Duplicate applications delay screening. The gift card arrives about 4 months after screening. However, the points-exchange site has been suspended since November 17, 2026 after unauthorized access to the contractor\u2019s server, and the reopening date is undecided. Tokyo states that QUO Card Pay obtained fraudulently has been reissued and point expiry will be extended. New applications are still being accepted. Check Tokyo\u2019s guidance for registration and ordering steps once the site reopens (checked December 30, 2026). New applications are also paused from 17:00 on December 28, 2026 until 09:00 on January 4, 2027. Cases excluded from joint application, such as foster parents or moving in/out, apply via each official page.',
       },
     },
   ],
@@ -467,7 +467,7 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       answer: {
         ja: '陣痛がなくても、昼夜を問わず連絡するのが原則です。少量ずつ漏れる場合は尿やおりものと区別が難しいため、疑った時点で産院へ電話してください。感染予防のため入浴・シャワー・ウォシュレット・タンポンは避け、清潔なナプキンを当てます。破れた日時、量、色、においをメモして伝え、自分で運転せず、母子健康手帳と入院バッグを持参してください。37週未満の破水は早産期の管理対象です。',
         zh: '没有阵痛也要联系，不分昼夜，这是原则。少量慢慢漏时很难和尿、分泌物分清，一怀疑就给医院打电话。为防感染，不要洗澡、淋浴、用智能马桶冲洗或用卫生棉条，垫上干净的卫生巾。记下破水的时间、量、颜色、气味，电话里告诉医院；不要自己开车，带上母子健康手册和住院包。37周前破水属于早产期管理对象。',
-        en: 'Yes — call day or night even without contractions. A slow leak is hard to tell from urine or discharge, so phone your hospital as soon as you suspect it. To prevent infection, avoid baths, showers, bidet washing, and tampons; use a clean pad. Note the time, amount, color, and smell and report them; do not drive yourself, and bring the maternal health handbook and hospital bag. Water breaking before 37 weeks is managed as preterm.',
+        en: 'Yes — call day or night even without contractions. A slow leak is hard to tell from urine or discharge, so phone your hospital as soon as you suspect it. To prevent infection, avoid baths, showers, bidet washing, and tampons; use a clean pad. Note the time, amount, color, and smell and report them; do not drive yourself, and bring the Maternal and Child Health Handbook and hospital bag. Water breaking before 37 weeks is managed as preterm.',
       },
     },
     {
@@ -491,7 +491,7 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       answer: {
         ja: '生後3か月未満で38℃以上の発熱がある場合は、元気そうでも速やかに受診・相談してください。けいれん、呼吸が苦しそう、反応が弱い、水分が取れずぐったりする場合は119番へ連絡します。夜間・休日は#8000（こども医療でんわ相談）や自治体の救急案内を使えます。受付時間は地域により異なります。受診時は母子健康手帳、マイナ保険証または資格確認書、医療証を持参してください。',
         zh: '出生后3个月内发烧到38℃以上，就算看起来有精神也要尽快咨询、去看医生。抽搐、呼吸费劲、反应弱、喝不下水没精神时，打119。夜里和休息日可以打#8000（儿童医疗电话咨询，こども医療でんわ相談）或用你住的市/区的急救指引，受理时间各地区不一样。去看医生时带母子健康手册、个人编号保险证或资格确认书、医疗证。',
-        en: 'A fever of 38\u00b0C or higher under 3 months needs prompt consultation or care even if the baby seems well. Call 119 for convulsions, labored breathing, weak responsiveness, or lethargy with poor fluid intake. At night and on holidays, use #8000 (children\u2019s medical phone consultation) or your municipality\u2019s emergency guidance; hours vary by region. Bring the maternal health handbook, My Number insurance card or eligibility certificate, and medical certificate.',
+        en: 'A fever of 38\u00b0C or higher under 3 months needs prompt consultation or care even if the baby seems well. Call 119 for convulsions, labored breathing, weak responsiveness, or lethargy with poor fluid intake. At night and on holidays, use #8000 (children\u2019s medical phone consultation) or your municipality\u2019s emergency guidance; hours vary by region. Bring the Maternal and Child Health Handbook, My Number insurance card or eligibility certificate, and medical certificate.',
       },
     },
   ],
@@ -601,9 +601,9 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
         en: 'Can I use nursery care without enrolling? (Kodomo Dare demo Tsuen)',
       },
       answer: {
-        ja: '2026年4月から全国で「こども誰でも通園制度」が始まりました。対象は生後6か月から3歳未満で、保育園・幼稚園などに通っていない子です。保護者の就労要件はなく、月10時間まで利用できます。利用にはまず市区町村の認定を受ける必要があり、利用できる施設や空き状況は自治体により異なります。',
-        zh: '2026年4月起，全国开始了“こども誰でも通園制度”。对象是出生后6个月到未满3岁、没上保育园或幼儿园的孩子。不要求家长上班，每月最多用10小时。利用前要先拿到你住的市/区的认定，能用的设施和有没有空位，各市/区不一样。',
-        en: 'The nationwide Kodomo Dare demo Tsuen (any-child nursery) system started in April 2026. It covers children from 6 months to under 3 who do not attend nursery or kindergarten. There is no parental employment requirement, and use is capped at 10 hours a month. Municipal certification is needed first, and available facilities and vacancies vary by municipality.',
+        ja: '2026年4月から全国で「こども誰でも通園制度」が始まりました。対象は生後6か月から3歳未満で、保育園・幼稚園などに通っていない子です。保護者の就労要件はなく、月10時間まで利用できます。令和8・9年度は、条例で月3時間以上10時間未満にしている市区町村もあります。利用にはまず市区町村の認定を受ける必要があり、利用できる施設や空き状況は自治体により異なります。',
+        zh: '2026年4月起，全国开始了“こども誰でも通園制度”。对象是出生后6个月到未满3岁、没上保育园或幼儿园的孩子。不要求家长上班，每月最多用10小时。2026、2027年度，有的市/区用条例把每月上限定在3小时以上、10小时以下。利用前要先拿到你住的市/区的认定，能用的设施和有没有空位，各市/区不一样。',
+        en: 'The nationwide Kodomo Dare demo Tsuen (any-child nursery) system started in April 2026. It covers children from 6 months to under 3 who do not attend nursery or kindergarten. There is no parental employment requirement, and use is capped at 10 hours a month. In FY2026 and FY2027, some municipalities may set the monthly limit between 3 and under 10 hours by ordinance. Municipal certification is needed first, and available facilities and vacancies vary by municipality.',
       },
     },
   ],

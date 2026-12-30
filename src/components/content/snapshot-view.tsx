@@ -267,7 +267,7 @@ export function SnapshotView({ items }: { items: readonly SnapshotItemProp[] }) 
           if (stageItems.length === 0) return null;
           return (
             <section key={stage.id} className="mt-7">
-              <h2 className="journal-rule flex items-baseline gap-3 text-[22px] font-normal">
+              <h2 className="journal-rule section-title flex items-baseline gap-3">
                 {t(`stage.${stage.id}` as TranslationKey)}
                 <span className="num ml-auto text-sm font-bold text-muted-foreground">
                   {stageItems.length}

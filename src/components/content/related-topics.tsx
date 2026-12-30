@@ -27,7 +27,7 @@ export function RelatedTopics({ lang, slugs }: { lang: Locale; slugs: TopicSlug[
               href={localePath(lang, `/topics/${slug}`)}
               className="group flex min-h-11 items-baseline gap-4 py-3"
             >
-              <span className="text-[15px] font-bold tracking-tight group-hover:underline group-hover:underline-offset-4">
+              <span className="text-base font-bold tracking-tight group-hover:underline group-hover:underline-offset-4">
                 {t(lang, `topic.${slug}` as TranslationKey)}
               </span>
               <ArrowUpRight

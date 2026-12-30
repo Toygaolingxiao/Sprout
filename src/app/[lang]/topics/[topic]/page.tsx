@@ -161,7 +161,7 @@ function DangerActionZone({ locale }: { locale: Locale }) {
       list: 'サイン一覧を見る',
     },
     zh: {
-      title: '先给产院打电话；严重或联系不上时打119',
+      title: '先给准备生产的医院或诊所打电话；严重或联系不上时打119',
       body: '出现下面这些信号（出血、破水、胎动减少等），不要观望，马上联系医院。',
       call: '拨打119',
       list: '看信号清单',

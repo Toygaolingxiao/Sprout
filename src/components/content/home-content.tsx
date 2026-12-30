@@ -92,14 +92,14 @@ export function HomeContent({
     <div className="magazine-wide">
       {/* ── Cover: journal headline + illustration, then stamp deadlines ── */}
       <section className="border-b border-[var(--line)]">
-        <div className="mx-auto grid w-full max-w-6xl items-center gap-6 px-4 py-6 sm:px-6 sm:py-10 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-8">
-          <div className="order-1">
+        <div className="mx-auto grid w-full max-w-6xl items-center gap-4 px-4 py-4 sm:gap-6 sm:px-6 sm:py-10 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-8">
+          <div className="order-2 lg:order-1">
             <p className="font-heading text-lg text-[var(--brand-deep)]">{t('content.journalScribble')}</p>
             <h1
               className={`mt-2 font-heading font-normal ${
                 locale === 'en'
-                  ? 'text-[clamp(32px,4.6vw,52px)] leading-[1.2]'
-                  : 'text-[clamp(30px,4.6vw,48px)] leading-[1.35]'
+                  ? 'text-[clamp(26px,4vw,40px)] leading-[1.25]'
+                  : 'text-[clamp(26px,4vw,40px)] leading-[1.35]'
               }`}
             >
               {t('content.coverTitle').split('|').map((part, i, arr) => (
@@ -109,7 +109,7 @@ export function HomeContent({
                 </span>
               ))}
             </h1>
-            <p className="mt-4 max-w-[62ch] text-[16px] leading-[1.85] text-foreground/85">
+            <p className="reading-copy mt-3 text-foreground/85">
               {t('content.coverLead', { n: total })}
             </p>
 
@@ -166,14 +166,14 @@ export function HomeContent({
             )}
           </div>
 
-          <div className="journal-photo order-2 block">
+          <div className="journal-photo order-1 block lg:order-2">
             <Image
               src="/illustrations/journal-hero.jpg"
               alt={t('content.journalHeroAlt')}
               width={1152}
               height={864}
               sizes="(max-width: 1024px) calc(100vw - 32px), 520px"
-              className="h-auto w-full"
+              className="h-28 w-full object-cover sm:h-32 lg:h-auto lg:max-h-none lg:object-contain"
               loading="eager"
               fetchPriority="high"
             />
@@ -188,7 +188,7 @@ export function HomeContent({
               width={1280}
               height={720}
               sizes="(max-width: 1024px) calc(100vw - 32px), 560px"
-              className="h-auto w-full"
+              className="h-auto w-full max-w-full"
             />
           </div>
           <div>
@@ -200,7 +200,7 @@ export function HomeContent({
                   href={lp('/topics/postpartum-deadlines')}
                   className={`group flex items-baseline gap-3 border-b border-dashed border-[var(--line)] py-2 ${i === 0 ? 'rise-once' : i === 1 ? 'rise-once-2' : 'rise-once-3'}`}
                 >
-                  <span className="num shrink-0 whitespace-nowrap text-[52px] font-normal leading-none text-[var(--brand-decor)] sm:text-[64px]">
+                  <span className="num shrink-0 whitespace-nowrap text-[40px] font-normal leading-none text-[var(--brand-decor)] sm:text-[48px]">
                     {d.n}
                     <small className="ml-1 text-lg text-[var(--ink-soft)]">{t('content.dayUnit')}</small>
                   </span>
@@ -224,11 +224,11 @@ export function HomeContent({
               width={640}
               height={360}
               sizes="(max-width: 640px) calc(100vw - 32px), 420px"
-              className="h-auto w-full"
+              className="h-auto w-full max-w-full"
             />
           </span>
           <span>
-            <span className="flex items-center gap-2 font-heading text-[26px] font-normal leading-snug text-[var(--shu)] [word-break:keep-all] sm:text-[32px]">
+            <span className="section-title flex items-center gap-2 text-[var(--shu)] [word-break:keep-all]">
               <TriangleAlert size={22} className="shrink-0" aria-hidden="true" />
               {t('topic.danger-signs')}
             </span>
@@ -250,7 +250,7 @@ export function HomeContent({
               <section className="lg:col-span-5" aria-label={t('content.nextHardDeadline')}>
                 <div className="border border-dashed border-[var(--line)] p-6">
                   <p className="text-sm font-black text-[var(--shu)]">{t('content.nextHardDeadline')}</p>
-                  <p className="mt-3 font-heading text-[24px] font-black leading-snug">
+                  <p className="section-title mt-3 font-black">
                     {nextItem ? (
                       <Link
                         href={`${lp(`/checklists/${nextItem.stage_id}`)}#${itemAnchorId(nextItem.id)}`}
@@ -262,8 +262,8 @@ export function HomeContent({
                       nextDeadline.def.label[locale]
                     )}
                   </p>
-                  <p className="num mt-3 text-[32px] font-black leading-none">{nextDeadline.date}</p>
-                  <p className="mt-3 max-w-[62ch] text-[13px] leading-relaxed text-muted-foreground">
+                  <p className="num mt-3 text-2xl font-black leading-none">{nextDeadline.date}</p>
+                  <p className="reading-note mt-3 text-muted-foreground">
                     {nextDeadline.def.basis[locale]}
                   </p>
                   <Link
@@ -291,11 +291,11 @@ export function HomeContent({
               width={640}
               height={360}
               sizes="(max-width: 640px) calc(100vw - 32px), 420px"
-              className="h-auto w-full"
+              className="h-auto w-full max-w-full"
             />
           </span>
           <span>
-            <span className="block font-heading text-[26px] font-normal leading-snug [word-break:keep-all] group-hover:underline group-hover:underline-offset-4">
+            <span className="section-title block [word-break:keep-all] group-hover:underline group-hover:underline-offset-4">
               {t('content.foreignPath')}
             </span>
             <span className="mt-3 block max-w-[62ch] text-sm leading-[1.85] text-muted-foreground">
@@ -314,7 +314,7 @@ export function HomeContent({
               width={1280}
               height={720}
               sizes="(max-width: 1152px) calc(100vw - 32px), 1104px"
-              className="h-auto w-full"
+              className="h-auto w-full max-w-full"
             />
           </div>
           <ol className="mt-4 grid gap-0 sm:grid-cols-2 lg:grid-cols-4">
@@ -325,7 +325,7 @@ export function HomeContent({
               return (
                 <li key={stage.id} className="border-b border-dashed border-[var(--line)] lg:border-b-0 lg:border-r lg:last:border-r-0">
                   <Link href={lp(`/checklists/${stage.id}`)} className="lift group flex h-full flex-col px-2 py-6 sm:px-5">
-                    <span className="font-heading text-[28px] font-normal leading-tight group-hover:underline group-hover:underline-offset-4">
+                    <span className="section-title group-hover:underline group-hover:underline-offset-4">
                       {t(`stage.${stage.id}` as TranslationKey)}
                     </span>
                     <span className="mt-3 text-sm leading-[1.9] text-muted-foreground">
@@ -360,11 +360,11 @@ export function HomeContent({
               width={1280}
               height={720}
               sizes="(max-width: 1024px) calc(100vw - 32px), 560px"
-              className="h-auto w-full"
+              className="h-auto w-full max-w-full"
             />
           </div>
           <div>
-            <p className="font-heading text-2xl leading-snug sm:text-[32px]">{t('content.deadline14')}</p>
+            <p className="section-title">{t('content.deadline14')}</p>
             <p className="mt-3 max-w-[42ch] text-sm leading-[1.9] text-muted-foreground">{t('content.deadlineBlockNote')}</p>
             <Link
               href={lp('/topics/postpartum-deadlines')}
@@ -405,7 +405,7 @@ export function HomeContent({
                         width={176}
                         height={99}
                         sizes="88px"
-                        className="h-auto w-full"
+                        className="h-auto w-full max-w-full"
                       />
                     </span>
                     <span>
@@ -451,11 +451,11 @@ export function HomeContent({
                       width={480}
                       height={270}
                       sizes="(max-width: 768px) calc(100vw - 32px), 352px"
-                      className="h-auto w-full"
+                      className="h-auto w-full max-w-full"
                     />
                   </span>
                 )}
-                <span className="block font-heading text-[24px] font-normal leading-[1.45] [word-break:keep-all] group-hover:underline group-hover:underline-offset-4">
+                <span className="section-title block [word-break:keep-all] group-hover:underline group-hover:underline-offset-4">
                   {t(`topic.${topic.slug}` as TranslationKey)}
                 </span>
                 <span className="mt-3 line-clamp-3 block text-sm leading-[1.85] text-muted-foreground">
@@ -473,7 +473,7 @@ export function HomeContent({
               <li key={topic.slug} className="border-b border-dashed border-[var(--line)]">
                 <Link href={lp(`/topics/${topic.slug}`)} className="group flex min-h-11 items-center py-2">
                   <span className="flex w-full items-baseline gap-3">
-                    <span className="min-w-0 text-[15px] font-bold leading-snug [word-break:keep-all] group-hover:underline group-hover:underline-offset-4">
+                    <span className="min-w-0 text-base font-bold leading-snug [word-break:keep-all] group-hover:underline group-hover:underline-offset-4">
                       {t(`topic.${topic.slug}` as TranslationKey)}
                     </span>
                     <span className="num ml-auto shrink-0 text-xs text-muted-foreground">
@@ -500,17 +500,17 @@ export function HomeContent({
                       width={800}
                       height={450}
                       sizes="(max-width: 1024px) calc(100vw - 32px), 640px"
-                      className="h-auto w-full"
+                      className="h-auto w-full max-w-full"
                     />
                   </span>
                 )}
                 <time dateTime={leadArticle.publishedAt} className="num block text-xs font-bold text-muted-foreground">
                   {formatArticleDate(locale, leadArticle.publishedAt)}
                 </time>
-                <span className="mt-3 block font-heading text-[32px] font-normal leading-[1.3] group-hover:underline group-hover:underline-offset-4 sm:text-[42px]">
+                <span className="page-title mt-3 block group-hover:underline group-hover:underline-offset-4">
                   {leadArticle.title}
                 </span>
-                <span className="mt-4 block max-w-[62ch] text-[15px] leading-[1.9] text-muted-foreground">
+                <span className="reading-copy mt-4 block text-muted-foreground">
                   {leadArticle.description}
                 </span>
                 <span className="mt-5 inline-flex items-center gap-1 text-sm font-black text-[var(--brand-deep)]">
@@ -585,7 +585,7 @@ function ThisWeek({
         <span className="min-w-0 flex-1">
           <Link
             href={href}
-            className={`block py-0.5 text-[15px] font-semibold leading-snug hover:underline hover:underline-offset-4 ${isDone ? 'text-muted-foreground line-through' : ''}`}
+            className={`block py-0.5 text-base font-semibold leading-snug hover:underline hover:underline-offset-4 ${isDone ? 'text-muted-foreground line-through' : ''}`}
           >
             {item.title}
           </Link>
@@ -603,7 +603,7 @@ function ThisWeek({
       <div className="journal-rule">
         <h2 className="section-title">{t('content.thisWeek')}</h2>
       </div>
-      <p className="mb-1 mt-3 text-[13px] leading-relaxed text-muted-foreground">
+      <p className="reading-note mb-1 mt-3 text-muted-foreground">
         {week !== null && (
             <span className="mr-2 font-black text-[var(--brand-deep)]">
             {t('content.gestationalWeek', { w: week })}
@@ -612,7 +612,7 @@ function ThisWeek({
         {t('content.thisWeekNote')}
       </p>
       {cohort.length === 0 && next ? (
-        <p className="border-b border-border py-3 text-[15px] font-semibold">
+        <p className="border-b border-border py-3 text-base font-semibold">
           <Link href={viewAllHref} className="hover:underline hover:underline-offset-4">
             {t('content.thisWeekNext', {
               date: dateForOffset(dueDate, next.days_offset),
@@ -623,7 +623,7 @@ function ThisWeek({
       ) : (
         <>
           {incomplete.length === 0 && (
-            <p className="py-3 text-[15px] font-semibold">{t('content.thisWeekAllDone')}</p>
+            <p className="py-3 text-base font-semibold">{t('content.thisWeekAllDone')}</p>
           )}
           <ol>{visible.map((item) => row(item, false))}</ol>
           {hiddenCount > 0 && (

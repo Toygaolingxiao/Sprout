@@ -12,8 +12,8 @@ export function BottomNav() {
   const NAV_ITEMS = [
     { href: '/', label: t('nav.home'), Icon: House, danger: false },
     { href: '/checklists', label: t('nav.list'), Icon: CircleCheck, danger: false },
-    { href: '/months', label: t('nav.months'), Icon: CalendarDays, danger: false },
-    { href: '/topics/danger-signs', label: t('nav.danger'), Icon: TriangleAlert, danger: true },
+    { href: '/months', label: t('nav.monthsShort'), Icon: CalendarDays, danger: false },
+    { href: '/topics/danger-signs', label: t('nav.dangerShort'), Icon: TriangleAlert, danger: true },
     { href: '/topics/postpartum-deadlines', label: t('nav.deadlines'), Icon: CalendarClock, danger: false },
   ];
 
@@ -28,7 +28,7 @@ export function BottomNav() {
               key={item.href}
               href={lp(item.href)}
               aria-current={isActive ? 'page' : undefined}
-              className={`flex min-w-0 flex-1 flex-col items-center gap-1 border-t-[3px] px-0.5 py-1.5 text-xs leading-tight transition-colors ${
+              className={`flex min-h-12 min-w-0 flex-1 flex-col items-center justify-center gap-0.5 border-t-[3px] px-0.5 py-1 text-xs leading-none transition-colors ${
                 isActive
                   ? 'border-[var(--brand-deep)] font-black text-foreground'
                   : item.danger
@@ -36,8 +36,8 @@ export function BottomNav() {
                     : 'border-transparent font-medium text-muted-foreground'
               }`}
             >
-              <item.Icon size={22} strokeWidth={2} aria-hidden="true" />
-              <span className="text-center">{item.label}</span>
+              <item.Icon size={20} strokeWidth={2} aria-hidden="true" />
+              <span className="whitespace-nowrap text-center">{item.label}</span>
             </Link>
           );
         })}

@@ -9,7 +9,7 @@ const LIST_TITLES: Record<string, string> = { ja: '記事', zh: '文章', en: 'A
 const FIRST_SLUG = 'postpartum-three-deadlines';
 const FIRST_TITLES: Record<string, RegExp> = {
   ja: /産後の14日・15日・30日/,
-  zh: /日本生娃后14\/15\/30三期限/,
+  zh: /产后14\/15\/30天期限/,
   en: /After birth in Japan/,
 };
 

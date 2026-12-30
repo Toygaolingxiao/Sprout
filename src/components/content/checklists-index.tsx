@@ -50,7 +50,7 @@ export function ChecklistsIndex({
                     />
                   </span>
                 )}
-                <span className="mt-4 block font-heading text-[26px] font-normal leading-tight group-hover:underline group-hover:underline-offset-4">
+                <span className="section-title mt-4 block group-hover:underline group-hover:underline-offset-4">
                   {t(`stage.${stage.id}` as TranslationKey)}
                 </span>
                 <span className="mt-1 block text-sm leading-relaxed text-muted-foreground">
