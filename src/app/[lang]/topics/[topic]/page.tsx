@@ -77,6 +77,9 @@ export default async function TopicPage({ params }: Props) {
   const items = templatesForTopic(def.slug);
   const label = t(locale, `topic.${def.slug}` as TranslationKey);
 
+  const danger = def.slug === 'danger-signs';
+  const intro = { ja: def.introJa, zh: def.introZh, en: def.introEn };
+  const illustration = TOPIC_ILLUSTRATIONS[def.slug];
   return (
     <div className="contents">
       <ItemListJsonLd lang={locale} name={label} path={`/topics/${def.slug}`} items={items} />
@@ -84,27 +87,23 @@ export default async function TopicPage({ params }: Props) {
         lang={locale}
         trail={[
           { name: t(locale, 'nav.home'), path: '/' },
-          { name: t(locale, 'content.topicsTitle'), path: '/checklists' },
+          { name: t(locale, 'content.topicsTitle'), path: '/topics' },
           { name: label, path: `/topics/${def.slug}` },
         ]}
       />
-      <ContentPageHeader
-        titleKey={`topic.${def.slug}` as TranslationKey}
-        intro={{ ja: def.introJa, zh: def.introZh, en: def.introEn }}
-        itemCount={items.length}
-      />
-      {def.slug === 'danger-signs' ? (
-        /* Action first: the 119 / call-your-hospital zone and the sign
-           list itself must be in the first mobile screen. The journal
-           illustration and the audience sticky note move below the list
-           (emotion kept, just not in front of the action). */
-        <DangerActionZone locale={locale} />
-      ) : (
+      <div className={!danger && illustration ? 'task-heading' : undefined}>
+        <ContentPageHeader
+          titleKey={`topic.${def.slug}` as TranslationKey}
+          intro={danger ? undefined : intro}
+          itemCount={items.length}
+        />
+        {!danger && illustration && (
+          <PageIllustration illustration={illustration} locale={locale} className="hidden md:block" variant="banner" />
+        )}
+      </div>
+      {danger && (
         <>
-          {TOPIC_ILLUSTRATIONS[def.slug] && (
-            <PageIllustration illustration={TOPIC_ILLUSTRATIONS[def.slug]} locale={locale} className="mt-6 mb-6" />
-          )}
-          <TopicAudience slug={def.slug} locale={locale} />
+          <DangerActionZone locale={locale} />
         </>
       )}
       {def.slug === 'postpartum-deadlines' && (
@@ -118,7 +117,7 @@ export default async function TopicPage({ params }: Props) {
       {def.slug === 'omutsu-teikibin-tokyo' && (
         <TokyoProgramCompare locale={locale} />
       )}
-      <div id={def.slug === 'danger-signs' ? 'danger-items' : undefined} className="contents scroll-mt-20">
+      <div id={danger ? 'danger-items' : undefined}>
       <ChecklistItems
         items={localizeItems(items, locale)}
         showStage
@@ -129,14 +128,15 @@ export default async function TopicPage({ params }: Props) {
         showSponsorLinks={def.slug === 'shopping' || def.slug === 'hospital-bag'}
       />
       </div>
-      {def.slug === 'danger-signs' && (
+      {danger && (
         <>
-          <TopicAudience slug={def.slug} locale={locale} />
-          {TOPIC_ILLUSTRATIONS[def.slug] && (
-            <PageIllustration illustration={TOPIC_ILLUSTRATIONS[def.slug]} locale={locale} className="mt-6 mb-6" />
+          <p className="reading-copy mt-6">{intro[locale]}</p>
+          {illustration && (
+            <PageIllustration illustration={illustration} locale={locale} variant="banner" className="my-6" />
           )}
         </>
       )}
+      <TopicAudience slug={def.slug} locale={locale} />
       <MonthGuideCta />
       <TopicFaq lang={locale} entries={faqsForTopic(def.slug, locale)} />
       <RelatedTopics lang={locale} slugs={RELATED_TOPICS[def.slug]} />
@@ -175,8 +175,8 @@ function DangerActionZone({ locale }: { locale: Locale }) {
   }[locale];
   return (
     <section aria-label={copy.title} className="mt-5 border-l-4 border-[var(--shu)] bg-[var(--paper-deep)] px-4 py-4">
-      <h2 className="text-lg font-black leading-snug text-[var(--shu)]">{copy.title}</h2>
-      <p className="mt-1.5 text-sm leading-relaxed">{copy.body}</p>
+      <h2 className="section-title font-black text-[var(--shu)]">{copy.title}</h2>
+      <p className="reading-note mt-2">{copy.body}</p>
       <div className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-2">
         <a
           href="tel:119"
@@ -195,8 +195,8 @@ function DangerActionZone({ locale }: { locale: Locale }) {
 /** 「こんな人に」self-check, shown under the journal illustration. */
 function TopicAudience({ slug, locale }: { slug: TopicSlug; locale: Locale }) {
   return (
-    <section aria-label={t(locale, 'content.topicAudienceTitle')} className="sticky-note mb-6 mt-3 px-4 py-3 sm:px-5">
-      <h2 className="text-sm font-black">{t(locale, 'content.topicAudienceTitle')}</h2>
+    <section aria-label={t(locale, 'content.topicAudienceTitle')} className="sticky-note my-8 px-4 py-4 sm:px-5">
+      <h2 className="section-title">{t(locale, 'content.topicAudienceTitle')}</h2>
       <ul className="mt-1.5 flex flex-wrap gap-x-5 gap-y-1 text-sm leading-relaxed">
         {TOPIC_AUDIENCE[slug][locale].map((line) => (
           <li key={line} className="flex gap-2">
@@ -254,7 +254,7 @@ function TokyoProgramCompare({ locale }: { locale: Locale }) {
 
   return (
     <section className="mb-6 space-y-4">
-      <h2 className="text-lg font-bold">{copy.title}</h2>
+      <h2 className="section-title">{copy.title}</h2>
       <div className="overflow-x-auto">
         <table className="w-full border-y border-border text-left text-sm">
           <tbody>
@@ -298,11 +298,11 @@ function YearEndClosureNotice({ locale }: { locale: Locale }) {
     },
   }[locale];
   return (
-    <section className="mb-6 border-y border-border py-4">
-      <h2 className="text-base font-bold">{copy.title}</h2>
-      <p className="mt-1.5 text-sm leading-relaxed">{copy.body}</p>
+    <section className="my-6 border-y border-border py-4">
+      <h2 className="section-title">{copy.title}</h2>
+      <p className="reading-copy mt-3">{copy.body}</p>
       <p className="mt-2 text-sm">
-        <Link href={`/${locale}/articles/postpartum-three-deadlines`} className="font-semibold underline underline-offset-4">
+        <Link href={`/${locale}/articles/postpartum-three-deadlines`} className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4">
           {copy.link}
         </Link>
       </p>

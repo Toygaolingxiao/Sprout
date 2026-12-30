@@ -35,7 +35,7 @@ function SectionHead({
 }) {
   return (
     <div className="journal-rule flex flex-wrap items-end justify-between gap-x-4 gap-y-1">
-      <h2 className="text-[32px] font-normal leading-tight sm:text-[42px]">{title}</h2>
+      <h2 className="section-title">{title}</h2>
       {href && linkLabel && (
         <Link
           href={href}
@@ -192,7 +192,7 @@ export function HomeContent({
             />
           </div>
           <div>
-            <h2 className="font-heading text-xl font-normal leading-snug sm:text-2xl">{t('content.deadlineBlockTitle')}</h2>
+            <h2 className="section-title">{t('content.deadlineBlockTitle')}</h2>
             <div className="mt-3">
               {deadlines.map((d, i) => (
                 <Link
@@ -380,7 +380,7 @@ export function HomeContent({
         <section className="mt-20 grid gap-8 sm:mt-28 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-4">
             <div className="journal-rule lg:sticky lg:top-20">
-              <h2 className="text-[32px] font-normal leading-tight sm:text-[42px]">{t('content.monthsTitle')}</h2>
+              <h2 className="section-title">{t('content.monthsTitle')}</h2>
               <p className="mt-4 max-w-[42ch] text-sm leading-[1.9] text-muted-foreground">{t('content.monthsDesc')}</p>
               <Link
                 href={lp('/months')}
@@ -420,7 +420,7 @@ export function HomeContent({
                         <span>{locale === 'zh' ? month.weeksZh : locale === 'en' ? month.weeksEn : month.weeksJa}</span>
                         <span className="font-black text-foreground/70">{count}</span>
                         {isCurrent && (
-                          <span className="bg-[var(--brand-solid)] px-1.5 py-0.5 text-[11px] font-black text-[var(--paper-solid)]">
+                          <span className="bg-[var(--brand-solid)] px-1.5 py-0.5 text-xs font-black text-[var(--paper-solid)]">
                             {t('content.currentMonth')}
                           </span>
                         )}
@@ -435,7 +435,7 @@ export function HomeContent({
 
         {/* ── Topics: featured three + index ── */}
         <section id="topics" className="mt-20 scroll-mt-20 sm:mt-28">
-          <SectionHead title={t('content.topicsMagTitle')} />
+          <SectionHead title={t('content.topicsMagTitle')} href={lp('/topics')} linkLabel={t('content.topicsIndexTitle')} />
           <div className="mt-8 grid gap-10 md:grid-cols-3 md:gap-8">
             {featuredTopics.map((topic) => (
               <Link
@@ -601,7 +601,7 @@ function ThisWeek({
   return (
     <section aria-label={t('content.thisWeek')}>
       <div className="journal-rule">
-        <h2 className="text-[28px] font-normal leading-tight sm:text-[36px]">{t('content.thisWeek')}</h2>
+        <h2 className="section-title">{t('content.thisWeek')}</h2>
       </div>
       <p className="mb-1 mt-3 text-[13px] leading-relaxed text-muted-foreground">
         {week !== null && (

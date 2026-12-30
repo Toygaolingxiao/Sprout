@@ -15,15 +15,15 @@ export function LegalDocument({
   return (
     <div>
       <div className="journal-rule">
-        <h1 className="text-[clamp(28px,5vw,44px)] font-normal leading-[1.28]">{copy.heading}</h1>
-        <p className="mt-3 text-xs text-muted-foreground">
+        <h1 className="page-title">{copy.heading}</h1>
+        <p className="reading-note mt-3 text-muted-foreground">
           {copy.updatedAtLabel}: {copy.updatedAt}
         </p>
       </div>
-      <div className="mt-8 space-y-8 text-sm leading-[1.9] text-foreground/90">
+      <div className="mt-8 space-y-8 text-foreground/90">
         {copy.sections.map((section) => (
-          <section key={section.title} className="journal-panel">
-            <h2 className="mb-2 font-heading text-[22px] font-normal">{section.title}</h2>
+          <section key={section.title} className="journal-panel reading-copy space-y-5">
+            <h2 className="section-title mb-3">{section.title}</h2>
             {section.lead && <p>{section.lead}</p>}
             {section.paragraphs?.map((text) => (
               <p key={text}>{text}</p>

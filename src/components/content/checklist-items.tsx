@@ -165,7 +165,7 @@ export function ChecklistItems({
       {!hideProgress && (
         <div className="mt-4 border-y border-border py-3">
           <ProgressOverview items={progressItems} compact />
-          <p className="mt-2 hidden text-xs leading-relaxed text-muted-foreground sm:block">{t('content.localNote')}</p>
+          <p className="mt-2 hidden reading-note text-muted-foreground sm:block">{t('content.localNote')}</p>
         </div>
       )}
 
@@ -225,7 +225,7 @@ export function ChecklistItems({
       ) : groupPostpartum ? (
         postpartumGroups(filtered, t).map(({ key, title, groupItems }) => (
           <section key={key} className="mt-6">
-            <h2 className="flex items-baseline gap-3 border-t border-foreground/70 pt-3 text-[17px] font-extrabold tracking-tight">
+            <h2 className="flex items-baseline gap-3 border-t border-foreground/70 pt-3 section-title font-extrabold">
               {title}
               <span className="num ml-auto text-sm font-bold text-muted-foreground">{groupItems.length}</span>
             </h2>
@@ -245,7 +245,7 @@ export function ChecklistItems({
       ) : (
         grouped.map(({ cat, groupItems }) => (
           <section key={cat.id} className="mt-6">
-            <h2 className="flex items-baseline gap-3 border-t border-foreground/70 pt-3 text-[17px]">
+            <h2 className="flex items-baseline gap-3 border-t border-foreground/70 pt-3 section-title">
               <span aria-hidden className="size-2 shrink-0 translate-y-[-1px]" style={{ backgroundColor: cat.color }} />
               {t(`category.${cat.id}` as TranslationKey)}
               <span className="num ml-auto text-sm font-bold text-muted-foreground">{groupItems.length}</span>
@@ -340,37 +340,37 @@ function ChecklistItemCard({
         <Checkbox
           checked={completed}
           onCheckedChange={handleToggle}
-          className={`relative mt-0.5 size-6 rounded-none after:absolute after:-inset-2.5 after:content-[''] ${completed ? "check-pop" : ""}`}
+          className={`relative mt-0.5 size-6 rounded-none after:absolute after:-inset-[11px] after:content-[''] ${completed ? "check-pop" : ""}`}
           aria-label={title}
         />
         <div className="min-w-0 flex-1">
           <div className="flex flex-wrap items-center gap-1.5">
             <h3
               onClick={handleToggle}
-              className={`cursor-pointer py-1 text-base font-semibold leading-snug ${completed ? 'text-muted-foreground line-through' : ''}`}
+              className={`cursor-pointer py-1 text-base font-bold leading-snug ${completed ? 'text-muted-foreground line-through' : ''}`}
             >
               {title}
             </h3>
             {category && (
-              <span className="inline-flex items-center text-[11px] font-bold text-muted-foreground">
+              <span className="inline-flex items-center text-xs font-bold text-muted-foreground">
                 {t(`category.${category.id}` as TranslationKey)}
               </span>
             )}
             {item.target_gender !== 'both' && (
-              <Badge variant="outline" className="px-1.5 py-0 text-[10px]">
+              <Badge variant="outline" className="px-1.5 py-0 text-xs">
                 {item.target_gender === 'female' ? <Venus size={11} aria-hidden="true" /> : <Mars size={11} aria-hidden="true" />}
                 {item.target_gender === 'female' ? t('gender.femaleLabel') : t('gender.maleLabel')}
               </Badge>
             )}
             {showStage && (
               <Link href={lp(stagePathForItem(item))} className="inline-flex min-h-11 items-center">
-                <Badge variant="secondary" className="px-2 py-1 text-[11px]">
+                <Badge variant="secondary" className="px-2 py-1 text-xs">
                   {t(`stage.${item.stage_id}` as TranslationKey)}
                 </Badge>
               </Link>
             )}
           </div>
-          {description && <p className="mt-1.5 text-sm leading-[1.75] text-muted-foreground">{description}</p>}
+          {description && <p className="reading-copy mt-2 text-muted-foreground">{description}</p>}
           {targetDate && (
             <p className="mt-1 flex items-center gap-1 text-xs text-muted-foreground">
               <CalendarDays size={12} aria-hidden="true" /> {t('content.targetDate')}: {targetDate}
@@ -442,7 +442,7 @@ function TipsList({ text }: { text: string }) {
   const lines = text.split('\n').map((l) => l.trim()).filter(Boolean);
   return (
     <div style={{ color: 'var(--theme-tip-text)' }}>
-      <ul className="space-y-1.5 text-sm leading-[1.8]">
+      <ul className="reading-copy space-y-2">
         {lines.map((line, i) => {
           if (/^【.+】/.test(line)) {
             return (

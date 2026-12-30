@@ -3,6 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { NOT_FOUND_ILLUSTRATION } from '@/lib/illustrations';
 import { THEME_INIT_SCRIPT } from '@/components/theme/theme-script';
+import { t } from '@/lib/i18n';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -42,25 +43,34 @@ export default function GlobalNotFound() {
         <script dangerouslySetInnerHTML={{ __html: NF_LANG_SCRIPT }} />
       </head>
       <body className="min-h-full bg-background text-foreground">
-        <main className="mx-auto w-full max-w-6xl px-4 py-10 sm:px-6">
-          <p className="font-heading text-[42px] font-normal leading-none">
+        <header className="mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-3 border-b border-dashed px-4 py-4 sm:px-6">
+          <p className="font-heading text-3xl font-normal leading-none">
             Sprout<span className="text-[var(--brand-decor)]">.</span>
           </p>
-          <figure className="journal-photo mt-8 block" aria-hidden="true">
+          <nav className="flex gap-2" aria-label="Language / 言語 / 语言">
+            {COPY.map(({ key, href, lang }) => (
+              <Link key={key} href={href} lang={lang} className="inline-flex min-h-11 min-w-11 items-center justify-center text-sm font-bold hover:underline">
+                {{ ja: '日本語', zh: '中文', en: 'English' }[key]}
+              </Link>
+            ))}
+          </nav>
+        </header>
+        <main className="mx-auto grid w-full max-w-6xl items-center gap-8 px-4 py-10 sm:px-6 md:grid-cols-2 md:py-20">
+          <figure className="journal-photo md:order-last" aria-hidden="true">
             <Image
               src={NOT_FOUND_ILLUSTRATION.src}
               alt=""
               width={1280}
               height={720}
               sizes="(max-width: 1024px) calc(100vw - 32px), 896px"
-              className="h-44 w-full object-cover sm:h-64"
+              className="h-40 w-full object-cover md:h-auto"
             />
           </figure>
-          <div className="mt-10 grid max-w-xl gap-8">
+          <div className="grid gap-8">
             {COPY.map((c) => (
-              <div key={c.key} lang={c.lang} data-nf={c.key} className="journal-rule space-y-3">
-                <h1 className="text-xl font-normal">{c.title}</h1>
-                <p className="text-sm leading-[1.9] text-muted-foreground">{c.body}</p>
+              <div key={c.key} lang={c.lang} data-nf={c.key} className="space-y-4">
+                <h1 className="page-title">{c.title}</h1>
+                <p className="reading-copy text-muted-foreground">{c.body}</p>
                 <Link
                   href={c.href}
                   className="inline-flex min-h-11 items-center justify-center bg-primary px-4 text-sm font-medium text-primary-foreground"
@@ -71,6 +81,18 @@ export default function GlobalNotFound() {
             ))}
           </div>
         </main>
+        <footer className="bg-[var(--paper-deep)]">
+          {COPY.map(({ key, href, lang }) => (
+            <div key={key} lang={lang} data-nf={key}>
+              <nav className="mx-auto flex max-w-6xl flex-wrap gap-x-6 px-4 py-6 font-semibold sm:px-6">
+                <Link className="py-3 hover:underline" href={`${href}/checklists`}>{t(key, 'nav.checklist')}</Link>
+                <Link className="py-3 hover:underline" href={`${href}/months`}>{t(key, 'nav.months')}</Link>
+                <Link className="py-3 hover:underline" href={`${href}/topics`}>{t(key, 'content.topicsTitle')}</Link>
+                <Link className="py-3 text-[var(--shu)] hover:underline" href={`${href}/topics/danger-signs`}>{t(key, 'nav.danger')}</Link>
+              </nav>
+            </div>
+          ))}
+        </footer>
       </body>
     </html>
   );

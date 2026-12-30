@@ -75,14 +75,16 @@ export default async function StageChecklistPage({ params }: Props) {
         ]}
       />
       <StageTabs active={stage.id} />
+      <div className="task-heading">
       <ContentPageHeader
         titleKey={`stage.${stage.id}` as TranslationKey}
         introKey={`stage.${stage.id}.period` as TranslationKey}
         itemCount={items.length}
       />
       {STAGE_ILLUSTRATIONS[stage.id] && (
-        <PageIllustration illustration={STAGE_ILLUSTRATIONS[stage.id]} locale={locale} className="mt-5" variant="banner" />
+        <PageIllustration illustration={STAGE_ILLUSTRATIONS[stage.id]} locale={locale} className="hidden md:block" variant="banner" />
       )}
+      </div>
       <ChecklistItems items={localizeItems(items, locale)} collapsibleFilters />
       <MonthGuideCta />
       <div className="mt-5">

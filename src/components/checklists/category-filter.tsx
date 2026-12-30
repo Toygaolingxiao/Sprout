@@ -15,10 +15,10 @@ export function CategoryFilter({ value, onChange }: CategoryFilterProps) {
 
   return (
     <div className="scroll-fade-right">
-      <div role="group" aria-label={t('common.categoryFilter')} className="flex gap-x-4 gap-y-1 overflow-x-auto pb-1 -mx-4 px-4 scrollbar-hide">
+      <div role="group" aria-label={t('common.categoryFilter')} className="flex gap-x-2 gap-y-1 overflow-x-auto pb-1 -mx-4 px-4 scrollbar-hide">
         <button
           type="button"
-          className={`min-h-11 shrink-0 border-b-2 px-0.5 text-sm ${
+          className={`min-h-11 min-w-11 shrink-0 border-b-2 px-0.5 text-sm ${
             value === 'all'
               ? 'border-[var(--brand-deep)] font-bold text-foreground'
               : 'border-transparent font-medium text-muted-foreground hover:text-foreground'
@@ -32,7 +32,7 @@ export function CategoryFilter({ value, onChange }: CategoryFilterProps) {
           <button
             key={cat.id}
             type="button"
-            className={`min-h-11 shrink-0 border-b-2 px-0.5 text-sm ${
+            className={`min-h-11 min-w-11 shrink-0 border-b-2 px-0.5 text-sm ${
               value === cat.id
                 ? 'border-[var(--brand-deep)] font-bold text-foreground'
                 : 'border-transparent font-medium text-muted-foreground hover:text-foreground'

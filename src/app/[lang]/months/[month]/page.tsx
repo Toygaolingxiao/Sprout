@@ -95,6 +95,7 @@ export default async function MonthPage({ params }: Props) {
           { name: label, path: `/months/${def.slug}` },
         ]}
       />
+      <div className="task-heading">
       <ContentPageHeader
         titleKey={`month.${def.slug}` as TranslationKey}
         intro={{
@@ -105,11 +106,13 @@ export default async function MonthPage({ params }: Props) {
         itemCount={items.length}
         badge={{ ja: def.weeksJa, zh: def.weeksZh, en: def.weeksEn }}
       />
-      <PageIllustration illustration={monthIllustration(def.slug)} locale={locale} className="mt-5" variant="banner" />
+      <PageIllustration illustration={monthIllustration(def.slug)} locale={locale} className="hidden md:block" variant="banner" />
+      </div>
       <ChecklistItems
         items={localizeItems(items, locale)}
         showStage
         groupPostpartum={def.slug === 'postpartum-1'}
+        collapsibleFilters
       />
       <div className="mt-5">
         <ShareButtons path={`/months/${def.slug}`} title={COPY[locale].share(label, items.length)} />

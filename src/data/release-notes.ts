@@ -1,6 +1,15 @@
-export const APP_VERSION = '1.31.15';
+export const APP_VERSION = '1.31.16';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.31.16',
+    date: '2026-12-30',
+    items: [
+      '清单与月份页首屏先看到任务',
+      '危险信号页119按钮和首条信号提前',
+      '长文限宽、标题层级、触控尺寸与专题目录',
+    ],
+  },
   {
     version: '1.31.15',
     date: '2026-12-30',

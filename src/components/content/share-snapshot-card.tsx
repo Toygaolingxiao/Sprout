@@ -80,10 +80,10 @@ export function ShareSnapshotCard({ allIds }: { allIds: readonly string[] }) {
 
   return (
     <section id="share-progress" className="journal-panel scroll-mt-20">
-      <h2 className="font-heading text-[26px] font-normal">
+      <h2 className="section-title">
         {t('share.title')}
       </h2>
-      <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">{t('share.desc')}</p>
+      <p className="reading-note mt-2 text-muted-foreground">{t('share.desc')}</p>
       <PersistWarning />
       <p className="num mt-3 text-sm">
         <span className="font-bold">{doneIds.length}</span>
@@ -105,7 +105,7 @@ export function ShareSnapshotCard({ allIds }: { allIds: readonly string[] }) {
         </label>
       )}
 
-      <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
+      <p className="mt-2 reading-note text-muted-foreground">
         {t('share.privacy', { duenote: dueDate ? t('share.privacyDue') : '' })}
       </p>
 

@@ -66,10 +66,10 @@ export function DeadlineCard({
 
   return (
     <section id="deadlines" className="journal-panel scroll-mt-20">
-      <h2 className="font-heading text-[26px] font-normal">
+      <h2 className="section-title">
         {t('deadline.title')}
       </h2>
-      <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">{t('deadline.desc')}</p>
+      <p className="reading-note mt-2 text-muted-foreground">{t('deadline.desc')}</p>
 
       {!local.dueDate ? (
         <div className="mt-4 space-y-3">
@@ -78,7 +78,7 @@ export function DeadlineCard({
         </div>
       ) : (
         <>
-          <p className="mt-3 border-l-2 border-[var(--warm)] py-0.5 pl-3 text-xs leading-relaxed text-muted-foreground">
+          <p className="mt-3 border-l-2 border-[var(--warm)] py-0.5 pl-3 reading-note text-muted-foreground">
             {t('deadline.basisNote')}
           </p>
           <ul className="mt-2 divide-y divide-border">
@@ -118,7 +118,7 @@ export function DeadlineCard({
                         ({weekdayLabel(event.date, locale)})
                       </span>
                     </p>
-                    <p className="mt-0.5 text-xs leading-relaxed text-muted-foreground">
+                    <p className="mt-0.5 reading-note text-muted-foreground">
                       {event.def.basis[locale]}
                     </p>
                     <p className="mt-0.5 text-xs text-muted-foreground">
@@ -162,7 +162,7 @@ export function DeadlineCard({
         <summary className="flex min-h-11 cursor-pointer items-center text-sm font-medium text-primary">
           {t('deadline.excludedTitle')}
         </summary>
-        <p className="pb-2 text-xs leading-relaxed text-muted-foreground">
+        <p className="pb-2 reading-note text-muted-foreground">
           {t('deadline.excludedBody')}
         </p>
       </details>

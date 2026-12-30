@@ -21,8 +21,8 @@ export default function NotFound() {
         />
       </figure>
       <div className="journal-rule mt-8">
-        <h1 className="text-[clamp(28px,5vw,44px)] font-normal leading-[1.28]">{t('notFound.title')}</h1>
-        <p className="mt-3 max-w-[65ch] text-[15px] leading-[1.9] text-muted-foreground">{t('notFound.body')}</p>
+        <h1 className="page-title">{t('notFound.title')}</h1>
+        <p className="mt-3 reading-copy text-muted-foreground">{t('notFound.body')}</p>
         <Link href={lp('/')} className="mt-6 inline-block">
           <Button className="min-h-11 px-5">{t('notFound.cta')}</Button>
         </Link>

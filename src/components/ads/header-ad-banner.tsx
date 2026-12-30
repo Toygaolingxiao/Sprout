@@ -73,8 +73,8 @@ export function HeaderAdBanner() {
   if (adsConsent !== 'granted') {
     return (
       <div className="border border-dashed border-[var(--line)] bg-[var(--paper-deep)] px-3 py-2">
-        <p className="text-xs font-medium text-foreground">{t('ads.consentTitle')}</p>
-        <p className="mt-1 text-xs text-muted-foreground">{t('ads.consentDescription')}</p>
+        <p className="text-base font-bold text-foreground">{t('ads.consentTitle')}</p>
+        <p className="reading-note mt-2 text-muted-foreground">{t('ads.consentDescription')}</p>
         <div className="mt-2 flex gap-2">
           <Button size="sm" className="min-h-11" onClick={() => updateAdsConsent('granted')}>
             {t('ads.consentAccept')}

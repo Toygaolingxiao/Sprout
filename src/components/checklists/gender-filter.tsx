@@ -18,12 +18,12 @@ export function GenderFilter({ value, onChange }: GenderFilterProps) {
   ];
 
   return (
-    <div className="flex gap-x-4 overflow-x-auto pb-1 scrollbar-hide">
+    <div className="flex gap-x-2 overflow-x-auto pb-1 scrollbar-hide">
       {GENDER_OPTIONS.map((opt) => (
         <button
           key={opt.value}
           type="button"
-          className={`min-h-11 shrink-0 border-b-2 px-0.5 text-sm ${
+          className={`min-h-11 min-w-11 shrink-0 border-b-2 px-0.5 text-sm ${
             value === opt.value
               ? 'border-[var(--brand-deep)] font-bold text-foreground'
               : 'border-transparent font-medium text-muted-foreground hover:text-foreground'

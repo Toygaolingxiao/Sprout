@@ -37,7 +37,7 @@ export function Breadcrumbs({
                 ) : (
                   <Link
                     href={localePath(lang, item.path)}
-                    className="inline-flex min-h-11 items-center px-1 underline-offset-4 hover:text-foreground hover:underline"
+                    className="inline-flex min-h-11 min-w-11 items-center px-1 underline-offset-4 hover:text-foreground hover:underline"
                   >
                     {item.name}
                   </Link>

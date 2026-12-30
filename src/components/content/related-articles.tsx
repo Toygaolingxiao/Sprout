@@ -17,7 +17,7 @@ export function RelatedArticles({
   const heading = t(lang, 'content.relatedArticles');
   return (
     <nav aria-label={heading} className="mt-10">
-      <h2 className="journal-rule text-xl font-normal">
+      <h2 className="journal-rule section-title">
         {heading}
       </h2>
       <ArticleRows lang={lang} articles={articles} />

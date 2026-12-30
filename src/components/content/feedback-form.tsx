@@ -46,7 +46,7 @@ export function FeedbackForm() {
     <div className="max-w-3xl space-y-3 text-sm leading-relaxed text-muted-foreground">
       <p className="font-heading text-[26px] font-normal leading-tight text-foreground">{t('contentFeedback.title')}</p>
       <p>{t('contentFeedback.desc')}</p>
-      <p className="text-xs leading-relaxed">{t('contentFeedback.privacyNote')}</p>
+      <p className="reading-note">{t('contentFeedback.privacyNote')}</p>
       {failed && <p role="alert" className="text-xs font-semibold text-[var(--shu)]">{t('contentFeedback.fail')}</p>}
       <div className="flex flex-col gap-3 pt-1">
         <textarea

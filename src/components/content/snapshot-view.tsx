@@ -72,7 +72,7 @@ export function SnapshotView({ items }: { items: readonly SnapshotItemProp[] }) 
     return (
       <div className="space-y-6">
         <div className="journal-rule">
-          <h1 className="text-[clamp(32px,5.5vw,48px)] font-normal leading-[1.28]">{t('snapshot.title')}</h1>
+          <h1 className="page-title">{t('snapshot.title')}</h1>
         </div>
         <PageIllustration illustration={SNAPSHOT_ILLUSTRATION} locale={locale} />
         <p className="flex items-start gap-2 border-l-2 border-[var(--shu)] py-1 pl-4 text-sm leading-relaxed">
@@ -121,10 +121,10 @@ export function SnapshotView({ items }: { items: readonly SnapshotItemProp[] }) 
   return (
     <div>
       <div className="journal-rule">
-        <h1 className="text-[clamp(32px,5.5vw,48px)] font-normal leading-[1.28]">
+        <h1 className="page-title">
           {t('snapshot.title')}
         </h1>
-        <p className="mt-3 max-w-[65ch] text-[15px] leading-[1.9] text-muted-foreground">
+        <p className="mt-3 reading-copy text-muted-foreground">
           {t('snapshot.readonlyNote')}
         </p>
       </div>
@@ -155,7 +155,7 @@ export function SnapshotView({ items }: { items: readonly SnapshotItemProp[] }) 
                   {stageDone}
                   <span className="font-medium text-muted-foreground">/{stageItems.length}</span>
                 </p>
-                <p className="mt-0.5 text-[11px] text-muted-foreground">
+                <p className="mt-0.5 text-xs text-muted-foreground">
                   {t(`stage.${stage.id}` as TranslationKey)}
                 </p>
               </div>

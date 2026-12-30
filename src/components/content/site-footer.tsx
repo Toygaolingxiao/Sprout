@@ -32,7 +32,7 @@ export function SiteFooter() {
             </p>
             <p className="num mt-4 text-xs text-muted-foreground">Sprout v{APP_VERSION}</p>
           </div>
-          <div className="space-y-3 text-xs leading-relaxed text-muted-foreground lg:col-span-7">
+          <div className="space-y-3 reading-note text-muted-foreground lg:col-span-7">
             <p className="flex gap-1.5">
               <TriangleAlert size={14} className="mt-0.5 shrink-0 text-[var(--shu)]" aria-hidden="true" />
               <span>{t('content.disclaimer')}</span>
@@ -48,14 +48,14 @@ export function SiteFooter() {
             <Link
               key={item.href}
               href={lp(item.href)}
-              className="inline-flex min-h-11 items-center font-semibold hover:underline hover:underline-offset-4"
+              className="inline-flex min-h-11 min-w-11 items-center font-semibold hover:underline hover:underline-offset-4"
             >
               {item.label}
             </Link>
           ))}
           <a
             href="https://sommeatlas.com"
-            className="inline-flex min-h-11 items-center font-semibold hover:underline hover:underline-offset-4"
+            className="inline-flex min-h-11 min-w-11 items-center font-semibold hover:underline hover:underline-offset-4"
           >
             Somme Atlas
           </a>

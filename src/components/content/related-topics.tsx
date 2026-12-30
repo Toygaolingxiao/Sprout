@@ -17,7 +17,7 @@ export function RelatedTopics({ lang, slugs }: { lang: Locale; slugs: TopicSlug[
   if (slugs.length === 0) return null;
   return (
     <nav aria-label={HEADING[lang]} className="mt-10">
-      <h2 className="journal-rule text-xl font-normal">
+      <h2 className="journal-rule section-title">
         {HEADING[lang]}
       </h2>
       <ol>

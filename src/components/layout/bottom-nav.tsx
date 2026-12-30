@@ -28,7 +28,7 @@ export function BottomNav() {
               key={item.href}
               href={lp(item.href)}
               aria-current={isActive ? 'page' : undefined}
-              className={`flex min-w-0 flex-1 flex-col items-center gap-1 border-t-[3px] px-1 py-2 text-[11px] transition-colors ${
+              className={`flex min-w-0 flex-1 flex-col items-center gap-1 border-t-[3px] px-0.5 py-1.5 text-xs leading-tight transition-colors ${
                 isActive
                   ? 'border-[var(--brand-deep)] font-black text-foreground'
                   : item.danger
@@ -37,7 +37,7 @@ export function BottomNav() {
               }`}
             >
               <item.Icon size={22} strokeWidth={2} aria-hidden="true" />
-              <span className="truncate">{item.label}</span>
+              <span className="text-center">{item.label}</span>
             </Link>
           );
         })}

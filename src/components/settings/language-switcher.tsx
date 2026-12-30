@@ -44,7 +44,7 @@ export function LanguageSwitcher({ variant = 'default', className }: LanguageSwi
             aria-current={locale === key ? 'true' : undefined}
             onClick={() => setLocale(key)}
             className={cn(
-              'inline-flex min-h-11 min-w-11 items-center justify-center whitespace-nowrap px-2.5 font-bold transition-colors disabled:opacity-60 sm:px-3.5',
+              'inline-flex min-h-11 min-w-11 items-center justify-center whitespace-nowrap px-1.5 font-bold transition-colors disabled:opacity-60 sm:px-3.5',
               i > 0 && 'border-l border-foreground/40',
               locale === key
                 ? 'bg-foreground text-background'

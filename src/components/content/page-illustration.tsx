@@ -20,7 +20,7 @@ export function PageIllustration({
   variant?: 'full' | 'banner';
 }) {
   return (
-    <figure className={`journal-photo block ${className}`}>
+    <figure className={`journal-photo ${className}`}>
       <Image
         src={illustration.src}
         alt={illustration.alt[locale]}

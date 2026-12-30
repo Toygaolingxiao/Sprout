@@ -113,8 +113,8 @@ export function SettingsContent({ deadlineItems }: { deadlineItems: readonly Dea
   return (
     <div className="space-y-8">
       <div className="journal-rule">
-        <h1 className="text-[clamp(32px,5.5vw,48px)] font-normal leading-[1.28]">{t('settings.title')}</h1>
-        <p className="mt-3 max-w-[65ch] text-[15px] leading-[1.9] text-muted-foreground">
+        <h1 className="page-title">{t('settings.title')}</h1>
+        <p className="mt-3 reading-copy text-muted-foreground">
           {t('content.settingsLocalDesc')}
         </p>
       </div>
@@ -130,8 +130,8 @@ export function SettingsContent({ deadlineItems }: { deadlineItems: readonly Dea
       )}
 
       <section className="journal-panel space-y-3">
-        <h2 className="font-heading text-[26px] font-normal">{t('settings.dueDate')}</h2>
-        <p className="text-xs text-muted-foreground">{t('settings.dueDateHint')}</p>
+        <h2 className="section-title">{t('settings.dueDate')}</h2>
+        <p className="reading-note text-muted-foreground">{t('settings.dueDateHint')}</p>
         <div className="flex flex-wrap items-center gap-2">
           <input
             type="date"
@@ -175,7 +175,7 @@ export function SettingsContent({ deadlineItems }: { deadlineItems: readonly Dea
       <DeadlineCard items={deadlineItems} inlineDueDate={false} />
 
       <section className="journal-panel space-y-4">
-        <h2 className="font-heading text-[26px] font-normal">{t('settings.displayTitle')}</h2>
+        <h2 className="section-title">{t('settings.displayTitle')}</h2>
         <div className="space-y-2">
           <p className="text-sm font-medium">{t('settings.language')}</p>
           <LanguageSwitcher />
@@ -184,8 +184,8 @@ export function SettingsContent({ deadlineItems }: { deadlineItems: readonly Dea
       </section>
 
       <section className="journal-panel space-y-3">
-        <h2 className="font-heading text-[26px] font-normal">{t('content.dataTitle')}</h2>
-        <p className="text-xs text-muted-foreground">{t('content.localNote')}</p>
+        <h2 className="section-title">{t('content.dataTitle')}</h2>
+        <p className="reading-note text-muted-foreground">{t('content.localNote')}</p>
         <div className="flex flex-wrap gap-2">
           <Button type="button" variant="outline" size="sm" className="min-h-11" onClick={handleExport}>
             {t('content.export')}
@@ -226,8 +226,8 @@ export function SettingsContent({ deadlineItems }: { deadlineItems: readonly Dea
       </section>
 
       <section className="journal-panel space-y-3">
-        <h2 className="font-heading text-[26px] font-normal">{t('ads.consentTitle')}</h2>
-        <p className="text-xs text-muted-foreground">{t('ads.consentDescription')}</p>
+        <h2 className="section-title">{t('ads.consentTitle')}</h2>
+        <p className="reading-note text-muted-foreground">{t('ads.consentDescription')}</p>
         <div className="flex gap-2">
           <Button
             type="button"
@@ -253,8 +253,8 @@ export function SettingsContent({ deadlineItems }: { deadlineItems: readonly Dea
       </section>
 
       <section className="journal-panel space-y-3">
-        <h2 className="font-heading text-[26px] font-normal">{t('analytics.optOutTitle')}</h2>
-        <p className="text-xs text-muted-foreground">{t('analytics.optOutDescription')}</p>
+        <h2 className="section-title">{t('analytics.optOutTitle')}</h2>
+        <p className="reading-note text-muted-foreground">{t('analytics.optOutDescription')}</p>
         {analyticsStopped && (
           <p role="status" className="text-xs font-medium">{t('analytics.optOutActive')}</p>
         )}
@@ -271,7 +271,7 @@ export function SettingsContent({ deadlineItems }: { deadlineItems: readonly Dea
       </section>
 
       <section className="journal-panel space-y-3 text-sm">
-        <h2 className="font-heading text-[26px] font-normal">{t('settings.appInfo')}</h2>
+        <h2 className="section-title">{t('settings.appInfo')}</h2>
         <div className="flex justify-between">
           <span className="text-muted-foreground">{t('settings.version')}</span>
           <span className="font-mono text-xs">{APP_VERSION}</span>
@@ -283,7 +283,7 @@ export function SettingsContent({ deadlineItems }: { deadlineItems: readonly Dea
           </Link>
         </div>
         <details className="border-b border-dashed border-[var(--line)] py-2">
-          <summary className="cursor-pointer text-sm text-muted-foreground">
+          <summary className="min-h-11 cursor-pointer py-3 text-sm text-muted-foreground">
             {t('settings.releaseNotesBrief')}
           </summary>
           <div className="mt-2 space-y-2">
@@ -293,7 +293,7 @@ export function SettingsContent({ deadlineItems }: { deadlineItems: readonly Dea
                   v{note.version}
                   <span className="ml-1 text-muted-foreground">({note.date})</span>
                 </p>
-                <ul className="mt-1 list-disc pl-4 text-xs text-muted-foreground">
+                <ul className="mt-1 list-disc pl-4 reading-note text-muted-foreground">
                   {note.items.slice(0, 3).map((item) => (
                     <li key={`${note.version}-${item}`}>{item}</li>
                   ))}

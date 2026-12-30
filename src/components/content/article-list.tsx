@@ -62,7 +62,7 @@ export function ArticleRows({
   showThumbnails?: boolean;
 }) {
   return (
-    <ol>
+    <ol className={showThumbnails ? "grid gap-x-8 lg:grid-cols-2" : undefined}>
       {articles.map((article) => {
         const illustration = ARTICLE_ILLUSTRATIONS[article.slug];
         return (
@@ -93,7 +93,7 @@ export function ArticleRows({
                 <span className="mt-1.5 block font-heading text-[19px] font-normal leading-snug group-hover:underline group-hover:underline-offset-4">
                   {article.title}
                 </span>
-                <span className="mt-1.5 block max-w-[65ch] text-[13px] leading-[1.85] text-muted-foreground">
+                <span className="mt-1.5 block max-w-[65ch] text-sm leading-relaxed text-muted-foreground">
                   {article.description}
                 </span>
               </span>

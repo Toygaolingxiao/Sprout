@@ -21,17 +21,13 @@ export function ChecklistsIndex({
   const local = useLocalState();
 
   return (
-    <div className="space-y-10">
+    <div className="space-y-6 sm:space-y-8">
       <div className="journal-rule">
-        <h1 className="text-[clamp(32px,5.5vw,48px)] font-normal leading-[1.28]">{t('checklist.title')}</h1>
-        <p className="mt-3 max-w-[65ch] text-[15px] leading-[1.9] text-muted-foreground">{t('content.localNote')}</p>
+        <h1 className="page-title">{t('checklist.title')}</h1>
+        <p className="mt-3 reading-copy text-muted-foreground">{t('content.localNote')}</p>
       </div>
 
-      <PageIllustration illustration={CHECKLISTS_INDEX_ILLUSTRATION} locale={locale} variant="banner" />
-
-      <ShareSnapshotCard allIds={Object.values(stageIds).flat()} />
-
-      <DeadlineCard items={deadlineItems} />
+      <PageIllustration illustration={CHECKLISTS_INDEX_ILLUSTRATION} locale={locale} variant="banner" className="hidden md:block" />
 
       <section>
         <ol className="grid gap-8 sm:grid-cols-2">
@@ -50,14 +46,14 @@ export function ChecklistsIndex({
                       width={640}
                       height={360}
                       sizes="(max-width: 640px) calc(100vw - 32px), 540px"
-                      className="h-auto w-full"
+                      className="h-24 w-full object-cover sm:h-36"
                     />
                   </span>
                 )}
                 <span className="mt-4 block font-heading text-[26px] font-normal leading-tight group-hover:underline group-hover:underline-offset-4">
                   {t(`stage.${stage.id}` as TranslationKey)}
                 </span>
-                <span className="mt-1 block text-xs text-muted-foreground">
+                <span className="mt-1 block text-sm leading-relaxed text-muted-foreground">
                   {t(`stage.${stage.id}.desc` as TranslationKey)}
                 </span>
                 <span className="mt-3 flex items-center gap-3">
@@ -78,8 +74,11 @@ export function ChecklistsIndex({
         </ol>
       </section>
 
+      <DeadlineCard items={deadlineItems} />
+      <ShareSnapshotCard allIds={Object.values(stageIds).flat()} />
+
       <section>
-        <h2 className="journal-rule mb-4 text-[28px] font-normal">{t('content.monthsTitle')}</h2>
+        <h2 className="journal-rule mb-4 section-title">{t('content.monthsTitle')}</h2>
         <div className="grid gap-x-8 sm:grid-cols-2">
           {MONTHS.map((month) => {
             const illustration = monthIllustration(month.slug);
@@ -109,7 +108,7 @@ export function ChecklistsIndex({
       </section>
 
       <section>
-        <h2 className="journal-rule mb-4 text-[28px] font-normal">{t('content.topicsTitle')}</h2>
+        <h2 className="journal-rule mb-4 section-title">{t('content.topicsTitle')}</h2>
         <div className="grid gap-x-8 sm:grid-cols-2 lg:grid-cols-3">
           {TOPICS.map((topic) => (
             <Link
