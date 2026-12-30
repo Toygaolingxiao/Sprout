@@ -1,6 +1,13 @@
-export const APP_VERSION = '1.31.21';
+export const APP_VERSION = '1.31.22';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.31.22',
+    date: '2026-12-30',
+    items: [
+      '妊婦のための支援給付の2回目は胎児1人につき5万円と明記',
+    ],
+  },
   {
     version: '1.31.21',
     date: '2026-12-30',
