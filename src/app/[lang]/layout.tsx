@@ -6,6 +6,7 @@ import { ServiceWorkerRegister } from "@/components/pwa/service-worker-register"
 import { AnalyticsBeacon } from "@/components/analytics/analytics-beacon";
 import { GaScript } from "@/components/analytics/ga-script";
 import "../globals.css";
+import { TOTAL_ITEMS } from '@/lib/total-items';
 
 export const viewport: Viewport = {
   width: 'device-width',
@@ -18,8 +19,8 @@ const ADSENSE_FALLBACK_CLIENT_ID = 'ca-pub-3719155026592660';
 const adsenseClientId = process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID ?? ADSENSE_FALLBACK_CLIENT_ID;
 
 export const metadata: Metadata = {
-  title: "Sprout - 日本で出産する人の手続きチェックリスト",
-  description: "妊活から育児まで181項目のチェックリストをステージ別・妊娠月数別に公開。登録不要でそのままチェックでき、進捗は端末に保存。出産予定日から目安日も自動計算。",
+  title: "Sprout - 彼女のために、あなたがやること",
+  description: `妊活から育児まで${TOTAL_ITEMS}項目のチェックリストをステージ別・妊娠月数別に公開。登録不要でそのままチェックでき、進捗は端末に保存。出産予定日から目安日も自動計算。`,
   metadataBase: new URL(siteUrl),
   manifest: '/manifest.json',
   verification: { google: '19RkCHl4OqEm-mPtALsxviEsBnu7NLEwhyZEcVJ4-MU' },
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Sprout - 妊活・妊娠・産後・育児のチェックリスト',
-    description: '181項目をステージ別・妊娠月数別に公開。登録不要でチェックでき、進捗は端末に保存されます。',
+    description: `${TOTAL_ITEMS}項目をステージ別・妊娠月数別に公開。登録不要でチェックでき、進捗は端末に保存されます。`,
     url: siteUrl,
     siteName: 'Sprout',
     locale: 'ja_JP',
@@ -40,7 +41,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Sprout - 妊活・妊娠・産後・育児のチェックリスト',
-    description: '181項目をステージ別・妊娠月数別に公開。登録不要。',
+    description: `${TOTAL_ITEMS}項目をステージ別・妊娠月数別に公開。登録不要。`,
   },
   appleWebApp: {
     capable: true,

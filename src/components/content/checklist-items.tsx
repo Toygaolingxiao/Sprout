@@ -9,7 +9,7 @@ import { CategoryFilter } from '@/components/checklists/category-filter';
 import { GenderFilter } from '@/components/checklists/gender-filter';
 import { SponsorLinks } from '@/components/checklists/sponsor-links';
 import { ProgressOverview } from '@/components/checklists/progress-overview';
-import { CalendarDays, ChevronDown, ChevronRight, Download, Mars, PartyPopper, TriangleAlert, Venus } from 'lucide-react';
+import { CalendarDays, ChevronDown, ChevronRight, Download, HeartHandshake, Mars, PartyPopper, TriangleAlert, Venus } from 'lucide-react';
 import { ShareButtons } from '@/components/content/share-buttons';
 import Image from 'next/image';
 import { EMPTY_DONE_ILLUSTRATION, EMPTY_SEARCH_ILLUSTRATION } from '@/lib/illustrations';
@@ -59,6 +59,15 @@ export function ChecklistItems({
   const [categoryFilter, setCategoryFilter] = useState<CategoryId | 'all'>('all');
   const [genderFilter, setGenderFilter] = useState<TargetGender | 'all'>('all');
   const [onlyIncomplete, setOnlyIncomplete] = useState(false);
+  // 「为她做的事」: strictly target_gender === 'male' (the husband's own
+  // tasks), unlike the gender filter's "for men" which also keeps 'both'.
+  // Shared links can land pre-filtered (?for=her); the toggle overrides it.
+  const [forHerOnly, setForHerOnly] = useState(false);
+  useEffect(() => {
+    if (new URLSearchParams(window.location.search).get('for') !== 'her') return;
+    const timer = setTimeout(() => setForHerOnly(true), 0);
+    return () => clearTimeout(timer);
+  }, []);
   const [query, setQuery] = useState('');
 
   // Shared item links (#item-<id>) must land on the item even when hydration
@@ -77,7 +86,9 @@ export function ChecklistItems({
     () =>
       items.filter((item) => {
         if (categoryFilter !== 'all' && item.category_id !== categoryFilter) return false;
+        if (forHerOnly && item.target_gender !== 'male') return false;
         if (
+          !forHerOnly &&
           genderFilter !== 'all' &&
           item.target_gender !== genderFilter &&
           item.target_gender !== 'both'
@@ -92,7 +103,7 @@ export function ChecklistItems({
         }
         return true;
       }),
-    [items, categoryFilter, genderFilter, onlyIncomplete, query, local.completed],
+    [items, categoryFilter, genderFilter, forHerOnly, onlyIncomplete, query, local.completed],
   );
 
   const grouped = useMemo(
@@ -130,6 +141,13 @@ export function ChecklistItems({
     completed: Boolean(local.completed[item.id]),
   }));
 
+  const forHerItems = items.filter((item) => item.target_gender === 'male');
+  const forHerDone = forHerItems.filter((item) => local.completed[item.id]).length;
+  // Hidden when there is nothing to narrow to (no male items on this page,
+  // or the page already is the for-her list).
+  const showForHerToggle =
+    !hideFilters && forHerItems.length > 0 && forHerItems.length < items.length;
+
   const filterControls = (
     <>
       <input
@@ -166,6 +184,30 @@ export function ChecklistItems({
         <div className="mt-4 border-y border-border py-3 max-[22.5rem]:mt-2 max-[22.5rem]:py-2">
           <ProgressOverview items={progressItems} compact />
           <p className="mt-2 hidden reading-note text-muted-foreground sm:block">{t('content.localNote')}</p>
+        </div>
+      )}
+
+      {showForHerToggle && (
+        <div className="mt-4">
+          <button
+            type="button"
+            aria-pressed={forHerOnly}
+            onClick={() => setForHerOnly((v) => !v)}
+            className={`flex min-h-11 w-full flex-wrap items-center gap-x-3 gap-y-1 border border-dashed px-4 py-2.5 text-left ${
+              forHerOnly
+                ? 'border-[var(--brand-solid)] bg-[var(--brand-solid)] text-[var(--paper-solid)]'
+                : 'border-[var(--brand-deep)] bg-[var(--sticky)] text-[var(--sticky-ink)]'
+            }`}
+          >
+            <HeartHandshake size={18} className="shrink-0" aria-hidden="true" />
+            <span className="font-bold [word-break:keep-all]">{t('forHer.title')}</span>
+            <span className="num text-sm font-bold">
+              {forHerDone}/{forHerItems.length}
+            </span>
+            <span className="ml-auto text-sm font-semibold [word-break:keep-all]">
+              {forHerOnly ? t('forHer.showAll') : t('forHer.onlyNote')}
+            </span>
+          </button>
         </div>
       )}
 

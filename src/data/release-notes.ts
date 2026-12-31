@@ -1,6 +1,13 @@
-export const APP_VERSION = '1.31.24';
+export const APP_VERSION = '1.32.0';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.32.0',
+    date: '2026-12-31',
+    items: [
+      '面向丈夫改版第1批：为她做的事专页与筛选、首页丈夫视角、发给你老公看分享入口；61条转丈夫主体、新增20条丈夫任务，共201条，妊娠+产后丈夫主体54%',
+    ],
+  },
   {
     version: '1.31.24',
     date: '2026-12-30',

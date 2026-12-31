@@ -15,6 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/', priority: 1, freq: 'weekly' },
     { path: '/checklists', priority: 0.9, freq: 'weekly' },
     ...STAGES.map((stage) => ({ path: `/checklists/${stage.id}`, priority: 0.9, freq: 'weekly' as const })),
+    { path: '/checklists/for-her', priority: 0.9, freq: 'weekly' },
     { path: '/months', priority: 0.9, freq: 'weekly' },
     ...MONTHS.map((month) => ({ path: `/months/${month.slug}`, priority: 0.85, freq: 'weekly' as const })),
     { path: '/topics', priority: 0.9, freq: 'weekly' },

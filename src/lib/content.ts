@@ -57,6 +57,21 @@ export function templatesForStage(stageId: LifeStage): TemplateItem[] {
   );
 }
 
+/**
+ * 「为她做的事」: strictly the husband's own tasks (target_gender === 'male').
+ * 'both' items are deliberately excluded here — the gender filter's
+ * "for men" view already covers male+both; this list is only his jobs.
+ * Ordered by stage, then the stage's own sort order.
+ */
+export function templatesForHer(): TemplateItem[] {
+  const stageOrder = new Map(STAGES.map((s, i) => [s.id, i]));
+  return CHECKLIST_TEMPLATES.filter((t) => t.target_gender === 'male').sort(
+    (a, b) =>
+      (stageOrder.get(a.stage_id) ?? 0) - (stageOrder.get(b.stage_id) ?? 0) ||
+      a.sort_order - b.sort_order,
+  );
+}
+
 function byOffsetThenSort(a: TemplateItem, b: TemplateItem): number {
   const ao = a.days_offset ?? Number.NEGATIVE_INFINITY;
   const bo = b.days_offset ?? Number.NEGATIVE_INFINITY;

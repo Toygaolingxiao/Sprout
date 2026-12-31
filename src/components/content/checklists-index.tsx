@@ -6,6 +6,8 @@ import { STAGES } from '@/data/seed/stages';
 import { MONTHS, TOPICS } from '@/lib/content-defs';
 import type { ContentIndexProps, DeadlineItemProp } from '@/lib/content';
 import { ShareSnapshotCard } from '@/components/content/share-snapshot-card';
+import { ShareToHusband } from '@/components/content/share-to-husband';
+import { ArrowRight, HeartHandshake } from 'lucide-react';
 import { DeadlineCard } from '@/components/content/deadline-card';
 import { PageIllustration } from '@/components/content/page-illustration';
 import { useLocalState } from '@/lib/local-progress';
@@ -15,8 +17,12 @@ import { CHECKLISTS_INDEX_ILLUSTRATION, STAGE_ILLUSTRATIONS, monthIllustration }
 
 export function ChecklistsIndex({
   stageIds,
+  forHerIds,
   deadlineItems,
-}: Pick<ContentIndexProps, 'stageIds'> & { deadlineItems: readonly DeadlineItemProp[] }) {
+}: Pick<ContentIndexProps, 'stageIds'> & {
+  forHerIds: readonly string[];
+  deadlineItems: readonly DeadlineItemProp[];
+}) {
   const { locale, t, lp } = useTranslation();
   const local = useLocalState();
 
@@ -26,6 +32,26 @@ export function ChecklistsIndex({
         <h1 className="page-title">{t('checklist.title')}</h1>
         <p className="mt-3 reading-copy text-muted-foreground">{t('content.localNote')}</p>
       </div>
+
+      {/* Husband's own list first: strictly target_gender=male, checkable. */}
+      <section className="border border-dashed border-[var(--brand-deep)] bg-[var(--sticky)] px-4 py-4 text-[var(--sticky-ink)] sm:px-5">
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-3">
+          <Link href={lp('/checklists/for-her')} className="group min-w-0 flex-1">
+            <span className="flex items-center gap-2 font-bold [word-break:keep-all] group-hover:underline group-hover:underline-offset-4">
+              <HeartHandshake size={18} className="shrink-0" aria-hidden="true" />
+              {t('forHer.title')}
+              <ArrowRight size={16} className="shrink-0" aria-hidden="true" />
+            </span>
+            <span className="mt-1 block text-sm leading-relaxed">
+              {t('forHer.lead')}
+              <span className="num ml-2 font-bold">
+                {forHerIds.filter((id) => local.completed[id]).length}/{forHerIds.length}
+              </span>
+            </span>
+          </Link>
+          <ShareToHusband />
+        </div>
+      </section>
 
       <PageIllustration illustration={CHECKLISTS_INDEX_ILLUSTRATION} locale={locale} variant="banner" className="hidden md:block" />
 

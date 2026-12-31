@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useTranslation } from '@/lib/i18n/context';
-import { CalendarClock, CalendarDays, CircleCheck, House, TriangleAlert } from 'lucide-react';
+import { CalendarDays, CircleCheck, HeartHandshake, House, TriangleAlert } from 'lucide-react';
 
 export function BottomNav() {
   const pathname = usePathname();
@@ -14,7 +14,7 @@ export function BottomNav() {
     { href: '/checklists', label: t('nav.list'), Icon: CircleCheck, danger: false },
     { href: '/months', label: t('nav.monthsShort'), Icon: CalendarDays, danger: false },
     { href: '/topics/danger-signs', label: t('nav.dangerShort'), Icon: TriangleAlert, danger: true },
-    { href: '/topics/postpartum-deadlines', label: t('nav.deadlines'), Icon: CalendarClock, danger: false },
+    { href: '/checklists/for-her', label: t('nav.forHer'), Icon: HeartHandshake, danger: false },
   ];
 
   return (
@@ -22,7 +22,10 @@ export function BottomNav() {
       <div className="mx-auto flex max-w-lg items-stretch justify-around px-1 pb-[env(safe-area-inset-bottom)]">
         {NAV_ITEMS.map((item) => {
           const isActive =
-            item.href === '/' ? pathname === lp('/') : pathname.startsWith(lp(item.href));
+            item.href === '/'
+              ? pathname === lp('/')
+              : pathname.startsWith(lp(item.href)) &&
+                !(item.href === '/checklists' && pathname.startsWith(lp('/checklists/for-her')));
           return (
             <Link
               key={item.href}

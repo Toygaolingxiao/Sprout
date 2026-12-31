@@ -15,6 +15,7 @@ export function Header() {
   const isHome = pathname === lp('/');
 
   const NAV = [
+    { href: '/checklists/for-her', label: t('nav.forHer'), danger: false, hideMobile: false },
     { href: '/months', label: t('nav.months'), danger: false, hideMobile: true },
     { href: '/checklists', label: t('nav.list'), danger: false, hideMobile: true },
     { href: '/articles', label: t('nav.articles'), danger: false, hideMobile: false },
@@ -55,7 +56,10 @@ export function Header() {
             aria-label={t('lp.mainNav')}
           >
             {NAV.map((item) => {
-              const isActive = pathname.startsWith(lp(item.href));
+              const isActive =
+                pathname.startsWith(lp(item.href)) &&
+                // /checklists/for-her has its own nav entry; don't light both.
+                !(item.href === '/checklists' && pathname.startsWith(lp('/checklists/for-her')));
               return (
                 <Link
                   key={item.href}

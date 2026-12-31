@@ -165,6 +165,26 @@ const ITEM_SOURCES: Record<string, OrgKey[]> = {
   'prenatal_care-27': ['pmda'],
   'pregnancy-60': ['jsog'],
   'childcare-21': ['mhlw', 'jpa'],
+  // Husband-first batch 1 (Issue #9): new husband tasks.
+  'husband-1': ['mhlw'],
+  'husband-2': ['mhlw'],
+  'husband-3': ['cfa', 'jsog'],
+  'husband-4': ['fsc', 'mhlw'],
+  'husband-5': ['cfa'],
+  'husband-6': ['jsog'],
+  'husband-7': ['jsog'],
+  'husband-8': ['caa', 'cfa'],
+  'husband-9': ['mhlw', 'kyokai'],
+  'husband-10': ['mhlw'],
+  'husband-11': ['cfa'],
+  'husband-12': ['jsn', 'cfa'],
+  'husband-13': ['mhlw'],
+  'husband-15': ['jsog', 'cfa'],
+  'husband-16': ['cfa', 'municipal'],
+  'husband-17': ['mhlw', 'jpa'],
+  'husband-18': ['cfa', 'mhlw'],
+  'husband-19': ['jpa', 'cfa'],
+  'husband-20': ['caa'],
 };
 
 /** Localized source line for an item, or null when it has none here. */

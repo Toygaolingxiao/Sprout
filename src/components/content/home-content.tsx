@@ -10,7 +10,7 @@ import { Checkbox } from '@/components/ui/checkbox';
 import { dateForOffset, itemAnchorId, stagePathForItem } from '@/lib/item-utils';
 import { recordAccess } from '@/lib/analytics/access-client';
 import { useTranslation } from '@/lib/i18n/context';
-import { ShareButtons } from '@/components/content/share-buttons';
+import { ShareToHusband } from '@/components/content/share-to-husband';
 import { ArticleRows, formatArticleDate, type ArticleSummary } from '@/components/content/article-list';
 import { DueDateInline } from '@/components/content/due-date-inline';
 import { deadlineEvents } from '@/lib/deadlines';
@@ -96,7 +96,7 @@ export function HomeContent({
           <div className="order-2 lg:order-1">
             <p className="font-heading text-lg text-[var(--brand-deep)]">{t('content.journalScribble')}</p>
             <h1
-              className={`mt-2 font-heading font-normal ${
+              className={`mt-2 font-heading font-normal [word-break:keep-all] [text-wrap:balance] ${
                 locale === 'en'
                   ? 'text-[clamp(26px,4vw,40px)] leading-[1.25]'
                   : 'text-[clamp(26px,4vw,40px)] leading-[1.35]'
@@ -114,6 +114,13 @@ export function HomeContent({
             </p>
 
             <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2">
+              <Link
+                href={lp('/checklists/for-her')}
+                className="inline-flex min-h-11 items-center gap-2 border-b-2 border-[var(--brand-deep)] font-bold text-[var(--brand-deep)] [word-break:keep-all]"
+              >
+                {t('forHer.title')}
+                <ArrowRight size={16} aria-hidden="true" />
+              </Link>
               {local.dueDate && currentSlug ? (
                 <Link
                   href={lp(`/months/${currentSlug}`)}
@@ -138,7 +145,7 @@ export function HomeContent({
                 {t('content.coverCtaDeadlines')}
               </Link>
               <div className="ml-auto">
-                <ShareButtons path="/" title={t('content.homeHeroTitle')} />
+                <ShareToHusband />
               </div>
             </div>
 
