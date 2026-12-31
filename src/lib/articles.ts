@@ -36,9 +36,9 @@ export const ARTICLES: Article[] = [
     relatedTopics: ['postpartum-deadlines', 'procedures-money', 'foreign-residents-japan'],
     locales: {
       zh: {
-        title: '产后14/15/30天期限：出生申报、儿童津贴与宝宝在留资格',
+        title: '产后14/15/30天期限：出生申报、儿童津贴与宝宝在留资格｜丈夫负责的部分',
         description:
-          '产后手续有法定期限：出生申报含出生日14天内、儿童津贴从出生日第二天起15天内。外国籍宝宝出生后在日本停留超过60天时，要在出生日起30天内申请在留资格。另有健康保险5天和14天。按顺序写清去哪个柜台、带什么、交晚了会怎样。',
+          '本文手续按丈夫管理期限、跑窗口的前提来写。产后手续有法定期限：出生申报含出生日14天内、儿童津贴从出生日第二天起15天内。外国籍宝宝出生后在日本停留超过60天时，要在出生日起30天内申请在留资格。另有健康保险5天和14天。按顺序写清去哪个柜台、带什么、交晚了会怎样。',
         keywords: ['日本产后手续', '出生申报14天', '儿童津贴15天', '宝宝在留30天', '児童手当'],
         sections: [
           {
@@ -115,13 +115,25 @@ export const ARTICLES: Article[] = [
               '外国籍宝宝：先办出生申报，再在30天内去入管',
             ],
           },
+          {
+            heading: '丈夫负责清单',
+            paragraphs: [
+              '不要让产后的妻子算期限、跑窗口，丈夫负责下面4件事。',
+            ],
+            bullets: [
+              '把含出生日14天内出生申报、出生次日起15天内儿童津贴、外国籍宝宝出生日起30天内在留资格申请记进日历',
+              '出生证明书和母子健康手册装成一袋，丈夫去市/区窗口',
+              '健康保险被扶养者届（被用者保险原则出生后5天内）提交给单位',
+              '期限最后一天赶上闭厅时，提前向窗口确认并提前办完',
+            ],
+          },
         ],
         sources: ['法務省', 'こども家庭庁', '出入国在留管理庁', '協会けんぽ', '地方自治法'],
       },
       ja: {
-        title: '産後の14日・15日・30日：出生届・児童手当・在留資格の期限まとめ',
+        title: '産後の14日・15日・30日：出生届・児童手当・在留資格の期限まとめ｜夫がやること',
         description:
-          '出産後の手続きは、出生届が出生日を含めて14日以内、児童手当が出生日の翌日から15日以内です。外国籍の子が出生後60日を超えて日本にいる場合は、出生日から30日以内に在留資格を申請します。健康保険の5日・14日とあわせ、窓口と持ち物を順にまとめました。',
+          'この記事の手続きは、夫が期限を管理して窓口へ行く前提で書いています。出産後の手続きは、出生届が出生日を含めて14日以内、児童手当が出生日の翌日から15日以内です。外国籍の子が出生後60日を超えて日本にいる場合は、出生日から30日以内に在留資格を申請します。健康保険の5日・14日とあわせ、窓口と持ち物を順にまとめました。',
         keywords: ['産後 手続き 期限', '出生届 14日以内', '児童手当 15日以内', '赤ちゃん 在留資格 30日', '健康保険 扶養届 5日'],
         sections: [
           {
@@ -184,13 +196,25 @@ export const ARTICLES: Article[] = [
             ],
             bullets: ['締切日を別々に計算してカレンダーへ', '出生証明書と母子健康手帳をひとまとめに', '里帰りでも児童手当は住民地で申請', '外国籍の子は出生届のあと30日以内に入管へ'],
           },
+          {
+            heading: '夫の担当チェックリスト',
+            paragraphs: [
+              '産後の妻に期限の計算と窓口回りをさせないため、夫が次の4つを担当します。',
+            ],
+            bullets: [
+              '出生日を含め14日以内の出生届、出生翌日から15日以内の児童手当、外国籍の子は出生日から30日以内の在留資格申請をカレンダーに入れる',
+              '出生証明書と母子健康手帳をひとまとめにして、夫が市区町村の窓口へ行く',
+              '健康保険の被扶養者届（被用者保険は出生から5日以内が原則）を勤務先へ提出する',
+              '期限の最終日が閉庁日に当たる場合は、早めに窓口へ確認して前倒しで済ませる',
+            ],
+          },
         ],
         sources: ['法務省', 'こども家庭庁', '出入国在留管理庁', '協会けんぽ', '地方自治法'],
       },
       en: {
-        title: 'After birth in Japan: the 14-, 15-, and 30-day deadlines, in order',
+        title: 'After birth in Japan: the 14-, 15-, and 30-day deadlines, in order — what the husband handles',
         description:
-          'Birth registration within 14 days including the birth day, child allowance within 15 days from the day after birth. If a foreign-national baby will stay more than 60 days, apply for status of residence within 30 days of birth. Health insurance deadlines are included.',
+          'This guide assumes the husband manages the deadlines and goes to the offices. Birth registration within 14 days including the birth day, child allowance within 15 days from the day after birth. If a foreign-national baby will stay more than 60 days, apply for status of residence within 30 days of birth. Health insurance deadlines are included.',
         keywords: ['birth registration Japan 14 days', 'child allowance Japan 15 days', 'baby status of residence 30 days', 'postpartum procedures Japan'],
         sections: [
           {
@@ -253,6 +277,18 @@ export const ARTICLES: Article[] = [
             ],
             bullets: ['Calculate each cutoff separately', 'Keep the birth certificate and handbook together', 'Apply for child allowance at your registered address even during satogaeri', 'Foreign-national baby: birth registration first, immigration within 30 days'],
           },
+          {
+            heading: 'Husband\'s checklist',
+            paragraphs: [
+              'So the mother does not calculate deadlines or run between offices after birth, the husband handles these four things.',
+            ],
+            bullets: [
+              'Calendar birth registration within 14 days including the birth day, child allowance within 15 days from the day after birth, and status of residence within 30 days for foreign-national babies',
+              'Bundle the birth certificate and handbook and go to the municipal office yourself',
+              'File the health-insurance dependent form with the employer (within 5 days in principle for employee insurance)',
+              'If a deadline falls on a closed day, confirm with the office early and finish ahead of time',
+            ],
+          },
         ],
         sources: ['Ministry of Justice', 'Children and Families Agency', 'Immigration Services Agency', 'Japan Health Insurance Association (Kyokai Kenpo)', 'Local Autonomy Act'],
       },
@@ -265,9 +301,9 @@ export const ARTICLES: Article[] = [
     relatedTopics: ['maternal-health-handbook', 'procedures-money'],
     locales: {
       zh: {
-        title: '日本怀孕申报全流程：母子健康手册中文版怎么申请、带什么、几周去',
+        title: '日本怀孕申报全流程：母子健康手册中文版怎么申请、带什么、几周去｜丈夫负责的部分',
         description:
-          '国内常说的建档，在日本是去市/区役所办怀孕申报（妊娠届出）：确认胎心后，怀孕6～10周左右去办，领母子健康手册和产检补助券（受診票）。母子健康手册中文版不是每个市/区都备有，申报前先向柜台确认本地有没有。',
+          '怀孕申报的窗口预约和材料准备由丈夫负责。国内常说的建档，在日本是去市/区役所办怀孕申报（妊娠届出）：确认胎心后，怀孕6～10周左右去办，领母子健康手册和产检补助券（受診票）。母子健康手册中文版不是每个市/区都备有，申报前先向柜台确认本地有没有。',
         keywords: ['日本建档', '母子健康手册中文版怎么申请', '妊娠届出', '日本产检补助券', '母子健康手册'],
         sections: [
           {
@@ -324,13 +360,25 @@ export const ARTICLES: Article[] = [
               '本篇只是一般信息，不是医疗诊断；身体不舒服请联系准备生产的医院。柜台、材料和补助多少各市/区不一样，以你住的市/区的最新说明为准。',
             ],
           },
+          {
+            heading: '丈夫负责清单',
+            paragraphs: [
+              '确认胎心后怀孕6～10周左右申报，丈夫负责下面4件事。',
+            ],
+            bullets: [
+              '打电话确认市/区窗口要不要预约、有没有外语版母子健康手册',
+              '备齐怀孕申报书、身份证明、能确认个人编号的材料并陪同',
+              '领取母子健康手册和产检受诊票，数清剩余张数保管',
+              '确认孕妇支援给付（第1次5万日元）申请材料和期限',
+            ],
+          },
         ],
         sources: ['こども家庭庁', '日本産科婦人科学会', '厚生労働省'],
       },
       ja: {
-        title: '妊娠届出の流れ｜心拍確認後、外国語版母子健康手帳の申請まで',
+        title: '妊娠届出の流れ｜心拍確認後、外国語版母子健康手帳の申請まで｜夫がやること',
         description:
-          '妊娠届出は心拍確認後、妊娠6〜10週頃に市区町村へ。母子健康手帳と妊婦健診受診票の受け取り、外国語版手帳の希望の伝え方、妊婦支援給付金までまとめました。',
+          '妊娠届出の窓口予約と持ち物の準備は、夫が担当します。妊娠届出は心拍確認後、妊娠6〜10週頃に市区町村へ。母子健康手帳と妊婦健診受診票の受け取り、外国語版手帳の希望の伝え方、妊婦支援給付金までまとめました。',
         keywords: ['妊娠届出 いつ', '母子健康手帳 もらい方', '外国語版 母子健康手帳', '妊婦健診 受診票', '妊婦支援給付金'],
         sections: [
           {
@@ -376,13 +424,25 @@ export const ARTICLES: Article[] = [
               '本記事は一般的な情報であり、診断ではありません。体調に不安があるときは産院へ連絡してください。窓口や補助の扱いは自治体により異なります。',
             ],
           },
+          {
+            heading: '夫の担当チェックリスト',
+            paragraphs: [
+              '心拍確認後の妊娠6〜10週頃に届け出るため、夫が次の4つを担当します。',
+            ],
+            bullets: [
+              '市区町村の窓口の予約要否と、外国語版母子健康手帳の有無を電話で確認する',
+              '妊娠届出書、本人確認書類、マイナンバーが分かるものをそろえて付き添う',
+              '母子健康手帳と妊婦健診の受診票を受け取り、残り枚数を数えて保管する',
+              '妊婦のための支援給付（1回目5万円）の申請書類と期限を確認する',
+            ],
+          },
         ],
         sources: ['こども家庭庁', '日本産科婦人科学会', '厚生労働省'],
       },
       en: {
-        title: 'Pregnancy Notification in Japan and How to Get a Foreign-Language Maternal and Child Health Handbook',
+        title: 'Pregnancy Notification in Japan and How to Get a Foreign-Language Maternal and Child Health Handbook — what the husband handles',
         description:
-          'Register pregnancy at your municipal office around weeks 6-10, get handbook and vouchers, and check whether a foreign-language edition is stocked.',
+          'The husband handles the notification appointment and documents. Register pregnancy at your municipal office around weeks 6-10, get handbook and vouchers, and check whether a foreign-language edition is stocked.',
         keywords: ['pregnancy notification Japan', 'Maternal and Child Health Handbook Japan', 'foreign language handbook Japan', 'prenatal checkup vouchers Japan'],
         sections: [
           {
@@ -428,6 +488,18 @@ export const ARTICLES: Article[] = [
               'This article is general information, not a diagnosis; contact your clinic if you feel unwell. Offices, documents, and subsidies vary by municipality, so follow your municipality’s latest guidance.',
             ],
           },
+          {
+            heading: 'Husband\'s checklist',
+            paragraphs: [
+              'Notification happens around weeks 6-10 after the heartbeat is confirmed; the husband handles these four things.',
+            ],
+            bullets: [
+              'Call to check whether the municipal office needs a booking and whether a foreign-language handbook is available',
+              'Gather the notification form, ID, and My Number document and go with her',
+              'Receive the handbook and checkup vouchers, count the remaining vouchers, and store them',
+              'Confirm documents and deadlines for the pregnancy support benefit (first payment ¥50,000)',
+            ],
+          },
         ],
         sources: ['Children and Families Agency', 'Japan Society of Obstetrics and Gynecology', 'Ministry of Health, Labour and Welfare'],
       },
@@ -440,9 +512,9 @@ export const ARTICLES: Article[] = [
     relatedTopics: ['childbirth-cost', 'procedures-money', 'painless-delivery'],
     locales: {
       zh: {
-        title: '日本分娩费用：50万补助够不够？回国分娩与无痛另外加多少钱',
+        title: '日本分娩费用：50万补助够不够？回国分娩与无痛另外加多少钱｜丈夫负责的部分',
         description:
-          '生育育儿一次性补助一般50万日元，平均分娩费用约52万、含单间约59万，平均自付约9万。回国分娩48.8万、孕妇支援补助和无痛分娩另外加的钱，一并算清。',
+          '分娩费用概算和差额准备由丈夫负责。生育育儿一次性补助一般50万日元，平均分娩费用约52万、含单间约59万，平均自付约9万。回国分娩48.8万、孕妇支援补助和无痛分娩另外加的钱，一并算清。',
         keywords: ['日本生孩子费用', '出産育児一時金50万', '回国分娩补助', '无痛分娩费用日本', '孕妇支援补助'],
         sections: [
           {
@@ -498,13 +570,25 @@ export const ARTICLES: Article[] = [
             ],
             bullets: ['先问大概多少钱和单间费', '问清怎么付、预约金多少', '收据明细全留：申请差额和办医疗费扣除都用得上'],
           },
+          {
+            heading: '丈夫负责清单',
+            paragraphs: [
+              '50万生育补助够不够，丈夫确认下面4件事记进家计表。',
+            ],
+            bullets: [
+              '向产院问分娩费用概算、单间费、预约金、支付方法做成表',
+              '确认直接支付还是受取代理，把差额预估从储蓄里留出',
+              '希望无痛分娩时打电话确认追加费用和对应时间',
+              '保管收据明细，为医疗费扣除申报做准备',
+            ],
+          },
         ],
         sources: ['厚生労働省', '協会けんぽ', 'こども家庭庁'],
       },
       ja: {
-        title: '出産育児一時金50万円で足りる？平均費用・海外出産・無痛分娩の自己負担',
+        title: '出産育児一時金50万円で足りる？平均費用・海外出産・無痛分娩の自己負担｜夫がやること',
         description:
-          '一時金は原則50万円、平均出産費用は約52万円、室料差額等を含む合計負担額の平均は約59万円で、一時金との差は平均約9万円です。海外出産48.8万円や無痛分娩の加算も整理しました。',
+          '分娩費用の概算と差額の準備は、夫が担当します。一時金は原則50万円、平均出産費用は約52万円、室料差額等を含む合計負担額の平均は約59万円で、一時金との差は平均約9万円です。海外出産48.8万円や無痛分娩の加算も整理しました。',
         keywords: ['出産費用 平均', '出産育児一時金 50万円', '海外出産 一時金 48.8万円', '無痛分娩 費用', '妊婦支援給付金'],
         sections: [
           {
@@ -551,13 +635,25 @@ export const ARTICLES: Article[] = [
             ],
             bullets: ['概算と室料差額を先に聞く', '支払い方式と予約金を確認', '領収書と明細は差額申請・医療費控除用に保管'],
           },
+          {
+            heading: '夫の担当チェックリスト',
+            paragraphs: [
+              '出産育児一時金50万円で足りるかどうかは、夫が次の4つを確認して家計表に入れます。',
+            ],
+            bullets: [
+              '産院へ分娩費用の概算、個室料、予約金、支払い方法を聞いて表にする',
+              '直接支払制度か受取代理制度かを確認し、差額の見込みを貯蓄から確保する',
+              '無痛分娩を希望する場合は追加費用と対応時間を電話で確認する',
+              '領収書と明細を保管し、医療費控除の申告に備える',
+            ],
+          },
         ],
         sources: ['厚生労働省', '協会けんぽ', 'こども家庭庁'],
       },
       en: {
-        title: 'Does Japan’s ¥500,000 childbirth and childcare lump-sum allowance cover average birth costs?',
+        title: 'Does Japan’s ¥500,000 childbirth and childcare lump-sum allowance cover average birth costs? — what the husband handles',
         description:
-          'The 500,000 yen lump sum versus average costs of 520,000-590,000 yen, plus overseas birth and epidural anesthesia extras.',
+          'The husband handles delivery cost estimates and preparing the gap. The 500,000 yen lump sum versus average costs of 520,000-590,000 yen, plus overseas birth and epidural anesthesia extras.',
         keywords: ['childbirth cost Japan average', 'childbirth and childcare lump-sum allowance 500000 yen', 'overseas birth grant Japan', 'painless delivery cost Japan'],
         sections: [
           {
@@ -604,6 +700,18 @@ export const ARTICLES: Article[] = [
             ],
             bullets: ['Ask for estimate and room charges first', 'Confirm payment method and deposit', 'Keep receipts for the difference claim and tax deduction'],
           },
+          {
+            heading: 'Husband\'s checklist',
+            paragraphs: [
+              'Whether the ¥500,000 allowance is enough is checked by the husband in these four steps and put in the budget.',
+            ],
+            bullets: [
+              'Ask the hospital for cost estimates, private-room fees, deposits, and payment methods; tabulate them',
+              'Confirm direct-payment or proxy-receipt system and reserve the expected gap from savings',
+              'If epidural is wanted, call to confirm the surcharge and available hours',
+              'Keep receipts and statements for the medical-expense deduction',
+            ],
+          },
         ],
         sources: ['Ministry of Health, Labour and Welfare', 'Japan Health Insurance Association (Kyokai Kenpo)', 'Children and Families Agency'],
       },
@@ -617,9 +725,9 @@ export const ARTICLES: Article[] = [
     relatedTopics: ['maternal-health-handbook', 'early-pregnancy-symptoms'],
     locales: {
       zh: {
-        title: '唐筛、大排畸、四维在日本对应什么检查？NIPT与性别会不会告诉',
+        title: '唐筛、大排畸、四维在日本对应什么检查？NIPT与性别会不会告诉｜丈夫负责的部分',
         description:
-          '唐筛、大排畸在日本没有同名项目；日本有4D超声，但多为自费观赏项目。接近的是NT测量（约11～13周）、NIPT（约10周起）等出生前检查和中期超声（约18～22周），但内容、时间和费用都不一样，不能当成一回事，先向准备生产的医院问清。',
+          '产前检查的机构、费用、期限调查由丈夫负责。唐筛、大排畸在日本没有同名项目；日本有4D超声，但多为自费观赏项目。接近的是NT测量（约11～13周）、NIPT（约10周起）等出生前检查和中期超声（约18～22周），但内容、时间和费用都不一样，不能当成一回事，先向准备生产的医院问清。',
         keywords: ['唐筛日本', '大排畸日本', '日本产检', 'NIPT日本自费', '四维日本对应检查'],
         sections: [
           {
@@ -670,13 +778,25 @@ export const ARTICLES: Article[] = [
               '备好四个词：出生前検査、NT、NIPT、超音波検査，再加一句问时间和费用。做不做检查请和医院医生商量；本篇不作诊断，也不保证项目等价，以医院的最新说明为准。',
             ],
           },
+          {
+            heading: '丈夫负责清单',
+            paragraphs: [
+              '做不做两个人决定，丈夫先备齐下面4件事。',
+            ],
+            bullets: [
+              '按检查种类把能做的周数、费用、出结果天数做成表',
+              '把预约和结果说明日程记进日历，陪同说明',
+              '记下医生说明两个人共享，记录整理成文件',
+              '选择不做时也把决定记下来，不再翻旧账',
+            ],
+          },
         ],
         sources: ['日本産科婦人科学会', 'こども家庭庁', '厚生労働省'],
       },
       ja: {
-        title: '出生前検査（NIPT・NT）と中期超音波検査：日本での受け方と費用',
+        title: '出生前検査（NIPT・NT）と中期超音波検査：日本での受け方と費用｜夫がやること',
         description:
-          'NT測定、NIPTなどの出生前検査、中期の超音波検査について、内容・時期・費用の考え方と性別告知の方針をまとめました。多くは自己負担で施設により異なります。',
+          '出生前検査の施設・費用・期限の調査は、夫が担当します。NT測定、NIPTなどの出生前検査、中期の超音波検査について、内容・時期・費用の考え方と性別告知の方針をまとめました。多くは自己負担で施設により異なります。',
         keywords: ['出生前検査 NIPT', 'NT測定', '中期超音波検査', '妊婦健診 約14回', '性別告知 いつ'],
         sections: [
           {
@@ -722,13 +842,25 @@ export const ARTICLES: Article[] = [
               '出生前検査を受ける希望があるか、NTや中期超音波の時期、NIPTの費用と施設の区分、性別告知の希望。この4点を初回健診で伝えておけば、時期を逃さずに済みます。検査の選択は産院の医師と相談し、施設の最新案内を優先してください。',
             ],
           },
+          {
+            heading: '夫の担当チェックリスト',
+            paragraphs: [
+              '受けるかどうかは二人で決めるため、夫が次の4つを先にそろえます。',
+            ],
+            bullets: [
+              '検査の種類ごとに受けられる週数、費用、結果が出るまでの日数を表にする',
+              '予約と結果説明の日程をカレンダーに入れ、説明に同席する',
+              '医師の説明をメモして二人で共有し、記録をファイルする',
+              '受けない選択をした場合も決定をメモに残し、蒸し返さない',
+            ],
+          },
         ],
         sources: ['日本産科婦人科学会', 'こども家庭庁', '厚生労働省'],
       },
       en: {
-        title: 'Prenatal screening in Japan: NT, NIPT, and mid-pregnancy ultrasound, and what each tells you',
+        title: 'Prenatal screening in Japan: NT, NIPT, and mid-pregnancy ultrasound, and what each tells you — what the husband handles',
         description:
-          'NT, NIPT, and mid-pregnancy ultrasound in Japan: timing, self-paid costs, and sex-disclosure policy by facility.',
+          'The husband researches prenatal testing facilities, costs, and deadlines. NT, NIPT, and mid-pregnancy ultrasound in Japan: timing, self-paid costs, and sex-disclosure policy by facility.',
         keywords: ['NIPT Japan cost', 'NT scan Japan', 'prenatal testing Japan', 'mid pregnancy ultrasound Japan', 'baby sex disclosure Japan'],
         sections: [
           {
@@ -774,6 +906,18 @@ export const ARTICLES: Article[] = [
               'Four points cover most cases: whether you want prenatal testing, NT and mid-pregnancy ultrasound timing, NIPT cost and facility certification, and your sex-disclosure preference. Raising them at the first checkup keeps every window open. Discuss choices with your clinic doctor and follow the facility’s latest guidance.',
             ],
           },
+          {
+            heading: 'Husband\'s checklist',
+            paragraphs: [
+              'Whether to test is decided together; the husband prepares these four things first.',
+            ],
+            bullets: [
+              'Tabulate each test’s eligible weeks, cost, and days to results',
+              'Calendar bookings and results dates and attend the explanation',
+              'Note the doctor’s explanation, share it, and file the records',
+              'If you choose not to test, note the decision and do not reopen it',
+            ],
+          },
         ],
         sources: ['Japan Society of Obstetrics and Gynecology', 'Children and Families Agency', 'Ministry of Health, Labour and Welfare'],
       },
@@ -786,9 +930,9 @@ export const ARTICLES: Article[] = [
     relatedTopics: ['hospital-bag', 'shopping'],
     locales: {
       zh: {
-        title: '日本住院包三袋分装：阵痛包、住院包、出院包清单，还有别急着买的',
+        title: '日本住院包三袋分装：阵痛包、住院包、出院包清单，还有别急着买的｜丈夫负责的部分',
         description:
-          '日本准备生产的医院（産院）习惯把入院包分三袋：阵痛时马上用的、住院期间用的、出院用的。怀孕8个月（28～31周）左右备好，先对照医院给的清单再买，免得产褥用品买重复。',
+          '住院包三袋由丈夫装好，拍照请妻子确认。日本准备生产的医院（産院）习惯把入院包分三袋：阵痛时马上用的、住院期间用的、出院用的。怀孕8个月（28～31周）左右备好，先对照医院给的清单再买，免得产褥用品买重复。',
         keywords: ['日本入院包', '待产包清单', '阵痛包', '入院バッグ', '日本待产准备'],
         sections: [
           {
@@ -847,13 +991,25 @@ export const ARTICLES: Article[] = [
             ],
             bullets: ['三袋分好并贴上用途', '文件齐全放阵痛包', '医院清单对照完毕', '伴侣知道位置与内容'],
           },
+          {
+            heading: '丈夫负责清单',
+            paragraphs: [
+              '怀孕28周前完成，丈夫负责下面4件事。',
+            ],
+            bullets: [
+              '阵痛包、住院包、出院包对照产院物品清单装好',
+              '母子健康手册、保险证类、诊察券、住院材料、支付手段放进阵痛包外袋',
+              '装好的内容拍照给妻子看，换掉缺的和不要的',
+              '装好的包放玄关，丈夫的换洗衣物、简餐、现金、充电器装单独袋子',
+            ],
+          },
         ],
         sources: [],
       },
       ja: {
-        title: '入院バッグは3つに分ける：陣痛・入院・退院バッグの中身',
+        title: '入院バッグは3つに分ける：陣痛・入院・退院バッグの中身｜夫がやること',
         description:
-          '入院バッグは陣痛時、入院中、退院時の3つに分けると慌てません。妊娠8ヶ月頃までに、産院の持ち物リストを確認してからそろえる順番をまとめました。',
+          '入院バッグ三袋の準備は、夫が詰めて写真で妻に確認してもらいます。入院バッグは陣痛時、入院中、退院時の3つに分けると慌てません。妊娠8ヶ月頃までに、産院の持ち物リストを確認してからそろえる順番をまとめました。',
         keywords: ['入院バッグ 中身', '陣痛バッグ', '出産準備 リスト', '産褥ショーツ 何枚', '退院バッグ'],
         sections: [
           {
@@ -912,13 +1068,25 @@ export const ARTICLES: Article[] = [
             ],
             bullets: ['3つのバッグに用途を表示', '書類は陣痛バッグに一式', '産院リストと照合済み', 'パートナーが場所と中身を把握'],
           },
+          {
+            heading: '夫の担当チェックリスト',
+            paragraphs: [
+              '妊娠28週までに完成させるため、夫が次の4つを担当します。',
+            ],
+            bullets: [
+              '陣痛バッグ・入院バッグ・退院用バッグを産院の持ち物リストと照らして詰める',
+              '母子健康手帳、保険証類、診察券、入院書類、支払い手段を陣痛バッグの外ポケットに入れる',
+              '詰めた中身を写真に撮って妻に見せ、不足と不要なものを入れ替える',
+              '完成したバッグは玄関に置き、夫用の着替え・軽食・現金・充電器を別袋に入れる',
+            ],
+          },
         ],
         sources: [],
       },
       en: {
-        title: 'Hospital bag in Japan: three bags for labor, stay, and going home',
+        title: 'Hospital bag in Japan: three bags for labor, stay, and going home — what the husband handles',
         description:
-          'Labor, hospital-stay, and discharge bags for birth in Japan: pack around month 8 (weeks 28–31) and check your hospital list first.',
+          'The husband packs the three hospital bags and photo-checks with his wife. Labor, hospital-stay, and discharge bags for birth in Japan: pack around month 8 (weeks 28–31) and check your hospital list first.',
         keywords: ['hospital bag Japan birth', 'labor bag checklist Japan', 'what to pack hospital birth Japan', 'discharge bag baby Japan'],
         sections: [
           {
@@ -977,6 +1145,18 @@ export const ARTICLES: Article[] = [
             ],
             bullets: ['Label each bag by purpose', 'Documents complete in the labor bag', 'Hospital list checked off', 'Partner knows locations and contents'],
           },
+          {
+            heading: 'Husband\'s checklist',
+            paragraphs: [
+              'To finish by week 28, the husband handles these four things.',
+            ],
+            bullets: [
+              'Pack labor, stay, and going-home bags against the hospital’s list',
+              'Put the handbook, insurance documents, patient card, admission forms, and payment method in the labor bag’s outer pocket',
+              'Photograph the contents for your wife and swap missing or unneeded items',
+              'Keep finished bags by the door and pack your own clothes, snacks, cash, and charger separately',
+            ],
+          },
         ],
         sources: [],
       },
@@ -989,9 +1169,9 @@ export const ARTICLES: Article[] = [
     relatedTopics: ['foreign-residents-japan', 'postpartum-deadlines'],
     locales: {
       zh: {
-        title: '在日外国人、国际夫妻的怀孕生育手续：从怀孕申报到宝宝在留资格与护照',
+        title: '在日外国人、国际夫妻的怀孕生育手续：从怀孕申报到宝宝在留资格与护照｜丈夫负责的部分',
         description:
-          '在日外国人与国际夫妻从怀孕到产后的手续全程：怀孕申报与母子健康手册中文版、孕妇支援给付、出生申报14天。外国籍宝宝停留超过60天时，要在30天内申请在留资格。国籍护照怎么确认、各市/区有什么不一样。',
+          '从怀孕申报到宝宝在留资格、护照的材料管理由丈夫负责。在日外国人与国际夫妻从怀孕到产后的手续全程：怀孕申报与母子健康手册中文版、孕妇支援给付、出生申报14天。外国籍宝宝停留超过60天时，要在30天内申请在留资格。国籍护照怎么确认、各市/区有什么不一样。',
         keywords: ['在日外国人生育手续', '国际夫妻日本生育', '宝宝在留资格30天', '母子健康手册中文版', '日本建档'],
         sections: [
           {
@@ -1046,13 +1226,25 @@ export const ARTICLES: Article[] = [
               '各市/区不一样：语言、补助、预约、材料一项项问清',
             ],
           },
+          {
+            heading: '丈夫负责清单',
+            paragraphs: [
+              '不错过有期限的手续，丈夫负责下面4件事。',
+            ],
+            bullets: [
+              '怀孕申报窗口确认有没有外语版母子健康手册并领取',
+              '把出生申报（含出生日14天内）和儿童津贴（出生次日起15天内）期限记进日历',
+              '外国籍孩子备齐出生日起30天内申请在留资格的材料',
+              '向大使馆领事馆确认国籍护照手续，所需材料列成表',
+            ],
+          },
         ],
         sources: ['こども家庭庁', '法務省', '出入国在留管理庁', '厚生労働省'],
       },
       ja: {
-        title: '在日外国人・国際カップルの妊娠・出産手続き：妊娠届出から在留資格まで',
+        title: '在日外国人・国際カップルの妊娠・出産手続き：妊娠届出から在留資格まで｜夫がやること',
         description:
-          '妊娠届出と外国語版母子健康手帳、妊婦のための支援給付、出生届14日以内、外国籍の子が60日を超えて日本にいる場合の在留資格30日以内、国籍・パスポートの確認までを時系列でまとめました。',
+          '妊娠届出から赤ちゃんの在留資格・パスポートまでの書類管理は、夫が担当します。妊娠届出と外国語版母子健康手帳、妊婦のための支援給付、出生届14日以内、外国籍の子が60日を超えて日本にいる場合の在留資格30日以内、国籍・パスポートの確認までを時系列でまとめました。',
         keywords: ['外国人 出産 手続き 日本', '赤ちゃん 在留資格 30日', '外国語版 母子健康手帳', '国際結婚 出生届'],
         sections: [
           {
@@ -1098,13 +1290,25 @@ export const ARTICLES: Article[] = [
             ],
             bullets: ['国籍・パスポートは大使館・領事館と自治体へ確認', '出生届・在留資格・パスポートは別の手続き', '自治体差は言語・補助・予約・書類ごとに確認'],
           },
+          {
+            heading: '夫の担当チェックリスト',
+            paragraphs: [
+              '期限のある手続きを落とさないため、夫が次の4つを担当します。',
+            ],
+            bullets: [
+              '妊娠届出の窓口で外国語版母子健康手帳の有無を確認して受け取る',
+              '出生届（出生日を含め14日以内）と児童手当（出生翌日から15日以内）の期限をカレンダーに入れる',
+              '外国籍の子は在留資格取得を出生日から30日以内に申請する書類をそろえる',
+              '国籍とパスポートの手続きを大使館・領事館で確認し、必要書類を一覧にする',
+            ],
+          },
         ],
         sources: ['こども家庭庁', '法務省', '出入国在留管理庁', '厚生労働省'],
       },
       en: {
-        title: 'Having a baby in Japan as a foreign resident: registration to baby’s status of residence',
+        title: 'Having a baby in Japan as a foreign resident: registration to baby’s status of residence — what the husband handles',
         description:
-          'Pregnancy notification, support payments, birth registration within 14 days including the birth day, and, if a foreign-national baby will stay more than 60 days, status of residence within 30 days.',
+          'The husband manages documents from pregnancy notification to the baby’s status of residence and passport. Pregnancy notification, support payments, birth registration within 14 days including the birth day, and, if a foreign-national baby will stay more than 60 days, status of residence within 30 days.',
         keywords: ['foreign residents pregnancy Japan procedures', 'baby status of residence Japan 30 days', 'foreign language handbook Japan', 'international couple birth Japan'],
         sections: [
           {
@@ -1150,6 +1354,18 @@ export const ARTICLES: Article[] = [
             ],
             bullets: ['Confirm nationality and passport with embassy/consulate and municipality', 'Registration, status of residence, and passport are separate tracks', 'Check municipal differences item by item'],
           },
+          {
+            heading: 'Husband\'s checklist',
+            paragraphs: [
+              'To miss no deadline, the husband handles these four things.',
+            ],
+            bullets: [
+              'Check for and receive a foreign-language handbook at the notification office',
+              'Calendar birth registration (14 days including birth day) and child allowance (15 days from the day after birth)',
+              'Prepare status-of-residence application documents within 30 days of birth for foreign-national babies',
+              'Confirm nationality and passport procedures with the embassy or consulate and list required documents',
+            ],
+          },
         ],
         sources: ['Children and Families Agency', 'Ministry of Justice', 'Immigration Services Agency', 'Ministry of Health, Labour and Welfare'],
       },
@@ -1162,9 +1378,9 @@ export const ARTICLES: Article[] = [
     relatedTopics: ['weaning-food', 'vaccination-schedule'],
     locales: {
       ja: {
-        title: '離乳食はいつから？開始サインと月齢別の進め方',
+        title: '離乳食はいつから？開始サインと月齢別の進め方｜夫がやること',
         description:
-          '離乳食は生後5〜6か月頃の開始サインを見て始めます。固さと回数、避ける食材、食べないときの見直し方をまとめました。',
+          '離乳食の作り置きと記録は、夫が担当します。離乳食は生後5〜6か月頃の開始サインを見て始めます。固さと回数、避ける食材、食べないときの見直し方をまとめました。',
         keywords: ['離乳食 いつから', '離乳食 開始 サイン', '離乳食 月齢別'],
         sections: [
           {
@@ -1210,13 +1426,25 @@ export const ARTICLES: Article[] = [
               '体重の増え方は健診で確認します。できないことだけでなく、普段できる様子や食べた食材と反応の記録を伝えると、判断しやすくなります。',
             ],
           },
+          {
+            heading: '夫の担当チェックリスト',
+            paragraphs: [
+              '5〜6か月頃から始める離乳食を、夫が次の4つを担当します。',
+            ],
+            bullets: [
+              '週末に1週間分を作り、1回分ずつ冷凍容器に入れて食材名と日付を書く',
+              '新しい食材は体調のよい平日の午前中に少量試し、反応を記録する',
+              '月齢別の食材リストを作って買い物し、1歳まではちみつを与えない',
+              '症状が出たら写真を撮り、食材と量をメモして小児科へ電話する',
+            ],
+          },
         ],
         sources: ['こども家庭庁', '厚生労働省'],
       },
       zh: {
-        title: '日本辅食什么时候开始：5–6个月的信号与按月龄怎么加',
+        title: '日本辅食什么时候开始：5–6个月的信号与按月龄怎么加｜丈夫负责的部分',
         description:
-          '辅食从出生后5～6个月左右的开始信号看起。软硬和次数、要避开的食材，还有宝宝不愿吃时怎么调整。',
+          '辅食备餐和记录由丈夫负责。辅食从出生后5～6个月左右的开始信号看起。软硬和次数、要避开的食材，还有宝宝不愿吃时怎么调整。',
         keywords: ['辅食什么时候开始', '辅食开始信号', '辅食按月龄'],
         sections: [
           {
@@ -1262,13 +1490,25 @@ export const ARTICLES: Article[] = [
               '体重长得怎么样在体检时确认。除了做不到的事，也把平时能做到的样子、吃过的食材和反应记录告诉医生，更容易判断。',
             ],
           },
+          {
+            heading: '丈夫负责清单',
+            paragraphs: [
+              '5～6个月左右开始的辅食，丈夫用下面4件事支持。',
+            ],
+            bullets: [
+              '周末做一周的量，按一餐份装进冷冻盒写食材名日期',
+              '新食材在身体好的平日上午少量试，记录反应',
+              '做按月龄食材清单采购，1岁前不给蜂蜜',
+              '出现症状拍照，记下食材量给儿科打电话',
+            ],
+          },
         ],
         sources: ['儿童家庭厅', '厚生劳动省'],
       },
       en: {
-        title: 'When to start complementary foods in Japan: signs at 5-6 months and texture by age',
+        title: 'When to start complementary foods in Japan: signs at 5-6 months and texture by age — what the husband handles',
         description:
-          'Start complementary foods around 5–6 months when readiness signs appear: texture by age, foods to avoid, and what to do during refusal phases.',
+          'The husband handles weaning batch cooking and records. Start complementary foods around 5–6 months when readiness signs appear: texture by age, foods to avoid, and what to do during refusal phases.',
         keywords: ['weaning food Japan', 'when to start weaning', 'baby food texture by month'],
         sections: [
           {
@@ -1314,6 +1554,18 @@ export const ARTICLES: Article[] = [
               'Weight gain is checked there too. Sharing what the baby usually can do, plus records of foods tried and reactions, makes assessment easier than reporting only what is not yet possible.',
             ],
           },
+          {
+            heading: 'Husband\'s checklist',
+            paragraphs: [
+              'For complementary foods starting around 5-6 months, the husband supports with these four things.',
+            ],
+            bullets: [
+              'Batch-cook a week’s worth on weekends, freeze in single portions, and label food and date',
+              'Try new foods in small amounts on healthy weekday mornings and record reactions',
+              'Make age-based food lists, do the shopping, and give no honey before age 1',
+              'If symptoms appear, photograph them, note food and amount, and call the pediatrician',
+            ],
+          },
         ],
         sources: ['Children and Families Agency', 'Ministry of Health, Labour and Welfare'],
       },
@@ -1326,9 +1578,9 @@ export const ARTICLES: Article[] = [
     relatedTopics: ['vaccination-schedule', 'danger-signs'],
     locales: {
       ja: {
-        title: '予防接種は生後2か月から：期限のあるワクチンと遅れたとき',
+        title: '予防接種は生後2か月から：期限のあるワクチンと遅れたとき｜夫がやること',
         description:
-          '定期接種は生後2か月から始まります。ロタウイルス初回の期限、副反応の受診目安、遅れた場合の再開方法をまとめました。',
+          '予防接種の予約と記録は、夫が担当します。定期接種は生後2か月から始まります。ロタウイルス初回の期限、副反応の受診目安、遅れた場合の再開方法をまとめました。',
         keywords: ['予防接種 スケジュール', 'ロタウイルス 期限', '予防接種 遅れた'],
         sections: [
           {
@@ -1373,13 +1625,25 @@ export const ARTICLES: Article[] = [
               '乳児健診のときにも、母子健康手帳で打ち忘れがないか一緒に確認しましょう。6〜7か月健診ではBCGなど、1歳6か月児健診ではMR・水痘などの接種状況を確認できます。',
             ],
           },
+          {
+            heading: '夫の担当チェックリスト',
+            paragraphs: [
+              '生後2か月から始まる定期接種を、夫が次の4つで管理します。',
+            ],
+            bullets: [
+              '接種スケジュール表を作り、接種券の期限と予約日をカレンダーに入れる',
+              '小児科へ予約し、接種券・予診票・母子健康手帳・医療証を前日にそろえる',
+              '接種後は体温と機嫌を24時間記録し、生後3か月未満で38℃以上の発熱は速やかに相談・受診する',
+              '遅れた場合は母子健康手帳を持って再予約し、次回接種日をその場で入れる',
+            ],
+          },
         ],
         sources: ['厚生労働省', '日本小児科学会'],
       },
       zh: {
-        title: '日本疫苗从出生后2个月开始：有期限的疫苗与晚打了怎么办',
+        title: '日本疫苗从出生后2个月开始：有期限的疫苗与晚打了怎么办｜丈夫负责的部分',
         description:
-          '定期疫苗从出生后2个月开始。轮状病毒第一剂的期限、副反应什么时候去看医生，还有晚打了怎么接着打。',
+          '疫苗接种预约和记录由丈夫负责。定期疫苗从出生后2个月开始。轮状病毒第一剂的期限、副反应什么时候去看医生，还有晚打了怎么接着打。',
         keywords: ['日本疫苗时间表', '轮状病毒期限', '疫苗延误'],
         sections: [
           {
@@ -1424,13 +1688,25 @@ export const ARTICLES: Article[] = [
               '宝宝体检时也一起用母子健康手册确认有没有漏打：6～7个月体检确认卡介苗等，1岁6个月体检确认MR、水痘等接种情况。',
             ],
           },
+          {
+            heading: '丈夫负责清单',
+            paragraphs: [
+              '出生后2个月开始的定期接种，丈夫用下面4件事管理。',
+            ],
+            bullets: [
+              '做接种日程表，把接种券期限和预约日记进日历',
+              '向儿科预约，前一天备齐接种券、预检表、母子健康手册、医疗证',
+              '接种后24小时记录体温精神状态，未满3个月38℃以上迅速咨询就诊',
+              '晚了带母子健康手册重新预约，当场约好下次接种日',
+            ],
+          },
         ],
         sources: ['厚生劳动省', '日本小儿科学会'],
       },
       en: {
-        title: 'Vaccines in Japan from 2 months: deadline shots and what to do if delayed',
+        title: 'Vaccines in Japan from 2 months: deadline shots and what to do if delayed — what the husband handles',
         description:
-          'Routine shots start at 2 months: the first rotavirus deadline, side-effect care, and restarting after a delay.',
+          'The husband handles vaccination bookings and records. Routine shots start at 2 months: the first rotavirus deadline, side-effect care, and restarting after a delay.',
         keywords: ['Japan vaccine schedule', 'rotavirus deadline', 'missed vaccination Japan'],
         sections: [
           {
@@ -1473,6 +1749,18 @@ export const ARTICLES: Article[] = [
             paragraphs: [
               'If vouchers or forms are lost, ask the issuing municipality about reissue; handling varies. When moving, check whether the new municipality requires voucher exchange; vaccination records carry over in the Maternal and Child Health Handbook.',
               'At infant checkups, check the handbook together for missed shots: BCG and others at the 6–7 month checkup, MR and varicella at the 18-month checkup.',
+            ],
+          },
+          {
+            heading: 'Husband\'s checklist',
+            paragraphs: [
+              'For routine vaccinations from 2 months, the husband manages these four things.',
+            ],
+            bullets: [
+              'Make a schedule chart and calendar voucher deadlines and appointments',
+              'Book the pediatrician and gather vouchers, questionnaires, handbook, and medical card the day before',
+              'Record temperature and mood for 24 hours after; under 3 months, 38°C or more means prompt consultation',
+              'If delayed, rebook with the handbook and set the next date on the spot',
             ],
           },
         ],

@@ -65,6 +65,14 @@ export const SNAPSHOT_ID_REGISTRY: readonly string[] = [
   'childcare-34', 'childcare-35', 'childcare-36', 'childcare-37',
   'postpartum-33', 'childcare-38', 'childcare-39', 'childcare-40', 'childcare-41',
   'husband-1', 'husband-2', 'husband-3', 'husband-4', 'husband-5', 'husband-6', 'husband-7', 'husband-8', 'husband-9', 'husband-10', 'husband-11', 'husband-12', 'husband-13', 'husband-14', 'husband-15', 'husband-16', 'husband-17', 'husband-18', 'husband-19', 'husband-20',
+  'husband-21', 'husband-22', 'husband-23', 'husband-24', 'husband-25', 'husband-26',
+  'husband-27', 'husband-28', 'husband-29', 'husband-30', 'husband-31', 'husband-32',
+  'husband-33', 'husband-34', 'husband-35', 'husband-36', 'husband-37', 'husband-38',
+  'husband-39', 'husband-40', 'husband-41', 'husband-42', 'husband-43', 'husband-44',
+  'husband-45', 'husband-46', 'husband-47', 'husband-48', 'husband-49', 'husband-50',
+  'husband-51', 'husband-52', 'husband-53', 'husband-54', 'husband-55', 'husband-56',
+  'husband-57', 'husband-58', 'husband-59', 'husband-60', 'husband-61', 'husband-62',
+  'husband-63', 'husband-64', 'husband-65', 'husband-66', 'husband-67', 'husband-68',
 ];
 
 const REGISTRY_INDEX = new Map(SNAPSHOT_ID_REGISTRY.map((id, i) => [id, i]));

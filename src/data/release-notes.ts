@@ -1,6 +1,13 @@
-export const APP_VERSION = '1.32.0';
+export const APP_VERSION = '1.33.0';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.33.0',
+    date: '2026-12-31',
+    items: [
+      '面向丈夫改版第2+3批：身体类全覆盖、四类穷尽，新增48条丈夫任务共249条，丈夫主体89.6%，文章8篇丈夫清单',
+    ],
+  },
   {
     version: '1.32.0',
     date: '2026-12-31',
