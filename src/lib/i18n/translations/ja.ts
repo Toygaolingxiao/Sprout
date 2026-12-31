@@ -45,7 +45,7 @@ export const ja = {
   // For her (husband's own tasks, target_gender=male only)
   'forHer.title': '彼女のためにやること',
   'forHer.lead': '夫がやることだけを集めました。終わったものからチェックしてください。チェックはほかのページと共通です。',
-  'forHer.onlyNote': '彼女のためにやることだけを表示しています',
+  'forHer.onlyNote': '彼女のためにやることだけを表示',
   'forHer.showAll': 'すべて表示',
   'forHer.shareCta': '夫に見せる',
   'forHer.shareText': '彼女のためにやること、ここにまとめてあるよ',

@@ -47,7 +47,7 @@ export const en: Record<TranslationKey, string> = {
   // For her (husband's own tasks, target_gender=male only)
   'forHer.title': 'Things to do for her',
   'forHer.lead': "Only the things for the husband to do. Check each one off as you finish it. Your checks are shared with the other pages.",
-  'forHer.onlyNote': 'Showing only things to do for her',
+  'forHer.onlyNote': 'Show only things to do for her',
   'forHer.showAll': 'Show everything',
   'forHer.shareCta': 'Send this to your husband',
   'forHer.shareText': 'Things to do for her, all in one place',

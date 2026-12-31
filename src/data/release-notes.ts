@@ -1,6 +1,13 @@
-export const APP_VERSION = '1.33.0';
+export const APP_VERSION = '1.33.1';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.33.1',
+    date: '2026-12-31',
+    items: [
+      '面向丈夫改版验收小修：FAQ软话清零、血压任一达标表述、EPDS行动线、购物渠道补齐34条、奶粉70度等',
+    ],
+  },
   {
     version: '1.33.0',
     date: '2026-12-31',

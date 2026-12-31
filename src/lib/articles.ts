@@ -1493,7 +1493,7 @@ export const ARTICLES: Article[] = [
           {
             heading: '丈夫负责清单',
             paragraphs: [
-              '5～6个月左右开始的辅食，丈夫用下面4件事支持。',
+              '5～6个月左右开始的辅食，丈夫负责下面4件事。',
             ],
             bullets: [
               '周末做一周的量，按一餐份装进冷冻盒写食材名日期',
@@ -1557,7 +1557,7 @@ export const ARTICLES: Article[] = [
           {
             heading: 'Husband\'s checklist',
             paragraphs: [
-              'For complementary foods starting around 5-6 months, the husband supports with these four things.',
+              'For complementary foods starting around 5-6 months, the husband handles these four things.',
             ],
             bullets: [
               'Batch-cook a week’s worth on weekends, freeze in single portions, and label food and date',

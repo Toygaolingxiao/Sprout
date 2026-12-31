@@ -534,14 +534,14 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
     },
     {
       question: {
-        ja: 'パートナーはつわりをどうサポートできますか？',
-        zh: '伴侣怎么支持孕吐的孕妇？',
-        en: 'How can a partner support someone with morning sickness?',
+        ja: 'つわりの時期、パートナーは何をすればいいですか？',
+        zh: '孕吐时期，伴侣具体做什么？',
+        en: 'During morning sickness, what exactly should the partner do?',
       },
       answer: {
-        ja: '家事と食事の負担を引き受け、休める環境を作ることが一番の支えです。においに敏感になるため強い香りの料理や香水を避け、換気とゴミ出しを担当します。食べられそうなものを少量ずつ用意し、食べられない日があっても責めないでください。水が飲めない、尿が少ない、めまい、急な体重減少があれば、産院への連絡と受診の付き添いを担いましょう。',
-        zh: '接手家务和做饭的负担，创造能休息的环境，就是最大的支持。孕妇对气味敏感，避开味道重的菜和香水，负责通风和倒垃圾。能吃的东西少量准备，吃不下的日子也不要责备。喝不下水、尿少、头晕、体重掉得快时，负责联系医院、陪着去看医生。',
-        en: 'Taking over housework and meals and making rest possible is the biggest support. Sensitivity to smells is common, so avoid strongly scented cooking and perfume, and handle ventilation and taking out trash. Prepare small amounts of whatever might go down, without blame on days nothing does. If fluids won\u2019t stay down, urine is scant, or there is dizziness or rapid weight loss, handle contacting the hospital and accompanying the visit.',
+        ja: '料理・買い物・掃除・洗濯・ゴミ出しをパートナーが引き受け、妻が横になれる時間を確保します。においに敏感になるため強い香りの料理や香水を避け、換気も担当します。食べられそうなものを少量ずつ冷蔵庫に置き、食べられない日は無理に食べさせず、水分を一口ずつ勧めます。水が飲めない、尿が少ない、めまい、急な体重減少があれば、産院への電話と受診の付き添いを担いましょう。',
+        zh: '做饭、买菜、打扫、洗衣、倒垃圾由伴侣接手，保证妻子能躺下休息的时间。对气味敏感，避开味道重的菜和香水，通风也由伴侣负责。能吃的东西少量常备在冰箱，吃不下的日子不硬劝吃，水一小口一小口递。喝不下水、尿少、头晕、体重掉得快时，负责给医院打电话、陪着去看医生。',
+        en: 'The partner takes over cooking, shopping, cleaning, laundry, and trash, and protects time for her to lie down. Sensitivity to smells is common, so avoid strongly scented cooking and perfume, and handle ventilation too. Keep small amounts of whatever might go down in the fridge; on days nothing does, do not push food, and offer fluids a sip at a time. If fluids will not stay down, urine is scant, or there is dizziness or rapid weight loss, handle calling the hospital and accompanying the visit.',
       },
     },
   ],

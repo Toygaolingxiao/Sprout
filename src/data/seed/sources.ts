@@ -138,7 +138,7 @@ const ITEM_SOURCES: Record<string, OrgKey[]> = {
   'postpartum-32': ['embassy', 'isa', 'municipal'],
   'childcare-34': ['mhlw', 'jpa'],
   'childcare-35': ['mhlw', 'jpa', 'municipal'],
-  'childcare-36': ['cfa', 'mhlw'],
+  'childcare-36': ['cfa', 'mhlw', 'jpa'],
   'childcare-37': ['cfa', 'municipal'],
   'pregnancy-71': ['municipal'],
   // 2026-12-27 audit P1-3, verified against official publications:
