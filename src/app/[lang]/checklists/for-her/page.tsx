@@ -54,7 +54,7 @@ export default async function ForHerPage({ params }: Props) {
   const items = templatesForHer();
 
   return (
-    <div className="contents">
+    <div>
       <ItemListJsonLd
         lang={locale}
         name={t(locale, 'forHer.title')}

@@ -59,7 +59,7 @@ export default async function StageChecklistPage({ params }: Props) {
   const s = SUFFIX[locale];
 
   return (
-    <div className="contents">
+    <div>
       <ItemListJsonLd
         lang={locale}
         name={`${label}${s.checklist}`}

@@ -45,6 +45,29 @@ export function isValidDateString(value: unknown): value is string {
   return day <= daysInMonth[month - 1];
 }
 
+/**
+ * Parse a hand-typed due date into canonical YYYY-MM-DD, or null if it is
+ * not a real calendar date. Accepts `-`, `/` or `.` separators, unpadded
+ * month/day, 8 bare digits (20270301), 年/月/日 suffixes, and full-width
+ * digits/separators — the text field replacing the native date control
+ * (whose placeholder language follows the OS, not the page) must not be
+ * stricter than what people naturally type.
+ */
+export function parseDueDateInput(value: string): string | null {
+  const normalized = value
+    .trim()
+    .replace(/[０-９]/g, (c) => String(c.charCodeAt(0) - 0xff10))
+    .replace(/[－／．]/g, (c) => (c === '－' ? '-' : c === '／' ? '/' : '.'));
+  const m =
+    /^(\d{4})[-/.](\d{1,2})[-/.](\d{1,2})$/.exec(normalized) ??
+    /^(\d{4})年(\d{1,2})月(\d{1,2})日?$/.exec(normalized) ??
+    /^(\d{4})(\d{2})(\d{2})$/.exec(normalized);
+  if (!m) return null;
+  const pad = (n: string) => n.padStart(2, '0');
+  const canonical = `${m[1]}-${pad(m[2])}-${pad(m[3])}`;
+  return isValidDateString(canonical) ? canonical : null;
+}
+
 function formatUtcDate(date: Date): string {
   const pad = (n: number) => String(n).padStart(2, '0');
   return `${date.getUTCFullYear()}-${pad(date.getUTCMonth() + 1)}-${pad(date.getUTCDate())}`;

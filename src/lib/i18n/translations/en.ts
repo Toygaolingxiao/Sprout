@@ -254,6 +254,8 @@ export const en: Record<TranslationKey, string> = {
   'content.gestationalWeek': 'Week {w}',
   'content.dueDateSaved': 'Due date saved',
   'content.dueDateCleared': 'Due date cleared',
+  'content.dueDatePlaceholder': 'yyyy-mm-dd',
+  'content.dueDateInvalid': 'Enter a date like 2027-03-01.',
   'content.clear': 'Clear',
   'content.dataTitle': 'Data (this device only)',
   'content.searchPlaceholder': 'Search by keyword (e.g. Maternal and Child Health Handbook, hospital bag)',

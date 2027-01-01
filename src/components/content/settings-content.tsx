@@ -16,10 +16,10 @@ import {
   resetLocalState,
   exportLocalStateJson,
   importLocalStateJson,
-  isDueDateWithinSoftRange,
   MAX_IMPORT_BYTES,
 } from '@/lib/local-progress';
 import { PersistWarning } from '@/components/content/persist-warning';
+import { DueDateField } from '@/components/content/due-date-field';
 import { useTranslation } from '@/lib/i18n/context';
 import {
   ADS_CONSENT_KEY,
@@ -133,27 +133,13 @@ export function SettingsContent({ deadlineItems }: { deadlineItems: readonly Dea
         <h2 className="section-title">{t('settings.dueDate')}</h2>
         <p className="reading-note text-muted-foreground">{t('settings.dueDateHint')}</p>
         <div className="flex flex-wrap items-center gap-2">
-          <input
-            type="date"
-            lang={locale === 'zh' ? 'zh-CN' : locale}
-            value={local.dueDate ?? ''}
-            onChange={(event) => {
-              const value = event.target.value;
-              // Soft range check: a date far outside any real pregnancy is
-              // almost always a mistyped year — confirm before saving.
-              if (
-                value &&
-                !isDueDateWithinSoftRange(value) &&
-                !window.confirm(t('content.dueDateRangeConfirm', { date: value }))
-              ) {
-                event.target.value = local.dueDate ?? '';
-                return;
-              }
-              setDueDate(value || null);
+          <DueDateField
+            savedValue={local.dueDate}
+            allowClear
+            onSave={(value) => {
+              setDueDate(value);
               setMessage(value ? t('content.dueDateSaved') : t('content.dueDateCleared'));
             }}
-            className="h-11 rounded-none border border-input bg-background px-3 text-sm"
-            aria-label={t('settings.dueDate')}
           />
           {local.dueDate && (
             <Button

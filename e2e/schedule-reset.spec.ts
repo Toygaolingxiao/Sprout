@@ -10,13 +10,14 @@ test.describe('出産予定日とローカル進捗', () => {
     // Filling before hydration completes can be reset by React; retry until
     // the value is actually persisted.
     await expect(async () => {
-      await page.locator('input[type="date"]').fill('');
-      await page.locator('input[type="date"]').fill(dueStr);
+      await page.getByLabel('出産予定日').fill('');
+      await page.getByLabel('出産予定日').fill(dueStr);
+      await page.getByRole('button', { name: '出産予定日を設定する' }).click();
       const stored = await page.evaluate(() => localStorage.getItem('sprout-local-v1') ?? '');
       expect(stored).toContain(dueStr);
     }).toPass({ timeout: 15_000 });
     await page.reload();
-    await expect(page.locator('input[type="date"]')).toHaveValue(dueStr);
+    await expect(page.getByLabel('出産予定日')).toHaveValue(dueStr);
     await page.goto('/');
     await expect(page.getByText(/今の月/).first()).toBeVisible();
   });

@@ -39,7 +39,7 @@ export default async function ArticlesPage({
   const articles = sortedArticleSummaries(ARTICLES, locale);
 
   return (
-    <div className="contents">
+    <div>
       <Breadcrumbs
         lang={locale}
         trail={[

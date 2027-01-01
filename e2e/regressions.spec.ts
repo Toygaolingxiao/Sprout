@@ -26,7 +26,7 @@ test.describe('ローカル進捗（JST）', () => {
       page.locator('#item-pregnancy-34 [data-slot="checkbox"]'),
     ).toHaveAttribute('aria-checked', 'true');
     await page.goto('/ja/settings');
-    await expect(page.locator('input[type="date"]')).toHaveValue('2027-03-01');
+    await expect(page.getByLabel('出産予定日')).toHaveValue('2027-03-01');
   });
 
   test('エクスポートJSONをインポートできる', async ({ page }) => {
@@ -49,7 +49,7 @@ test.describe('ローカル進捗（JST）', () => {
     });
     await expect(page.getByText('インポートしました')).toBeVisible();
     await page.reload();
-    await expect(page.locator('input[type="date"]')).toHaveValue('2027-03-01');
+    await expect(page.getByLabel('出産予定日')).toHaveValue('2027-03-01');
     await page.goto('/ja/topics/danger-signs');
     await expect(
       page.locator('#item-pregnancy-34 [data-slot="checkbox"]'),

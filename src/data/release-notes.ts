@@ -1,6 +1,14 @@
-export const APP_VERSION = '1.34.2';
+export const APP_VERSION = '1.34.3';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.34.3',
+    date: '2027-01-01',
+    items: [
+      '页面跳转后不再自动滚到最底端',
+      '英文页预产期输入框显示英文格式',
+    ],
+  },
   {
     version: '1.34.2',
     date: '2027-01-01',

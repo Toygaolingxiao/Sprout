@@ -252,6 +252,8 @@ export const ja = {
   'content.gestationalWeek': '妊娠{w}週',
   'content.dueDateSaved': '出産予定日を保存しました',
   'content.dueDateCleared': '出産予定日を消しました',
+  'content.dueDatePlaceholder': '年-月-日',
+  'content.dueDateInvalid': '2027-03-01 のように入力してください',
   'content.clear': '消す',
   'content.dataTitle': 'データ（この端末のみ）',
   'content.searchPlaceholder': 'キーワードで探す（例：母子健康手帳、入院バッグ）',

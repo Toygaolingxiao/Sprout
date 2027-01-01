@@ -254,6 +254,8 @@ export const zh: Record<TranslationKey, string> = {
   'content.gestationalWeek': '怀孕{w}周',
   'content.dueDateSaved': '预产期已保存',
   'content.dueDateCleared': '预产期已清除',
+  'content.dueDatePlaceholder': '年-月-日',
+  'content.dueDateInvalid': '请按 2027-03-01 这样的格式填写',
   'content.clear': '清除',
   'content.dataTitle': '数据（仅本机）',
   'content.searchPlaceholder': '按关键词搜索（如：母子健康手册、住院包）',

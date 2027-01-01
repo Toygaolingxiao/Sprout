@@ -55,7 +55,7 @@ export default async function ArticlePage({ params }: Props) {
   );
 
   return (
-    <div className="contents">
+    <div>
       <ArticleJsonLd
         lang={locale}
         path={`/articles/${article.slug}`}

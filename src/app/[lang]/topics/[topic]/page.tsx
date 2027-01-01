@@ -81,7 +81,7 @@ export default async function TopicPage({ params }: Props) {
   const intro = { ja: def.introJa, zh: def.introZh, en: def.introEn };
   const illustration = TOPIC_ILLUSTRATIONS[def.slug];
   return (
-    <div className="contents">
+    <div>
       <ItemListJsonLd lang={locale} name={label} path={`/topics/${def.slug}`} items={items} />
       <Breadcrumbs
         lang={locale}

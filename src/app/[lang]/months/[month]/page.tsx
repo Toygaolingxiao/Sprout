@@ -80,7 +80,7 @@ export default async function MonthPage({ params }: Props) {
   const label = t(locale, `month.${def.slug}` as TranslationKey);
 
   return (
-    <div className="contents">
+    <div>
       <ItemListJsonLd
         lang={locale}
         name={`${label} checklist`}
