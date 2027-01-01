@@ -5,7 +5,7 @@ test.describe('内容ホーム（content-first）', () => {
     await page.goto('/');
     await expect(page).toHaveURL(/\/ja$/);
     await expect(page.locator('h1')).toContainText('月ごとに並べたチェックリストです');
-    await expect(page.getByText(/181項目/).first()).toBeVisible();
+    await expect(page.getByText(/263項目/).first()).toBeVisible();
     await expect(page.locator('header a[href="/login"]')).toHaveCount(0);
   });
 

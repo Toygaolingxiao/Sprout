@@ -35,7 +35,7 @@ export const DEADLINES: readonly DeadlineDef[] = [
     reminderLeadDays: [14, 3],
     label: {
       ja: 'RSウイルス母子免疫ワクチン接種期限（妊娠36週6日まで）',
-      zh: 'RS病毒母体免疫疫苗接种期限（不晚于妊娠36周6天（含当日））',
+      zh: 'RSV（RS病毒）母体免疫疫苗接种期限（不晚于妊娠36周6天（含当日））',
       en: 'RSV maternal vaccine deadline (by 36w6d of pregnancy)',
     },
     basis: {
@@ -56,9 +56,9 @@ export const DEADLINES: readonly DeadlineDef[] = [
       en: "Add baby to health insurance (dependent filing, within 5 days of birth)",
     },
     basis: {
-      ja: '健康保険の被扶養者（異動）届は、協会けんぽも健康保険組合も原則、出生から5日以内。国民健康保険の加入届は14日以内です。早い方の日付で登録しています。',
-      zh: '健康保险的被扶养者（异动）申报，协会健保和健康保险组合原则上都是出生后5天内；国民健康保险的加入申报是14天内。这里按较早的日期登记。',
-      en: 'The health-insurance dependent filing is due within 5 days of birth for both Kyokai Kenpo and health-insurance societies; National Health Insurance allows 14 days. This uses the earlier date.',
+      ja: '健康保険の被扶養者（異動）届は、協会けんぽでは原則、出生から5日以内です。健康保険組合の期限は勤務先に確認してください。国民健康保険の加入届は14日以内です。早い方の日付で登録しています。',
+      zh: '健康保险的被扶养者（异动）申报，协会健保原则上是出生后5天内。健康保险组合的期限向单位确认。国民健康保险的加入申报是14天内。这里按较早的日期登记。',
+      en: 'For Kyokai Kenpo, the health-insurance dependent filing is due within 5 days of birth. Confirm a health-insurance society deadline with the employer. National Health Insurance allows 14 days. This uses the earlier date.',
     },
   },
   {
@@ -95,18 +95,18 @@ export const DEADLINES: readonly DeadlineDef[] = [
   },
   {
     itemId: 'postpartum-31',
-    // 出生日を含めて30日以内 → 出生日+29日（例: 3月1日生まれなら3月30日）
+    // 出生日から30日以内 → 出生日+29日（例: 3月1日生まれなら3月30日）
     dateForDueDate: (due) => addDaysToDate(due, 29),
     reminderLeadDays: [14, 3],
     label: {
-      ja: '赤ちゃんの在留資格取得申請期限（外国籍・出生日を含めて30日以内）',
-      zh: '宝宝在留资格取得申请期限（外国籍·含出生日在内30天内）',
-      en: "Baby's status of residence application deadline (foreign nationals, within 30 days including the birth day)",
+      ja: '赤ちゃんの在留資格取得申請期限（外国籍・出生日から30日以内）',
+      zh: '宝宝在留资格取得申请期限（外国籍·出生日起30天内）',
+      en: "Baby's status of residence application deadline (foreign nationals, within 30 days of the birth day)",
     },
     basis: {
-      ja: '外国籍の子が出生後60日を超えて日本に滞在する場合は、出生日を含めて30日以内に在留資格取得許可申請が必要です。該当しない家庭は対象外です。',
-      zh: '外国籍宝宝出生后在日本停留超过60天时，要在含出生日在内的30天内申请在留资格取得许可。不适用的家庭不用办这项。',
-      en: 'A foreign-national child staying in Japan beyond 60 days after birth needs the status-of-residence application within 30 days including the birth day. Not applicable to other families.',
+      ja: '外国籍の子が出生後60日を超えて日本に滞在する場合は、出生日から30日以内に在留資格取得許可申請が必要です。出生日を1日目に数えるかは条文に書かれていないため、数え方は入管に確認してください。カレンダーは早めの日付を登録しています。該当しない家庭は対象外です。',
+      zh: '外国籍宝宝出生后在日本停留超过60天时，要在出生日起30天内申请在留资格取得许可。出生日算不算第1天，条文没有写明，怎么数问入管。日历按较早的日期登记。不适用的家庭不用办这项。',
+      en: 'A foreign-national child staying in Japan beyond 60 days after birth needs the status-of-residence application within 30 days of the birth day. The statute does not say whether the birth day is day 1, so confirm the count with immigration. This calendar uses the earlier date. Not applicable to other families.',
     },
   },
   {
@@ -120,9 +120,9 @@ export const DEADLINES: readonly DeadlineDef[] = [
       en: 'Rotavirus first dose deadline (by 14 weeks 6 days old)',
     },
     basis: {
-      ja: 'ロタウイルスワクチンの初回は生後14週6日まで。過ぎると接種できないため最優先で予約してください。',
-      zh: '轮状病毒第一剂最晚要在出生后14周6天（含当天）打完，过期就不能补种，要优先预约。',
-      en: 'The first rotavirus dose must be given by 14 weeks 6 days of age; after that it cannot be given at all.',
+      ja: 'ロタウイルスワクチンの初回の標準的な接種期間は生後14週6日まで。過ぎると定期接種の対象外になるため最優先で予約し、15週0日以降は医師に相談してください。',
+      zh: '轮状病毒第一剂的标准接种期最晚到出生后14周6天（含当天）。过了这个期限就不属于定期接种，要优先预约；15周0天以后问医生。',
+      en: 'The standard period for the first rotavirus dose is by 14 weeks 6 days of age. After that it is outside the routine schedule; ask a doctor about a first dose from 15 weeks 0 days.',
     },
   },
   {

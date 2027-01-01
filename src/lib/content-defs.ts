@@ -1,6 +1,6 @@
 /**
  * Client-safe content definitions (month/topic metadata + date helpers).
- * Split from lib/content.ts so client components don't bundle the 181-item
+ * Split from lib/content.ts so client components don't bundle the checklist-item
  * template dataset or the trilingual task dictionaries.
  */
 
@@ -227,18 +227,18 @@ export const TOPICS: TopicDef[] = [
     slug: 'morning-sickness',
     labelJa: 'つわり対策（食べ方・水分・受診ライン）',
     introJa:
-      'つわりは妊娠5〜16週頃に多い症状です。少量頻回の食事とこまめな水分、におい対策、パートナーの分担をまとめました。24時間以上水分が摂れない、尿が少ない、めまい、急な体重減少がある場合は妊娠悪阻の可能性があり、当日受診してください。我慢するものではありません。',
-    introZh: '孕吐多在怀孕5〜16周左右。少量多餐、勤喝水、避开气味的办法、伴侣怎么分工，都写在这里。24小时以上喝不下水、尿少、头晕、体重掉得快，可能是妊娠剧吐，要当天去看医生。孕吐不用硬忍。',
-    introEn: "Morning sickness is common around weeks 5–16. Small frequent meals, steady fluids, smell countermeasures, and partner roles. If you can't keep fluids down for over 24 hours, urinate little, feel dizzy, or lose weight quickly, it may be hyperemesis — seek care the same day. It is not something to just endure.",
+      'つわりは妊娠5〜16週頃に多い症状です。少量頻回の食事とこまめな水分、におい対策、パートナーの分担をまとめました。水分が摂れない、尿が少ない、めまい、急な体重減少がある場合は妊娠悪阻の可能性があり、当日受診してください。24時間という数字は全国一律の基準としては確認できていないため、産院の案内に従ってください。我慢するものではありません。',
+    introZh: '孕吐多在怀孕5〜16周左右。少量多餐、勤喝水、避开气味的办法、伴侣怎么分工，都写在这里。喝不下水、尿少、头晕、体重掉得快，可能是妊娠剧吐，要当天去看医生。24小时这个数字没有全国统一标准，按医院的说明来。孕吐不用硬忍。',
+    introEn: "Morning sickness is common around weeks 5–16. Small frequent meals, steady fluids, smell countermeasures, and partner roles. If you can't keep fluids down, urinate little, feel dizzy, or lose weight quickly, it may be hyperemesis — seek care the same day. A 24-hour figure is not a nationwide standard; follow your facility. It is not something to just endure.",
     keywordsJa: ['つわり対策', 'つわり いつから いつまで', 'つわり 食べ物', '妊娠悪阻 受診'],
   },
   {
     slug: 'maternal-health-handbook',
     labelJa: '母子健康手帳のもらい方（妊娠届出・受診票・外国語版・紛失時）',
     introJa:
-      '産院で妊娠を確認し心拍が確認できたら、住所地の市区町村へ妊娠届出をして母子健康手帳と妊婦健診の受診票を受け取ります。時期は妊娠6〜10週頃が目安です。窓口・予約・面談の有無、代理申請の可否、受診票の助成額は自治体により異なるため、事前に確認しましょう。',
-    introZh: '国内常说的“建档”，在日本对应的是怀孕申报（妊娠届出）：在医院确认怀孕、看到胎心后，去住的地方的市/区役所办，领母子健康手册和产检补助券（受診票），时间大概在怀孕6～10周。中文版母子健康手册由你住的市/区发放，申报时说一声想要就行，有哪些语言、怎么发，各市/区不一样。国内说的“唐筛、大排畸、四维”在日本没有同名项目，接近的是NT测量、出生前检查（NIPT等）和中期超声，具体项目和时间向医院问清，本页不做诊断。柜台、预约、面谈、能不能代办、补助券能补多少，也各市/区不一样。',
-    introEn: "Once a heartbeat is confirmed at your clinic, file a pregnancy notification with your municipality to receive the Maternal and Child Health Handbook and prenatal checkup vouchers, around weeks 6–10. Offices, appointments, interviews, proxy applications, and voucher amounts vary by municipality, so check in advance.",
+      '産院で妊娠を確認し心拍が確認できたら、住所地の市区町村へ妊娠届出をして母子健康手帳と妊婦健診の受診票を受け取ります。法律上の期限は「速やかに」で、週数の全国一律の決まりはありません。心拍確認後、早めに市区町村へ行き、窓口の目安は自治体に確認してください。窓口・予約・面談の有無、代理申請の可否、受診票の助成額は自治体により異なるため、事前に確認しましょう。',
+    introZh: '国内常说的“建档”，在日本对应的是怀孕申报（妊娠届出）：在医院确认怀孕、看到胎心后，去住的地方的市/区役所办，领母子健康手册和产检补助券（受診票），没有全国统一的周数期限，确认胎心后尽快去办，窗口的参考时间向你住的市/区确认。中文版母子健康手册由你住的市/区发放，申报时说一声想要就行，有哪些语言、怎么发，各市/区不一样。国内说的“唐筛、大排畸、四维”在日本没有同名项目，接近的是NT测量、出生前检查（NIPT等）和中期超声，具体项目和时间向医院问清，本页不做诊断。柜台、预约、面谈、能不能代办、补助券能补多少，也各市/区不一样。',
+    introEn: "Once a heartbeat is confirmed at your clinic, file a pregnancy notification with your municipality promptly. The legal duty is to file promptly; there is no nationwide week deadline. Ask your municipality for its usual timing. Offices, appointments, interviews, proxy applications, and voucher amounts vary by municipality, so check in advance.",
     keywordsJa: ['母子手帳 もらい方', '母子手帳 いつもらう', '妊娠届出書', '母子手帳 紛失', '外国語版 母子健康手帳'],
   },
   {
@@ -254,9 +254,9 @@ export const TOPICS: TopicDef[] = [
     slug: 'painless-delivery',
     labelJa: '無痛分娩の費用と予約時期',
     introJa:
-      '無痛分娩の費用は自由診療で通常の分娩費用に加算され、10〜15万円ほどが相場の目安です（公式の出典はありません）。実施施設は分娩取扱施設の約3割（2023年9月の調査）のため、希望する場合は妊娠初期の施設選びの時点で可否と予約枠を確認しましょう。東京都では、対象医療機関での出産、都内での妊娠届出と申請日までの都内住民登録、2025年10月1日以降の出産が条件で、最大10万円です。申請期限は出産日の翌日から1年以内です。',
-    introZh: '无痛分娩是自费的，在普通分娩费用之外另外加，大概10〜15万日元，只是行情参考、没有官方出处。能做无痛分娩的医院约占能生孩子的医院的3成（2023年9月调查），想要的话，孕早期选医院时就问清能不能做、有没有预约名额。东京都对符合条件的人最高补助10万日元：指定医院分娩、在都内做怀孕申报并一直保持都内住民登记、2025年10月1日以后分娩，申请期限是出生日第二天起1年内。',
-    introEn: "Epidural anesthesia for labor is charged on top of regular delivery fees as an elective cost — about ¥100,000–150,000 is a market guide with no official source. Only about 3 in 10 delivery facilities offer it (September 2023 survey), so check availability and booking slots when choosing your hospital early in pregnancy. Tokyo offers up to ¥100,000 if you give birth at a listed hospital, filed the pregnancy notification in Tokyo and kept a Tokyo address until you apply, and the birth is on or after 1 October 2025. Apply within one year from the day after birth.",
+      '無痛分娩の費用は自由診療で通常の分娩費用に加算され、金額は施設により大きく異なります。予約前に施設へ確認してください。実施施設は分娩取扱施設の約3割（2023年9月の調査）のため、希望する場合は妊娠初期の施設選びの時点で可否と予約枠を確認しましょう。東京都では、対象医療機関での出産、都内での妊娠届出と申請日までの都内住民登録、2025年10月1日以降の出産が条件で、最大10万円です。申請期限は出産日の翌日から1年以内です。',
+    introZh: '无痛分娩是自费的，在普通分娩费用之外另外加，金额看医院差别很大，预约前问清。能做无痛分娩的医院约占能生孩子的医院的3成（2023年9月调查），想要的话，孕早期选医院时就问清能不能做、有没有预约名额。东京都对符合条件的人最高补助10万日元：指定医院分娩、在都内做怀孕申报并一直保持都内住民登记、2025年10月1日以后分娩，申请期限是出生日第二天起1年内。',
+    introEn: "Epidural anesthesia for labor is charged on top of regular delivery fees as an elective cost; fees vary greatly by facility, so confirm before booking. Only about 3 in 10 delivery facilities offer it (September 2023 survey), so check availability and booking slots when choosing your hospital early in pregnancy. Tokyo offers up to ¥100,000 if you give birth at a listed hospital, filed the pregnancy notification in Tokyo and kept a Tokyo address until you apply, and the birth is on or after 1 October 2025. Apply within one year from the day after birth.",
     keywordsJa: ['無痛分娩 費用', '無痛分娩 いくら', '無痛分娩 予約 いつ', '無痛分娩 助成金 東京'],
   },
   {
@@ -298,7 +298,7 @@ export const TOPICS: TopicDef[] = [
     slug: 'postpartum-deadlines',
     labelJa: '産後手続き期限カレンダー（出生届14日・児童手当15日）',
     introJa:
-      '出産後の手続きは期限の短い順に進めます。健康保険の被扶養者届は出生から5日以内（協会けんぽ・健康保険組合）、出生届は出生日を含めて14日以内、児童手当は出生翌日から15日以内が原則です。外国籍の子が出生後60日を超えて日本にいる場合は、出生日から30日以内に在留資格を申請します。金額・必要書類は自治体・加入保険により異なるため、退院前に担当と窓口を決めておきましょう。',
+      '出産後の手続きは期限の短い順に進めます。健康保険の被扶養者届は協会けんぽでは出生から5日以内（健康保険組合は勤務先に確認）、出生届は出生日を含めて14日以内、児童手当は出生翌日から15日以内が原則です。外国籍の子が出生後60日を超えて日本にいる場合は、出生日から30日以内に在留資格を申請します。金額・必要書類は自治体・加入保険により異なるため、退院前に担当と窓口を決めておきましょう。',
     introZh: '生完孩子的手续按期限短的先办：健康保险被扶养者申报出生后5天内（协会健保、健康保险组合）、出生申报含出生日14天内、儿童津贴（児童手当）一般从出生日的第二天起15天内。外国籍宝宝出生后在日本停留超过60天时，要在出生日起30天内申请在留资格。金额和材料看你住的市/区和保险，出院前先定好谁去哪个柜台。',
     introEn: "Postpartum paperwork in deadline order: health-insurance dependent filing within 5 days of birth (Kyokai Kenpo and health-insurance societies), birth registration within 14 days including the birth day, and child allowance within 15 days from the day after birth. If a foreign-national baby will stay in Japan more than 60 days, apply for status of residence within 30 days of birth. Amounts and documents vary by municipality and insurer, so assign owners and offices before discharge.",
     keywordsJa: ['産後 手続き 期限', '出生届 14日以内', '児童手当 15日以内', '赤ちゃん 健康保険 5日'],
@@ -325,9 +325,9 @@ export const TOPICS: TopicDef[] = [
     slug: 'vaccination-schedule',
     labelJa: '予防接種スケジュール（生後2か月から・副反応・遅れた場合）',
     introJa:
-      '定期接種は生後2か月から五種混合・肺炎球菌・B型肝炎・ロタウイルスが始まります。ロタウイルス初回は生後14週6日までで、過ぎると接種できません。副反応と受診の目安、遅れた場合・同時接種・接種券をなくした場合、健診の時期までまとめました。接種券・費用・予約方法は自治体により異なります。',
-    introZh: '定期疫苗从出生后2个月开始：五联、肺炎球菌、乙肝、轮状病毒。轮状病毒第一剂最晚在出生后14周6天当天打完（含当天），过了就不能补种。副反应和什么时候去看医生、晚打怎么办、能不能同时打、接种券丢了怎么办，还有宝宝体检的时间，都写在这里。接种券、费用和怎么预约，各市/区不一样。',
-    introEn: "Routine vaccination starts at 2 months: 5-in-1, pneumococcal, hepatitis B, and rotavirus. The first rotavirus dose is due by 14 weeks 6 days and cannot be given after. Side effects and when to seek care, delays, combined vaccination, lost vouchers, and health-check timing. Vouchers, costs, and booking vary by municipality.",
+      '定期接種は生後2か月から五種混合・肺炎球菌・B型肝炎・ロタウイルスが始まります。ロタウイルス初回の標準的な接種期間は生後14週6日まで。過ぎた場合は定期接種の対象外になり、15週0日以降の初回は医師に相談してください。副反応と受診の目安、遅れた場合・同時接種・接種券をなくした場合、健診の時期までまとめました。接種券・費用・予約方法は自治体により異なります。',
+    introZh: '定期疫苗从出生后2个月开始：五联、肺炎球菌、乙肝、轮状病毒。轮状病毒第一剂的标准接种期最晚到出生后14周6天当天（含当天）。过了这个期限就不属于定期接种，出生15周0天以后的第一剂要问医生。副反应和什么时候去看医生、晚打怎么办、能不能同时打、接种券丢了怎么办，还有宝宝体检的时间，都写在这里。接种券、费用和怎么预约，各市/区不一样。',
+    introEn: "Routine vaccination starts at 2 months: 5-in-1, pneumococcal, hepatitis B, and rotavirus. The standard period for the first rotavirus dose is by 14 weeks 6 days. After that it is outside the routine schedule; ask a doctor about a first dose from 15 weeks 0 days. Side effects and when to seek care, delays, combined vaccination, lost vouchers, and health-check timing. Vouchers, costs, and booking vary by municipality.",
     keywordsJa: ['予防接種 スケジュール 生後2か月', 'ロタウイルス 14週6日', '予防接種 副反応 発熱', '予防接種 遅れた'],
   },
   {
@@ -336,16 +336,16 @@ export const TOPICS: TopicDef[] = [
     introJa:
       '妊活の土台をまとめました。葉酸は食事に加えて400μg/日（妊娠1か月以上前〜妊娠3か月が目安）で、サプリ・強化食品には上限があります。風疹抗体は妊娠前に確認し、妻が接種した場合は接種後2か月程度の避妊が必要です（夫の接種後は不要）。ブライダルチェック、受診の目安期間、妊娠検査薬の判定時期まで。本ページは一般的な情報であり、診断ではありません。',
     introZh: '备孕先打好基础：叶酸除了饮食每天再吃400μg（大概从怀孕前1个月以上到怀孕3个月），补充剂和强化食品有上限。风疹抗体要在怀孕前确认，妻子打完疫苗后约2个月避孕（丈夫打完后不需要）。还有婚前检查、什么时候该去看医生、验孕棒什么时候测。本页只是一般信息，不是诊断。',
-    introEn: "Trying-to-conceive basics: folic acid 400µg/day on top of food (from at least 1 month before to month 3 of pregnancy), with an upper limit for supplements and fortified foods. Check rubella antibodies before pregnancy, with about 2 months of contraception after the wife is vaccinated (not needed after the husband is vaccinated). Preconception checks, when to seek care, and pregnancy-test timing. This page is general information, not a diagnosis.",
+    introEn: "Trying-to-conceive basics: folic acid 400µg/day on top of food (from at least 1 month before to month 3 of pregnancy), with an upper limit for supplements and fortified foods. Check rubella antibodies before pregnancy, with about 2 months of contraception after the wife is vaccinated (ask a doctor about the husband after vaccination). Preconception checks, when to seek care, and pregnancy-test timing. This page is general information, not a diagnosis.",
     keywordsJa: ['妊活 チェックリスト', '葉酸 いつから 400μg', '風疹抗体 妊活', 'ブライダルチェック'],
   },
   {
     slug: 'weaning-food',
     labelJa: '離乳食はいつから？開始サインと月齢別の進め方',
     introJa:
-      '離乳食は生後5〜6か月頃、首がすわり支えると座れる、食べ物に興味を示す、スプーンを押し出さない頃が開始の目安です。最初はなめらかな10倍がゆを小さじ1から。月齢別の固さと回数、アレルギー対策と卵の進め方、食べない時期の見直し、はちみつなど避ける食材までまとめました。',
-    introZh: '辅食从出生后5～6个月左右开始：脖子稳、扶着能坐、对食物感兴趣、勺子放进嘴里不往外推，就是开始的信号。先从顺滑的10倍粥小勺1勺（约5ml）开始。按月龄的硬度与次数、过敏怎么防与鸡蛋怎么加、不吃的时候怎么调整、蜂蜜等要避开的食材，都写在这里。',
-    introEn: "Complementary foods (solids) start around 5-6 months: head steady, sits with support, shows interest in food, and does not push the spoon out. Start with a teaspoon of smooth 10x porridge. Texture and frequency by month, allergy care and egg progression, refusal phases, and foods to avoid such as honey.",
+      '離乳食は生後5〜6か月頃、首がすわり支えると座れる、食べ物に興味を示す、スプーンを押し出さない頃が開始の目安です。最初はなめらかなつぶしがゆを小さじ1から。月齢別の固さと回数、アレルギー対策と卵の進め方、食べない時期の見直し、はちみつなど避ける食材までまとめました。',
+    introZh: '辅食从出生后5～6个月左右开始：脖子稳、扶着能坐、对食物感兴趣、勺子放进嘴里不往外推，就是开始的信号。先从顺滑的糊状粥小勺1勺（约5ml）开始。按月龄的硬度与次数、过敏怎么防与鸡蛋怎么加、不吃的时候怎么调整、蜂蜜等要避开的食材，都写在这里。',
+    introEn: "Complementary foods (solids) start around 5-6 months: head steady, sits with support, shows interest in food, and does not push the spoon out. Start with a teaspoon of smooth mashed rice porridge. Texture and frequency by month, allergy care and egg progression, refusal phases, and foods to avoid such as honey.",
     keywordsJa: ['離乳食 いつから', '離乳食 開始 サイン', '離乳食 月齢別 進め方', '離乳食 食べない'],
   },
   {
@@ -354,7 +354,7 @@ export const TOPICS: TopicDef[] = [
     introJa:
       '「おむつ定期便」と東京都の「赤ちゃんファースト」は別制度です。下の対照とチェックリストで、対象・申請・期限を先に確認してください。金額と期限の詳細はFAQにまとめています。なお赤ちゃんファーストのポイント交換サイトは2026年11月17日から一時停止中です（再開日未定）。',
     introZh:
-      '“尿布定期便”和东京都“赤ちゃんファースト”是两套制度。先看下面的对照和申请清单，金额和期限细节见FAQ。赤ちゃんファースト的积分兑换网站从2026年11月17日起暂时停站（重开未定）。',
+      '“尿布定期便”和东京都婴儿礼品卡（赤ちゃんファースト）是两套制度。先看下面的对照和申请清单，金额和期限细节见FAQ。婴儿礼品卡的积分兑换网站从2026年11月17日起暂时停站（重开未定）。',
     introEn:
       "Tokyo's diaper home-visit programs and Akachan First are different schemes. Use the comparison and checklist below first; amounts and deadlines are in the FAQ. The Akachan First points-exchange site has been suspended since November 17, 2026 (reopening undecided).",
     keywordsJa: ['おむつ定期便 赤ちゃんファースト', '東京都 おむつ定期便', '板橋区 おむつ定期便', '赤ちゃんファースト 申請', '赤ちゃんファースト いくら'],

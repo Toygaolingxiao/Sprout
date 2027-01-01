@@ -15,7 +15,7 @@ export const contentType = 'image/png';
 // home card so summary_large_image never points at a missing image.
 export default async function Image({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
-  if (lang === 'zh') return makeOgImage('能为她做什么，这里都列好了', `共${TOTAL_ITEMS}条，勾选存在你的手机里`, 'zh');
-  if (lang === 'en') return makeOgImage('What you can do for her, all in one list', `${TOTAL_ITEMS} items, progress stays on your phone`, 'en');
+  if (lang === 'zh') return makeOgImage('为了她，你要做的事', `共${TOTAL_ITEMS}条，勾选存在你的手机里`, 'zh');
+  if (lang === 'en') return makeOgImage('What you do for her', `${TOTAL_ITEMS} items, progress stays on your phone`, 'en');
   return makeOgImage('妊活・妊娠・産後・育児チェックリスト', '彼女のために、あなたがやること。');
 }
