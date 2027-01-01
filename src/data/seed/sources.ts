@@ -227,6 +227,20 @@ const ITEM_SOURCES: Record<string, OrgKey[]> = {
   'husband-66': ['cfa', 'jpa'],
   'husband-67': ['caa', 'cfa'],
   'husband-68': ['cfa', 'municipal'],
+  'husband-69': ['pmda', 'jua'],
+  'husband-70': ['jrm', 'jsog'],
+  'husband-71': ['mhlw'],
+  'husband-72': ['jsog', 'jaog'],
+  'husband-73': ['cfa', 'municipal'],
+  'husband-74': ['jsog'],
+  'husband-75': ['jsog', 'jaog'],
+  'husband-78': ['maff', 'cfa'],
+  'husband-76': ['cfa', 'jpa'],
+  'husband-77': ['jpa', 'cfa'],
+  'husband-82': ['jsog', 'jaog'],
+  'husband-79': ['cfa', 'municipal'],
+  'husband-80': ['mhlw', 'jpa'],
+  'husband-81': ['mhlw'],
 };
 
 /** Localized source line for an item, or null when it has none here. */

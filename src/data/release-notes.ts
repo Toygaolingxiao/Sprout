@@ -1,6 +1,14 @@
-export const APP_VERSION = '1.33.1';
+export const APP_VERSION = '1.34.0';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.34.0',
+    date: '2027-01-01',
+    items: [
+      '遺漏監査で丈夫タスク14件追加（全263件）',
+      '分娩予約など時期を前倒し',
+    ],
+  },
   {
     version: '1.33.1',
     date: '2026-12-31',
