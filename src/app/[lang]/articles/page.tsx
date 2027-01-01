@@ -57,7 +57,7 @@ export default async function ArticlesPage({
       </div>
       <PageIllustration illustration={ARTICLES_INDEX_ILLUSTRATION} locale={locale} className="mt-6" variant="banner" />
       <div className="mt-8">
-        <ArticleRows lang={locale} articles={articles} showThumbnails />
+        <ArticleRows lang={locale} articles={articles} showThumbnails columns={2} />
       </div>
     </div>
   );

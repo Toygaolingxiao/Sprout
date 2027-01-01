@@ -56,13 +56,21 @@ export function ArticleRows({
   lang,
   articles,
   showThumbnails = false,
+  columns = 1,
 }: {
   lang: Locale;
   articles: ArticleSummary[];
   showThumbnails?: boolean;
+  /**
+   * Two columns only where the container is full width (articles index).
+   * The home Articles section already sits in a 5/12 column; nesting a
+   * second 2-column grid there left ~41px for the text beside the 112px
+   * thumbnail, wrapping titles one character per line (Issue #10).
+   */
+  columns?: 1 | 2;
 }) {
   return (
-    <ol className={showThumbnails ? "grid gap-x-8 lg:grid-cols-2" : undefined}>
+    <ol className={columns === 2 ? "grid gap-x-8 lg:grid-cols-2" : undefined}>
       {articles.map((article) => {
         const illustration = ARTICLE_ILLUSTRATIONS[article.slug];
         return (

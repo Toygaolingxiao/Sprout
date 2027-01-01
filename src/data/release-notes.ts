@@ -1,6 +1,13 @@
-export const APP_VERSION = '1.34.0';
+export const APP_VERSION = '1.34.1';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.34.1',
+    date: '2027-01-01',
+    items: [
+      'ホームの記事欄で右側の記事タイトルが1文字ずつ縦に折り返していた表示を修正',
+    ],
+  },
   {
     version: '1.34.0',
     date: '2027-01-01',

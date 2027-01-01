@@ -43,3 +43,30 @@ for (const lang of ['ja', 'zh', 'en']) {
     await expect(page.locator(`a[href="/${lang}/checklists"]:visible`).first()).toBeVisible();
   });
 }
+
+// Issue #10: home Articles rows sit in a 5/12 column; a nested 2-column
+// grid squeezed the text beside the thumbnail to ~41px (one char per line).
+for (const lang of ['ja', 'zh', 'en']) {
+  test(`${lang}: home article rows keep a readable text column`, async ({ page }) => {
+    for (const viewport of [
+      { width: 1280, height: 900 },
+      { width: 390, height: 844 },
+    ]) {
+      await page.setViewportSize(viewport);
+      await page.goto(`/${lang}`);
+      const titles = page.locator(`main ol li a[href*="/${lang}/articles/"] span.font-heading`);
+      await expect(titles.first()).toBeVisible();
+      const boxes = await titles.evaluateAll((els) =>
+        els.map((el) => {
+          const r = el.getBoundingClientRect();
+          return { width: r.width, height: r.height };
+        }),
+      );
+      expect(boxes.length).toBeGreaterThan(0);
+      for (const box of boxes) {
+        expect(box.width, `${lang} @${viewport.width} title width`).toBeGreaterThanOrEqual(180);
+        expect(box.height, `${lang} @${viewport.width} title height`).toBeLessThanOrEqual(140);
+      }
+    }
+  });
+}
