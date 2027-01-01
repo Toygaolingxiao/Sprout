@@ -299,8 +299,8 @@ export const TOPICS: TopicDef[] = [
     labelJa: '産後手続き期限カレンダー（出生届14日・児童手当15日）',
     introJa:
       '出産後の手続きは期限の短い順に進めます。健康保険の被扶養者届は協会けんぽでは出生から5日以内（健康保険組合は勤務先に確認）、出生届は出生日を含めて14日以内、児童手当は出生翌日から15日以内が原則です。外国籍の子が出生後60日を超えて日本にいる場合は、出生日から30日以内に在留資格を申請します。金額・必要書類は自治体・加入保険により異なるため、退院前に担当と窓口を決めておきましょう。',
-    introZh: '生完孩子的手续按期限短的先办：健康保险被扶养者申报出生后5天内（协会健保、健康保险组合）、出生申报含出生日14天内、儿童津贴（児童手当）一般从出生日的第二天起15天内。外国籍宝宝出生后在日本停留超过60天时，要在出生日起30天内申请在留资格。金额和材料看你住的市/区和保险，出院前先定好谁去哪个柜台。',
-    introEn: "Postpartum paperwork in deadline order: health-insurance dependent filing within 5 days of birth (Kyokai Kenpo and health-insurance societies), birth registration within 14 days including the birth day, and child allowance within 15 days from the day after birth. If a foreign-national baby will stay in Japan more than 60 days, apply for status of residence within 30 days of birth. Amounts and documents vary by municipality and insurer, so assign owners and offices before discharge.",
+    introZh: '生完孩子的手续按期限短的先办：健康保险被扶养者申报，协会健保原则上出生后5天内（健康保险组合的期限向单位确认）、出生申报含出生日14天内、儿童津贴（児童手当）一般从出生日的第二天起15天内。外国籍宝宝出生后在日本停留超过60天时，要在出生日起30天内申请在留资格。金额和材料看你住的市/区和保险，出院前先定好谁去哪个柜台。',
+    introEn: "Postpartum paperwork in deadline order: Kyokai Kenpo dependent filing within 5 days of birth (confirm a health-insurance society deadline with the employer), birth registration within 14 days including the birth day, and child allowance within 15 days from the day after birth. If a foreign-national baby will stay in Japan more than 60 days, apply for status of residence within 30 days of birth. Amounts and documents vary by municipality and insurer, so assign owners and offices before discharge.",
     keywordsJa: ['産後 手続き 期限', '出生届 14日以内', '児童手当 15日以内', '赤ちゃん 健康保険 5日'],
   },
   {

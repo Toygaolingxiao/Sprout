@@ -49,8 +49,8 @@ export const TOPIC_FAQS: Partial<Record<TopicSlug, TopicFaq[]>> = {
       },
       answer: {
         ja: '国民健康保険の届出は原則14日以内です。協会けんぽの被扶養者（異動）届は原則として出生から5日以内です。健康保険組合の期限、提出先、添付書類は勤務先に確認してください。1か月健診自体は自費または自治体の公費が中心です。健診と同時に保険診療（処方など）があり、マイナ保険証・資格確認書が未着の場合はいったん全額支払い、後日新しい資格確認書類で返金を受ける場合があります。',
-        zh: '国民健康保险一般14天内申报。协会健保和健康保险组合，被扶养者（异动）届原则上都要在出生后5天内提交。交到哪里、要附什么材料，问工作单位。满月检查本身多为自费或市/区公费；如果检查时同时有保险诊疗（如开药），而个人编号保险证或资格确认书还没到，可能要先全额垫付，事后凭新证件退款。',
-        en: 'National Health Insurance notification is in principle within 14 days. For both Kyokai Kenpo and health-insurance societies, the dependent filing is in principle within 5 days of birth; confirm the office and attachments with your employer. The 1-month checkup itself is usually self-paid or covered by the municipality; if insured care (such as a prescription) is given at the same visit before the My Number insurance card or eligibility certificate arrives, you may pay in full upfront and be refunded later with the new documents.',
+        zh: '国民健康保险一般14天内申报。协会健保的被扶养者（异动）届原则上出生后5天内提交。健康保险组合的期限、交到哪里、要附什么材料，问工作单位。满月检查本身多为自费或市/区公费；如果检查时同时有保险诊疗（如开药），而个人编号保险证或资格确认书还没到，可能要先全额垫付，事后凭新证件退款。',
+        en: 'National Health Insurance notification is in principle within 14 days. For Kyokai Kenpo, the dependent filing is in principle within 5 days of birth. Confirm a health-insurance society deadline, office, and attachments with your employer. The 1-month checkup itself is usually self-paid or covered by the municipality; if insured care (such as a prescription) is given at the same visit before the My Number insurance card or eligibility certificate arrives, you may pay in full upfront and be refunded later with the new documents.',
       },
     },
     {

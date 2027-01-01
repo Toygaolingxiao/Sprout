@@ -78,11 +78,11 @@ export const ARTICLES: Article[] = [
           {
             heading: '别漏：宝宝健康保险的5天和14天',
             paragraphs: [
-              '健康保险分两条线：协会健保和健康保险组合这边，被扶养者届原则上都要在出生后5天内经公司提交。交到哪里、附什么材料，问工作单位。国民健康保险这边，一般14天内向市/区役所申报。父母保险不一样时，先定宝宝跟哪一边，再按那一边的期限走。',
+              '健康保险分两条线：协会健保的被扶养者届原则上出生后5天内，经公司提交。健康保险组合的期限、交到哪里、附什么材料，问工作单位。国民健康保险这边，一般14天内向市/区役所申报。父母保险不一样时，先定宝宝跟哪一边，再按那一边的期限走。',
               '满月检查本身多为自费或市/区公费，不会因为证件没到就变成先全额自付、之后再报销；但如果检查时同时有保险诊疗（如开药），而个人编号保险证或资格确认书还没到，可能要先全额垫付，事后凭新证件退款。把保险申报和出生申报排在同一周办完，出院后的第一次满月检查就不会被证件卡住。',
             ],
             bullets: [
-              '协会健保、健康保险组合：被扶养者届一般出生后5天内，经公司提交',
+              '协会健保：被扶养者届一般出生后5天内，经公司提交。健康保险组合的期限问工作单位',
               '国民健康保险：一般14天内向市/区役所申报',
               '保险诊疗时没有个人编号保险证或资格确认书：可能先全额垫付',
             ],
@@ -249,10 +249,10 @@ export const ARTICLES: Article[] = [
           {
             heading: 'Do not miss health insurance: 5 days or 14 days',
             paragraphs: [
-              'For both Kyokai Kenpo and health-insurance societies, the dependent filing is in principle within 5 days of birth, submitted through the employer. Confirm the office and attachments with the employer. With National Health Insurance, enrollment is in principle within 14 days at the municipality. If the parents are on different schemes, first decide which one the baby joins and follow that deadline.',
+              'For Kyokai Kenpo, the dependent filing is in principle within 5 days of birth, submitted through the employer. Confirm a health-insurance society deadline, office, and attachments with the employer. With National Health Insurance, enrollment is in principle within 14 days at the municipality. If the parents are on different schemes, first decide which one the baby joins and follow that deadline.',
               'The one-month checkup itself is usually self-paid or covered by the municipality, so a missing card does not turn it into a pay-in-full-and-claim-later visit. But if insured treatment (such as a prescription) is provided at the same visit and no My Number insurance card or eligibility certificate is available yet, you may have to pay in full upfront and be refunded later with the new documents. Finishing insurance enrollment in the same week as birth registration keeps the first checkups simple.',
             ],
-            bullets: ['Kyokai Kenpo and health-insurance societies: dependent filing within 5 days in principle', 'National Health Insurance: within 14 days in principle', 'Insured treatment without a card can mean paying in full upfront'],
+            bullets: ['Kyokai Kenpo: dependent filing within 5 days in principle. Confirm a health-insurance society deadline with the employer', 'National Health Insurance: within 14 days in principle', 'Insured treatment without a card can mean paying in full upfront'],
           },
           {
             heading: 'If a deadline falls on a day the office is closed',
@@ -1204,7 +1204,7 @@ export const ARTICLES: Article[] = [
             heading: '生完14天和15天：出生申报与儿童津贴',
             paragraphs: [
               '出生申报含出生日一共14天内办：父母一方是日本籍时，交到本籍地、申报人住的地方、出生地任意一处的市/区役所柜台；父母都是外国籍时，交住所地或出生地的市/区役所。带医院的出生证明书和母子健康手册，名字读音一起报，没有正当理由而交晚了，可能会被处以5万日元以下的过料（非刑事处罚）。逾期后申报仍会被受理。',
-              '儿童津贴出生第二天起15天内申请最稳妥，尤其是月末出生时，超过15天可能少领一个月，晚交的月份一般不补发；金额是第1、2个孩子3岁前每月15,000日元，3岁到高中生年龄每月10,000日元，第3个起每月30,000日元。2024年10月起不再看收入，第几个孩子都算；第几个孩子，按有监护和负担生活费关系、到满22岁那个年度末为止的孩子数来算。公务员向工作单位申请，其他人向住民票所在的市/区役所申请。宝宝健康保险也别漏：协会健保、健康保险组合的被扶养者申报一般出生后5天内，国民健康保险一般14天内申报。',
+              '儿童津贴出生第二天起15天内申请最稳妥，尤其是月末出生时，超过15天可能少领一个月，晚交的月份一般不补发；金额是第1、2个孩子3岁前每月15,000日元，3岁到高中生年龄每月10,000日元，第3个起每月30,000日元。2024年10月起不再看收入，第几个孩子都算；第几个孩子，按有监护和负担生活费关系、到满22岁那个年度末为止的孩子数来算。公务员向工作单位申请，其他人向住民票所在的市/区役所申请。宝宝健康保险也别漏：协会健保的被扶养者申报一般出生后5天内，健康保险组合的期限问工作单位，国民健康保险一般14天内申报。',
             ],
           },
           {
@@ -1336,7 +1336,7 @@ export const ARTICLES: Article[] = [
             heading: 'After birth, 14 and 15 days: registration and child allowance',
             paragraphs: [
               'File birth registration within 14 days including the birth day: at the municipality of domicile, filer’s location, or birthplace if one parent is a Japanese national, or at the municipality of your address or of the birthplace if both parents are foreign nationals. Bring the hospital birth certificate and Maternal and Child Health Handbook, registering the name reading as well. Filing late without a valid reason can lead to a non-criminal penalty of up to ¥50,000. A late filing is still accepted.',
-              'Apply for child allowance within 15 days from the day after birth; for a birth near month-end, filing later can mean one month less with no back-payment in principle. Amounts are ¥15,000 monthly for the first and second child under 3, ¥10,000 from age 3 through high-school age, and ¥30,000 for the third child onward. Since October 2024 there is no income limit, for any child. The count includes children through the fiscal year they turn 22 whom you care for or support. Public servants apply through their employer; others apply to the municipality of their registered address. Do not miss baby health insurance either: dependent filing within 5 days in principle for Kyokai Kenpo and health-insurance societies, enrollment within 14 days in principle for National Health Insurance.',
+              'Apply for child allowance within 15 days from the day after birth; for a birth near month-end, filing later can mean one month less with no back-payment in principle. Amounts are ¥15,000 monthly for the first and second child under 3, ¥10,000 from age 3 through high-school age, and ¥30,000 for the third child onward. Since October 2024 there is no income limit, for any child. The count includes children through the fiscal year they turn 22 whom you care for or support. Public servants apply through their employer; others apply to the municipality of their registered address. Do not miss baby health insurance either: Kyokai Kenpo dependent filing within 5 days in principle, confirm a health-insurance society deadline with the employer, and enrollment within 14 days in principle for National Health Insurance.',
             ],
           },
           {
