@@ -38,13 +38,13 @@ export const ARTICLES: Article[] = [
       zh: {
         title: '产后14/15/30天期限：出生申报、儿童津贴与宝宝在留资格｜丈夫负责的部分',
         description:
-          '本文手续按丈夫管理期限、跑窗口的前提来写。产后手续有法定期限：出生申报含出生日14天内、儿童津贴从出生日第二天起15天内。外国籍宝宝出生后在日本停留超过60天时，要在出生日起30天内申请在留资格。另有健康保险5天和14天。按顺序写清去哪个柜台、带什么、交晚了会怎样。',
+          '本文手续按丈夫管理期限、跑窗口的前提来写。产后手续有期限：出生申报含出生日14天内、儿童津贴从出生日第二天起15天内。外国籍宝宝出生后在日本停留超过60天时，要在出生日起30天内申请在留资格。另有健康保险5天和14天。按顺序写清去哪个柜台、带什么、交晚了会怎样。',
         keywords: ['日本产后手续', '出生申报14天', '儿童津贴15天', '宝宝在留30天', '児童手当'],
         sections: [
           {
             heading: '先说结论：不是满月再办，而是按期限短的顺序办',
             paragraphs: [
-              '在日本生完宝宝，产后手续有三个常被并称为「14 / 15 / 30」的法定期限：出生申报（含出生日一共14天内）、儿童津贴（児童手当，从出生日第二天起15天内申请最稳妥）。外国籍宝宝出生后在日本停留超过60天时，要在出生日起30天内申请在留资格。再加上宝宝健康保险的申报，出院前就该把「谁去哪个柜台、带什么」定好，别等身体恢复了再慢慢办。',
+              '在日本生完宝宝，产后手续有三个常被并称为「14 / 15 / 30」的期限：出生申报（含出生日一共14天内）、儿童津贴（児童手当，从出生日第二天起15天内申请最稳妥）。外国籍宝宝出生后在日本停留超过60天时，要在出生日起30天内申请在留资格。再加上宝宝健康保险的申报，出院前就该把「谁去哪个柜台、带什么」定好，别等身体恢复了再慢慢办。',
               '三个期限算法不一样，这是最容易算错的地方：14天含出生日当天，15天从出生第二天算，30天从出生那天算。把三个截止日分别写进日历，并把柜台休息日和补材料的时间也算进去，比只记一个「一个月内」稳妥得多。金额和材料各市/区、保险不一样，以柜台的最新说明为准。',
             ],
           },
@@ -78,11 +78,11 @@ export const ARTICLES: Article[] = [
           {
             heading: '别漏：宝宝健康保险的5天和14天',
             paragraphs: [
-              '健康保险分两条线：协会健保和健康保险组合这边，被扶养者届原则上都要在出生后5天内经公司提交。交到哪里、附什么材料，问工作单位。国民健康保险这边，一般14天内向市/区役所申报。父母保险不一样时，先定宝宝跟哪一边，再按那一边的期限走。',
+              '健康保险分两条线：协会健保的被扶养者届原则上出生后5天内，经公司提交。健康保险组合的期限、交到哪里、附什么材料，问工作单位。国民健康保险这边，一般14天内向市/区役所申报。父母保险不一样时，先定宝宝跟哪一边，再按那一边的期限走。',
               '满月检查本身多为自费或市/区公费，不会因为证件没到就变成先全额自付、之后再报销；但如果检查时同时有保险诊疗（如开药），而个人编号保险证或资格确认书还没到，可能要先全额垫付，事后凭新证件退款。把保险申报和出生申报排在同一周办完，出院后的第一次满月检查就不会被证件卡住。',
             ],
             bullets: [
-              '协会健保、健康保险组合：被扶养者届一般出生后5天内，经公司提交',
+              '协会健保：被扶养者届一般出生后5天内，经公司提交。健康保险组合的期限问工作单位',
               '国民健康保险：一般14天内向市/区役所申报',
               '保险诊疗时没有个人编号保险证或资格确认书：可能先全额垫付',
             ],
@@ -90,7 +90,7 @@ export const ARTICLES: Article[] = [
           {
             heading: '期限最后一天赶上役所休息怎么办',
             paragraphs: [
-              '出生申报有一条明确规则：第14天赶上周六日、节假日或年末年始闭厅，期限顺延到下一个开厅日（依据地方自治法）。举个年末的例子：2026年12月16–22日出生，第14天落在12月29日–1月4日；如果住的市/区12月29日–1月3日闭厅，期限统一到1月4日（周一）。多数市区町村年末闭厅是12月29日–1月3日，年内最后开厅多为12月28日（周一），但各市/区规定不一样，以官网说明为准。',
+              '出生申报有一条明确规则：第14天赶上周六日、节假日或年末年始闭厅，期限顺延到下一个开厅日（依据行政机构休息日相关法律等施行后的户籍事务处理）。举个年末的例子：2026年12月16–22日出生，第14天落在12月29日–1月4日；如果住的市/区12月29日–1月3日闭厅，期限统一到1月4日（周一）。多数市区町村年末闭厅是12月29日–1月3日，年内最后开厅多为12月28日（周一），但各市/区规定不一样，以官网说明为准。',
               '夜间和休息日窗口只是先收下材料：很多市/区夜间或休息日能交出生申报，但不当场审查，下一个开厅日审查无误后才按提交日受理；母子健康手册的届出済証明（申报完成证明）和儿童津贴当场办不了，要开厅日再跑一趟。',
               '儿童津贴的15天不要卡最后一天：第15天赶上闭厅时是否顺延，条文上不明确，不能指望顺延。第15天落在闭厅期的，赶在闭厅前最后一个开厅日办，或年始第一个开厅日，并提前确认住的市/区能不能邮寄或网上申请。例子：2026年12月14–19日出生，第15天落在12月29日–1月3日，年内能办就12月28日办；12月20日出生，第15天是1月4日。',
               '在留资格30天、健康保险5天和14天，期限最后一天赶上闭厅时怎么算，没有统一规定。提前向入管、公司或市/区役所确认，别等最后一天。',
@@ -128,7 +128,7 @@ export const ARTICLES: Article[] = [
             ],
           },
         ],
-        sources: ['法務省', 'こども家庭庁', '出入国在留管理庁', '協会けんぽ', '地方自治法'],
+        sources: ['法務省', 'こども家庭庁', '出入国在留管理庁', '協会けんぽ', '法務省戸籍事務取扱い'],
       },
       ja: {
         title: '産後の14日・15日・30日：出生届・児童手当・在留資格の期限まとめ｜夫がやること',
@@ -168,15 +168,15 @@ export const ARTICLES: Article[] = [
           {
             heading: '忘れやすい健康保険：被用者保険5日・国民健康保険14日',
             paragraphs: [
-              '協会けんぽも健康保険組合も、被扶養者届は出生から5日以内が原則で、勤務先経由で提出します。提出先と添付書類は勤務先に確認してください。国民健康保険では原則14日以内に市区町村へ届け出ます。両親の保険が異なる場合は、子がどちらの保険に入るかを先に決め、その期限に合わせてください。',
+              '協会けんぽの被扶養者届は出生から5日以内が原則で、勤務先経由で提出します。健康保険組合の期限、提出先、添付書類は勤務先に確認してください。国民健康保険では原則14日以内に市区町村へ届け出ます。両親の保険が異なる場合は、子がどちらの保険に入るかを先に決め、その期限に合わせてください。',
               '1か月健診自体は自己負担または自治体の公費負担が中心で、資格確認書類がないために全額自己負担後に払い戻し、という扱いにはなりません。ただし健診とあわせて保険診療（処方など）を受ける場合、資格確認ができるものが手元にないといったん全額自己負担し、後日新しい資格確認書類で払い戻しを受けることがあります。出生届と同じ週に保険の届出まで済ませておくと、退院後の受診で資格確認がしやすくなります。',
             ],
-            bullets: ['協会けんぽ・健康保険組合：被扶養者届は出生から5日以内が原則', '国民健康保険：原則14日以内に市区町村へ', '保険診療で資格確認ができない場合は全額自己負担になる場合あり'],
+            bullets: ['協会けんぽ：被扶養者届は出生から5日以内が原則。健康保険組合は勤務先に確認', '国民健康保険：原則14日以内に市区町村へ', '保険診療で資格確認ができない場合は全額自己負担になる場合あり'],
           },
           {
             heading: '期限の最終日が役所の休みなら',
             paragraphs: [
-              '出生届には明確なルールがあります。14日目が土日・祝日・年末年始の閉庁日に当たる場合、期限は翌開庁日まで延びます（地方自治法）。年末の例では、2026年12月16日〜22日生まれは14日目が12月29日〜1月4日に当たり、お住まいの市区町村が12月29日〜1月3日閉庁なら期限は1月4日（月）です。多くの市区町村は12月29日〜1月3日が閉庁で、年内最終開庁日は12月28日（月）のことが多いですが、条例により異なるため公式案内で確認してください。',
+              '出生届には明確なルールがあります。14日目が土日・祝日・年末年始の閉庁日に当たる場合、期限は翌開庁日まで延びます（行政機関の休日に関する法律等の施行に伴う戸籍事務の取扱い）。年末の例では、2026年12月16日〜22日生まれは14日目が12月29日〜1月4日に当たり、お住まいの市区町村が12月29日〜1月3日閉庁なら期限は1月4日（月）です。多くの市区町村は12月29日〜1月3日が閉庁で、年内最終開庁日は12月28日（月）のことが多いですが、条例により異なるため公式案内で確認してください。',
               '夜間・休日受付は預かりのみです。夜間や休日に出生届を受け付ける市区町村でも、その場では審査せず、翌開庁日に審査して問題がなければ提出日で受理されます。母子健康手帳の届出済証明や児童手当はその場では手続きできず、開庁日に改めて行く必要があります。',
               '児童手当の15日目は待たないでください。15日目が閉庁日の場合に期限が延びるかどうかは条文上明確でないため、延びる前提で待つのは危険です。15日目が閉庁期間に当たる場合は、閉庁前の最終開庁日か年始最初の開庁日に申請し、郵送やマイナポータルでの電子申請ができるか事前に確認してください。例えば2026年12月14日〜19日生まれは15日目が12月29日〜1月3日に当たるため、年内に済ませるなら12月28日です。12月20日生まれの15日目は1月4日です。',
               '在留資格の30日、健康保険の5日・14日については、最終日が閉庁期間に当たる場合の扱いに、全国で同じ決まりを確認できていません。期限が近づく前に、入管・勤務先・市区町村へ確認してください。',
@@ -209,7 +209,7 @@ export const ARTICLES: Article[] = [
             ],
           },
         ],
-        sources: ['法務省', 'こども家庭庁', '出入国在留管理庁', '協会けんぽ', '地方自治法'],
+        sources: ['法務省', 'こども家庭庁', '出入国在留管理庁', '協会けんぽ', '法務省戸籍事務取扱い'],
       },
       en: {
         title: 'After birth in Japan: the 14-, 15-, and 30-day deadlines, in order — what the husband handles',
@@ -249,15 +249,15 @@ export const ARTICLES: Article[] = [
           {
             heading: 'Do not miss health insurance: 5 days or 14 days',
             paragraphs: [
-              'For both Kyokai Kenpo and health-insurance societies, the dependent filing is in principle within 5 days of birth, submitted through the employer. Confirm the office and attachments with the employer. With National Health Insurance, enrollment is in principle within 14 days at the municipality. If the parents are on different schemes, first decide which one the baby joins and follow that deadline.',
+              'For Kyokai Kenpo, the dependent filing is in principle within 5 days of birth, submitted through the employer. Confirm a health-insurance society deadline, office, and attachments with the employer. With National Health Insurance, enrollment is in principle within 14 days at the municipality. If the parents are on different schemes, first decide which one the baby joins and follow that deadline.',
               'The one-month checkup itself is usually self-paid or covered by the municipality, so a missing card does not turn it into a pay-in-full-and-claim-later visit. But if insured treatment (such as a prescription) is provided at the same visit and no My Number insurance card or eligibility certificate is available yet, you may have to pay in full upfront and be refunded later with the new documents. Finishing insurance enrollment in the same week as birth registration keeps the first checkups simple.',
             ],
-            bullets: ['Kyokai Kenpo and health-insurance societies: dependent filing within 5 days in principle', 'National Health Insurance: within 14 days in principle', 'Insured treatment without a card can mean paying in full upfront'],
+            bullets: ['Kyokai Kenpo: dependent filing within 5 days in principle. Confirm a health-insurance society deadline with the employer', 'National Health Insurance: within 14 days in principle', 'Insured treatment without a card can mean paying in full upfront'],
           },
           {
             heading: 'If a deadline falls on a day the office is closed',
             paragraphs: [
-              'Birth registration has a clear rule: if day 14 falls on a weekend, a public holiday, or the year-end closure, the deadline moves to the next open day (under the Local Autonomy Act). A year-end example: for a baby born on 16–22 December 2026, day 14 falls between 29 December and 4 January; if your municipality is closed from 29 December to 3 January, the deadline is 4 January (Monday) in each case. Most municipalities close from 29 December to 3 January, with the last open day of the year often 28 December (Monday), but this is set by local ordinance, so check your municipality’s official notice.',
+              'Birth registration has a clear rule: if day 14 falls on a weekend, a public holiday, or the year-end closure, the deadline moves to the next open day (under the family-register handling that follows the Act on Holidays of Administrative Organs and related rules). A year-end example: for a baby born on 16–22 December 2026, day 14 falls between 29 December and 4 January; if your municipality is closed from 29 December to 3 January, the deadline is 4 January (Monday) in each case. Most municipalities close from 29 December to 3 January, with the last open day of the year often 28 December (Monday), but this is set by local ordinance, so check your municipality’s official notice.',
               'Night and holiday desks only hold the form. Many municipalities accept the birth registration at night or on holidays, but they do not review it on the spot; it is reviewed on the next open day and, if in order, accepted as of the submission date. The registration stamp in the Maternal and Child Health Handbook and the child allowance cannot be done then — both need a trip on an open day.',
               'Do not wait until day 15 for the child allowance. Whether the deadline moves when day 15 falls during a closure is not clear in the rules, so do not count on an extension. If day 15 falls in the closure period, apply on the last open day before it or the first open day after, and check in advance whether your municipality accepts filing by post or online. For example, for a baby born on 14–19 December 2026, day 15 falls between 29 December and 3 January, so 28 December is the day to aim for within the year; for a baby born on 20 December, day 15 is 4 January.',
               'For the 30-day status-of-residence deadline and the 5- and 14-day health-insurance deadlines, we could not confirm a uniform rule for deadlines falling in a closure period. Ask immigration, your employer, or your municipality in advance rather than waiting until the last day.',
@@ -275,7 +275,7 @@ export const ARTICLES: Article[] = [
               'The first postpartum week is no time to research systems from scratch. During pregnancy or the hospital stay, split the tasks — municipality, employer, and immigration if applicable — bundle the documents, and put all three cutoffs in both parents’ calendars.',
               'Offices, appointments, and required documents vary by municipality. Confirm the latest guidance from your municipality, insurer, and immigration office before you go.',
             ],
-            bullets: ['Calculate each cutoff separately', 'Keep the birth certificate and handbook together', 'Apply for child allowance at your registered address even during satogaeri', 'Foreign-national baby: birth registration first, immigration within 30 days'],
+            bullets: ['Calculate each cutoff separately', 'Keep the birth certificate and Maternal and Child Health Handbook together', 'Apply for child allowance at your registered address even during satogaeri', 'Foreign-national baby: birth registration first, immigration within 30 days'],
           },
           {
             heading: 'Husband\'s checklist',
@@ -284,13 +284,13 @@ export const ARTICLES: Article[] = [
             ],
             bullets: [
               'Calendar birth registration within 14 days including the birth day, child allowance within 15 days from the day after birth, and status of residence within 30 days for foreign-national babies',
-              'Bundle the birth certificate and handbook and go to the municipal office yourself',
+              'Bundle the birth certificate and Maternal and Child Health Handbook and go to the municipal office yourself',
               'File the health-insurance dependent form with the employer (within 5 days in principle for employee insurance)',
               'If a deadline falls on a closed day, confirm with the office early and finish ahead of time',
             ],
           },
         ],
-        sources: ['Ministry of Justice', 'Children and Families Agency', 'Immigration Services Agency', 'Japan Health Insurance Association (Kyokai Kenpo)', 'Local Autonomy Act'],
+        sources: ['Ministry of Justice', 'Children and Families Agency', 'Immigration Services Agency', 'Japan Health Insurance Association (Kyokai Kenpo)', 'Ministry of Justice family-register guidance'],
       },
     },
   },
@@ -303,7 +303,7 @@ export const ARTICLES: Article[] = [
       zh: {
         title: '日本怀孕申报全流程：母子健康手册中文版怎么申请、带什么、几周去｜丈夫负责的部分',
         description:
-          '怀孕申报的窗口预约和材料准备由丈夫负责。国内常说的建档，在日本是去市/区役所办怀孕申报（妊娠届出）：确认胎心后，怀孕6～10周左右去办，领母子健康手册和产检补助券（受診票）。母子健康手册中文版不是每个市/区都备有，申报前先向柜台确认本地有没有。',
+          '怀孕申报的窗口预约和材料准备由丈夫负责。国内常说的建档，在日本是去市/区役所办怀孕申报（妊娠届出）：确认胎心后尽快去办，领母子健康手册和产检补助券（受診票）。法律上的期限是尽快，没有全国统一的周数。母子健康手册中文版不是每个市/区都备有，申报前先向柜台确认本地有没有。',
         keywords: ['日本建档', '母子健康手册中文版怎么申请', '妊娠届出', '日本产检补助券', '母子健康手册'],
         sections: [
           {
@@ -321,13 +321,13 @@ export const ARTICLES: Article[] = [
             ],
           },
           {
-            heading: '第2步：怀孕6～10周左右去市/区役所办怀孕申报',
+            heading: '第2步：确认胎心后尽快去市/区役所办怀孕申报',
             paragraphs: [
-              '怀孕6～10周左右，带上妊娠届出书（如本地要求）、本人身份证件、能确认个人编号（マイナンバー）的材料，去住的地方的市/区役所办怀孕申报（妊娠届出）。柜台会发母子健康手册和产检补助券（约14次份）。',
+              '确认胎心后尽快带上妊娠届出书（如本地要求）、本人身份证件、能确认个人编号（マイナンバー）的材料，去住的地方的市/区役所办怀孕申报（妊娠届出）。柜台会发母子健康手册和产检补助券（约14次份）。',
               '注意补助券不是全免费：超出补助的部分要自付，能补多少各市/区不一样。能不能代办、要不要预约和面谈，也各市/区不一样，出发前先看你住的市/区的页面或打电话问清，免得白跑。',
             ],
             bullets: [
-              '时间：确认胎心后，怀孕6～10周左右',
+              '时间：确认胎心后尽快（没有全国统一的周数期限，窗口参考时间问你住的市/区）',
               '带什么：妊娠届出书（如需）、本人身份证件、个人编号材料',
               '领什么：母子健康手册、产检补助券（约14次份）',
               '先问清：预约、面谈、能不能代办（各市/区不一样）',
@@ -363,12 +363,12 @@ export const ARTICLES: Article[] = [
           {
             heading: '丈夫负责清单',
             paragraphs: [
-              '确认胎心后怀孕6～10周左右申报，丈夫负责下面4件事。',
+              '确认胎心后尽快申报，丈夫负责下面4件事。',
             ],
             bullets: [
               '打电话确认市/区窗口要不要预约、有没有外语版母子健康手册',
               '备齐怀孕申报书、身份证明、能确认个人编号的材料并陪同',
-              '领取母子健康手册和产检受诊票，数清剩余张数保管',
+              '领取母子健康手册和产检检查券（受診票），数清剩余张数保管',
               '确认孕妇支援给付（第1次5万日元）申请材料和期限',
             ],
           },
@@ -378,7 +378,7 @@ export const ARTICLES: Article[] = [
       ja: {
         title: '妊娠届出の流れ｜心拍確認後、外国語版母子健康手帳の申請まで｜夫がやること',
         description:
-          '妊娠届出の窓口予約と持ち物の準備は、夫が担当します。妊娠届出は心拍確認後、妊娠6〜10週頃に市区町村へ。母子健康手帳と妊婦健診受診票の受け取り、外国語版手帳の希望の伝え方、妊婦支援給付金までまとめました。',
+          '妊娠届出の窓口予約と持ち物の準備は、夫が担当します。妊娠届出は心拍確認後、できるだけ早く市区町村へ。法律上の期限は「速やかに」で、週数の全国一律の決まりはありません。母子健康手帳と妊婦健診受診票の受け取り、外国語版手帳の希望の伝え方、妊婦支援給付金までまとめました。',
         keywords: ['妊娠届出 いつ', '母子健康手帳 もらい方', '外国語版 母子健康手帳', '妊婦健診 受診票', '妊婦支援給付金'],
         sections: [
           {
@@ -396,12 +396,12 @@ export const ARTICLES: Article[] = [
             ],
           },
           {
-            heading: '妊娠6〜10週頃に市区町村で手続きする',
+            heading: '心拍確認後、できるだけ早く市区町村で手続きする',
             paragraphs: [
-              '妊娠6〜10週頃、妊娠届出書（自治体が求める場合）、本人確認書類、マイナンバーが分かるものを持って住所地の市区町村へ行きます。窓口で母子健康手帳と妊婦健診の受診票（約14回分）を受け取ります。',
+              '心拍確認後できるだけ早く、妊娠届出書（自治体が求める場合）、本人確認書類、マイナンバーが分かるものを持って住所地の市区町村へ行きます。窓口で母子健康手帳と妊婦健診の受診票（約14回分）を受け取ります。',
               '受診票は全額無料になるものではなく、補助を超えた分は自己負担です。補助額、代理申請の可否、予約や面談の有無は自治体により異なるため、事前に確認してください。',
             ],
-            bullets: ['時期：心拍確認後、妊娠6〜10週頃', '持ち物：妊娠届出書（求められる場合）、本人確認書類、マイナンバーの分かるもの', '受け取るもの：母子健康手帳、受診票（約14回分）'],
+            bullets: ['時期：心拍確認後、できるだけ早く（週数の全国一律の期限はなく、窓口の目安は自治体に確認）', '持ち物：妊娠届出書（求められる場合）、本人確認書類、マイナンバーの分かるもの', '受け取るもの：母子健康手帳、受診票（約14回分）'],
           },
           {
             heading: '外国語版手帳の申請と、すでに通常版がある場合',
@@ -427,7 +427,7 @@ export const ARTICLES: Article[] = [
           {
             heading: '夫の担当チェックリスト',
             paragraphs: [
-              '心拍確認後の妊娠6〜10週頃に届け出るため、夫が次の4つを担当します。',
+              '心拍確認後できるだけ早く届け出るため、夫が次の4つを担当します。',
             ],
             bullets: [
               '市区町村の窓口の予約要否と、外国語版母子健康手帳の有無を電話で確認する',
@@ -442,14 +442,14 @@ export const ARTICLES: Article[] = [
       en: {
         title: 'Pregnancy Notification in Japan and How to Get a Foreign-Language Maternal and Child Health Handbook — what the husband handles',
         description:
-          'The husband handles the notification appointment and documents. Register pregnancy at your municipal office around weeks 6-10, get handbook and vouchers, and check whether a foreign-language edition is stocked.',
+          'The husband handles the notification appointment and documents. After a heartbeat is confirmed, register promptly at your municipal office (the law says promptly; there is no nationwide week deadline), get the Maternal and Child Health Handbook and vouchers, and check whether a foreign-language edition is stocked.',
         keywords: ['pregnancy notification Japan', 'Maternal and Child Health Handbook Japan', 'foreign language handbook Japan', 'prenatal checkup vouchers Japan'],
         sections: [
           {
             heading: 'Registration happens at the municipal office, not at the hospital',
             paragraphs: [
-              'Pregnancy notification (ninshin todokede) means notifying your municipality of residence and receiving the Maternal and Child Health Handbook plus prenatal checkup vouchers. The clinic confirms the pregnancy and provides checkups; the municipality issues the handbook, vouchers, and information about support. Keeping those two roles separate avoids most confusion.',
-              'Some municipalities stock foreign-language editions of the handbook, so there is no need to arrange your own translation, but available languages vary and your language may not be in stock. Ask the municipal office whether your language edition is available before you register.',
+              'Pregnancy notification (ninshin todokede) means notifying your municipality of residence and receiving the Maternal and Child Health Handbook plus prenatal checkup vouchers. The clinic confirms the pregnancy and provides checkups; the municipality issues the Maternal and Child Health Handbook, vouchers, and information about support. Keeping those two roles separate avoids most confusion.',
+              'Some municipalities stock foreign-language editions of the Maternal and Child Health Handbook, so there is no need to arrange your own translation, but available languages vary and your language may not be in stock. Ask the municipal office whether your language edition is available before you register.',
             ],
           },
           {
@@ -460,18 +460,18 @@ export const ARTICLES: Article[] = [
             ],
           },
           {
-            heading: 'Step 2: register at your municipality around weeks 6–10',
+            heading: 'Step 2: register at your municipality promptly after a heartbeat is confirmed',
             paragraphs: [
-              'Around weeks 6–10, take the notification form if your municipality requires one, ID, and something showing your My Number to your municipality. You receive the handbook and prenatal checkup vouchers covering about 14 visits.',
+              'Promptly after a heartbeat is confirmed, take the notification form if your municipality requires one, ID, and something showing your My Number to your municipality. You receive the Maternal and Child Health Handbook and prenatal checkup vouchers covering about 14 visits.',
               'The vouchers do not make checkups fully free: amounts above the subsidy are self-paid, and subsidy levels vary by municipality. Whether a proxy may apply, and whether an appointment or interview is required, also varies, so check before you go.',
             ],
-            bullets: ['Timing: after heartbeat confirmation, around weeks 6–10', 'Bring: notification form if required, ID, My Number document', 'Receive: handbook and vouchers for about 14 checkups'],
+            bullets: ['Timing: promptly after a heartbeat is confirmed; ask your municipality for its usual timing', 'Bring: notification form if required, ID, My Number document', 'Receive: Maternal and Child Health Handbook and vouchers for about 14 checkups'],
           },
           {
             heading: 'Asking for a foreign-language edition, even after the standard one',
             paragraphs: [
               'Ask for the foreign-language edition when you register. If you already received the standard edition, some municipalities can issue a foreign-language edition additionally, so consult the maternal-health desk.',
-              'Confirm with both your clinic and municipality which handbook the checkup records go in, and bring both to visits to be safe. Vouchers are issued separately, so a foreign-language handbook does not change how vouchers work. If you lose the handbook, ask the issuing municipality about reissue; handling varies.',
+              'Confirm with both your clinic and municipality which Maternal and Child Health Handbook the checkup records go in, and bring both to visits to be safe. Vouchers are issued separately, so a foreign-language Maternal and Child Health Handbook does not change how vouchers work. If you lose the Maternal and Child Health Handbook, ask the issuing municipality about reissue; handling varies.',
             ],
           },
           {
@@ -491,12 +491,12 @@ export const ARTICLES: Article[] = [
           {
             heading: 'Husband\'s checklist',
             paragraphs: [
-              'Notification happens around weeks 6-10 after the heartbeat is confirmed; the husband handles these four things.',
+              'Notification happens promptly after a heartbeat is confirmed; the husband handles these four things.',
             ],
             bullets: [
-              'Call to check whether the municipal office needs a booking and whether a foreign-language handbook is available',
+              'Call to check whether the municipal office needs a booking and whether a foreign-language Maternal and Child Health Handbook is available',
               'Gather the notification form, ID, and My Number document and go with her',
-              'Receive the handbook and checkup vouchers, count the remaining vouchers, and store them',
+              'Receive the Maternal and Child Health Handbook and checkup vouchers, count the remaining vouchers, and store them',
               'Confirm documents and deadlines for the pregnancy support benefit (first payment ¥50,000)',
             ],
           },
@@ -547,11 +547,11 @@ export const ARTICLES: Article[] = [
           {
             heading: '回国分娩也能领：海外48.8万，先付清再申请',
             paragraphs: [
-              '生的时候还保留日本公共医疗保险资格（含被扶养者；退职后6个月内生另有资格丧失后给付，要满足在职满1年等条件）的话，在海外生也能向你加入的健康保险申请。海外的医院不在产科医疗补偿制度范围内，金额是48.8万日元；不能用直接支付，要先全额付清再申请。',
+              '生的时候还保留日本公共医疗保险资格（含当时仍是被扶养者）的话，在海外生也能向你加入的健康保险申请。资格丧失后的给付只针对本人曾是被保险人的分娩，曾经是被扶养者的家属分娩不在范围内。退职后6个月等条件问你加入的保险。海外的医院不在产科医疗补偿制度范围内，金额是48.8万日元；不能用直接支付，要先全额付清再申请。',
               '期限是生完第二天起2年内，材料包括海外医院的证明、能确认出境的文件、外语文件的日文翻译（要有译者签名等）。打算回国分娩的，出发前先向你加入的健康保险问清材料清单。',
             ],
             bullets: [
-              '前提：生的时候还保留日本医保资格（含被扶养者；退职后6个月内另有给付）',
+              '前提：生的时候还保留日本医保资格（含当时仍是被扶养者）。资格丧失后的给付不覆盖曾经的被扶养者',
               '金额48.8万日元；没有直接支付，先全额付清再申请',
               '期限：生完第二天起2年内；材料要有日文翻译',
             ],
@@ -560,7 +560,7 @@ export const ARTICLES: Article[] = [
             heading: '另外两笔：孕妇支援补助和无痛分娩另外加的钱',
             paragraphs: [
               '孕妇支援补助（妊婦支援給付金）是另一笔钱：第一次5万日元、第二次按胎儿数每个5万日元（预产期前8周起可申报），单胎一共10万日元，和50万分开算。做总预算时把这10万算进来，但只算一次，别和分娩差额重复抵扣。',
-              '无痛分娩的硬膜外麻醉费一般是自费、另外加的，大概10～15万日元，只是行情参考、没有官方出处。东京都另有最高10万日元补助，但条件较严：要在东京都公布的对象医疗机构分娩、在都内市/区做怀孕申报（妊娠届出）并一直保持都内住民登记到申请日、2025年10月1日以后分娩，且申请期限是生完第二天起1年内，算预算前先确认自己是否符合。做不做、什么时段做、收多少钱，看医院差别很大，预约前问清，把这笔另外加的钱写进预算。',
+              '无痛分娩的硬膜外麻醉费一般是自费、另外加的，金额看医院差别很大，预约前问清。东京都另有最高10万日元补助，但条件较严：要在东京都公布的对象医疗机构分娩、在都内市/区做怀孕申报（妊娠届出）并一直保持都内住民登记到申请日、2025年10月1日以后分娩，且申请期限是生完第二天起1年内，算预算前先确认自己是否符合。做不做、什么时段做、收多少钱，看医院差别很大，预约前问清，把这笔另外加的钱写进预算。',
             ],
           },
           {
@@ -573,11 +573,11 @@ export const ARTICLES: Article[] = [
           {
             heading: '丈夫负责清单',
             paragraphs: [
-              '50万生育补助够不够，丈夫确认下面4件事记进家计表。',
+              '50万生育补助够不够，丈夫确认下面4件事记进家庭收支表。',
             ],
             bullets: [
               '向产院问分娩费用概算、单间费、预约金、支付方法做成表',
-              '确认直接支付还是受取代理，把差额预估从储蓄里留出',
+              '确认直接支付制度还是代领制度（受取代理），把差额预估从储蓄里留出',
               '希望无痛分娩时打电话确认追加费用和对应时间',
               '保管收据明细，为医疗费扣除申报做准备',
             ],
@@ -617,7 +617,7 @@ export const ARTICLES: Article[] = [
           {
             heading: '海外出産でも申請可能：48.8万円、支払い後の申請',
             paragraphs: [
-              '出産時点で日本の公的医療保険の資格があれば（被扶養者も含みます。退職後6か月以内の出産には、被保険者期間1年以上などの条件で資格喪失後の給付もあります）、海外出産でも加入する保険者へ申請できます。海外施設は産科医療補償制度の対象外のため金額は48.8万円で、直接支払制度は使えず、全額支払い後の申請になります。',
+              '出産時点で日本の公的医療保険の資格があれば（出産時点で被扶養者である場合を含みます）、海外出産でも加入する保険者へ申請できます。資格喪失後の給付は、被保険者であった人の出産が対象で、被扶養者であった家族の出産は対象外です。退職後6か月以内などの条件は保険者に確認してください。海外施設は産科医療補償制度の対象外のため金額は48.8万円で、直接支払制度は使えず、全額支払い後の申請になります。',
               '期限は出産日の翌日から2年以内で、海外医療機関の証明書、渡航が確認できる書類、外国語書類の日本語訳（翻訳者の署名等）が必要です。海外出産を予定する場合は、出発前に保険者へ必要書類を確認しておきましょう。',
             ],
           },
@@ -625,7 +625,7 @@ export const ARTICLES: Article[] = [
             heading: '別の2つ：妊婦支援給付金と無痛分娩の加算',
             paragraphs: [
               '妊婦支援給付金は1回目5万円、2回目は胎児1人につき5万円（出産予定日の8週間前から届出可能）で、単胎では合計10万円です。一時金50万円とは別の給付として、総予算に入れてください。',
-              '無痛分娩の麻酔費用は原則自己負担の加算で、約10〜15万円が相場の目安です（公式の出典はありません）。東京都には最大10万円の助成がありますが、都が公表する対象医療機関での出産、都内自治体での妊娠届出と申請日まで継続した都内住民登録、2025年10月1日以降の出産が条件で、申請期限は出産日の翌日から1年以内です。その他の自治体の助成がある場合もあります。対応の有無、時間帯、料金は施設により大きく異なるため、予約前に確認して予算に加えてください。',
+              '無痛分娩の麻酔費用は原則自己負担の加算で、金額は施設により大きく異なります。予約前に施設へ確認してください。東京都には最大10万円の助成がありますが、都が公表する対象医療機関での出産、都内自治体での妊娠届出と申請日まで継続した都内住民登録、2025年10月1日以降の出産が条件で、申請期限は出産日の翌日から1年以内です。その他の自治体の助成がある場合もあります。対応の有無、時間帯、料金は施設により大きく異なるため、予約前に確認して予算に加えてください。',
             ],
           },
           {
@@ -682,7 +682,7 @@ export const ARTICLES: Article[] = [
           {
             heading: 'Giving birth overseas: ¥488,000, claimed after paying in full',
             paragraphs: [
-              'If you hold Japanese public health insurance eligibility at the time of birth (including as a dependent; a separate post-eligibility benefit can apply to a birth within six months of leaving a job, subject to conditions such as at least one year insured), you can claim from your insurer even for an overseas birth. Overseas facilities are outside the obstetric compensation scheme, so the amount is ¥488,000, and direct payment is unavailable — you pay in full and claim afterward.',
+              'If you hold Japanese public health insurance eligibility at the time of birth (including as a dependent at that time), you can claim from your insurer even for an overseas birth. The post-loss benefit covers a birth by the former insured person, not a birth by a former dependent. Confirm any post-resignation conditions with your insurer. Overseas facilities are outside the obstetric compensation scheme, so the amount is ¥488,000, and direct payment is unavailable — you pay in full and claim afterward.',
               'The deadline is two years from the day after birth. Documents include the overseas facility’s certificate, proof of travel, and Japanese translations of foreign-language documents with translator signature. If you plan to give birth in your home country, confirm the document list with your insurer before departure.',
             ],
           },
@@ -690,7 +690,7 @@ export const ARTICLES: Article[] = [
             heading: 'Two more amounts: support grants and epidural anesthesia',
             paragraphs: [
               'The pregnancy support grant is separate money: ¥50,000 first and then ¥50,000 per fetus (reportable from eight weeks before the due date), ¥100,000 total for a single baby. Include it in your overall budget without double-counting it against the delivery difference.',
-              'Epidural anesthesia for labor is in principle a self-paid add-on, around ¥100,000–150,000 as a market guide with no official source. Tokyo offers a subsidy of up to ¥100,000, but conditions are strict: delivery at a Tokyo-designated facility, pregnancy notification with a Tokyo municipality and continuous Tokyo residence registration through the application date, birth on or after 1 October 2025, and application within one year from the day after birth, so check eligibility before budgeting. Availability, hours, and fees vary greatly by facility, so confirm before booking and add it to your budget.',
+              'Epidural anesthesia for labor is in principle a self-paid add-on; fees vary greatly by facility, so confirm before booking. Tokyo offers a subsidy of up to ¥100,000, but conditions are strict: delivery at a Tokyo-designated facility, pregnancy notification with a Tokyo municipality and continuous Tokyo residence registration through the application date, birth on or after 1 October 2025, and application within one year from the day after birth, so check eligibility before budgeting. Availability, hours, and fees vary greatly by facility, so confirm before booking and add it to your budget.',
             ],
           },
           {
@@ -1102,7 +1102,7 @@ export const ARTICLES: Article[] = [
               'The labor bag holds documents and small comforts for arrival: drinks, a sweat towel, and similar items. Keep documents together in one folder so nothing needs hunting for during contractions.',
             ],
             bullets: [
-              'Documents: health handbook, My Number insurance card or eligibility certificate, patient card, admission forms',
+              'Documents: Maternal and Child Health Handbook, My Number insurance card or eligibility certificate, patient card, admission forms',
               'Straw cap, drinks or jelly drinks',
               'Sweat towel, hair tie, lip balm',
               'One pair of postpartum underwear plus a night pad',
@@ -1152,7 +1152,7 @@ export const ARTICLES: Article[] = [
             ],
             bullets: [
               'Pack labor, stay, and going-home bags against the hospital’s list',
-              'Put the handbook, insurance documents, patient card, admission forms, and payment method in the labor bag’s outer pocket',
+              'Put the Maternal and Child Health Handbook, insurance documents, patient card, admission forms, and payment method in the labor bag’s outer pocket',
               'Photograph the contents for your wife and swap missing or unneeded items',
               'Keep finished bags by the door and pack your own clothes, snacks, cash, and charger separately',
             ],
@@ -1184,11 +1184,11 @@ export const ARTICLES: Article[] = [
           {
             heading: '怀孕时：申报时说想要中文版手册',
             paragraphs: [
-              '准备生产的医院（産院）确认胎心后，怀孕6～10周左右去住的地方的市/区役所办怀孕申报（妊娠届出），带妊娠届出书（如本地要求）、本人身份证件和个人编号材料。有些市/区备有母子健康手册中文版，先确认本地有没有，再向柜台说想要；已领普通版的，有些市/区能再补发一本，记录写哪本，医院和市/区都问一下，去产检两本都带。',
+              '准备生产的医院（産院）确认胎心后，尽快去住的地方的市/区役所办怀孕申报（妊娠届出），带妊娠届出书（如本地要求）、本人身份证件和个人编号材料。有些市/区备有母子健康手册中文版，先确认本地有没有，再向柜台说想要；已领普通版的，有些市/区能再补发一本，记录写哪本，医院和市/区都问一下，去产检两本都带。',
               '产检补助券另外发，约14次份，超出补助的部分自付，能补多少各市/区不一样。能不能代办、预约和面谈也各市/区不一样，出发前问清。',
             ],
             bullets: [
-              '怀孕申报：确认胎心后6～10周左右，去市/区役所办',
+              '怀孕申报：确认胎心后尽快去市/区役所办',
               '中文版手册：先确认本地有没有，再说想要',
               '补助券约14次份，超出补助的部分自付',
             ],
@@ -1197,14 +1197,14 @@ export const ARTICLES: Article[] = [
             heading: '孕妇支援补助5万加5万：第二次预产期前8周起',
             paragraphs: [
               '孕妇支援给付（妊婦のための支援給付）第一次5万日元在确认胎心后申请认定，期限是胎心确认日起2年内；第二次按胎儿数每个5万日元，预产期前8周起可申报胎儿数，期限是预产期前8周之日起2年内（提前分娩等情形起算不同，向市/区役所确认），单胎一共10万日元。向住民票所在的市/区役所申请，申报面谈时常会一起说明。',
-              '生育育儿一次性补助一般50万日元，是另一笔；如果打算回国分娩、且生的时候还保留日本医保资格（含被扶养者；退职后6个月内生另有资格丧失后给付），海外生是48.8万日元、先全额付清再申请、期限是生完第二天起2年内、材料要有日文翻译，出发前向你加入的健康保险问清。',
+              '生育育儿一次性补助一般50万日元，是另一笔；如果打算回国分娩、且生的时候还保留日本医保资格（含当时仍是被扶养者），海外生是48.8万日元、先全额付清再申请、期限是生完第二天起2年内、材料要有日文翻译。资格丧失后的给付只针对本人曾是被保险人的分娩，曾经是被扶养者的家属不在范围内。出发前向你加入的健康保险问清。',
             ],
           },
           {
             heading: '生完14天和15天：出生申报与儿童津贴',
             paragraphs: [
               '出生申报含出生日一共14天内办：父母一方是日本籍时，交到本籍地、申报人住的地方、出生地任意一处的市/区役所柜台；父母都是外国籍时，交住所地或出生地的市/区役所。带医院的出生证明书和母子健康手册，名字读音一起报，没有正当理由而交晚了，可能会被处以5万日元以下的过料（非刑事处罚）。逾期后申报仍会被受理。',
-              '儿童津贴出生第二天起15天内申请最稳妥，尤其是月末出生时，超过15天可能少领一个月，晚交的月份一般不补发；金额是第1、2个孩子3岁前每月15,000日元，3岁到高中生年龄每月10,000日元，第3个起每月30,000日元。2024年10月起不再看收入，第几个孩子都算；第几个孩子，按有监护和负担生活费关系、到满22岁那个年度末为止的孩子数来算。公务员向工作单位申请，其他人向住民票所在的市/区役所申请。宝宝健康保险也别漏：协会健保、健康保险组合的被扶养者申报一般出生后5天内，国民健康保险一般14天内申报。',
+              '儿童津贴出生第二天起15天内申请最稳妥，尤其是月末出生时，超过15天可能少领一个月，晚交的月份一般不补发；金额是第1、2个孩子3岁前每月15,000日元，3岁到高中生年龄每月10,000日元，第3个起每月30,000日元。2024年10月起不再看收入，第几个孩子都算；第几个孩子，按有监护和负担生活费关系、到满22岁那个年度末为止的孩子数来算。公务员向工作单位申请，其他人向住民票所在的市/区役所申请。宝宝健康保险也别漏：协会健保的被扶养者申报一般出生后5天内，健康保险组合的期限问工作单位，国民健康保险一般14天内申报。',
             ],
           },
           {
@@ -1257,7 +1257,7 @@ export const ARTICLES: Article[] = [
           {
             heading: '妊娠中：妊娠届出のときに外国語版手帳を希望する',
             paragraphs: [
-              '産院で心拍を確認したら、妊娠6〜10週頃に住所地の市区町村へ妊娠届出をします。妊娠届出書（自治体が求める場合）、本人確認書類、マイナンバーの分かるものを持参してください。外国語版母子健康手帳は備えている自治体と言語が限られるため、まず窓口で希望する言語版があるか確認し、あれば希望を伝えます。すでに通常版がある場合も、自治体によっては追加交付できるため相談してください。記録をどちらの手帳に書くかは産院と自治体の両方で確認し、受診時は両方を持参すると確実です。',
+              '産院で心拍を確認したら、できるだけ早く住所地の市区町村へ妊娠届出をします。法律上の期限は「速やかに」で、週数の全国一律の決まりはありません。妊娠届出書（自治体が求める場合）、本人確認書類、マイナンバーの分かるものを持参してください。外国語版母子健康手帳は備えている自治体と言語が限られるため、まず窓口で希望する言語版があるか確認し、あれば希望を伝えます。すでに通常版がある場合も、自治体によっては追加交付できるため相談してください。記録をどちらの手帳に書くかは産院と自治体の両方で確認し、受診時は両方を持参すると確実です。',
               '受診票は別に交付され、約14回分です。補助を超えた分は自己負担で、補助額は自治体により異なります。代理申請、予約、面談の扱いも自治体次第です。',
             ],
           },
@@ -1265,14 +1265,14 @@ export const ARTICLES: Article[] = [
             heading: '妊婦支援給付金と出産育児一時金は別の給付',
             paragraphs: [
               '妊婦のための支援給付は1回目が胎児心拍の確認後の認定で5万円（期限は心拍確認日から2年以内）、2回目が胎児1人につき5万円で、出産予定日の8週間前から胎児の数を届け出られます（期限は出産予定日の8週間前の日から2年以内。予定日より前の出産等では起算が異なるため自治体へ確認）。単胎では合計10万円で、住民票のある市区町村へ申請します。',
-              '出産育児一時金は原則50万円で、別の給付です。海外出産でも、出産時点で日本の公的医療保険の資格があれば（被扶養者も含みます。退職後6か月以内の出産には資格喪失後の給付もあります）申請でき、金額は48.8万円、直接支払は使えず支払い後の申請、期限は出産日の翌日から2年以内で、外国語書類の日本語訳などが必要です。出発前に保険者へ確認してください。',
+              '出産育児一時金は原則50万円で、別の給付です。海外出産でも、出産時点で日本の公的医療保険の資格があれば（出産時点で被扶養者である場合を含みます）申請できます。資格喪失後の給付は被保険者であった人の出産が対象で、被扶養者であった家族の出産は対象外です。金額は48.8万円、直接支払は使えず支払い後の申請、期限は出産日の翌日から2年以内で、外国語書類の日本語訳などが必要です。出発前に保険者へ確認してください。',
             ],
           },
           {
             heading: '出産後14日と15日：出生届と児童手当',
             paragraphs: [
               '出生届は出生日を含めて14日以内に提出します。両親のいずれかが日本国籍の場合は本籍地・届出人の所在地・出生地のいずれかの市区町村へ、両親とも外国籍の場合は住所地または出生地の市区町村へ提出してください。出生証明書と母子健康手帳を持参し、名前のフリガナも届け出ます。正当な理由なく遅れると、5万円以下の過料の対象になる場合があります。期限を過ぎても届出は受理されます。',
-              '児童手当は出生翌日から15日以内に申請します。特に月末の出生では、15日を過ぎると1か月分少なくなり原則として後から請求できません。金額は第1子・第2子が3歳未満で月15,000円、3歳から高校生年代で月10,000円、第3子以降は月30,000円です。2024年10月から所得制限はなく、何人目の子でも対象です。何人目かは、監護相当・生計費の負担関係がある22歳年度末までの子の数で数えます。公務員は勤務先、それ以外は住民票のある市区町村へ申請します。赤ちゃんの健康保険も忘れずに、協会けんぽ・健康保険組合の被扶養者届は出生から5日以内が原則、国民健康保険は原則14日以内の届出です。',
+              '児童手当は出生翌日から15日以内に申請します。特に月末の出生では、15日を過ぎると1か月分少なくなり原則として後から請求できません。金額は第1子・第2子が3歳未満で月15,000円、3歳から高校生年代で月10,000円、第3子以降は月30,000円です。2024年10月から所得制限はなく、何人目の子でも対象です。何人目かは、監護相当・生計費の負担関係がある22歳年度末までの子の数で数えます。公務員は勤務先、それ以外は住民票のある市区町村へ申請します。赤ちゃんの健康保険も忘れずに、協会けんぽの被扶養者届は出生から5日以内が原則。健康保険組合は勤務先に確認、国民健康保険は原則14日以内の届出です。',
             ],
           },
           {
@@ -1315,13 +1315,13 @@ export const ARTICLES: Article[] = [
             heading: 'The whole path: notification during pregnancy, deadlines after birth',
             paragraphs: [
               'Procedures split into two phases. During pregnancy, file a pregnancy notification with your municipality, receive the Maternal and Child Health Handbook and checkup vouchers, and confirm the pregnancy support payments. After birth, work through birth registration within 14 days including the birth day and child allowance within 15 days from the day after birth. If a foreign-national baby will stay more than 60 days, apply for status of residence within 30 days of birth.',
-              'Three items need extra confirmation compared with Japanese-national families: the foreign-language handbook, the baby’s status of residence, and the baby’s nationality and passport. Amounts, deadlines, and documents vary by municipality, immigration, and embassy or consulate, so confirm each item during pregnancy and the postpartum steps will already be decided.',
+              'Three items need extra confirmation compared with Japanese-national families: the foreign-language Maternal and Child Health Handbook, the baby’s status of residence, and the baby’s nationality and passport. Amounts, deadlines, and documents vary by municipality, immigration, and embassy or consulate, so confirm each item during pregnancy and the postpartum steps will already be decided.',
             ],
           },
           {
-            heading: 'During pregnancy: ask for a foreign-language handbook at registration',
+            heading: 'During pregnancy: ask for a foreign-language Maternal and Child Health Handbook at registration',
             paragraphs: [
-              'After a heartbeat is confirmed, register around weeks 6–10 with the notification form if your municipality requires one, ID, and a My Number document. Only some municipalities stock foreign-language handbook editions, so first ask whether your language edition is available, then state your wish at registration. If you already hold the standard edition, some municipalities can issue one additionally. Confirm with both clinic and municipality which handbook records go in, and bring both to visits.',
+              'After a heartbeat is confirmed, register promptly with the notification form if your municipality requires one, ID, and a My Number document. Only some municipalities stock foreign-language Maternal and Child Health Handbook editions, so first ask whether your language edition is available, then state your wish at registration. If you already hold the standard edition, some municipalities can issue one additionally. Confirm with both clinic and municipality which Maternal and Child Health Handbook records go in, and bring both to visits.',
               'Vouchers are issued separately for about 14 checkups; amounts above the subsidy are self-paid and subsidy levels vary by municipality, as do proxy applications, appointments, and interviews.',
             ],
           },
@@ -1329,14 +1329,14 @@ export const ARTICLES: Article[] = [
             heading: 'Support grants and the childbirth and childcare lump-sum allowance are separate money',
             paragraphs: [
               'The pregnancy support payment pays ¥50,000 first, after certification once a heartbeat is confirmed, with a deadline of two years from that day; then ¥50,000 per fetus, with the fetal count reported from eight weeks before the due date and a deadline of two years from that date (the starting point differs for an early birth, so confirm with your municipality). That is ¥100,000 total for a single baby, applied for at your registered-address municipality.',
-              'The childbirth and childcare lump-sum allowance of ¥500,000 in principle is separate. Even for an overseas birth, you can claim if you hold Japanese public health insurance eligibility at birth (including as a dependent; a post-eligibility benefit can also apply within six months of leaving a job): the amount is ¥488,000, direct payment is unavailable, the deadline is two years from the day after birth, and Japanese translations of foreign-language documents are required. Confirm with your insurer before departure.',
+              'The childbirth and childcare lump-sum allowance of ¥500,000 in principle is separate. Even for an overseas birth, you can claim if you hold Japanese public health insurance eligibility at birth (including as a dependent at that time): the amount is ¥488,000, direct payment is unavailable, the deadline is two years from the day after birth, and Japanese translations of foreign-language documents are required. The post-loss benefit covers a birth by the former insured person, not a former dependent. Confirm with your insurer before departure.',
             ],
           },
           {
             heading: 'After birth, 14 and 15 days: registration and child allowance',
             paragraphs: [
-              'File birth registration within 14 days including the birth day: at the municipality of domicile, filer’s location, or birthplace if one parent is a Japanese national, or at the municipality of your address or of the birthplace if both parents are foreign nationals. Bring the hospital birth certificate and handbook, registering the name reading as well. Filing late without a valid reason can lead to a non-criminal penalty of up to ¥50,000. A late filing is still accepted.',
-              'Apply for child allowance within 15 days from the day after birth; for a birth near month-end, filing later can mean one month less with no back-payment in principle. Amounts are ¥15,000 monthly for the first and second child under 3, ¥10,000 from age 3 through high-school age, and ¥30,000 for the third child onward. Since October 2024 there is no income limit, for any child. The count includes children through the fiscal year they turn 22 whom you care for or support. Public servants apply through their employer; others apply to the municipality of their registered address. Do not miss baby health insurance either: dependent filing within 5 days in principle for Kyokai Kenpo and health-insurance societies, enrollment within 14 days in principle for National Health Insurance.',
+              'File birth registration within 14 days including the birth day: at the municipality of domicile, filer’s location, or birthplace if one parent is a Japanese national, or at the municipality of your address or of the birthplace if both parents are foreign nationals. Bring the hospital birth certificate and Maternal and Child Health Handbook, registering the name reading as well. Filing late without a valid reason can lead to a non-criminal penalty of up to ¥50,000. A late filing is still accepted.',
+              'Apply for child allowance within 15 days from the day after birth; for a birth near month-end, filing later can mean one month less with no back-payment in principle. Amounts are ¥15,000 monthly for the first and second child under 3, ¥10,000 from age 3 through high-school age, and ¥30,000 for the third child onward. Since October 2024 there is no income limit, for any child. The count includes children through the fiscal year they turn 22 whom you care for or support. Public servants apply through their employer; others apply to the municipality of their registered address. Do not miss baby health insurance either: Kyokai Kenpo dependent filing within 5 days in principle, confirm a health-insurance society deadline with the employer, and enrollment within 14 days in principle for National Health Insurance.',
             ],
           },
           {
@@ -1360,7 +1360,7 @@ export const ARTICLES: Article[] = [
               'To miss no deadline, the husband handles these four things.',
             ],
             bullets: [
-              'Check for and receive a foreign-language handbook at the notification office',
+              'Check for and receive a foreign-language Maternal and Child Health Handbook at the notification office',
               'Calendar birth registration (14 days including birth day) and child allowance (15 days from the day after birth)',
               'Prepare status-of-residence application documents within 30 days of birth for foreign-national babies',
               'Confirm nationality and passport procedures with the embassy or consulate and list required documents',
@@ -1386,7 +1386,7 @@ export const ARTICLES: Article[] = [
           {
             heading: '開始の目安は月齢だけでなく、食べる準備',
             paragraphs: [
-              '離乳食は生後5〜6か月頃、首がすわり支えると座れる、食べ物に興味を示す、スプーンを口に入れても押し出さない頃が開始の目安です。最初はなめらかな10倍がゆを小さじ1から、機嫌のよい午前中に1日1回で始めます。',
+              '離乳食は生後5〜6か月頃、首がすわり支えると座れる、食べ物に興味を示す、スプーンを口に入れても押し出さない頃が開始の目安です。最初はなめらかなつぶしがゆを小さじ1から、機嫌のよい午前中に1日1回で始めます。',
               '新しい食材は1日1種類を少量ずつ試します。体調の悪い日は無理に進めず、食べた量と様子を記録しておくと、後の相談で伝えやすくなります。',
             ],
             bullets: ['5〜6か月頃の開始サインを確認する', '最初はなめらかなペーストを少量から', '新しい食材は1日1種類を少量ずつ'],
@@ -1422,7 +1422,7 @@ export const ARTICLES: Article[] = [
           {
             heading: '健診で進み具合を確認する',
             paragraphs: [
-              '6〜7か月健診では、お座りの安定や離乳食の進み具合を確認し、量・固さ・進め方や授乳・ミルクとのバランスを相談できます。受診票の有無や費用は自治体により異なります。案内を確認して予約しましょう。',
+              '乳児健診（名称と時期は自治体により異なる）では、お座りの安定や離乳食の進み具合を確認し、量・固さ・進め方や授乳・ミルクとのバランスを相談できます。受診票の有無や費用は自治体により異なります。案内を確認して予約しましょう。',
               '体重の増え方は健診で確認します。できないことだけでなく、普段できる様子や食べた食材と反応の記録を伝えると、判断しやすくなります。',
             ],
           },
@@ -1450,7 +1450,7 @@ export const ARTICLES: Article[] = [
           {
             heading: '什么时候开始，不只看月龄，也看宝宝准备好没有',
             paragraphs: [
-              '辅食从出生后5～6个月左右开始：脖子稳、扶着能坐、对食物感兴趣、勺子放进嘴里不往外推，是开始的信号。先从顺滑的10倍粥（米和水约1∶10）小勺1勺开始，选宝宝心情好的上午，每天1次。',
+              '辅食从出生后5～6个月左右开始：脖子稳、扶着能坐、对食物感兴趣、勺子放进嘴里不往外推，是开始的信号。先从顺滑的糊状粥小勺1勺开始，选宝宝心情好的上午，每天1次。',
               '新食材每天试1种、少量。身体不舒服的日子不要硬推进，把吃了多少、反应怎么样记下来，之后咨询时好说明。',
             ],
             bullets: ['确认5～6个月左右的开始信号', '先从顺滑糊状、少量开始', '新食材每天1种、少量试'],
@@ -1459,7 +1459,7 @@ export const ARTICLES: Article[] = [
             heading: '不要因为怕过敏推迟开始，鸡蛋怎么加',
             paragraphs: [
               '因为担心食物过敏就推迟辅食开始，没有能预防过敏的科学依据。鸡蛋等宝宝习惯了粥、蔬菜、豆腐之后，先从煮熟的蛋黄极少量开始，习惯了再过渡到全蛋。',
-              '有湿疹或特应性皮炎时，开始前先咨询儿科，定好怎么推进。新食材选身体好的平日上午少量试，吃完观察约2小时并记录。出现荨麻疹、呕吐、呼吸费劲要去看医生，症状重时不要犹豫，打119。',
+              '有湿疹或特应性皮炎时，开始前先咨询儿科，定好怎么推进。新食材选身体好的平日上午少量试，吃完观察约2小时并记录。出现荨麻疹、呕吐、呼吸费劲要去看医生，症状重时马上打119。',
             ],
           },
           {
@@ -1486,7 +1486,7 @@ export const ARTICLES: Article[] = [
           {
             heading: '在宝宝体检时确认推进情况',
             paragraphs: [
-              '6～7个月体检会确认坐得稳不稳、辅食推进到哪一步，也能咨询量、软硬、推进方法，还有和母乳、奶粉的平衡。有没有体检券、费用多少，各市/区不一样，看通知预约。',
+              '婴儿体检（名称和时期各市/区不一样）会确认坐得稳不稳、辅食推进到哪一步，也能咨询量、软硬、推进方法，还有和母乳、奶粉的平衡。有没有体检券、费用多少，各市/区不一样，看通知预约。',
               '体重长得怎么样在体检时确认。除了做不到的事，也把平时能做到的样子、吃过的食材和反应记录告诉医生，更容易判断。',
             ],
           },
@@ -1514,7 +1514,7 @@ export const ARTICLES: Article[] = [
           {
             heading: 'Readiness signs matter as much as age',
             paragraphs: [
-              'Complementary foods (solids) start around 5-6 months: head steady, sits with support, shows interest in food, and does not push the spoon out. Start with a teaspoon of smooth rice porridge made with about ten parts water to one part rice, once a day in the morning when the baby is in a good mood.',
+              'Complementary foods (solids) start around 5-6 months: head steady, sits with support, shows interest in food, and does not push the spoon out. Start with a teaspoon of smooth mashed rice porridge, once a day in the morning when the baby is in a good mood.',
               'Try new foods one kind per day in small amounts. On unwell days, do not push ahead; recording amounts eaten and reactions makes later consultation easier.',
             ],
             bullets: ['Check readiness signs around 5-6 months', 'Start with a small amount of smooth puree', 'New foods: one kind a day, small amounts'],
@@ -1550,7 +1550,7 @@ export const ARTICLES: Article[] = [
           {
             heading: 'Check progress at health checkups',
             paragraphs: [
-              'The 6–7 month checkup reviews sitting stability and weaning progress, and you can ask about amounts, texture, pacing, and the balance with breast milk or formula. Vouchers and fees vary by municipality, so check the notice and book.',
+              'The infant checkup (the name and timing vary by municipality) reviews sitting stability and weaning progress, and you can ask about amounts, texture, pacing, and the balance with breast milk or formula. Vouchers and fees vary by municipality, so check the notice and book.',
               'Weight gain is checked there too. Sharing what the baby usually can do, plus records of foods tried and reactions, makes assessment easier than reporting only what is not yet possible.',
             ],
           },
@@ -1586,7 +1586,7 @@ export const ARTICLES: Article[] = [
           {
             heading: '期限のある接種から予約する',
             paragraphs: [
-              '生後2か月から五種混合、肺炎球菌、B型肝炎、ロタウイルスなどの定期接種が始まります。ロタウイルスワクチンの初回は生後14週6日までで、過ぎると接種できません。期限のあるものから優先して予約します。',
+              '生後2か月から五種混合、肺炎球菌、B型肝炎、ロタウイルスなどの定期接種が始まります。ロタウイルスワクチンの初回の標準的な接種期間は生後14週6日までです。過ぎた場合は定期接種の対象外になり、出生15週0日以降の初回は医師に相談してください。期限のあるものから優先して予約します。',
               'その後の目安として、BCGは生後5〜8か月が標準、MRと水痘は1歳からです。おたふくかぜ・インフルエンザ（6か月〜）は任意接種です。',
             ],
             bullets: ['生後2か月から定期接種が始まる', 'ロタウイルス初回は生後14週6日まで', 'BCGは生後5〜8か月、MR・水痘は1歳から'],
@@ -1608,21 +1608,21 @@ export const ARTICLES: Article[] = [
             heading: '副反応と受診の目安',
             paragraphs: [
               '接種部位の赤み・腫れ・しこりや発熱は副反応として起こり得ます。出やすい時期と続く期間はワクチンにより異なります。元気で水分がとれ、接種時に説明された経過の範囲なら様子を見られます。解熱薬は年齢と処方時の指示に従います。',
-              'ぐったりする、けいれん、発熱が続く、強い発疹、腫れが広がる場合は受診します。生後3か月未満で38℃以上の発熱は、接種後でも速やかに相談・受診してください。接種後の発熱とは限りません。呼吸が苦しい、顔色が悪い、意識がおかしい場合は119番へ連絡します。接種後すぐの重いアレルギー反応に備え、接種後は説明された時間、医療機関の近くで様子を見ましょう。',
+              'ぐったりする、けいれん、発熱が続く、強い発疹、腫れが広がる場合は受診します。生後間もない発熱は、接種後でも速やかに相談・受診してください。生後3か月未満・38℃は全国一律の公式基準としては確認できていないため、#8000か小児科の案内に従ってください。接種後の発熱とは限りません。呼吸が苦しい、顔色が悪い、意識がおかしい場合は119番へ連絡します。接種後すぐの重いアレルギー反応に備え、接種後は説明された時間、医療機関の近くで様子を見ましょう。',
             ],
           },
           {
             heading: '遅れたときは続きから再開できる',
             paragraphs: [
               '接種が遅れても、すでに受けた分は有効で続きから再開できます。最初からやり直しにはなりません。',
-              'ただしワクチンごとに接種できる年齢の上限や、公費で受けられる期間が決まっているものがあります。母子健康手帳を持って、早めに小児科・自治体へ相談してください。ロタウイルス初回のように、期限を過ぎると接種できないものから優先します。',
+              'ただしワクチンごとに接種できる年齢の上限や、公費で受けられる期間が決まっているものがあります。母子健康手帳を持って、早めに小児科・自治体へ相談してください。ロタウイルス初回のように、標準的な接種期間を過ぎると定期接種の対象外になるものから優先します。',
             ],
           },
           {
             heading: '接種券をなくした・引っ越したとき、記録の確認',
             paragraphs: [
               '接種券・予診票をなくしたら、交付した自治体の窓口へ再交付を相談します。扱いは自治体により異なります。引っ越しの場合は転入先の自治体で接種券の交換が必要か確認し、接種記録は母子健康手帳で引き継ぎます。',
-              '乳児健診のときにも、母子健康手帳で打ち忘れがないか一緒に確認しましょう。6〜7か月健診ではBCGなど、1歳6か月児健診ではMR・水痘などの接種状況を確認できます。',
+              '乳児健診のときにも、母子健康手帳で打ち忘れがないか一緒に確認しましょう。乳児健診（名称と時期は自治体により異なる）ではBCGなど、1歳6か月児健診ではMR・水痘などの接種状況を確認できます。',
             ],
           },
           {
@@ -1633,7 +1633,7 @@ export const ARTICLES: Article[] = [
             bullets: [
               '接種スケジュール表を作り、接種券の期限と予約日をカレンダーに入れる',
               '小児科へ予約し、接種券・予診票・母子健康手帳・医療証を前日にそろえる',
-              '接種後は体温と機嫌を24時間記録し、生後3か月未満で38℃以上の発熱は速やかに相談・受診する',
+              '接種後は体温と機嫌を24時間記録し、生後間もない発熱は速やかに相談・受診する。生後3か月未満・38℃は全国一律の公式基準としては確認できていないため、#8000か小児科の案内に従ってください',
               '遅れた場合は母子健康手帳を持って再予約し、次回接種日をその場で入れる',
             ],
           },
@@ -1649,7 +1649,7 @@ export const ARTICLES: Article[] = [
           {
             heading: '先预约有期限的疫苗',
             paragraphs: [
-              '出生后2个月起开始打五联、肺炎球菌、乙肝、轮状病毒等定期疫苗。轮状病毒第一剂最晚要在出生后14周6天（含当天）打，过期不能补种，要最优先预约。',
+              '出生后2个月起开始打五联、肺炎球菌、乙肝、轮状病毒等定期疫苗。轮状病毒第一剂的标准接种期最晚到出生后14周6天（含当天）。过了这个期限就不属于定期接种，出生15周0天以后的第一剂要问医生。要最优先预约。',
               '之后的参考：卡介苗（BCG）标准在出生后5～8个月，麻疹风疹（MR）和水痘从1岁开始。腮腺炎、流感（6个月起）是自愿接种（任意接種）。',
             ],
             bullets: ['定期疫苗从出生后2个月开始', '轮状病毒第一剂最晚出生后14周6天（含当天）', '卡介苗5～8个月，MR、水痘从1岁开始'],
@@ -1671,21 +1671,21 @@ export const ARTICLES: Article[] = [
             heading: '副反应和什么时候去看医生',
             paragraphs: [
               '打针的地方发红、肿胀、硬结或发烧，可能是副反应。什么时候容易出现、持续多久，看疫苗不同。精神好、能喝水，也在接种时说的正常范围里，可以先观察。退烧药按年龄和开药时的指示用。',
-              '没精神、抽搐、一直发烧、出很重的疹子、肿胀扩大时，要去看医生。未满3个月发烧到38℃以上，就算刚打完疫苗也要尽快咨询或去看医生，不一定是疫苗引起的发烧。呼吸费劲、脸色差、意识不对时，打119。为防接种后马上出现严重过敏，接种后按说明的时间，在医院附近观察。',
+              '没精神、抽搐、一直发烧、出很重的疹子、肿胀扩大时，要去看医生。刚出生不久发烧，就算刚打完疫苗也要尽快咨询或去看医生，不一定是疫苗引起的发烧。未满3个月、38℃不是全国统一标准，按#8000或儿科的说明来。呼吸费劲、脸色差、意识不对时，打119。为防接种后马上出现严重过敏，接种后按说明的时间，在医院附近观察。',
             ],
           },
           {
             heading: '晚打了，接着往下打就行',
             paragraphs: [
               '晚打了，已经打的剂次还有效，接着往下打就行，不用从头再来。',
-              '但每种疫苗有能打的年龄上限和公费期间。带上母子健康手册，尽早问儿科和你住的市/区。像轮状病毒第一剂这样过期不能补的，先打。',
+              '但每种疫苗有能打的年龄上限和公费期间。带上母子健康手册，尽早问儿科和你住的市/区。像轮状病毒第一剂这样，过了标准接种期就不属于定期接种的，先打。',
             ],
           },
           {
             heading: '接种券丢了、搬家了，还有记录确认',
             paragraphs: [
               '接种券、预诊票丢了，向发券的市/区窗口问补发，做法各市/区不一样。搬家时确认新住处的市/区要不要换接种券，接种记录靠母子健康手册交接。',
-              '宝宝体检时也一起用母子健康手册确认有没有漏打：6～7个月体检确认卡介苗等，1岁6个月体检确认MR、水痘等接种情况。',
+              '宝宝体检时也一起用母子健康手册确认有没有漏打：婴儿体检（名称和时期各市/区不一样）确认卡介苗等，1岁6个月体检确认MR、水痘等接种情况。',
             ],
           },
           {
@@ -1695,8 +1695,8 @@ export const ARTICLES: Article[] = [
             ],
             bullets: [
               '做接种日程表，把接种券期限和预约日记进日历',
-              '向儿科预约，前一天备齐接种券、预检表、母子健康手册、医疗证',
-              '接种后24小时记录体温精神状态，未满3个月38℃以上迅速咨询就诊',
+              '向儿科预约，前一天备齐接种券、预诊票（予診票）、母子健康手册、医疗证',
+              '接种后24小时记录体温精神状态，刚出生不久发烧迅速咨询就诊。未满3个月、38℃不是全国统一标准，按#8000或儿科的说明来',
               '晚了带母子健康手册重新预约，当场约好下次接种日',
             ],
           },
@@ -1712,7 +1712,7 @@ export const ARTICLES: Article[] = [
           {
             heading: 'Book vaccines with deadlines first',
             paragraphs: [
-              'Routine shots from 2 months include the five-in-one vaccine, pneumococcal vaccine, hepatitis B, and rotavirus. Have the first rotavirus dose given by 14 weeks 6 days; after that it cannot be given, so book it first.',
+              'Routine shots from 2 months include the five-in-one vaccine, pneumococcal vaccine, hepatitis B, and rotavirus. Have the first rotavirus dose given by 14 weeks 6 days, the standard period. After that it is outside the routine schedule; ask a doctor about a first dose from 15 weeks 0 days. Book it first.',
               'Later guides: BCG is standard at 5–8 months, and MR and varicella start at age 1. Mumps and influenza (from 6 months) are voluntary vaccinations.',
             ],
             bullets: ['Routine shots start at 2 months', 'First rotavirus dose by 14 weeks 6 days', 'BCG at 5–8 months; MR and varicella from age 1'],
@@ -1734,21 +1734,21 @@ export const ARTICLES: Article[] = [
             heading: 'Side effects and when to seek care',
             paragraphs: [
               'Redness, swelling, lumps at the injection site, and fever can occur as side effects; timing and duration differ by vaccine. If the baby is well, drinking, and within the course explained at vaccination, you can watch and wait. Use fever medicine according to age and the instructions given when prescribed.',
-              'Seek care for lethargy, convulsions, persistent fever, a strong rash, or spreading swelling. A fever of 38\u00b0C or higher under 3 months needs prompt consultation even after vaccination — it is not necessarily caused by the shot. Call 119 for labored breathing, poor color, or altered consciousness. In case of a severe allergic reaction soon after vaccination, stay near the clinic for the time explained.',
+              'Seek care for lethargy, convulsions, persistent fever, a strong rash, or spreading swelling. A fever in a very young baby needs prompt consultation even after vaccination. Under 3 months and 38°C are not a nationwide official cutoff; follow #8000 or your pediatrician. It is not necessarily caused by the shot. Call 119 for labored breathing, poor color, or altered consciousness. In case of a severe allergic reaction soon after vaccination, stay near the clinic for the time explained.',
             ],
           },
           {
             heading: 'Delays resume where you left off',
             paragraphs: [
               'If delayed, doses already given remain valid and the series resumes from there. You do not start over.',
-              'But each vaccine has age limits and publicly funded periods. Consult your pediatrician or municipality early with the handbook, prioritizing shots that cannot be given after a deadline, such as the first rotavirus dose.',
+              'But each vaccine has age limits and publicly funded periods. Consult your pediatrician or municipality early with the Maternal and Child Health Handbook, prioritizing shots that leave the routine schedule after a deadline, such as the first rotavirus dose.',
             ],
           },
           {
             heading: 'Lost vouchers, moving, and checking records',
             paragraphs: [
               'If vouchers or forms are lost, ask the issuing municipality about reissue; handling varies. When moving, check whether the new municipality requires voucher exchange; vaccination records carry over in the Maternal and Child Health Handbook.',
-              'At infant checkups, check the handbook together for missed shots: BCG and others at the 6–7 month checkup, MR and varicella at the 18-month checkup.',
+              'At infant checkups, check the Maternal and Child Health Handbook together for missed shots: BCG and others at the infant checkup (the name and timing vary by municipality), MR and varicella at the 18-month checkup.',
             ],
           },
           {
@@ -1758,9 +1758,9 @@ export const ARTICLES: Article[] = [
             ],
             bullets: [
               'Make a schedule chart and calendar voucher deadlines and appointments',
-              'Book the pediatrician and gather vouchers, questionnaires, handbook, and medical card the day before',
-              'Record temperature and mood for 24 hours after; under 3 months, 38°C or more means prompt consultation',
-              'If delayed, rebook with the handbook and set the next date on the spot',
+              'Book the pediatrician and gather vouchers, questionnaires, Maternal and Child Health Handbook, and medical card the day before',
+              'Record temperature and mood for 24 hours after; a fever in a very young baby means prompt consultation. Under 3 months and 38°C are not a nationwide official cutoff; follow #8000 or your pediatrician',
+              'If delayed, rebook with the Maternal and Child Health Handbook and set the next date on the spot',
             ],
           },
         ],

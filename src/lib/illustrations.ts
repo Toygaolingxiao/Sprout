@@ -128,9 +128,9 @@ export const ARTICLE_ILLUSTRATIONS: Record<string, PageIllustration> = {
     '宝宝餐椅、小碗和蔬菜的插图',
     'Illustration of a baby high chair with a small bowl and vegetables'),
   'vaccines-from-two-months': ill('article-vaccines-from-two-months',
-    '星シールの母子手帳と小さな毛糸帽子のイラスト',
-    '贴星星贴纸的母子手册和小毛线帽的插图',
-    'Illustration of a baby record book with star stickers and a tiny knitted hat'),
+    '星シールの母子健康手帳と小さな毛糸帽子のイラスト',
+    '贴星星贴纸的母子健康手册和小毛线帽的插图',
+    'Illustration of a Maternal and Child Health Handbook with star stickers and a tiny knitted hat'),
 };
 
 export const STAGE_ILLUSTRATIONS: Record<string, PageIllustration> = {

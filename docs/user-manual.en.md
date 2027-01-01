@@ -7,7 +7,7 @@ Sprout is a no-sign-up checklist site. There are no accounts, logins, or live co
 
 ## 1. What you can do
 
-- 181 checklist items across four stages: fertility, pregnancy, postpartum, childcare
+- 263 checklist items across four stages: fertility, pregnancy, postpartum, childcare
 - Month-by-month guides for pregnancy months 1-10 and the first postpartum month
 - 21 topic pages (warning signs, procedures and money, shopping, hospital bag, postpartum deadlines, foreign residents, Tokyo diaper programs, and more)
 - 8 trilingual articles

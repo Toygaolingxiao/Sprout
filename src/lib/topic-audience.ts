@@ -100,7 +100,7 @@ export const TOPIC_AUDIENCE: Record<TopicSlug, Record<Locale, [string, string, s
   },
   'omutsu-teikibin-tokyo': {
     ja: ['東京都在住で、赤ちゃんファーストの対象か確認したい', 'おむつ定期便と赤ちゃんファーストの違いを知りたい', '板橋区など居住区で使える支援を確かめたい'],
-    zh: ['住在东京都，想确认能不能领赤ちゃんファースト', '想分清尿布定期便和赤ちゃんファースト', '想确认板桥区等自己住的区有什么支援'],
+    zh: ['住在东京都，想确认能不能领婴儿礼品卡（赤ちゃんファースト）', '想分清尿布定期便和婴儿礼品卡', '想确认板桥区等自己住的区有什么支援'],
     en: ['You live in Tokyo and want Akachan First eligibility', 'You want the difference between diaper visits and Akachan First', 'You want support available in your ward, such as Itabashi'],
   },
   'preterm-follow-up': {

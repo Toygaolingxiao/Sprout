@@ -216,7 +216,7 @@ function TokyoProgramCompare({ locale }: { locale: Locale }) {
       rows: [
         ['赤ちゃんファースト', '東京都の事業。出生日時点で都内住所の子どもを養育する家庭が対象。ギフトカードで育児用品等を選ぶ。'],
         ['おむつ定期便', '江戸川区・品川区など一部の区の見守り事業。実施の有無は区ごとに異なる。'],
-        ['板橋区', '家庭向けおむつ定期便は区公式で確認できず。都の赤ちゃんファーストは対象になり得る。'],
+        ['板橋区', '家庭向けおむつ定期便の有無は区の窓口と公式ページで確認。都の赤ちゃんファーストは対象になり得る。'],
       ],
       checks: [
         '018サポートと赤ちゃんファーストを同時申請する（重複申請は審査が遅れる）',
@@ -227,12 +227,12 @@ function TokyoProgramCompare({ locale }: { locale: Locale }) {
     zh: {
       title: '两套制度怎么分',
       rows: [
-        ['赤ちゃんファースト', '东京都的项目。孩子出生时住址在都内的家庭可以领，用礼品卡选育儿用品等。'],
+        ['婴儿礼品卡（赤ちゃんファースト）', '东京都的项目。孩子出生时住址在都内的家庭可以领，用礼品卡选育儿用品等。'],
         ['尿布定期便', '江户川区、品川区等部分区的上门探访，做不做看区。'],
-        ['板桥区', '区官方页面没确认到给家庭的尿布定期便；东京都的赤ちゃんファースト仍可能适用。'],
+        ['板桥区', '给家庭的尿布定期便有没有，向区柜台和官方页面确认；东京都的婴儿礼品卡仍可能适用。'],
       ],
       checks: [
-        '和018サポート一起申请赤ちゃんファースト（重复申请会拖慢审查）',
+        '和东京都018支援金（018サポート）一起申请婴儿礼品卡（重复申请会拖慢审查）',
         '2026年度出生的申请、卡注册、订商品期限，看官方说明',
         '区自己的支援，看你住的区的官方页面和柜台',
       ],
@@ -242,7 +242,7 @@ function TokyoProgramCompare({ locale }: { locale: Locale }) {
       rows: [
         ['Akachan First', 'Tokyo program for families whose child had a Tokyo address at birth; choose childcare goods with a gift card.'],
         ['Diaper home visits', 'Watch-over programs run by some wards such as Edogawa and Shinagawa; availability differs by ward.'],
-        ['Itabashi', 'No home diaper program was confirmed on ward pages; Tokyo Akachan First may still apply.'],
+        ['Itabashi', 'Ask the ward desk and official pages whether a home diaper program exists; Tokyo Akachan First may still apply.'],
       ],
       checks: [
         'Apply for Akachan First together with 018 Support (duplicate applications delay screening)',

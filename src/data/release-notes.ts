@@ -1,6 +1,15 @@
-export const APP_VERSION = '1.34.1';
+export const APP_VERSION = '1.34.2';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.34.2',
+    date: '2027-01-01',
+    items: [
+      'corrected official figures and deadlines',
+      'synced JA/ZH/EN wording',
+      'updated reader-facing 263-item inventory',
+    ],
+  },
   {
     version: '1.34.1',
     date: '2027-01-01',

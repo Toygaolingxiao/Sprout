@@ -47,7 +47,7 @@ export const ja = {
   'forHer.lead': '夫がやることだけを集めました。終わったものからチェックしてください。チェックはほかのページと共通です。',
   'forHer.onlyNote': '彼女のためにやることだけを表示',
   'forHer.showAll': 'すべて表示',
-  'forHer.shareCta': '夫に見せる',
+  'forHer.shareCta': 'このリストを夫に送る',
   'forHer.shareText': '彼女のためにやること、ここにまとめてあるよ',
   'nav.forHer': '彼女のために',
 
@@ -201,7 +201,7 @@ export const ja = {
   'content.deadline15': '児童手当',
   'content.deadline30': '赤ちゃんの在留資格（外国籍の場合）',
   'content.dayUnit': '日',
-  'content.deadlineBlockNote': '数え方は手続きごとに違います。出生届は出生日を含めて14日以内、児童手当は出生日の翌日から15日以内です。外国籍の子が出生後60日を超えて日本にいる場合は、出生日を含めて30日以内に在留資格を申請します。',
+  'content.deadlineBlockNote': '数え方は手続きごとに違います。出生届は出生日を含めて14日以内、児童手当は出生日の翌日から15日以内です。外国籍の子が出生後60日を超えて日本にいる場合は、出生日から30日以内に在留資格を申請します。',
   'content.stagesMagTitle': '段階ごとに見る',
   'content.topicsMagTitle': 'よく使う3つのテーマ',
   'content.topicsIndexTitle': 'すべてのテーマ',

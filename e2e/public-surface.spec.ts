@@ -22,7 +22,7 @@ test.describe('公開前の公開面', () => {
     expect(health.status()).toBe(200);
     const body = await health.json();
     expect(body.mode).toBe('content-first');
-    expect(body.templates).toBe(181);
+    expect(body.templates).toBe(263);
     expect(body.version).toMatch(/^\d+\.\d+\.\d+$/);
   });
 

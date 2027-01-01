@@ -1,12 +1,12 @@
 # Sprout
 
-**Version:** 1.34.1
+**Version:** 1.34.2
 
-妊活から育児までの181項目チェックリスト。登録不要で公開し、チェック進捗と出産予定日は端末のブラウザにのみ保存されます。
+妊活から育児までの263項目チェックリスト。登録不要で公開し、チェック進捗と出産予定日は端末のブラウザにのみ保存されます。
 
-Sprout 是免注册的备孕、怀孕、产后与育儿清单：181 条按阶段与怀孕月份公开，勾选进度与预产期仅保存在本机。页面链接可发给伴侣打开同一页；勾选进度需用清单页的进度快照链接分享。
+Sprout 是免注册的备孕、怀孕、产后与育儿清单：263 条按阶段与怀孕月份公开，勾选进度与预产期仅保存在本机。页面链接可发给伴侣打开同一页；勾选进度需用清单页的进度快照链接分享。
 
-Sprout is a no-sign-up checklist site for trying to conceive, pregnancy, postpartum and childcare: 181 items organized by stage and month of pregnancy, with progress stored only on your device. Page links open the same page; checklist progress is shared with a snapshot link from the checklists hub.
+Sprout is a no-sign-up checklist site for trying to conceive, pregnancy, postpartum and childcare: 263 items organized by stage and month of pregnancy, with progress stored only on your device. Page links open the same page; checklist progress is shared with a snapshot link from the checklists hub.
 
 线上应用：https://sprout.sommeatlas.com
 
@@ -30,7 +30,7 @@ Sprout is a no-sign-up checklist site for trying to conceive, pregnancy, postpar
 |---|---|
 | 应用 | Next.js 16、React 19、TypeScript（内容页 SSG 静态生成） |
 | 界面 | Tailwind CSS v4、shadcn/ui |
-| 数据 | 模板在代码内（`src/data/seed/templates.ts`，181 条三语）；进度 localStorage，无后端数据库 |
+| 数据 | 模板在代码内（`src/data/seed/templates.ts`，263 条三语）；进度 localStorage，无后端数据库 |
 | 托管 | Vercel |
 
 ## 页面
@@ -39,6 +39,7 @@ Sprout is a no-sign-up checklist site for trying to conceive, pregnancy, postpar
 /                      内容首页（阶段入口 + 逐月轨 + 危险信号）
 /checklists            阶段列表（进度快照 + 硬期限日历）
 /checklists/:stageId   阶段清单（条目锚点 #item-<id>）
+/checklists/for-her    丈夫要做的事（为她做的事）
 /months                逐月指南索引
 /months/:month         逐月页（pregnancy-1=妊娠1〜2ヶ月 … pregnancy-10、postpartum-1）
 /topics/:topic         21 个专题页
@@ -75,7 +76,7 @@ npm run dev
 
 打开 http://localhost:3000 。无需任何环境变量即可运行内容站；可选变量（广告位、站点 URL 等）见 `.env.local.example`。
 
-内容对账（181 条、逐月归组、危险信号清单）：
+内容对账（263 条、逐月归组、危险信号清单）：
 
 ```bash
 npm run verify:content
@@ -100,7 +101,7 @@ src/app            页面与 API（内容页 SSG）
 src/components     界面（content/ 为内容站组件）
 src/lib/content.ts 逐月/专题归组口径
 src/lib/local-progress.ts 本地进度 store
-src/data/seed      阶段、分类、181 条模板（稳定 id）
+src/data/seed      阶段、分类、263 条模板（稳定 id）
 scripts/verify-content.mjs 内容对账
 public/sw.js       离线缓存
 ```
