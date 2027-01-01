@@ -64,7 +64,14 @@ export function SnapshotView({ items }: { items: readonly SnapshotItemProp[] }) 
     : 0;
 
   if (result === null) {
-    return <p className="py-10 text-center text-sm text-muted-foreground">…</p>;
+    return (
+      <div>
+        <div className="journal-rule">
+          <h1 className="page-title">{t('snapshot.title')}</h1>
+        </div>
+        <p className="py-10 text-center text-sm text-muted-foreground" role="status">…</p>
+      </div>
+    );
   }
 
   if (!data) {

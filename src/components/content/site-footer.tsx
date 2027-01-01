@@ -11,7 +11,8 @@ import { TriangleAlert } from 'lucide-react';
  * sources, feedback, legal links. Shown on every content page (E-E-A-T).
  */
 export function SiteFooter() {
-  const { t, lp } = useTranslation();
+  const { locale, t, lp } = useTranslation();
+  const LEGAL_LABEL = { ja: '規約と設定', zh: '条款与设置', en: 'Terms and settings' }[locale];
   const legal = [
     { href: '/terms', label: t('lp.terms') },
     { href: '/privacy', label: t('lp.privacy') },
@@ -43,23 +44,28 @@ export function SiteFooter() {
         <div className="mt-10 border-t border-dashed border-[var(--line)] pt-8">
           <FeedbackForm />
         </div>
-        <div className="mt-10 flex flex-wrap items-center gap-x-5 gap-y-1 border-t border-dashed border-[var(--line)] pt-2 text-sm">
+        <nav aria-label={LEGAL_LABEL} className="mt-10 border-t border-dashed border-[var(--line)] pt-2 text-sm">
+          <ul className="flex flex-wrap items-center gap-x-5 gap-y-1">
           {legal.map((item) => (
+            <li key={item.href} className="list-none">
             <Link
-              key={item.href}
               href={lp(item.href)}
               className="inline-flex min-h-11 min-w-11 items-center font-semibold hover:underline hover:underline-offset-4"
             >
               {item.label}
             </Link>
+            </li>
           ))}
+          <li className="list-none">
           <a
             href="https://sommeatlas.com"
             className="inline-flex min-h-11 min-w-11 items-center font-semibold hover:underline hover:underline-offset-4"
           >
             Somme Atlas
           </a>
-        </div>
+          </li>
+          </ul>
+        </nav>
       </div>
     </footer>
   );

@@ -402,6 +402,14 @@
 .check-pop { animation: check-pop .25s ease; }
 
 html, body { overflow-x: clip; }
+/* Long-list rendering efficiency (web.dev content-visibility): off-screen
+   checklist items and below-fold home sections skip layout/paint until
+   they approach the viewport. Content stays in the DOM/accessibility
+   tree; contain-intrinsic-size reserves an estimated height so the
+   scrollbar does not jump, and `auto` remembers the real size after
+   first render. */
+.checklist-item { content-visibility: auto; contain-intrinsic-size: auto 160px; }
+.render-later { content-visibility: auto; contain-intrinsic-size: auto 600px; }
 /* Full-bleed breakout from the journal column (home cover). */
 .magazine-wide { width: 100vw; margin-left: calc(50% - 50vw); }
 .journal-panel {

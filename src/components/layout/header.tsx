@@ -24,8 +24,7 @@ export function Header() {
   ];
 
   return (
-    <>
-      <header>
+    <header>
         {isHome && (
           <div className="mx-auto hidden w-full max-w-6xl flex-wrap items-end justify-between gap-x-6 gap-y-2 px-4 pb-3 pt-6 sm:flex sm:px-6 sm:pt-8">
             <Link
@@ -40,8 +39,6 @@ export function Header() {
             </p>
           </div>
         )}
-      </header>
-
       <div className="sticky top-0 z-50 border-y border-[var(--line)] bg-background/95">
         <div className="mx-auto flex w-full max-w-6xl items-center gap-1 px-3 sm:gap-4 sm:px-6">
           <Link
@@ -52,17 +49,18 @@ export function Header() {
             Sprout<span className="text-[var(--brand-deep)]">.</span>
           </Link>
           <nav
-            className="scrollbar-hide flex min-w-0 flex-1 items-center gap-1 overflow-x-auto sm:gap-3"
+            className="scrollbar-hide min-w-0 flex-1 overflow-x-auto"
             aria-label={t('lp.mainNav')}
           >
+            <ul className="flex items-center gap-1 sm:gap-3">
             {NAV.map((item) => {
               const isActive =
                 pathname.startsWith(lp(item.href)) &&
                 // /checklists/for-her has its own nav entry; don't light both.
                 !(item.href === '/checklists' && pathname.startsWith(lp('/checklists/for-her')));
               return (
+                <li key={item.href} className="list-none">
                 <Link
-                  key={item.href}
                   href={lp(item.href)}
                   aria-current={isActive ? 'page' : undefined}
                   className={`${item.hideMobile ? 'hidden sm:inline-flex' : 'inline-flex'} min-h-11 min-w-11 shrink-0 items-center justify-center whitespace-nowrap px-1 text-sm font-bold transition-colors sm:px-2 sm:text-base ${
@@ -75,14 +73,16 @@ export function Header() {
                 >
                   {item.label}
                 </Link>
+                </li>
               );
             })}
+            </ul>
           </nav>
           <div className="shrink-0">
             <LanguageSwitcher variant="compact" />
           </div>
         </div>
       </div>
-    </>
+    </header>
   );
 }

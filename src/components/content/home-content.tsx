@@ -312,7 +312,7 @@ export function HomeContent({
         </Link>
 
         {/* ── Stages: four-cell strong grid, unequal columns ── */}
-        <section className="mt-20 sm:mt-28">
+        <section className="render-later mt-20 sm:mt-28">
           <SectionHead title={t('content.stagesMagTitle')} href={lp('/checklists')} linkLabel={t('content.stageListTitle')} />
           <div className="journal-photo mt-8 block">
             <Image
@@ -359,7 +359,7 @@ export function HomeContent({
           </ol>
         </section>
 
-        <section className="mt-16 grid items-center gap-8 sm:mt-20 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)]">
+        <section className="render-later mt-16 grid items-center gap-8 sm:mt-20 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)]">
           <div className="journal-photo block">
             <Image
               src="/illustrations/journal-check.jpg"
@@ -384,7 +384,7 @@ export function HomeContent({
         </section>
 
         {/* ── Months: left anchor head, right two-column index ── */}
-        <section className="mt-20 grid gap-8 sm:mt-28 lg:grid-cols-12 lg:gap-12">
+        <section className="render-later mt-20 grid gap-8 sm:mt-28 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-4">
             <div className="journal-rule lg:sticky lg:top-20">
               <h2 className="section-title">{t('content.monthsTitle')}</h2>
@@ -441,7 +441,7 @@ export function HomeContent({
         </section>
 
         {/* ── Topics: featured three + index ── */}
-        <section id="topics" className="mt-20 scroll-mt-20 sm:mt-28">
+        <section id="topics" className="render-later mt-20 scroll-mt-20 sm:mt-28">
           <SectionHead title={t('content.topicsMagTitle')} href={lp('/topics')} linkLabel={t('content.topicsIndexTitle')} />
           <div className="mt-8 grid gap-10 md:grid-cols-3 md:gap-8">
             {featuredTopics.map((topic) => (
@@ -495,7 +495,7 @@ export function HomeContent({
 
         {/* ── Articles: lead story (7) + rows (5) ── */}
         {leadArticle && (
-          <section className="mt-20 sm:mt-28">
+          <section className="render-later mt-20 sm:mt-28">
             <SectionHead title={t('content.articlesTitle')} href={lp('/articles')} linkLabel={t('content.viewAllArticles')} />
             <div className="mt-8 grid gap-10 lg:grid-cols-12 lg:gap-12">
               <Link href={lp(`/articles/${leadArticle.slug}`)} className="group relative block lg:col-span-7">

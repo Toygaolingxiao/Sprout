@@ -7,7 +7,8 @@ import { CalendarDays, CircleCheck, HeartHandshake, House, TriangleAlert } from 
 
 export function BottomNav() {
   const pathname = usePathname();
-  const { t, lp } = useTranslation();
+  const { locale, t, lp } = useTranslation();
+  const NAV_LABEL = { ja: 'モバイルナビゲーション', zh: '移动端导航', en: 'Mobile navigation' }[locale];
 
   const NAV_ITEMS = [
     { href: '/', label: t('nav.home'), Icon: House, danger: false },
@@ -18,8 +19,8 @@ export function BottomNav() {
   ];
 
   return (
-    <nav className="fixed right-0 bottom-0 left-0 z-50 border-t border-[var(--line)] bg-background sm:hidden">
-      <div className="mx-auto flex max-w-lg items-stretch justify-around px-1 pb-[env(safe-area-inset-bottom)]">
+    <nav aria-label={NAV_LABEL} className="fixed right-0 bottom-0 left-0 z-50 border-t border-[var(--line)] bg-background sm:hidden">
+      <ul className="mx-auto flex max-w-lg items-stretch justify-around px-1 pb-[env(safe-area-inset-bottom)]">
         {NAV_ITEMS.map((item) => {
           const isActive =
             item.href === '/'
@@ -27,8 +28,8 @@ export function BottomNav() {
               : pathname.startsWith(lp(item.href)) &&
                 !(item.href === '/checklists' && pathname.startsWith(lp('/checklists/for-her')));
           return (
+            <li key={item.href} className="flex min-w-0 flex-1 list-none">
             <Link
-              key={item.href}
               href={lp(item.href)}
               aria-current={isActive ? 'page' : undefined}
               className={`flex min-h-12 min-w-0 flex-1 flex-col items-center justify-center gap-0.5 border-t-[3px] px-0.5 py-1 text-xs leading-none transition-colors ${
@@ -42,9 +43,10 @@ export function BottomNav() {
               <item.Icon size={20} strokeWidth={2} aria-hidden="true" />
               <span className="whitespace-nowrap text-center">{item.label}</span>
             </Link>
+            </li>
           );
         })}
-      </div>
+      </ul>
     </nav>
   );
 }

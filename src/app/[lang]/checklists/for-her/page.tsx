@@ -77,7 +77,7 @@ export default async function ForHerPage({ params }: Props) {
         />
       </div>
       {/* Stage order (妊活→育児), not category groups: he reads it as a timeline. */}
-      <ChecklistItems items={localizeItems(items, locale)} showStage preserveOrder collapsibleFilters />
+      <ChecklistItems items={localizeItems(items, locale)} showStage preserveOrder collapsibleFilters itemHeadingLevel={2} />
       <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
         <ShareButtons path="/checklists/for-her" title={t(locale, 'forHer.title')} />
       </div>

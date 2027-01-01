@@ -1,6 +1,15 @@
-export const APP_VERSION = '1.34.3';
+export const APP_VERSION = '1.34.4';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.34.4',
+    date: '2027-01-01',
+    items: [
+      '长清单与首页下半部改为屏外跳过渲染，打开更快',
+      '标题层级与导航列表构成按 HTML 标准整理',
+      '清单标题可用键盘勾选',
+    ],
+  },
   {
     version: '1.34.3',
     date: '2027-01-01',

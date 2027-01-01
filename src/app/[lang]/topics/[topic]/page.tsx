@@ -126,6 +126,7 @@ export default async function TopicPage({ params }: Props) {
         hideProgress={def.slug === 'danger-signs'}
         collapsibleFilters={def.slug !== 'danger-signs'}
         showSponsorLinks={def.slug === 'shopping' || def.slug === 'hospital-bag'}
+        itemHeadingLevel={2}
       />
       </div>
       {danger && (

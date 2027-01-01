@@ -41,6 +41,9 @@ interface ChecklistItemsProps {
   groupPostpartum?: boolean;
   /** Danger-signs: no progress box above the first sign. */
   hideProgress?: boolean;
+  /** Item title heading level: 2 on flat (preserveOrder) pages where no
+   *  h2 group heading precedes items, so headings never skip a level. */
+  itemHeadingLevel?: 2 | 3;
 }
 
 export function ChecklistItems({
@@ -52,6 +55,7 @@ export function ChecklistItems({
   collapsibleFilters = false,
   groupPostpartum = false,
   hideProgress = false,
+  itemHeadingLevel = 3,
 }: ChecklistItemsProps) {
   const { locale, t, lp } = useTranslation();
   const lpDanger = lp('/topics/danger-signs');
@@ -150,6 +154,7 @@ export function ChecklistItems({
 
   const filterControls = (
     <>
+      <search>
       <input
         type="search"
         value={query}
@@ -158,6 +163,7 @@ export function ChecklistItems({
         aria-label={t('content.searchPlaceholder')}
         className="h-11 w-full rounded-none border-0 border-b border-input bg-transparent px-1 text-sm outline-none focus:border-primary"
       />
+      </search>
       <CategoryFilter value={categoryFilter} onChange={setCategoryFilter} />
       <div className="flex flex-wrap items-center gap-2">
         <GenderFilter value={genderFilter} onChange={setGenderFilter} />
@@ -253,17 +259,19 @@ export function ChecklistItems({
           <p className="mt-4 text-center text-sm text-muted-foreground">{t('checklist.noTasks')}</p>
         </div>
       ) : preserveOrder ? (
-        <div className="mt-2">
+        <ul className="mt-2">
           {filtered.map((item) => (
-            <ChecklistItemCard
-              key={item.id}
-              item={item}
-              completed={Boolean(local.completed[item.id])}
-              dueDate={local.dueDate}
-              showStage={showStage}
-            />
+            <li key={item.id} className="list-none">
+              <ChecklistItemCard
+                item={item}
+                completed={Boolean(local.completed[item.id])}
+                dueDate={local.dueDate}
+                showStage={showStage}
+                headingLevel={itemHeadingLevel}
+              />
+            </li>
           ))}
-        </div>
+        </ul>
       ) : groupPostpartum ? (
         postpartumGroups(filtered, t).map(({ key, title, groupItems }) => (
           <section key={key} className="mt-6 max-[22.5rem]:mt-3">
@@ -271,17 +279,19 @@ export function ChecklistItems({
               {title}
               <span className="num ml-auto text-sm font-bold text-muted-foreground">{groupItems.length}</span>
             </h2>
-            <div>
+            <ul>
               {groupItems.map((item) => (
-                <ChecklistItemCard
-                  key={item.id}
-                  item={item}
-                  completed={Boolean(local.completed[item.id])}
-                  dueDate={local.dueDate}
-                  showStage={showStage}
-                />
+                <li key={item.id} className="list-none">
+                  <ChecklistItemCard
+                    item={item}
+                    completed={Boolean(local.completed[item.id])}
+                    dueDate={local.dueDate}
+                    showStage={showStage}
+                    headingLevel={itemHeadingLevel}
+                  />
+                </li>
               ))}
-            </div>
+            </ul>
           </section>
         ))
       ) : (
@@ -292,17 +302,19 @@ export function ChecklistItems({
               {t(`category.${cat.id}` as TranslationKey)}
               <span className="num ml-auto text-sm font-bold text-muted-foreground">{groupItems.length}</span>
             </h2>
-            <div>
+            <ul>
               {groupItems.map((item) => (
-                <ChecklistItemCard
-                  key={item.id}
-                  item={item}
-                  completed={Boolean(local.completed[item.id])}
-                  dueDate={local.dueDate}
-                  showStage={showStage}
-                />
+                <li key={item.id} className="list-none">
+                  <ChecklistItemCard
+                    item={item}
+                    completed={Boolean(local.completed[item.id])}
+                    dueDate={local.dueDate}
+                    showStage={showStage}
+                    headingLevel={itemHeadingLevel}
+                  />
+                </li>
               ))}
-            </div>
+            </ul>
           </section>
         ))
       )}
@@ -321,12 +333,15 @@ function ChecklistItemCard({
   completed,
   dueDate,
   showStage,
+  headingLevel = 3,
 }: {
   item: DisplayItem;
   completed: boolean;
   dueDate: string | null;
   showStage: boolean;
+  headingLevel?: 2 | 3;
 }) {
+  const Heading = headingLevel === 2 ? 'h2' : 'h3';
   const { locale, t, lp } = useTranslation();
   const [expanded, setExpanded] = useState(false);
 
@@ -374,7 +389,7 @@ function ChecklistItemCard({
   return (
     <article
       id={itemAnchorId(item.id)}
-      className={`scroll-mt-56 border-b border-border transition-colors target:bg-primary/5 ${
+      className={`checklist-item scroll-mt-56 border-b border-border transition-colors target:bg-primary/5 ${
         isDanger && !completed ? 'border-l-2 border-l-[var(--warm)] pl-3' : ''
       }`}
     >
@@ -387,12 +402,16 @@ function ChecklistItemCard({
         />
         <div className="min-w-0 flex-1">
           <div className="flex flex-wrap items-center gap-1.5">
-            <h3
-              onClick={handleToggle}
-              className={`cursor-pointer py-1 text-[15px] font-bold leading-snug ${completed ? 'text-muted-foreground line-through' : ''}`}
-            >
-              {title}
-            </h3>
+            <Heading className="py-1 text-[15px] font-bold leading-snug">
+              <button
+                type="button"
+                onClick={handleToggle}
+                aria-pressed={completed}
+                className={`cursor-pointer text-left ${completed ? 'text-muted-foreground line-through' : ''}`}
+              >
+                {title}
+              </button>
+            </Heading>
             {category && (
               <span className="inline-flex items-center text-xs font-bold text-muted-foreground">
                 {t(`category.${category.id}` as TranslationKey)}
