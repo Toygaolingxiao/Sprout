@@ -243,6 +243,8 @@ export const ja = {
   'topic.omutsu-teikibin-tokyo': 'おむつ定期便と赤ちゃんファースト（東京都・板橋区の申請・期限）',
   'topic.preterm-follow-up': '早産・低出生体重児の届出と未熟児養育医療・退院後のフォロー',
   'topic.pediatric-chronic-disease': '小児慢性特定疾病の医療費助成（申請窓口と指定医）',
+  'topic.food-in-pregnancy': '妊娠中に食べていいもの・避けるもの（カフェイン・酒・生もの・魚）',
+  'topic.medicine-in-pregnancy': '妊娠中の薬の確認事項（風邪薬・痛み止め・胃薬・塗り薬・漢方）',
   'content.thisWeek': '今週、あなたがやること',
   'content.thisWeekNote': '目安日が前後1週間以内の項目です。チェックは月別・テーマ別ページと共通です。',
   'content.thisWeekDone': '完了した項目（{n}件）',

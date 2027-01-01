@@ -245,6 +245,8 @@ export const en: Record<TranslationKey, string> = {
   'topic.omutsu-teikibin-tokyo': 'Tokyo diaper delivery and Akachan First (Tokyo baby gift): Itabashi eligibility, deadlines',
   'topic.preterm-follow-up': 'Preterm and low birth weight: filing, medical aid, and follow-up',
   'topic.pediatric-chronic-disease': 'Pediatric chronic specified diseases: medical-cost aid, desk, and designated doctors',
+  'topic.food-in-pregnancy': 'What to eat and avoid in pregnancy (caffeine, alcohol, raw food, fish)',
+  'topic.medicine-in-pregnancy': 'Medicine checks in pregnancy (cold, pain, stomach, topical, kampo)',
   'content.thisWeek': 'Your jobs this week',
   'content.thisWeekNote': 'Items whose target date is within a week either way. Checks are shared with the month and topic pages.',
   'content.thisWeekDone': 'Done ({n})',

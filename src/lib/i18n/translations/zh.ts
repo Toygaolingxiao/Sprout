@@ -245,6 +245,8 @@ export const zh: Record<TranslationKey, string> = {
   'topic.omutsu-teikibin-tokyo': '东京尿布定期便与婴儿礼品卡（赤ちゃんファースト）：板桥区能领吗、申请期限',
   'topic.preterm-follow-up': '早产、低出生体重：申报、养育医疗与出院后随访',
   'topic.pediatric-chronic-disease': '小儿慢性特定疾病医疗费补助：在哪申请、指定医生',
+  'topic.food-in-pregnancy': '孕期能吃什么不能吃什么（咖啡因、酒、生食、鱼）',
+  'topic.medicine-in-pregnancy': '孕期用药确认事项（感冒药、止痛药、胃药、涂抹药、中药）',
   'content.thisWeek': '这周你要做的',
   'content.thisWeekNote': '参考日期在前后一周内的条目。勾选和按月、专题页面是同一份进度。',
   'content.thisWeekDone': '已完成的条目（{n}项）',

@@ -146,7 +146,9 @@ export type TopicSlug =
   | 'weaning-food'
   | 'omutsu-teikibin-tokyo'
   | 'preterm-follow-up'
-  | 'pediatric-chronic-disease';
+  | 'pediatric-chronic-disease'
+  | 'food-in-pregnancy'
+  | 'medicine-in-pregnancy';
 
 export interface TopicDef {
   slug: TopicSlug;
@@ -377,6 +379,24 @@ export const TOPICS: TopicDef[] = [
     introEn: 'Medical-cost aid for pediatric chronic specified diseases is certified by the prefecture or designated city based on a designated doctor’s opinion, for children who meet disease and severity criteria. Eligibility is generally under 18, or under 20 if continued treatment is recognized. Check official lists and desks before applying.',
     keywordsJa: ['小児慢性特定疾病 医療費助成', '小児慢性 申請', '指定医 医療意見書'],
   },
+  {
+    slug: 'food-in-pregnancy',
+    labelJa: '妊娠中に食べていいもの・避けるもの（カフェイン・酒・生もの・魚）',
+    introJa:
+      'カフェインは日本に妊婦向け上限がなく、国際目安の1日200mg以下で飲み物の量を換算しました。酒は安全量が確立しておらず少量でも避けます。生ハム・加熱していないナチュラルチーズ・スモークサーモンはリステリア菌のため避け、中心75度1分の加熱で食べられるものは加熱します。水銀の多い魚は種類ごとに週の回数を分け、レバーとビタミンA入りサプリは上限2,700μgRAE/日で確認します。刺身・生卵・ハーブ・海藻は一律禁止ではなく、量と鮮度、相談の要否で分けました。買い物と調理は夫が担当できる形でまとめています。',
+    introZh: '咖啡因日本没有给孕妇设上限，按国际参考每天200mg以下，把常见饮料的量换算好了。酒没有确立的安全量，少量也避开。生火腿、未加热天然奶酪、烟熏三文鱼因李斯特菌避开，能加热的加热到中心75度1分钟。高汞鱼按种类分每周次数，肝脏和含维生素A补充剂按上限2,700μgRAE/日确认。刺身、生鸡蛋、草药、海藻不是一律禁止，按量、新鲜度和要不要先咨询分好。采购和做饭都写成丈夫能接手的样子。',
+    introEn: "Japan sets no caffeine limit for pregnancy, so drinks are converted against the international 200 mg/day guide. No safe amount of alcohol is established — avoid even small amounts. Raw ham, unheated natural cheese and smoked salmon are avoided for listeria; heat what can be heated to a 75°C core for 1 minute. High-mercury fish are split by species and weekly servings, and liver/vitamin-A supplements are checked against the 2,700 µg RAE/day limit. Sashimi, raw egg, herbs and seaweed are sorted by amount, freshness and whether to ask first. Shopping and cooking are written as jobs the husband can take over.",
+    keywordsJa: ['妊娠中 食べていいもの', '妊婦 カフェイン 何杯', '妊娠中 避ける食べ物', '妊婦 魚 水銀', '妊娠中 チーズ 生ハム'],
+  },
+  {
+    slug: 'medicine-in-pregnancy',
+    labelJa: '妊娠中の薬の確認事項（風邪薬・痛み止め・胃薬・塗り薬・漢方）',
+    introJa:
+      '妊娠中の薬は、自己判断で止める・始めるのではなく、成分と妊娠週数を伝えて産科医・薬剤師に確認します。熱と痛みはアセトアミノフェンが第一候補、NSAIDsは妊娠後半期に避け、湿布も例外ではありません。風邪薬・胃薬・塗り薬・漢方・サプリは買う前に成分表で確認し、持病の処方薬は妊娠前から主治医と調整します。誤って飲んだ場合の相談先、授乳中の薬の確認方法まで、夫が陪同して確認できる形でまとめました。このページは一般的な情報であり、個別の用薬判断ではありません。',
+    introZh: '孕期用药不是自行停或自行开始，而是把成分和怀孕周数告诉产科医生、药剂师确认。发烧疼痛第一候选是对乙酰氨基酚，NSAIDs孕后半期避开，膏药贴也不例外。感冒药、胃药、涂抹药、中药、补充剂买之前看成分表确认，慢性病处方药从怀孕前就和主治医生调整。误服时找谁、哺乳期用药怎么确认，都写成丈夫能陪着确认的样子。本页是一般信息，不是针对个人的用药判断。',
+    introEn: "Pregnancy medicine is not stopped or started on your own: state the ingredients and pregnancy week and confirm with the obstetrician or pharmacist. Acetaminophen is first choice for fever and pain; NSAIDs are avoided in the second half of pregnancy, patches included. Cold, stomach, topical, kampo and supplement products are checked by ingredient label before buying, and chronic-disease prescriptions are adjusted with the treating doctor from before pregnancy. Includes where to call after a mistaken dose and how to confirm breastfeeding medicines, written so the husband can accompany the checks. General information, not individual medical judgment.",
+    keywordsJa: ['妊娠中 薬 風邪薬', '妊婦 痛み止め アセトアミノフェン', '妊娠中 湿布', '妊娠中 漢方', '授乳中 薬'],
+  },
 ];
 
 /**
@@ -576,6 +596,31 @@ export const TOPIC_ITEM_IDS: Partial<Record<TopicSlug, readonly string[]>> = {
     'childcare-7',
     'postpartum-3',
   ],
+  'food-in-pregnancy': [
+    'husband-84', // カフェイン200mg以下で数える
+    'husband-85', // 酒を用意しない・誤飲時の伝え方
+    'husband-86', // リステリア・トキソプラズマと加熱
+    'pregnancy-8', // 冷蔵庫点検・生もの全般
+    'husband-87', // 水銀の多い魚の週回数
+    'husband-88', // レバー・ビタミンA・葉酸上限
+    'husband-89', // 生卵・刺身・ハーブ・海藻の分け方
+    'husband-90', // 鉄・カルシウム・ヨウ素・塩分の目安
+    'husband-4', // 夕食を作り生ものを外す
+  ],
+  'medicine-in-pregnancy': [
+    'husband-83', // 持病の処方薬を妊娠前に調整
+    'prenatal_care-22', // 薬・漢方・サプリ一覧
+    'pregnancy-33', // 薬リストを薬剤師に確認
+    'husband-91', // 解熱鎮痛・アセトアミノフェン第一候補
+    'husband-92', // 風邪薬の成分確認
+    'husband-93', // 胃薬・便秘薬
+    'husband-94', // 塗り薬・目薬・点鼻薬・抗真菌
+    'husband-95', // 漢方・ハーブ・サプリ
+    'husband-96', // 妊娠中のワクチン
+    'husband-97', // 妊娠中の歯科治療
+    'husband-98', // 誤って飲んだ場合の相談先
+    'husband-99', // 授乳中の薬
+  ],
 };
 
 export const TOPIC_MAP = Object.fromEntries(TOPICS.map((t) => [t.slug, t])) as Record<
@@ -612,6 +657,8 @@ export const RELATED_TOPICS: Record<TopicSlug, TopicSlug[]> = {
   'omutsu-teikibin-tokyo': ['procedures-money', 'childbirth-cost', 'postpartum-deadlines', 'shopping', 'foreign-residents-japan'],
   'preterm-follow-up': ['danger-signs', 'hospital-bag', 'postpartum-deadlines', 'vaccination-schedule', 'procedures-money'],
   'pediatric-chronic-disease': ['vaccination-schedule', 'procedures-money', 'danger-signs', 'weaning-food', 'nursery-application'],
+  'food-in-pregnancy': ['medicine-in-pregnancy', 'morning-sickness', 'early-pregnancy-symptoms', 'danger-signs', 'trying-to-conceive'],
+  'medicine-in-pregnancy': ['food-in-pregnancy', 'danger-signs', 'early-pregnancy-symptoms', 'morning-sickness', 'trying-to-conceive'],
 };
 
 /** Related topics shown at the foot of each month page (4–5, intent-matched). */

@@ -1,12 +1,12 @@
 # Sprout
 
-**Version:** 1.34.4
+**Version:** 1.35.0
 
-妊活から育児までの263項目チェックリスト。登録不要で公開し、チェック進捗と出産予定日は端末のブラウザにのみ保存されます。
+妊活から育児までの280項目チェックリスト。登録不要で公開し、チェック進捗と出産予定日は端末のブラウザにのみ保存されます。
 
-Sprout 是免注册的备孕、怀孕、产后与育儿清单：263 条按阶段与怀孕月份公开，勾选进度与预产期仅保存在本机。页面链接可发给伴侣打开同一页；勾选进度需用清单页的进度快照链接分享。
+Sprout 是免注册的备孕、怀孕、产后与育儿清单：280 条按阶段与怀孕月份公开，勾选进度与预产期仅保存在本机。页面链接可发给伴侣打开同一页；勾选进度需用清单页的进度快照链接分享。
 
-Sprout is a no-sign-up checklist site for trying to conceive, pregnancy, postpartum and childcare: 263 items organized by stage and month of pregnancy, with progress stored only on your device. Page links open the same page; checklist progress is shared with a snapshot link from the checklists hub.
+Sprout is a no-sign-up checklist site for trying to conceive, pregnancy, postpartum and childcare: 280 items organized by stage and month of pregnancy, with progress stored only on your device. Page links open the same page; checklist progress is shared with a snapshot link from the checklists hub.
 
 线上应用：https://sprout.sommeatlas.com
 
@@ -30,7 +30,7 @@ Sprout is a no-sign-up checklist site for trying to conceive, pregnancy, postpar
 |---|---|
 | 应用 | Next.js 16、React 19、TypeScript（内容页 SSG 静态生成） |
 | 界面 | Tailwind CSS v4、shadcn/ui |
-| 数据 | 模板在代码内（`src/data/seed/templates.ts`，263 条三语）；进度 localStorage，无后端数据库 |
+| 数据 | 模板在代码内（`src/data/seed/templates.ts`，280 条三语）；进度 localStorage，无后端数据库 |
 | 托管 | Vercel |
 
 ## 页面
@@ -76,7 +76,7 @@ npm run dev
 
 打开 http://localhost:3000 。无需任何环境变量即可运行内容站；可选变量（广告位、站点 URL 等）见 `.env.local.example`。
 
-内容对账（263 条、逐月归组、危险信号清单）：
+内容对账（280 条、逐月归组、危险信号清单）：
 
 ```bash
 npm run verify:content
@@ -101,7 +101,7 @@ src/app            页面与 API（内容页 SSG）
 src/components     界面（content/ 为内容站组件）
 src/lib/content.ts 逐月/专题归组口径
 src/lib/local-progress.ts 本地进度 store
-src/data/seed      阶段、分类、263 条模板（稳定 id）
+src/data/seed      阶段、分类、280 条模板（稳定 id）
 scripts/verify-content.mjs 内容对账
 public/sw.js       离线缓存
 ```

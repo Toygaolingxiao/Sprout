@@ -1,6 +1,14 @@
-export const APP_VERSION = '1.34.4';
+export const APP_VERSION = '1.35.0';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.35.0',
+    date: '2027-01-01',
+    items: [
+      '妊娠中の食事と薬の確認事項を17件追加（全280件）',
+      '食べていいもの・避けるものと薬の確認事項の专题ページを新設',
+    ],
+  },
   {
     version: '1.34.4',
     date: '2027-01-01',

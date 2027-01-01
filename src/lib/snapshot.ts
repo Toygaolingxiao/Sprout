@@ -74,6 +74,7 @@ export const SNAPSHOT_ID_REGISTRY: readonly string[] = [
   'husband-57', 'husband-58', 'husband-59', 'husband-60', 'husband-61', 'husband-62',
   'husband-63', 'husband-64', 'husband-65', 'husband-66', 'husband-67', 'husband-68',
   'husband-69', 'husband-70', 'husband-71', 'husband-72', 'husband-73', 'husband-74', 'husband-75', 'husband-78', 'husband-76', 'husband-77', 'husband-82', 'husband-79', 'husband-80', 'husband-81',
+  'husband-83', 'husband-84', 'husband-85', 'husband-86', 'husband-87', 'husband-88', 'husband-89', 'husband-90', 'husband-91', 'husband-92', 'husband-93', 'husband-94', 'husband-95', 'husband-96', 'husband-97', 'husband-98', 'husband-99',
 ];
 
 const REGISTRY_INDEX = new Map(SNAPSHOT_ID_REGISTRY.map((id, i) => [id, i]));

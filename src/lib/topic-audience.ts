@@ -113,4 +113,14 @@ export const TOPIC_AUDIENCE: Record<TopicSlug, Record<Locale, [string, string, s
     zh: ['想在官方说明里确认疾病是否符合', '想知道指定医生意见书和申请柜台的顺序', '想确认年龄范围和继续治疗时怎么算'],
     en: ['You want to check eligible diseases in official guidance', 'You want the designated-doctor opinion and application order', 'You want age limits and continued-treatment rules'],
   },
+  'food-in-pregnancy': {
+    ja: ['コーヒーを何杯まで飲んでいいか、量で確認したい', 'チーズ・生ハム・刺身を食卓に出していいか迷っている', '買い物と調理を夫が引き受けて、避けるものを管理したい'],
+    zh: ['想按量确认咖啡能喝几杯', '拿不准奶酪、生火腿、刺身能不能上桌', '丈夫接手采购做饭，想管好要避开的东西'],
+    en: ['You want caffeine limits in cups, not vague advice', 'You are unsure whether cheese, raw ham or sashimi can be served', 'The husband is taking over shopping and cooking and managing what to avoid'],
+  },
+  'medicine-in-pregnancy': {
+    ja: ['風邪薬や痛み止めを買う前に、成分で確認したい', '持病の薬を妊娠前にどう調整するか知りたい', '誤って薬を飲んだ・授乳中の薬で相談先を知りたい'],
+    zh: ['买感冒药止痛药之前，想按成分确认', '想知道慢性病药怀孕前怎么调整', '误服了药或哺乳期用药，想知道找谁咨询'],
+    en: ['You want to check cold or pain medicine by ingredients before buying', 'You want to know how chronic-disease medicine is adjusted before pregnancy', 'A dose was taken by mistake, or you need breastfeeding-medicine advice'],
+  },
 };
