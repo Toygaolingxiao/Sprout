@@ -63,4 +63,7 @@ Disallow: /
 User-Agent: Google-CloudVertexBot
 Disallow: /
 
+# Citation map for AI search / answer engines (public pages only):
+# https://sprout.sommeatlas.com/llms.txt
+
 Sitemap: https://sprout.sommeatlas.com/sitemap.xml

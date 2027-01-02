@@ -237,7 +237,7 @@ export const PRIVACY_COPY: Record<LegalLocale, LegalDocumentCopy> = {
   ja: {
     heading: 'プライバシーポリシー',
     updatedAtLabel: '最終更新日',
-    updatedAt: '2026年12月19日',
+    updatedAt: '2027年1月2日',
     sections: [
       {
         title: '1. 取得する情報',
@@ -251,7 +251,7 @@ export const PRIVACY_COPY: Record<LegalLocale, LegalDocumentCopy> = {
         title: '2. アクセス解析・広告・フィードバックの保存先',
         paragraphs: [
           '本サービスは、利用状況の把握のために Vercel Analytics を、広告配信のために Google AdSense を利用しています。これらの事業者は、Cookie 等を用いてアクセス情報を取得する場合があります。取得情報の取り扱いは各事業者のプライバシーポリシーに従います。',
-          'あわせて、改善のための匿名アクセスログを、委託先である Supabase（共有基盤 somme-commons）のデータベースに記録します。記録する項目は、閲覧ページのパスとその種別（ステージ・月別・テーマ別等の区分）、チェックした項目のIDとカテゴリ・チェック状態、検索キーワード（40文字まで。メールアドレス様・長い数字列は送信しません）、共有・アフィリエイトクリックの種別とリンク先の区分、参照元ドメイン、表示言語、URLにクエリ文字列があったかどうか、再訪の目安（初回訪問日は端末内にのみ保存し、粗い区分のみ送信）、セッションIDです。セッションIDは同一セッション内の行動を結び付ける仮名識別子であり、個人を特定する目的では使用しません。IPアドレスはアクセスログのテーブルには保存しません。ただし、配信基盤（Vercel等）や委託先プラットフォームのサーバーログには、運用上IPアドレス等が記録される場合があります。',
+          'あわせて、改善のための匿名アクセスログを、委託先である Supabase（共有基盤 somme-commons）のデータベースに記録します。記録する項目は、閲覧ページのパスとその種別（ステージ・月別・テーマ別等の区分）、チェックした項目のIDとカテゴリ・チェック状態、検索キーワード（40文字まで。メールアドレス様・長い数字列は送信しません）、共有・アフィリエイトクリックの種別とリンク先の区分、外部サイトへ出るリンクの相手ドメイン、参照元ドメイン、表示言語、URLにクエリ文字列があったかどうか、キャンペーン用の utm_source / utm_medium / utm_campaign（各40文字まで。メールアドレス様・長い数字列は送信しません）、再訪の目安（初回訪問日は端末内にのみ保存し、粗い区分のみ送信）、セッションIDです。セッションIDは同一セッション内の行動を結び付ける仮名識別子であり、個人を特定する目的では使用しません。IPアドレスはアクセスログのテーブルには保存しません。ただし、配信基盤（Vercel等）や委託先プラットフォームのサーバーログには、運用上IPアドレス等が記録される場合があります。',
           'フィードバックフォームの送信内容も、同じく委託先 Supabase（somme-commons）のデータベースに保存します。',
           'Google Analytics は、広告表示に同意いただいた場合にのみ読み込まれます。同意時は、イベント名とページ種別などのページ情報のみを Google Analytics へ送信し、検索キーワードやチェック項目の明細は送信しません。',
           'エラー監視のため、Sentry（Functional Software, Inc.）を利用する場合があります。その場合、発生したエラーのメッセージ・スタックトレース・エラー種別等の技術情報が Sentry へ送信されます。チェック進捗や出産予定日などの端末内データは送信しません。',
@@ -292,7 +292,7 @@ export const PRIVACY_COPY: Record<LegalLocale, LegalDocumentCopy> = {
   en: {
     heading: 'Privacy Policy',
     updatedAtLabel: 'Last updated',
-    updatedAt: 'December 19, 2026',
+    updatedAt: 'January 2, 2027',
     sections: [
       {
         title: '1. Information we collect',
@@ -306,7 +306,7 @@ export const PRIVACY_COPY: Record<LegalLocale, LegalDocumentCopy> = {
         title: '2. Analytics, advertising, and where feedback is stored',
         paragraphs: [
           'We use Vercel Analytics to understand usage and Google AdSense for advertising. These providers may collect access information using cookies and similar technologies, handled under their own privacy policies.',
-          'We also keep an anonymous access log in a database operated by our processor Supabase (the shared somme-commons project). Recorded fields are: page path and its type (stage, month, topic and similar categories), toggled checklist item IDs with category and checked state, search keywords (up to 40 characters; email-like or long digit strings are never sent), share/affiliate click types and link categories, referrer domain, display language, whether the URL had a query string, a coarse returning-visitor bucket (the first-visit date stays on your device; only the bucket is sent), and a session ID. The session ID is a pseudonymous identifier linking actions within one session; it is not used to identify individuals. IP addresses are not stored in the access-log table, although the hosting platform (such as Vercel) and our processor may record IP addresses in their operational server logs.',
+          'We also keep an anonymous access log in a database operated by our processor Supabase (the shared somme-commons project). Recorded fields are: page path and its type (stage, month, topic and similar categories), toggled checklist item IDs with category and checked state, search keywords (up to 40 characters; email-like or long digit strings are never sent), share/affiliate click types and link categories, the destination domain of outbound links, referrer domain, display language, whether the URL had a query string, campaign tags utm_source / utm_medium / utm_campaign (up to 40 characters each; email-like or long digit strings are never sent), a coarse returning-visitor bucket (the first-visit date stays on your device; only the bucket is sent), and a session ID. The session ID is a pseudonymous identifier linking actions within one session; it is not used to identify individuals. IP addresses are not stored in the access-log table, although the hosting platform (such as Vercel) and our processor may record IP addresses in their operational server logs.',
           'Feedback form submissions are likewise stored in the Supabase (somme-commons) database.',
           'Google Analytics loads only if you consent to ad display. When consented, only event names and page type are sent to Google Analytics; search keywords and checklist-item details are not sent.',
           'We may use Sentry (Functional Software, Inc.) for error monitoring. When enabled, technical details of an error — its message, stack trace and type — are sent to Sentry. On-device data such as checklist progress and due date is not sent.',
@@ -347,7 +347,7 @@ export const PRIVACY_COPY: Record<LegalLocale, LegalDocumentCopy> = {
   zh: {
     heading: '隐私政策',
     updatedAtLabel: '最后更新',
-    updatedAt: '2026年12月19日',
+    updatedAt: '2027年1月2日',
     sections: [
       {
         title: '1. 收集的信息',
@@ -361,7 +361,7 @@ export const PRIVACY_COPY: Record<LegalLocale, LegalDocumentCopy> = {
         title: '2. 访问分析、广告与反馈的保存方',
         paragraphs: [
           '本服务使用 Vercel Analytics 了解使用情况，使用 Google AdSense 投放广告。这些服务商可能通过 Cookie 等收集访问信息，其处理遵循各自的隐私政策。',
-          '此外，为改进服务，本服务会在受托方 Supabase（共享基础设施 somme-commons）的数据库中记录匿名访问日志。记录字段包括：浏览页面路径及其类型（阶段、月份、专题等分类）、勾选条目的 ID 与分类和勾选状态、搜索关键词（最多40字；疑似邮箱地址或长数字串不发送）、分享/联盟点击类型与链接分类、来源域名、显示语言、URL 是否带查询字符串、回访档位（首次访问日期仅保存在本机，只发送粗略档位）、会话 ID。会话 ID 是把同一会话内行为关联起来的假名化标识符，不用于识别个人。IP 地址不保存在访问日志表中；但托管平台（如 Vercel）与受托方平台的服务器日志在运营上可能记录 IP 地址等信息。',
+          '此外，为改进服务，本服务会在受托方 Supabase（共享基础设施 somme-commons）的数据库中记录匿名访问日志。记录字段包括：浏览页面路径及其类型（阶段、月份、专题等分类）、勾选条目的 ID 与分类和勾选状态、搜索关键词（最多40字；疑似邮箱地址或长数字串不发送）、分享/联盟点击类型与链接分类、点出站外链接时的对方域名、来源域名、显示语言、URL 是否带查询字符串、投放用的 utm_source / utm_medium / utm_campaign（各最多40字；疑似邮箱或长数字串不发送）、回访档位（首次访问日期仅保存在本机，只发送粗略档位）、会话 ID。会话 ID 是把同一会话内行为关联起来的假名化标识符，不用于识别个人。IP 地址不保存在访问日志表中；但托管平台（如 Vercel）与受托方平台的服务器日志在运营上可能记录 IP 地址等信息。',
           '反馈表单的发送内容同样保存在 Supabase（somme-commons）的数据库中。',
           'Google Analytics 仅在你同意展示广告时加载。同意时只向 Google Analytics 发送事件名与页面类型等页面维度，不发送搜索关键词或勾选条目明细。',
           '为监控错误，本服务可能使用 Sentry（Functional Software, Inc.）。启用时，错误的 message、堆栈信息与错误类型等技术信息会发送给 Sentry；勾选进度、预产期等本机数据不会发送。',

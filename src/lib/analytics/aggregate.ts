@@ -49,6 +49,7 @@ export interface SproutKpis {
   checks: number;
   searches: number;
   shares: number;
+  outboundClicks: number;
   dangerViews: number;
 }
 
@@ -62,6 +63,7 @@ export function kpisOf(rows: AccessRow[]): SproutKpis {
     checks: 0,
     searches: 0,
     shares: 0,
+    outboundClicks: 0,
     dangerViews: 0,
   };
   for (const row of rows) {
@@ -75,6 +77,7 @@ export function kpisOf(rows: AccessRow[]): SproutKpis {
       if (row.meta?.checked === true) k.checks += 1;
     } else if (row.event === 'search') k.searches += 1;
     else if (row.event === 'share_click') k.shares += 1;
+    else if (row.event === 'outbound_click') k.outboundClicks += 1;
   }
   k.sessions = sessions.size;
   return k;
@@ -89,16 +92,26 @@ export function aggregateSprout(rows: AccessRow[], previousRows: AccessRow[]) {
   const stageCounts = new Map<string, number>();
   const monthCounts = new Map<string, number>();
   const topicCounts = new Map<string, number>();
+  const articleCounts = new Map<string, number>();
   const langCounts = new Map<string, number>();
   const eventCounts = new Map<string, number>();
   const merchantCounts = new Map<string, number>();
   const slugCounts = new Map<string, number>();
   const shareMethodCounts = new Map<string, number>();
   const searchCounts = new Map<string, number>();
+  const outboundCounts = new Map<string, number>();
+  const campaignCounts = new Map<string, number>();
   const itemCounts = new Map<string, { toggles: number; checks: number }>();
   const dayMap = new Map<
     string,
-    { pageViews: number; toggles: number; affiliateClicks: number; searches: number }
+    {
+      pageViews: number;
+      toggles: number;
+      affiliateClicks: number;
+      searches: number;
+      shares: number;
+      outboundClicks: number;
+    }
   >();
 
   // First-touch per session: source, landing page, returning bucket.
@@ -114,11 +127,20 @@ export function aggregateSprout(rows: AccessRow[], previousRows: AccessRow[]) {
     const day = tokyoDay(row.created_at);
     if (day) {
       const bucket =
-        dayMap.get(day) ?? { pageViews: 0, toggles: 0, affiliateClicks: 0, searches: 0 };
+        dayMap.get(day) ?? {
+          pageViews: 0,
+          toggles: 0,
+          affiliateClicks: 0,
+          searches: 0,
+          shares: 0,
+          outboundClicks: 0,
+        };
       if (row.event === 'page_view') bucket.pageViews += 1;
       if (row.event === 'checklist_toggle') bucket.toggles += 1;
       if (row.event === 'affiliate_click') bucket.affiliateClicks += 1;
       if (row.event === 'search') bucket.searches += 1;
+      if (row.event === 'share_click') bucket.shares += 1;
+      if (row.event === 'outbound_click') bucket.outboundClicks += 1;
       dayMap.set(day, bucket);
     }
 
@@ -135,8 +157,14 @@ export function aggregateSprout(rows: AccessRow[], previousRows: AccessRow[]) {
       if (month) monthCounts.set(month, (monthCounts.get(month) ?? 0) + 1);
       const topic = metaStr(row, 'topic');
       if (topic) topicCounts.set(topic, (topicCounts.get(topic) ?? 0) + 1);
+      const article = metaStr(row, 'slug');
+      if (pageType === 'article' && article) {
+        articleCounts.set(article, (articleCounts.get(article) ?? 0) + 1);
+      }
       const lang = metaStr(row, 'lang');
       if (lang) langCounts.set(lang, (langCounts.get(lang) ?? 0) + 1);
+      const campaign = metaStr(row, 'utm_campaign') || metaStr(row, 'utm_source');
+      if (campaign) campaignCounts.set(campaign, (campaignCounts.get(campaign) ?? 0) + 1);
 
       if (row.session_id) {
         sessionViews.set(row.session_id, (sessionViews.get(row.session_id) ?? 0) + 1);
@@ -157,6 +185,9 @@ export function aggregateSprout(rows: AccessRow[], previousRows: AccessRow[]) {
     } else if (row.event === 'search') {
       const q = metaStr(row, 'query');
       if (q) searchCounts.set(q, (searchCounts.get(q) ?? 0) + 1);
+    } else if (row.event === 'outbound_click') {
+      const host = metaStr(row, 'host');
+      if (host) outboundCounts.set(host, (outboundCounts.get(host) ?? 0) + 1);
     } else if (row.event === 'checklist_toggle') {
       const item = metaStr(row, 'item');
       if (item) {
@@ -185,6 +216,12 @@ export function aggregateSprout(rows: AccessRow[], previousRows: AccessRow[]) {
   }
   const returningSessions =
     kpis.sessions - (returningCounts.get('new') ?? 0);
+  let singlePageSessions = 0;
+  let pagesTotal = 0;
+  for (const views of sessionViews.values()) {
+    pagesTotal += views;
+    if (views <= 1) singlePageSessions += 1;
+  }
 
   return {
     kpis,
@@ -194,7 +231,10 @@ export function aggregateSprout(rows: AccessRow[], previousRows: AccessRow[]) {
       togglePerView: ratio(kpis.toggles, kpis.pageViews),
       searchPerView: ratio(kpis.searches, kpis.pageViews),
       sharePerView: ratio(kpis.shares, kpis.pageViews),
+      outboundPerView: ratio(kpis.outboundClicks, kpis.pageViews),
       returningRate: ratio(returningSessions, kpis.sessions),
+      pagesPerSession: ratio(pagesTotal, kpis.sessions),
+      bounceRate: ratio(singlePageSessions, kpis.sessions),
     },
     funnel: [
       { id: 'page_view', label: '浏览', count: kpis.pageViews },
@@ -202,17 +242,21 @@ export function aggregateSprout(rows: AccessRow[], previousRows: AccessRow[]) {
       { id: 'toggle', label: '勾选操作', count: kpis.toggles },
       { id: 'affiliate', label: '联盟点击', count: kpis.affiliateClicks },
       { id: 'share', label: '分享', count: kpis.shares },
+      { id: 'outbound', label: '外部リンク', count: kpis.outboundClicks },
     ],
     byDay: [...dayMap.entries()]
       .sort(([a], [b]) => a.localeCompare(b))
       .map(([day, v]) => ({ day, ...v })),
-    pageTypes: top(pageTypeCounts, 12),
+    pageTypes: top(pageTypeCounts, 16),
     stages: top(stageCounts, 8),
     months: [...monthCounts.entries()]
       .map(([id, count]) => ({ id, count }))
       .sort((a, b) => a.id.localeCompare(b.id)),
-    topics: top(topicCounts, 8),
+    topics: top(topicCounts, 24),
+    articles: top(articleCounts, 16),
     languages: top(langCounts, 4),
+    campaigns: top(campaignCounts, 12),
+    outboundHosts: top(outboundCounts, 12),
     returning: ['new', '1d', '2-7d', '8-30d', '31d+'].map((id) => ({
       id,
       count: returningCounts.get(id) ?? 0,
@@ -224,11 +268,11 @@ export function aggregateSprout(rows: AccessRow[], previousRows: AccessRow[]) {
     landingPages: [...landingCounts.entries()]
       .map(([path, sessions]) => ({ path, sessions }))
       .sort((a, b) => b.sessions - a.sessions)
-      .slice(0, 10),
+      .slice(0, 20),
     topPages: [...pageCounts.entries()]
       .map(([path, views]) => ({ path, views }))
       .sort((a, b) => b.views - a.views)
-      .slice(0, 12),
+      .slice(0, 24),
     topItems: [...itemCounts.entries()]
       .map(([id, v]) => ({ id, ...v }))
       .sort((a, b) => b.checks - a.checks || b.toggles - a.toggles)

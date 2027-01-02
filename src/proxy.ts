@@ -32,6 +32,7 @@ const CONTENT_PREFIXES = [
   '/privacy',
   '/terms',
   '/tokusho',
+  '/ops',
 ];
 
 function legacyTarget(pathname: string): string | null {

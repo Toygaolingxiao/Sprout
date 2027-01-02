@@ -1,6 +1,15 @@
-export const APP_VERSION = '1.35.1';
+export const APP_VERSION = '1.35.2';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.35.2',
+    date: '2027-01-02',
+    items: [
+      '匿名アクセスログにキャンペーンと外部リンクを追加し、運営用Observatory画面を追加',
+      'ホームのタイトルとJSON-LD、llms.txtで検索とAI検索向けの案内を強化',
+      'プライバシーポリシーに新しい計測項目を明記',
+    ],
+  },
   {
     version: '1.35.1',
     date: '2027-01-02',

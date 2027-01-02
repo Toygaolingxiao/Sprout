@@ -33,8 +33,8 @@ function pageDimensions(pathname: string): AccessMeta {
     return { page_type: 'article', slug: rest[1].slice(0, 64) };
   }
   if (rest[0] === 'snapshot') return { page_type: 'snapshot' };
-  if (['settings', 'manual', 'privacy', 'terms', 'tokusho'].includes(rest[0])) {
-    return { page_type: rest[0] };
+  if (['settings', 'manual', 'privacy', 'terms', 'tokusho', 'ops'].includes(rest[0])) {
+    return { page_type: rest[0] === 'ops' ? 'other' : rest[0] };
   }
   return { page_type: 'other' };
 }
@@ -63,8 +63,26 @@ export function AnalyticsBeacon() {
         item: anchor.dataset.item?.slice(0, 64) || null,
       });
     }
+    function onOutbound(event: MouseEvent) {
+      const target = event.target as Element | null;
+      const anchor = target?.closest?.('a[href]') as HTMLAnchorElement | null;
+      if (!anchor) return;
+      const href = anchor.getAttribute('href') ?? '';
+      if (!/^https?:\/\//i.test(href)) return;
+      try {
+        const url = new URL(href);
+        if (url.hostname === window.location.hostname) return;
+        recordAccess('outbound_click', { host: url.hostname.slice(0, 80) });
+      } catch {
+        /* ignore malformed href */
+      }
+    }
     document.addEventListener('click', onClick, { capture: true });
-    return () => document.removeEventListener('click', onClick, { capture: true });
+    document.addEventListener('click', onOutbound, { capture: true });
+    return () => {
+      document.removeEventListener('click', onClick, { capture: true });
+      document.removeEventListener('click', onOutbound, { capture: true });
+    };
   }, []);
 
   return null;

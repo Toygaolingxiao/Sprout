@@ -20,7 +20,7 @@ const RANGES: Record<string, number> = {
   '7d': 7,
   '30d': 30,
 };
-const MAX_ROWS = 10_000;
+const MAX_ROWS = 20_000;
 
 function tokenOk(request: Request): boolean {
   const expected = process.env.OBSERVATORY_TOKEN;
