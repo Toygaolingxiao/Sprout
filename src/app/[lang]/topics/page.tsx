@@ -5,6 +5,8 @@ import { TOPICS } from '@/lib/content-defs';
 import { TOPIC_ILLUSTRATIONS } from '@/lib/illustrations';
 import { isLocale, localePath, t, type TranslationKey } from '@/lib/i18n';
 import { pageMetadata } from '@/lib/seo';
+import { Breadcrumbs } from '@/components/content/breadcrumbs';
+import { LinkListJsonLd } from '@/components/content/structured-data';
 
 type Props = { params: Promise<{ lang: string }> };
 
@@ -27,9 +29,26 @@ export default async function Topics({ params }: Props) {
   const { lang } = await params;
   const locale = isLocale(lang) ? lang : 'ja';
   const topics = [...TOPICS].sort((a, b) => Number(b.slug === 'danger-signs') - Number(a.slug === 'danger-signs'));
+  const title = t(locale, 'content.topicsIndexTitle');
   return (
     <div className="journal-rule">
-      <h1 className="page-title">{t(locale, 'content.topicsIndexTitle')}</h1>
+      <LinkListJsonLd
+        lang={locale}
+        name={title}
+        path="/topics"
+        items={topics.map(({ slug }) => ({
+          name: t(locale, `topic.${slug}` as TranslationKey),
+          path: `/topics/${slug}`,
+        }))}
+      />
+      <Breadcrumbs
+        lang={locale}
+        trail={[
+          { name: t(locale, 'nav.home'), path: '/' },
+          { name: title, path: '/topics' },
+        ]}
+      />
+      <h1 className="page-title">{title}</h1>
       <ul className="mt-6 grid gap-x-10 lg:grid-cols-2">
         {topics.map(({ slug }) => {
           const photo = TOPIC_ILLUSTRATIONS[slug];

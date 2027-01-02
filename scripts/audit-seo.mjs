@@ -39,8 +39,9 @@ const sitemap = await get('/sitemap.xml');
 check('sitemap 200', sitemap.status === 200, `HTTP ${sitemap.status}`);
 const locs = [...sitemap.text.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim());
 console.log(`sitemap URLs: ${locs.length}`);
-// 52 paths × 3 locales: topic index + 21 topics + article list + 8 articles, plus core pages.
-check('sitemap has 156 URLs', locs.length === 156, `got ${locs.length}`);
+// Public content paths × 3 locales. Count grows when topics/articles/months are added.
+check('sitemap URL count is a multiple of 3 locales', locs.length % 3 === 0, `got ${locs.length}`);
+check('sitemap has at least 165 URLs', locs.length >= 165, `got ${locs.length}`);
 check('sitemap has no lastmod (deliberate, see docs/seo-plan.md §5)', !sitemap.text.includes('<lastmod>'));
 const canonicalHosts = new Set(locs.map((u) => new URL(u).host));
 console.log(`sitemap host(s): ${[...canonicalHosts].join(', ')}`);
@@ -54,6 +55,14 @@ check(
   robots.text.includes('https://sprout.sommeatlas.com/sitemap.xml'),
   robots.text.trim().split('\n').join(' | '),
 );
+check('robots mentions llms.txt', robots.text.includes('/llms.txt'));
+check('robots allows OAI-SearchBot', /User-Agent:\s*OAI-SearchBot/i.test(robots.text));
+
+const llms = await get('/llms.txt');
+check('llms.txt 200', llms.status === 200, `HTTP ${llms.status}`);
+check('llms.txt names Sprout', llms.text.includes('# Sprout'));
+check('llms.txt links JA home', llms.text.includes('https://sprout.sommeatlas.com/ja'));
+check('llms.txt links a real topic', llms.text.includes('/ja/topics/postpartum-deadlines'));
 
 // --- per-URL canonical + hreflang ---
 async function auditUrl(loc) {
@@ -91,7 +100,7 @@ console.log(`canonical/hreflang audited: ${locs.length} URLs`);
 
 // --- noindex tool pages ---
 for (const lang of ['ja', 'zh', 'en']) {
-  for (const page of ['settings', 'snapshot']) {
+  for (const page of ['settings', 'snapshot', 'ops']) {
     const { status, text } = await get(`/${lang}/${page}`);
     check(`/${lang}/${page} 200`, status === 200);
     check(
@@ -112,6 +121,17 @@ function jsonLdBlocks(html) {
     }
   });
 }
+for (const path of ['/ja', '/zh', '/en']) {
+  const { status, text } = await get(path);
+  check(`${path} 200 (home)`, status === 200);
+  const blocks = jsonLdBlocks(text);
+  check(`${path} home JSON-LD parses`, blocks.every((b) => b !== null) && blocks.length > 0);
+  const graph = blocks.find((b) => Array.isArray(b?.['@graph']))?.['@graph'] ?? [];
+  const types = graph.map((n) => n['@type']);
+  check(`${path} WebSite JSON-LD`, types.includes('WebSite'));
+  check(`${path} Organization JSON-LD`, types.includes('Organization'));
+}
+
 const samples = [
   { path: '/ja/topics', faq: false },
   { path: '/ja/topics/postpartum-deadlines', faq: true },
@@ -137,9 +157,10 @@ for (const { path, faq } of samples) {
   check(`${path} BreadcrumbList present`, !!crumbs);
   if (crumbs) {
     const items = crumbs.itemListElement ?? [];
-    check(`${path} breadcrumb 3 levels`, items.length === 3, `got ${items.length}`);
+    const wantLevels = path.endsWith('/topics') ? 2 : 3;
+    check(`${path} breadcrumb ${wantLevels} levels`, items.length === wantLevels, `got ${items.length}`);
     check(
-      `${path} breadcrumb positions 1..3`,
+      `${path} breadcrumb positions 1..${wantLevels}`,
       items.every((it, i) => it.position === i + 1 && it.name && it.item),
     );
     check(

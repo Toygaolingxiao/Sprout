@@ -71,11 +71,13 @@ test.describe('新しい検索テーマページ', () => {
     expect(ids[1]).toBe('item-pregnancy-34');
   });
 
-  test('サイトマップに新テーマが三言語分入り156ページ（記事27ページとテーマ一覧込み）', async ({ request }) => {
+  test('サイトマップに新テーマが三言語分入る（記事とテーマ一覧込み）', async ({ request }) => {
     const res = await request.get('/sitemap.xml');
     expect(res.status()).toBe(200);
     const xml = await res.text();
-    expect((xml.match(/<loc>/g) ?? []).length).toBe(156);
+    const count = (xml.match(/<loc>/g) ?? []).length;
+    expect(count % 3).toBe(0);
+    expect(count).toBeGreaterThanOrEqual(165);
     for (const lang of ['ja', 'zh', 'en']) {
       expect(xml).toContain(`/${lang}/topics</loc>`);
     }

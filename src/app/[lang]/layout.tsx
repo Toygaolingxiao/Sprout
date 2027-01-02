@@ -32,25 +32,25 @@ const adsenseClientId = process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID ?? ADSENSE_FAL
 
 const LAYOUT_COPY: Record<'ja' | 'zh' | 'en', { title: string; description: string; ogTitle: string; ogDescription: string; keywords: string[]; locale: string }> = {
   ja: {
-    title: 'Sprout - 彼女のために、あなたがやること',
+    title: '日本の妊娠・出産・育児チェックリスト｜期限と手続き | Sprout',
     description: `妊活から育児まで${TOTAL_ITEMS}項目のチェックリストをステージ別・妊娠月数別に公開。登録不要でそのままチェックでき、進捗は端末に保存。出産予定日から目安日も自動計算。`,
-    ogTitle: 'Sprout - 妊活・妊娠・産後・育児のチェックリスト',
+    ogTitle: '日本の妊娠・出産・育児チェックリスト | Sprout',
     ogDescription: `${TOTAL_ITEMS}項目をステージ別・妊娠月数別に公開。登録不要でチェックでき、進捗は端末に保存されます。`,
     keywords: ['妊活', '妊娠 チェックリスト', '出産準備', '産後 手続き', '育児', '母子健康手帳', '母子手帳', '出生届', '児童手当', 'マタニティ'],
     locale: 'ja_JP',
   },
   zh: {
-    title: 'Sprout - 为了她，你要做的事',
+    title: '日本怀孕生产育儿清单｜期限与手续 | Sprout',
     description: `从备孕到育儿共${TOTAL_ITEMS}条清单，按阶段和怀孕月份公开。无需注册即可勾选，进度保存在本机。填预产期后会自动算出参考日期。`,
-    ogTitle: 'Sprout - 备孕、怀孕、产后、育儿清单',
+    ogTitle: '日本怀孕生产育儿清单 | Sprout',
     ogDescription: `共${TOTAL_ITEMS}条，按阶段和怀孕月份公开。无需注册即可勾选，进度保存在本机。`,
     keywords: ['备孕', '怀孕清单', '生产准备', '产后手续', '育儿', '母子健康手册', '出生申报', '儿童津贴'],
     locale: 'zh_CN',
   },
   en: {
-    title: 'Sprout - What you do for her',
+    title: 'Japan pregnancy and childcare checklist | deadlines and paperwork | Sprout',
     description: `${TOTAL_ITEMS} checklist items from trying to conceive through childcare, by stage and pregnancy month. No sign-up: check items off and keep progress on your device. Due-date targets are calculated automatically.`,
-    ogTitle: 'Sprout - pregnancy, birth, and childcare checklist',
+    ogTitle: 'Japan pregnancy and childcare checklist | Sprout',
     ogDescription: `${TOTAL_ITEMS} items by stage and pregnancy month. No sign-up; progress stays on your device.`,
     keywords: ['trying to conceive', 'pregnancy checklist', 'birth preparation', 'postpartum paperwork', 'childcare', 'Maternal and Child Health Handbook', 'birth registration', 'child allowance'],
     locale: 'en_US',
@@ -63,7 +63,8 @@ export async function generateMetadata({
   params: Promise<{ lang: string }>;
 }): Promise<Metadata> {
   const { lang } = await params;
-  const copy = LAYOUT_COPY[lang === 'zh' || lang === 'en' ? lang : 'ja'];
+  const locale = lang === 'zh' || lang === 'en' ? lang : 'ja';
+  const copy = LAYOUT_COPY[locale];
   return {
     title: copy.title,
     description: copy.description,
@@ -79,7 +80,7 @@ export async function generateMetadata({
     openGraph: {
       title: copy.ogTitle,
       description: copy.ogDescription,
-      url: siteUrl,
+      url: `${siteUrl}/${locale}`,
       siteName: 'Sprout',
       locale: copy.locale,
       type: 'website',

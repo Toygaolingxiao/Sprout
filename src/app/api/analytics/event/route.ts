@@ -18,6 +18,7 @@ const ALLOWED_EVENTS = new Set([
   'share_click',
   'checklist_toggle',
   'search',
+  'outbound_click',
 ]);
 /** Meta whitelist: anything not listed here is dropped server-side. */
 const ALLOWED_META_KEYS = new Set([
@@ -38,6 +39,10 @@ const ALLOWED_META_KEYS = new Set([
   'target',
   'query',
   'results',
+  'utm_source',
+  'utm_medium',
+  'utm_campaign',
+  'host',
 ]);
 const MAX_META_STRING = 120;
 const MAX_BODY_BYTES = 8192;
@@ -68,9 +73,15 @@ function sanitizeMeta(input: unknown): Record<string, MetaValue> {
     } else if (typeof value === 'string') {
       const enumSet = META_ENUMS[safeKey];
       if (enumSet && !enumSet.has(value)) continue;
+      if (safeKey === 'host' && !/^[A-Za-z0-9.-]{1,80}$/.test(value)) continue;
       // Search terms get the tightest cap; contact-like input is dropped.
-      if (safeKey === 'query' && (/@/.test(value) || /\d{7,}/.test(value))) continue;
-      out[safeKey] = value.slice(0, safeKey === 'query' ? 40 : MAX_META_STRING);
+      if (
+        (safeKey === 'query' || safeKey.startsWith('utm_')) &&
+        (/@/.test(value) || /\d{7,}/.test(value))
+      ) {
+        continue;
+      }
+      out[safeKey] = value.slice(0, safeKey === 'query' || safeKey.startsWith('utm_') ? 40 : MAX_META_STRING);
     }
   }
   return out;

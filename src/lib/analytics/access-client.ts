@@ -16,7 +16,8 @@ export type AccessEvent =
   | 'affiliate_click'
   | 'share_click'
   | 'checklist_toggle'
-  | 'search';
+  | 'search'
+  | 'outbound_click';
 
 type MetaValue = string | number | boolean | null;
 export type AccessMeta = Record<string, MetaValue | undefined>;
@@ -121,12 +122,37 @@ function pageLang(): string | null {
   return lang === 'ja' || lang === 'zh' || lang === 'en' ? lang : null;
 }
 
+/** Campaign tags only: drop email-like or long-digit values, cap length. */
+function campaignValue(raw: string | null): string | null {
+  if (!raw) return null;
+  const value = raw.trim().slice(0, 40);
+  if (!value || /@/.test(value) || /\d{7,}/.test(value)) return null;
+  return value;
+}
+
+function campaignMeta(): AccessMeta {
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const meta: AccessMeta = {};
+    const source = campaignValue(params.get('utm_source'));
+    const medium = campaignValue(params.get('utm_medium'));
+    const campaign = campaignValue(params.get('utm_campaign'));
+    if (source) meta.utm_source = source;
+    if (medium) meta.utm_medium = medium;
+    if (campaign) meta.utm_campaign = campaign;
+    return meta;
+  } catch {
+    return {};
+  }
+}
+
 function baseMeta(): AccessMeta {
   return {
     referrer_host: referrerHost(),
     lang: pageLang(),
     has_query: Boolean(window.location.search),
     returning: returningBucket(),
+    ...campaignMeta(),
   };
 }
 
@@ -135,6 +161,8 @@ export function recordAccess(event: AccessEvent, meta: AccessMeta = {}): void {
   if (typeof window === 'undefined') return;
   // Opt-out (settings flag / DNT / GPC) stops both the own log and GA mirror.
   if (analyticsOptedOut()) return;
+  // The owner dashboard is not public traffic.
+  if (/^\/(ja|zh|en)\/ops\/?$/.test(window.location.pathname)) return;
   try {
     const path = window.location.pathname.slice(0, 200);
     const merged: Record<string, MetaValue> = {};
