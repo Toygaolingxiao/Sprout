@@ -28,6 +28,9 @@ export default defineConfig({
   ],
   webServer: {
     command: 'npm run dev',
+    // Fake GA4 ID so the consent-gate e2e can observe gtag.js loading;
+    // the request itself is intercepted in the spec, no hit leaves CI.
+    env: { NEXT_PUBLIC_GA_MEASUREMENT_ID: 'G-TESTFAKE01' },
     url: process.env.E2E_BASE_URL ?? 'http://localhost:3000',
     reuseExistingServer: true,
   },

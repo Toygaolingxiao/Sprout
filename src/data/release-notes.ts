@@ -1,6 +1,13 @@
-export const APP_VERSION = '1.35.0';
+export const APP_VERSION = '1.35.1';
 
 export const RELEASE_NOTES: { version: string; date: string; items: string[] }[] = [
+  {
+    version: '1.35.1',
+    date: '2027-01-02',
+    items: [
+      'Google Analyticsが同意後も計測できていなかった不具合を修正',
+    ],
+  },
   {
     version: '1.35.0',
     date: '2027-01-01',
